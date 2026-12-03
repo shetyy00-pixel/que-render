@@ -17,14 +17,15 @@ FPS=${FPS:-60}; PAR=${PAR:-2}
 REPO=${REPO:-shetyy00-pixel/que-render}; BR=${BR:-codigo}
 R=${R:-/home/claude/que-render}
 [ -d $R/.git ] || git clone -q https://github.com/$REPO $R
-cd $R; git fetch -q origin $BR 2>/dev/null && git checkout -q -B $BR origin/$BR || git checkout -q -B $BR
+cd $R; if git fetch -q --depth 1 origin "+refs/heads/$BR:refs/remotes/origin/$BR" 2>/dev/null; then git checkout -q -B $BR origin/$BR; else git checkout -q -B $BR; fi
 echo "[1/3] Sincronizando código ($NAME: $TOTAL fotogramas, $JOBS máquinas)"
 rm -rf $R/dirs; mkdir -p $R/dirs
 DIRS=""
 for d in $PROJ $EXTRA; do
   b=$(basename $d); DIRS="$DIRS,$b"
-  rsync -a --exclude '.git' --exclude 'out/gh_*' --exclude '*.mp4' --exclude '*.mov' --exclude '*.wav' \
-        --exclude '*.mp3' --exclude '*.m4a' --exclude '__pycache__' --exclude 'node_modules' $d/ $R/dirs/$b/
+  mkdir -p $R/dirs/$b
+  tar -C $d --exclude='.git' --exclude='out/gh_*' --exclude='*.mp4' --exclude='*.mov' --exclude='*.wav' \
+      --exclude='*.mp3' --exclude='*.m4a' --exclude='__pycache__' --exclude='node_modules' -cf - . | tar -C $R/dirs/$b -xf -
 done
 DIRS=${DIRS#,}
 # GitHub no admite archivos de más de 100 MB: se trocean y el workflow los vuelve a unir
