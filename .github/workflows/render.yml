@@ -1,0 +1,106 @@
+name: render
+run-name: render ${{ inputs.main }} (${{ inputs.tag }})
+
+on:
+  workflow_dispatch:
+    inputs:
+      dirs:   {description: 'Carpetas de dirs/ a montar en /home/claude (p. ej. volcanes,qt)', required: true}
+      main:   {description: 'Carpeta del proyecto (la que tiene el script)', required: true}
+      script: {description: 'Script de render con modo "video OUT t0 t1" (p. ej. render.py)', required: true}
+      frames: {description: 'Fotogramas totales', required: true}
+      fps:    {description: 'Fotogramas por segundo', default: '60'}
+      jobs:   {description: 'Máquinas en paralelo (máx. 20)', default: '12'}
+      par:    {description: 'Procesos de render a la vez en cada máquina (4 núcleos)', default: '2'}
+      tag:    {description: 'Nombre de esta tirada', required: true}
+      only:   {description: 'Solo estos tramos (p. ej. 3,4,5); vacío = todos', default: ''}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ inputs.tag }}-${{ inputs.only }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - id: plan
+        env: {ONLY: '${{ inputs.only }}', JOBS: '${{ inputs.jobs }}'}
+        run: |
+          python3 -c "import json,os; o=os.environ['ONLY'].strip(); print('matrix='+json.dumps([int(x) for x in o.split(',')] if o else list(range(int(os.environ['JOBS'])))))" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        i: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip, cache-dependency-path: deps.txt}
+      - run: pip install -q -r deps.txt
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Montar las carpetas en /home/claude (los scripts usan rutas absolutas)
+        env: {DIRS: '${{ inputs.dirs }}'}
+        run: |
+          # unir los archivos grandes que se subieron troceados
+          find dirs -name '*.part-000' | while read p; do b=${p%.part-000}; cat "$b".part-* > "$b"; rm "$b".part-*; done
+          sudo mkdir -p /home/claude && sudo chown $USER /home/claude
+          for d in ${DIRS//,/ }; do ln -s "$PWD/dirs/$d" /home/claude/$d; done
+      - name: Render del tramo
+        env:
+          I: ${{ matrix.i }}
+          N: ${{ inputs.jobs }}
+          TOTAL: ${{ inputs.frames }}
+          FPS: ${{ inputs.fps }}
+          PAR: ${{ inputs.par }}
+          MAIN: ${{ inputs.main }}
+          SCRIPT: ${{ inputs.script }}
+        run: |
+          set -e
+          PER=$(( (TOTAL + N - 1) / N ))
+          S=$(( I * PER )); E=$(( S + PER - 1 )); [ $E -ge $TOTAL ] && E=$(( TOTAL - 1 ))
+          echo "tramo $S-$E"
+          cd /home/claude/$MAIN; mkdir -p out; W=$GITHUB_WORKSPACE/parts; mkdir -p $W
+          # trozos de 300 fotogramas, PAR a la vez; cada uno se reintenta hasta 3 veces
+          trozo() {
+            p=$1; q=$(( p + 299 )); [ $q -gt $E ] && q=$E
+            raw=$W/r$(printf %06d $p).mp4; f=$W/p$(printf %06d $p).mp4
+            # tiempos con +0.25 fotogramas para que int(t*FPS) dé justo p y q+1
+            t0=$(python3 -c "print(($p+0.25)/$FPS)"); t1=$(python3 -c "print(($q+1.25)/$FPS)")
+            for try in 1 2 3; do
+              if python3 $SCRIPT video $raw $t0 $t1 > /dev/null && \
+                 ffmpeg -v error -y -i $raw -c:v libx264 -preset medium -crf 16 -pix_fmt yuv420p -r $FPS -an $f; then
+                n=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $f)
+                if [ "$n" = "$(( q - p + 1 ))" ]; then rm -f $raw; echo "trozo $p-$q ok"; return 0; fi
+                echo "::warning::$f tiene $n fotogramas, se repite"
+              fi
+              rm -f $raw $f
+            done
+            echo "::error::falló el trozo $p-$q"; return 1
+          }
+          export -f trozo; export E FPS SCRIPT W
+          seq $S 300 $E | xargs -P $PAR -I{} bash -c 'trozo {}'
+          ls $W/p*.mp4 | sort | sed "s|.*|file '&'|" > $W/list.txt
+          cd $GITHUB_WORKSPACE
+          ffmpeg -v error -f concat -safe 0 -i parts/list.txt -c copy seg.mp4
+          n=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 seg.mp4)
+          [ "$n" = "$(( E - S + 1 ))" ] || { echo "::error::el tramo tiene $n fotogramas"; exit 1; }
+          # cifrado: solo quien tiene la clave privada puede abrir el vídeo
+          openssl rand -hex 32 > k.txt
+          openssl pkeyutl -encrypt -pubin -inkey render_pub.pem -in k.txt -out k.enc
+          openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt -in seg.mp4 -out seg.bin
+          rm -f k.txt seg.mp4
+          mkdir -p out/seg-$I && mv seg.bin k.enc out/seg-$I/ && echo "$S $E" > out/seg-$I/range.txt
+      - name: Subir la parte cifrada a una rama
+        run: |
+          cd out && git init -q -b out && git add -A
+          git -c user.name=quetiene -c user.email=quetiene@users.noreply.github.com commit -qm "seg ${{ matrix.i }}"
+          ok=0; for t in 1 2 3 4 5 6 7 8; do if git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out:refs/heads/out-${{ inputs.tag }}-${{ matrix.i }}; then ok=1; break; fi; sleep $((t * 7 + RANDOM % 10)); done; [ $ok = 1 ] || exit 1
