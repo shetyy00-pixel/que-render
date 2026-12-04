@@ -38,7 +38,7 @@ for i, c in enumerate(S['countries']):
     c['t0'] = L[lid]['t0']; c['pill'] = st(lid, 1); c['idx'] = i; c['kind_'] = 'c'
     nbt = []
     for j, (iso, lab, pt, word) in enumerate(c['nb']):
-        tt = wt(lid, word) if word else c['pill'] + 0.35 + 0.17 * j
+        tt = wt(lid, word) if word else c['pill'] + 0.2 + 0.12 * j
         nbt.append(max(tt, c['pill'] - 0.05))
     c['nbt'] = nbt
     c['talk'] = L.get('c_' + c['iso'])
@@ -99,10 +99,8 @@ def sp_view(sp):
     if sp['type'] == 'overseas':
         b = mbox('FRA'); return box_of([b, (GUF[0] - 300, GUF[1] - 250, GUF[0] + 300, GUF[1] + 750), (SXM[0] - 450, SXM[1] - 150, SXM[0] + 150, SXM[1] + 150)], 1.2, up=-20, dx=0)
     if sp['type'] == 'whisky':
-        return (7900.0, 400.0, 2300.0)
+        return (7900.0, 250.0, 2300.0)
 for sp in SPS: SEG.append((sp['t0'] - 0.5, 1.5, sp_view(sp), 0.004))
-END_NEXT = UPCOMING[len(CT)][0]
-SEG.append((SPS[-1]['tend'] + 0.3, 1.4, box_of([mbox(END_NEXT), mbox('BEL'), mbox('DEU')], 1.6), 0.01))
 SEG.sort(key=lambda x: x[0])
 def cam_hold(k, t):
     t0, dur, tgt, push = SEG[k]
@@ -129,7 +127,7 @@ HOOK_OFF = {'PRT': (-150, 30), 'ESP': (70, 45), 'DEU': (80, -35), 'BRA': (-330, 
 HOOK_N = {'ISL': 0, 'PRT': 1, 'ESP': 5, 'DEU': 9, 'BRA': 10}
 T_FLY = st('h2', 1) - 0.2
 T_LEG = [st('h3', k) for k in range(4)]
-TEASE = [(st('h4', 0) + 0.2, ['es', 'pt'], '¿FRONTERAS MUY RARAS?'), (st('h4', 1), ['fr', 'br'], '¿FRANCIA CON BRASIL?'), (st('h4', 2), ['dk', 'ca'], '¿UNA GUERRA DE WHISKY?')]
+TEASE = [(st('h4', 0), ['ru', 'cn'], '¿QUIÉN GANARÁ?'), (st('h4', 1), ['fr', 'br'], '¿FRANCIA CON BRASIL?'), (st('h4', 2), ['dk', 'ca'], '¿UNA GUERRA DE WHISKY?')]
 def num_chip(iso2, num, h=72, col=YEL):
     f = font(int(h * 0.62)); tw = max(h * 0.9, f.getlength(num) + h * 0.5)
     w = int(h * 1.25 + tw + 18)
@@ -268,7 +266,6 @@ def hud(t, base, cam, cur):
     scaled_layer(lay, card, (530, 966, 1430, 1058), 0.85 + 0.15 * min(1, pc) if pc < 1 else 1.0)
     sp = sp_at(t); a_sp = 0.0
     if sp: a_sp = ease((t - sp['t0'] + 0.3) / 0.35) * (1 - ease((t - sp['t1']) / 0.35))
-    if t > SPS[-1]['t1'] + 0.2: a_sp = max(a_sp, ease((t - SPS[-1]['t1'] - 0.2) / 0.4))
     if a_sp > 0.01: lay.putalpha(lay.getchannel('A').point(lambda v: int(v * (1 - a_sp))))
     lay_main.alpha_composite(lay); lay = lay_main
     x = CT[0]
@@ -310,7 +307,7 @@ def badge2(lay, t, t0, label):
         txt(dd, (ox2 + fw / 2, oy + 33), label, font(40), INK, 'mm')
     panel(lay, (460, 104, 1460, 170), b, ap)
 def sp_faces_times(sp):
-    if sp['type'] == 'overseas': return {'BRA': wt('spAb', 'brasil'), 'SUR': st('spAb', 2)}
+    if sp['type'] == 'overseas': return {'BRA': wt('spAb', 'brasil'), 'SUR': st('spAb', 1)}
     if sp['type'] == 'whisky': return {'GRL': wt('spBa', 'groenl'), 'CAN': wt('spBa', 'canad', k=1)}
     return {}
 def special_map(t, sp, img, cam):
@@ -364,6 +361,7 @@ def special_hud(t, base, cam):
         if t >= tc - 0.3:
             arrow(dl, pf, ps, YEL, 6, -0.25, ease((t - tc + 0.3) / 0.9))
             if t >= tc + 0.5: ring(dl, ps[0], ps[1], t)
+            tsm = st('spAc', 1)
             if t >= st('spAc', 1) - 0.2:
                 def sm(l, ox, oy):
                     dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 380, 104, CREAM, YEL, 4, 16)
@@ -388,7 +386,7 @@ def special_hud(t, base, cam):
                     sc = back((t - td) / 0.4)
                     txt(dd, (ox + 490, oy + 104), '11', font(max(8, int(84 * sc))), (226, 52, 64), 'mm', 4, (255, 255, 255))
             panel(lay, (1220, 640, 1860, 790), cnt, back((t - st('spAd', 0)) / 0.4))
-        tb = st('spAd', 2) - 0.1
+        tb = st('spAd', 3) - 0.1
         if t >= tb:
             def lb(l, ox, oy):
                 dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 560, 74, DARK, YEL, 4, 18)
@@ -403,33 +401,61 @@ def special_hud(t, base, cam):
             def hn(l, ox, oy):
                 dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 330, 84, DARK, YEL, 4, 16)
                 txt(dd, (ox + 165, oy + 30), 'ISLA HANS', font(32), YEL, 'mm'); txt(dd, (ox + 165, oy + 62), '1,3 KM²', font(24, 'SemiBold'), (255, 255, 255), 'mm')
-            panel(lay, (ph[0] + 50, ph[1] - 42, ph[0] + 380, ph[1] + 42), hn, back((t - th) / 0.4))
-        for j, (k, iso2, lab, col, lc) in enumerate([(2, 'ca', 'WHISKY CANADIENSE', (170, 100, 40), (230, 40, 50)), (3, 'dk', 'LICOR DANÉS', (60, 120, 70), (240, 240, 235))]):
-            tt = st('spBb', k) - 0.1
-            if t < tt: continue
-            def bt(l, ox, oy, iso2=iso2, lab=lab, col=col, lc=lc):
-                dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 330, 330, CREAM, YEL, 5, 22)
+            panel(lay, (ph[0] + 60, ph[1] + 30, ph[0] + 390, ph[1] + 114), hn, back((t - th) / 0.4))
+        # bandera clavada en la isla: canadiense y luego danesa
+        tfc = st('spBb', 2); tfd = st('spBc', 1)
+        if t >= tfc - 0.1:
+            iso2 = 'dk' if t >= tfd else 'ca'
+            u = back((t - (tfd if t >= tfd else tfc)) / 0.45)
+            hgt = 120 * max(0.01, min(1.2, u)); x0, y0 = ph[0] - 4, ph[1]
+            dl.rectangle((x0 - 3, y0 - hgt, x0 + 3, y0), fill=(240, 240, 240, 255), outline=INK + (255,))
+            if hgt > 40:
+                fl = flag_small(iso2, 84, 56, 4); wav = math.sin(t * 6) * 3
+                lay.alpha_composite(fl, (int(x0 + 3), int(y0 - hgt + wav)))
+            if t >= tfd and t < tfd + 0.6:   # la canadiense sale volando
+                v = (t - tfd) / 0.6; fl = flag_small('ca', 84, 56, 4).rotate(-200 * v, expand=True)
+                fl.putalpha(fl.getchannel('A').point(lambda q: int(q * (1 - v))))
+                lay.alpha_composite(fl, (int(x0 + 60 + 260 * v), int(y0 - 120 + 200 * v * v)))
+        if t >= st('spBb', 1) - 0.1:
+            def yr(l, ox, oy):
+                dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 200, 64, DARK, YEL, 3, 14); txt(dd, (ox + 100, oy + 32), '1984', font(40), YEL, 'mm')
+            panel(lay, (1000, 205, 1200, 269), yr, back((t - st('spBb', 1) + 0.1) / 0.4) * (1 - ease((t - st('spBd', 2) + 0.3) / 0.3)))
+        def bt_panel(x0, iso2, lab, col, lc, tt, hi=0.0):
+            def bt(l, ox, oy):
+                dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 330, 330, CREAM, YEL, 5 + int(4 * hi), 22)
                 bottle(l, ox + 165, oy + 150, 200, col, lc)
                 l.alpha_composite(flag_small(iso2, 44, 33, 4), (ox + 143, oy + 156))
                 fs = 28
                 while font(fs).getlength(lab) > 300: fs -= 1
                 txt(dd, (ox + 165, oy + 296), lab, font(fs), INK, 'mm')
-            x0 = 120 if j == 0 else 1470
-            panel(lay, (x0, 560, x0 + 330, 890), bt, back((t - tt) / 0.4))
-        if t >= st('spBb', 1) - 0.1:
-            def yr(l, ox, oy):
-                dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 300, 60, DARK, YEL, 3, 14); txt(dd, (ox + 150, oy + 30), 'DESDE 1984', font(32), (255, 255, 255), 'mm')
-            panel(lay, (700, 420, 1000, 480), yr, back((t - st('spBb', 1) + 0.1) / 0.4) * (1 - ease((t - st('spBc', 0) + 0.3) / 0.3)))
-        tc = st('spBc', 0)
+            panel(lay, (x0, 560, x0 + 330, 890), bt, back((t - tt) / 0.4) * (1 + 0.08 * hi))
+        tw_ = st('spBb', 3) - 0.1; tl_ = st('spBc', 2) - 0.1
+        pp = st('spBd', 0); ppe = st('spBd', 2)
+        hiA = hiB = 0.0
+        if pp <= t <= ppe:   # se pasan las botellas: rebote alterno
+            ph_ = (t - pp) * 2.2; hiA = max(0, math.sin(ph_ * math.pi)); hiB = max(0, -math.sin(ph_ * math.pi))
+        if t >= tw_: bt_panel(110, 'ca', 'WHISKY CANADIENSE', (170, 100, 40), (230, 40, 50), tw_, hiA)
+        if t >= tl_: bt_panel(1480, 'dk', 'LICOR DANÉS', (60, 120, 70), (240, 240, 235), tl_, hiB)
+        if pp - 0.2 <= t <= ppe + 0.2:
+            u = ease((t - pp + 0.2) / 0.6)
+            arrow(dl, (460, 640), (1470, 640), YEL, 7, -0.12, u); arrow(dl, (1470, 820), (460, 820), YEL, 7, -0.12, u)
+            def yy(l, ox, oy):
+                dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 420, 70, DARK, YEL, 4, 16); txt(dd, (ox + 210, oy + 35), '1984 → 2022'.replace('→', '-'), font(40), (255, 255, 255), 'mm')
+            panel(lay, (750, 695, 1170, 765), yy, back((t - st('spBd', 1)) / 0.4) * (1 - ease((t - ppe) / 0.3)))
+        tn = st('spBc', 3) - 0.1
+        if tn <= t <= pp + 0.2:
+            def note(l, ox, oy):
+                dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 640, 120, (255, 252, 225), INK, 3, 10)
+                txt(dd, (ox + 320, oy + 40), '«BIENVENIDOS A LA', font(38), INK, 'mm'); txt(dd, (ox + 320, oy + 86), 'ISLA DANESA»', font(38), (200, 30, 45), 'mm')
+            panel(lay, (640, 700, 1280, 820), note, back((t - tn) / 0.4) * (1 - ease((t - pp) / 0.3)))
+        tc = st('spBd', 2)
         if t >= tc - 0.1:
             def isl(l, ox, oy):
                 dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 620, 300, CREAM, YEL, 6, 26)
-                yy = ImageDraw.Draw(l)
-                txt(yy, (ox + 310, oy + 38), '2022', font(46), (226, 52, 64), 'mm')
+                txt(dd, (ox + 310, oy + 38), '2022', font(46), (226, 52, 64), 'mm')
                 cx, cy = ox + 310, oy + 165
                 blob = [(cx - 190, cy + 10), (cx - 150, cy - 55), (cx - 40, cy - 80), (cx + 80, cy - 70), (cx + 180, cy - 30), (cx + 195, cy + 30), (cx + 120, cy + 75), (cx - 20, cy + 82), (cx - 140, cy + 60)]
-                ts = st('spBc', 1)
-                u = ease((t - ts) / 0.8)
+                u = ease((t - st('spBd', 3)) / 0.8)
                 if u <= 0: dd.polygon(blob, fill=(200, 190, 170, 255), outline=INK + (255,), width=4)
                 else:
                     m = Image.new('L', l.size, 0); ImageDraw.Draw(m).polygon(blob, fill=255)
@@ -439,8 +465,8 @@ def special_hud(t, base, cam):
                     dd.polygon(blob, fill=(200, 190, 170, 255)); l.alpha_composite(tmp); dd.polygon(blob, outline=INK + (255,), width=4)
                     yl = cy - 95 + 190 * u
                     dd.line((cx, cy - 95, cx, yl), fill=(255, 255, 255, 255), width=7); dd.line((cx, cy - 95, cx, yl), fill=INK + (255,), width=3)
-                if t >= st('spBc', 2) - 0.1:
-                    a2 = back((t - st('spBc', 2) + 0.1) / 0.4)
+                if t >= st('spBd', 3) + 0.9:
+                    a2 = back((t - st('spBd', 3) - 0.9) / 0.4)
                     txt(dd, (ox + 310, oy + 272), 'NUEVA FRONTERA: 1,2 KM', font(max(8, int(32 * a2))), INK, 'mm')
             panel(lay, (650, 700, 1270, 1000), isl, back((t - tc + 0.1) / 0.4))
     if fade < 1: lay.putalpha(lay.getchannel('A').point(lambda v: int(v * fade)))

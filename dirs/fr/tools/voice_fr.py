@@ -11,7 +11,7 @@ def trim(a):
 def wlen(w): return max(1, len(re.sub(r'[^a-záéíóúüñ]', '', w.lower())) + 1.5)
 def gap_after(seg):
     s = seg.rstrip()
-    if s.endswith('...'): return 0.32
+    if s.endswith('...'): return 0.3
     if s.endswith((':',)): return 0.22
     if s.endswith(('.', '!', '?')): return 0.3
     if s.endswith(','): return 0.12
@@ -23,7 +23,7 @@ def line_gap(prev, i):
     if i.startswith('c_'): return 0.2
     if i.startswith('sp'): return 0.45 if prev.startswith('sp') else 0.8
     if i.startswith('n_') and prev.startswith('sp'): return 0.8
-    return 0.45
+    return 0.3
 out, t, chunks, prev = [], 0.3, [np.zeros(int(0.3 * SR), np.float32)], None
 for lid in S['order']:
     L = S['lines'][lid]; g = line_gap(prev, lid) if prev else 0.0
@@ -40,8 +40,7 @@ for lid in S['order']:
             gg = gap_after(seg); chunks.append(np.zeros(int(gg * SR), np.float32)); t += gg
     out.append({'id': lid, 't0': round(t0, 3), 't1': round(t, 3), 'words': words, 'segs': segs})
     print(lid, round(t0, 2), round(t, 2)); prev = lid
-y = np.concatenate(chunks); TOTAL = 120.0
-y = np.pad(y, (0, max(0, int(TOTAL * SR) - len(y))))[:int(TOTAL * SR)]
+y = np.concatenate(chunks + [np.zeros(int(2.0 * SR), np.float32)])
 y = np.interp(np.arange(0, len(y), SR / OSR), np.arange(len(y)), y).astype(np.float32)
 y = y / np.abs(y).max() * 0.89
 with wave.open('/home/claude/fr/out/voice.wav', 'wb') as w:

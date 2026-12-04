@@ -24,25 +24,27 @@
   "n_DNK",
   "spBa",
   "spBb",
-  "spBc"
+  "spBc",
+  "spBd",
+  "n_DEU"
  ],
  "lines": {
   "h1": {
    "id": "h1",
-   "text": "Hay países sin un solo vecino... y otros que tienen más de diez.",
+   "text": "Hay dos países que tocan a catorce países a la vez... y otros que no tocan a ninguno.",
    "segs": [
-    "Hay países sin un solo vecino...",
-    "y otros que tienen más de diez."
+    "Hay dos países que tocan a catorce países a la vez...",
+    "y otros que no tocan a ninguno."
    ],
    "voice": "em_alex",
    "who": null
   },
   "h2": {
    "id": "h2",
-   "text": "Hoy vamos país por país a contar cuántos vecinos tiene cada uno.",
+   "text": "Hoy contamos los vecinos de cada país del mundo.",
    "segs": [
-    "Hoy vamos país por país",
-    "a contar cuántos vecinos tiene cada uno."
+    "Hoy contamos los vecinos",
+    "de cada país del mundo."
    ],
    "voice": "em_alex",
    "who": null
@@ -61,24 +63,23 @@
   },
   "h4": {
    "id": "h4",
-   "text": "Y ojo, que hay fronteras muy raras: una con Brasil... y otra que nació de una guerra de whisky. ¡Empezamos!",
+   "text": "¿Cuál ganará? Y ojo: hay un país europeo que limita con Brasil... y una isla por la que dos países se pelearon con botellas. ¡Vamos!",
    "segs": [
-    "Y ojo, que hay fronteras muy raras:",
-    "una con Brasil...",
-    "y otra que nació de una guerra de whisky.",
-    "¡Empezamos!"
+    "¿Cuál ganará?",
+    "Y ojo: hay un país europeo que limita con Brasil...",
+    "y una isla por la que dos países se pelearon con botellas.",
+    "¡Vamos!"
    ],
    "voice": "em_alex",
    "who": null
   },
   "n_ESP": {
    "id": "n_ESP",
-   "text": "España: cinco vecinos. Portugal, Francia y Andorra... y dos sorpresas: Reino Unido, por Gibraltar, y Marruecos, por Ceuta y Melilla.",
+   "text": "España: cinco. Y dos son sorpresa: Reino Unido, por Gibraltar, y Marruecos, por Ceuta y Melilla.",
    "segs": [
     "España:",
-    "cinco vecinos.",
-    "Portugal, Francia y Andorra...",
-    "y dos sorpresas:",
+    "cinco.",
+    "Y dos son sorpresa:",
     "Reino Unido, por Gibraltar,",
     "y Marruecos, por Ceuta y Melilla."
    ],
@@ -87,10 +88,10 @@
   },
   "n_PRT": {
    "id": "n_PRT",
-   "text": "Portugal: solo uno, España.",
+   "text": "Portugal: uno.",
    "segs": [
     "Portugal:",
-    "solo uno, España."
+    "uno."
    ],
    "voice": "em_alex",
    "who": null
@@ -106,40 +107,41 @@
   },
   "n_AND": {
    "id": "n_AND",
-   "text": "Andorra: dos, España y Francia.",
+   "text": "Andorra: dos.",
    "segs": [
     "Andorra:",
-    "dos, España y Francia."
+    "dos."
    ],
    "voice": "em_alex",
    "who": null
   },
   "n_FRA": {
    "id": "n_FRA",
-   "text": "Francia: ocho vecinos en Europa.",
+   "text": "Francia: ocho... o eso parece.",
    "segs": [
     "Francia:",
-    "ocho vecinos en Europa."
+    "ocho...",
+    "o eso parece."
    ],
    "voice": "em_alex",
    "who": null
   },
   "spAa": {
    "id": "spAa",
-   "text": "Pero espera, porque Francia tiene trozos repartidos por todo el mundo.",
+   "text": "Francia tiene territorios por todo el mundo. Y uno está en Sudamérica: la Guayana Francesa.",
    "segs": [
-    "Pero espera,",
-    "porque Francia tiene trozos repartidos por todo el mundo."
+    "Francia tiene territorios por todo el mundo.",
+    "Y uno está en Sudamérica:",
+    "la Guayana Francesa."
    ],
    "voice": "em_alex",
    "who": null
   },
   "spAb": {
    "id": "spAb",
-   "text": "En Sudamérica, la Guayana Francesa hace frontera con Brasil y con Surinam.",
+   "text": "Así que Francia limita con Brasil... y con Surinam.",
    "segs": [
-    "En Sudamérica,",
-    "la Guayana Francesa hace frontera con Brasil",
+    "Así que Francia limita con Brasil...",
     "y con Surinam."
    ],
    "voice": "em_alex",
@@ -147,67 +149,66 @@
   },
   "spAc": {
    "id": "spAc",
-   "text": "Y en el Caribe, la isla de San Martín está partida entre Francia y Países Bajos.",
+   "text": "Y en el Caribe comparte una isla, San Martín, con Países Bajos.",
    "segs": [
-    "Y en el Caribe,",
-    "la isla de San Martín está partida entre Francia",
-    "y Países Bajos."
+    "Y en el Caribe comparte una isla,",
+    "San Martín,",
+    "con Países Bajos."
    ],
    "voice": "em_alex",
    "who": null
   },
   "spAd": {
    "id": "spAd",
-   "text": "Así que Francia tiene, en realidad, once vecinos. ¡Y su frontera más larga es con Brasil!",
+   "text": "Total: once vecinos. Y su frontera más larga no es con España... ¡es con Brasil!",
    "segs": [
-    "Así que Francia tiene, en realidad,",
+    "Total:",
     "once vecinos.",
-    "¡Y su frontera más larga es con Brasil!"
+    "Y su frontera más larga no es con España...",
+    "¡es con Brasil!"
    ],
    "voice": "em_alex",
    "who": null
   },
   "n_MCO": {
    "id": "n_MCO",
-   "text": "Mónaco: uno, Francia, que lo rodea por completo.",
+   "text": "Mónaco: uno. Francia lo rodea por completo.",
    "segs": [
     "Mónaco:",
-    "uno, Francia,",
-    "que lo rodea por completo."
+    "uno.",
+    "Francia lo rodea por completo."
    ],
    "voice": "em_alex",
    "who": null
   },
   "n_GBR": {
    "id": "n_GBR",
-   "text": "Reino Unido: tres. Irlanda, España, por Gibraltar, y Chipre, por sus bases militares.",
+   "text": "Reino Unido: tres. Y uno está en el Mediterráneo: Chipre, por sus bases militares.",
    "segs": [
     "Reino Unido:",
     "tres.",
-    "Irlanda,",
-    "España, por Gibraltar,",
-    "y Chipre, por sus bases militares."
+    "Y uno está en el Mediterráneo:",
+    "Chipre, por sus bases militares."
    ],
    "voice": "em_alex",
    "who": null
   },
   "n_IRL": {
    "id": "n_IRL",
-   "text": "Irlanda: uno, Reino Unido.",
+   "text": "Irlanda: uno.",
    "segs": [
     "Irlanda:",
-    "uno, Reino Unido."
+    "uno."
    ],
    "voice": "em_alex",
    "who": null
   },
   "n_ISL": {
    "id": "n_ISL",
-   "text": "Islandia: cero. Es una isla en mitad del Atlántico.",
+   "text": "Islandia: cero.",
    "segs": [
     "Islandia:",
-    "cero.",
-    "Es una isla en mitad del Atlántico."
+    "cero."
    ],
    "voice": "em_alex",
    "who": null
@@ -223,30 +224,30 @@
   },
   "n_NOR": {
    "id": "n_NOR",
-   "text": "Noruega: tres, Suecia, Finlandia y Rusia.",
+   "text": "Noruega: tres.",
    "segs": [
     "Noruega:",
-    "tres, Suecia, Finlandia y Rusia."
+    "tres."
    ],
    "voice": "em_alex",
    "who": null
   },
   "n_SWE": {
    "id": "n_SWE",
-   "text": "Suecia: dos, Noruega y Finlandia.",
+   "text": "Suecia: dos.",
    "segs": [
     "Suecia:",
-    "dos, Noruega y Finlandia."
+    "dos."
    ],
    "voice": "em_alex",
    "who": null
   },
   "n_FIN": {
    "id": "n_FIN",
-   "text": "Finlandia: tres, Suecia, Noruega y Rusia.",
+   "text": "Finlandia: tres.",
    "segs": [
     "Finlandia:",
-    "tres, Suecia, Noruega y Rusia."
+    "tres."
    ],
    "voice": "em_alex",
    "who": null
@@ -265,11 +266,11 @@
   },
   "spBa": {
    "id": "spBa",
-   "text": "¿Canadá? Sí. Entre Groenlandia y Canadá hay una isla diminuta: la isla Hans.",
+   "text": "¿Canadá? Entre Canadá y Groenlandia, que es danesa, hay una isla diminuta: la isla Hans.",
    "segs": [
     "¿Canadá?",
-    "Sí.",
-    "Entre Groenlandia y Canadá hay una isla diminuta:",
+    "Entre Canadá y Groenlandia, que es danesa,",
+    "hay una isla diminuta:",
     "la isla Hans."
    ],
    "voice": "em_alex",
@@ -277,23 +278,47 @@
   },
   "spBb": {
    "id": "spBb",
-   "text": "Durante décadas, los dos países se la disputaron dejando botellas: whisky canadiense y licor danés.",
+   "text": "Los dos países decían que era suya. En mil novecientos ochenta y cuatro, unos soldados canadienses clavaron su bandera... y dejaron una botella de whisky.",
    "segs": [
-    "Durante décadas,",
-    "los dos países se la disputaron dejando botellas:",
-    "whisky canadiense",
-    "y licor danés."
+    "Los dos países decían que era suya.",
+    "En mil novecientos ochenta y cuatro,",
+    "unos soldados canadienses clavaron su bandera...",
+    "y dejaron una botella de whisky."
    ],
    "voice": "em_alex",
    "who": null
   },
   "spBc": {
    "id": "spBc",
-   "text": "En dos mil veintidós decidieron partirla por la mitad... y nació una frontera terrestre de poco más de un kilómetro.",
+   "text": "Poco después llegó un ministro danés, cambió la bandera y dejó una botella de licor con una nota: «Bienvenidos a la isla danesa».",
    "segs": [
-    "En dos mil veintidós",
-    "decidieron partirla por la mitad...",
-    "y nació una frontera terrestre de poco más de un kilómetro."
+    "Poco después llegó un ministro danés,",
+    "cambió la bandera",
+    "y dejó una botella de licor con una nota:",
+    "«Bienvenidos a la isla danesa»."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spBd": {
+   "id": "spBd",
+   "text": "Y así estuvieron casi cuarenta años, dejándose botellas el uno al otro. Hasta que en dos mil veintidós partieron la isla por la mitad.",
+   "segs": [
+    "Y así estuvieron casi cuarenta años,",
+    "dejándose botellas el uno al otro.",
+    "Hasta que en dos mil veintidós",
+    "partieron la isla por la mitad."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_DEU": {
+   "id": "n_DEU",
+   "text": "Alemania: nueve. ¡Nadie en Europa central tiene más!",
+   "segs": [
+    "Alemania:",
+    "nueve.",
+    "¡Nadie en Europa central tiene más!"
    ],
    "voice": "em_alex",
    "who": null
@@ -311,19 +336,19 @@
      "PRT",
      "Portugal",
      null,
-     "portugal"
+     null
     ],
     [
      "FRA",
      "Francia",
      null,
-     "francia"
+     null
     ],
     [
      "AND",
      "Andorra",
      null,
-     "andorra"
+     null
     ],
     [
      "GBR",
@@ -356,7 +381,7 @@
      "ESP",
      "España",
      null,
-     "españa"
+     null
     ]
    ]
   },
@@ -371,13 +396,13 @@
      "ESP",
      "España",
      null,
-     "españa"
+     null
     ],
     [
      "FRA",
      "Francia",
      null,
-     "francia"
+     null
     ]
    ]
   },
@@ -450,7 +475,7 @@
      "FRA",
      "Francia",
      null,
-     "francia"
+     null
     ]
    ]
   },
@@ -465,7 +490,7 @@
      "IRL",
      "Irlanda",
      null,
-     "irlanda"
+     null
     ],
     [
      "ESP",
@@ -474,7 +499,7 @@
       -5.35,
       36.14
      ],
-     "españa"
+     null
     ],
     [
      "CYP",
@@ -498,7 +523,7 @@
       -7.0,
       54.6
      ],
-     "reino"
+     null
     ]
    ]
   },
@@ -521,13 +546,13 @@
      "SWE",
      "Suecia",
      null,
-     "suecia"
+     null
     ],
     [
      "FIN",
      "Finlandia",
      null,
-     "finlandia"
+     null
     ],
     [
      "RUS",
@@ -536,7 +561,7 @@
       31.5,
       69.0
      ],
-     "rusia"
+     null
     ]
    ]
   },
@@ -551,13 +576,13 @@
      "NOR",
      "Noruega",
      null,
-     "noruega"
+     null
     ],
     [
      "FIN",
      "Finlandia",
      null,
-     "finlandia"
+     null
     ]
    ]
   },
@@ -572,13 +597,13 @@
      "SWE",
      "Suecia",
      null,
-     "suecia"
+     null
     ],
     [
      "NOR",
      "Noruega",
      null,
-     "noruega"
+     null
     ],
     [
      "RUS",
@@ -587,7 +612,7 @@
       33.0,
       63.0
      ],
-     "rusia"
+     null
     ]
    ]
   },
@@ -602,13 +627,76 @@
      "DEU",
      "Alemania",
      null,
-     "alemania"
+     null
     ],
     [
      "CAN",
      "Canadá",
      null,
      "canadá"
+    ]
+   ]
+  },
+  {
+   "iso": "DEU",
+   "name": "Alemania",
+   "region": "EUROPA",
+   "n": 9,
+   "cat": 3,
+   "nb": [
+    [
+     "DNK",
+     "Dinamarca",
+     null,
+     null
+    ],
+    [
+     "POL",
+     "Polonia",
+     null,
+     null
+    ],
+    [
+     "CZE",
+     "Chequia",
+     null,
+     null
+    ],
+    [
+     "AUT",
+     "Austria",
+     null,
+     null
+    ],
+    [
+     "CHE",
+     "Suiza",
+     null,
+     null
+    ],
+    [
+     "FRA",
+     "Francia",
+     null,
+     null
+    ],
+    [
+     "LUX",
+     "Luxemburgo",
+     null,
+     null
+    ],
+    [
+     "BEL",
+     "Bélgica",
+     null,
+     null
+    ],
+    [
+     "NLD",
+     "Países Bajos",
+     null,
+     null
     ]
    ]
   }
@@ -625,10 +713,6 @@
   [
    "LUX",
    "Luxemburgo"
-  ],
-  [
-   "DEU",
-   "Alemania"
   ],
   [
    "CHE",
@@ -653,6 +737,10 @@
   [
    "VAT",
    "Vaticano"
+  ],
+  [
+   "MLT",
+   "Malta"
   ]
  ],
  "specials": [
@@ -674,7 +762,8 @@
    "ids": [
     "spBa",
     "spBb",
-    "spBc"
+    "spBc",
+    "spBd"
    ]
   }
  ]
