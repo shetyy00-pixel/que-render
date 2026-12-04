@@ -103,13 +103,12 @@ def ll_box(lo0, la0, lo1, la1):
 SEG = [(0.0, None, HOOK_CAM, 0.0025)]
 prevr = None
 for i, c in enumerate(CT):
-    if c.get('grp') and not c.get('gstart'): continue
-    v = group_view(c['grp']) if c.get('grp') else view_country(c)
+    v = box_of([mbox(c['iso'])], 2.6, up=60, minw=2200.0, dx=330) if c.get('grp') else view_country(c)
     if i == 0: st_, du = T_VAMOS - 0.05, c['t0'] + 0.6 - (T_VAMOS - 0.05)
-    elif c.get('gstart'): st_, du = GSPAN[c['grp']][0] - 0.6, 1.4
+    elif c.get('grp'): st_, du = c['t0'] - 0.45, 0.7
     elif c['newreg']: st_, du = c['t0'] - 1.05, 1.6
     else: st_, du = c['t0'] - 0.55, 1.0
-    SEG.append((st_, du, v, 0.018 if not c.get('grp') else 0.006))
+    SEG.append((st_, du, v, 0.018 if not c.get('grp') else 0.01))
 BLUE = [('OKINAWA', 'JAPÓN', 'jp', (127.8, 26.4)), ('CERDEÑA', 'ITALIA', 'it', (9.0, 40.1)), ('ICARIA', 'GRECIA', 'gr', (26.15, 37.6)),
         ('NICOYA', 'COSTA RICA', 'cr', (-85.45, 10.15)), ('LOMA LINDA', 'EE. UU.', 'us', (-117.26, 34.05))]
 SP_ISO = {'child': 'NGA', 'hiv': 'ZAF', 'then': 'IND', 'gap': 'RUS'}
@@ -602,7 +601,7 @@ def frame(t):
         P_ = poly_screen(c['iso'], cam); M = mask_of(P_)
         flag_fill(img, c['iso'], cam, a_flag, M)
         stroke(img, P_, (15, 18, 24), 5, 0.55 * a_flag); stroke(img, P_, (255, 255, 255), 2.2, a_flag, 0.6 * a_flag)
-        if not c.get('grp') or (c['talk'] and c['t0'] - 0.1 <= t <= c['talk']['t1'] + 0.5): act = (c, a_flag, P_)
+        if not c.get('grp') or c is cur or (c['talk'] and c['t0'] - 0.1 <= t <= c['talk']['t1'] + 0.5): act = (c, a_flag, P_)
     sp_faces = special_map(t, sp, img, cam) if sp else []
     SPF = sp_faces_times(sp) if sp else {}
     base = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA')
