@@ -67,6 +67,9 @@ _gs = sorted(GSPAN.items(), key=lambda x: x[1][0])
 for (g, (a0, a1)), nxt in zip(_gs, _gs[1:] + [(None, (1e9, 0))]):
     te = min(a1, nxt[1][0] - 0.15); GSPAN[g] = (a0, te)
     for m in GRP[g]: COBY[m]['t1'] = te
+for sp in SPS:   # una escena especial termina cuando empieza la intro del bloque siguiente
+    for g0, g1 in GSPAN.values():
+        if sp['t0'] < g0 < sp['t1'] + 0.3: sp['t1'] = min(sp['t1'], g0 - 0.35)
 def sp_at(t):
     for sp in SPS:
         if sp['t0'] - 0.5 <= t <= sp['t1'] + 0.3: return sp
@@ -105,6 +108,7 @@ prevr = None
 for i, c in enumerate(CT):
     v = box_of([mbox(c['iso'])], 2.6, up=60, minw=2200.0, dx=330) if c.get('grp') else view_country(c)
     if i == 0: st_, du = T_VAMOS - 0.05, c['t0'] + 0.6 - (T_VAMOS - 0.05)
+    elif c.get('gstart') and GSPAN[c['grp']][0] < c['t0'] - 1.0: st_ = GSPAN[c['grp']][0] + 0.1; du = c['t0'] + 0.25 - st_
     elif c.get('grp'): st_, du = c['t0'] - 0.45, 0.7
     elif c['newreg']: st_, du = c['t0'] - 1.05, 1.6
     else: st_, du = c['t0'] - 0.55, 1.0

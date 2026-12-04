@@ -139,7 +139,7 @@ for a, b in BINS:
         global k, intro
         if not run: return
         lid = f'{bid}_{k}'; k += 1
-        segs = ([intro] if intro else []) + [f"{c['say']}, {say(c['v'])}." for j, c in enumerate(run)]
+        segs = ([intro] if intro else []) + [c['say'] + ('.' if (j == len(run) - 1) else ',') for j, c in enumerate(run)]
         for j, c in enumerate(run): c['lid'] = lid; c['seg'] = j + (1 if intro else 0)
         intro = None
         add(lid, '|'.join(segs)); run.clear()
@@ -148,7 +148,7 @@ for a, b in BINS:
         if c['iso'] in MIDX:
             flush(False)
             if intro: add(f'{bid}_{k}', intro); k += 1; intro = None
-            c['lid'] = 'x_' + c['iso']; c['seg'] = 0; nm_, rest_ = MIDX[c['iso']].split(': ', 1) if ': ' in MIDX[c['iso']] else (MIDX[c['iso']].split('...')[0], MIDX[c['iso']].split('...', 1)[1].strip()); add('x_' + c['iso'], f"{nm_}, {say(c['v'])}.|{rest_[0].upper() + rest_[1:]}")
+            c['lid'] = 'x_' + c['iso']; c['seg'] = 0; nm_, rest_ = MIDX[c['iso']].split(': ', 1) if ': ' in MIDX[c['iso']] else (MIDX[c['iso']].split('...')[0], MIDX[c['iso']].split('...', 1)[1].strip()); add('x_' + c['iso'], f"{nm_}.|{rest_[0].upper() + rest_[1:]}")
         elif c['iso'] in BALL:
             run.append(c); flush(False)
         else: run.append(c)

@@ -12,9 +12,9 @@ def wlen(w): return max(1, len(re.sub(r'[^a-záéíóúüñ]', '', w.lower())) +
 def gap_after(seg):
     s = seg.rstrip()
     if s.endswith('...'): return 0.3
-    if s.endswith((':',)): return 0.2
+    if s.endswith((':',)): return 0.4
     if s.endswith(('.', '!', '?')): return 0.3
-    if s.endswith(','): return 0.12
+    if s.endswith(','): return 0.55
     return 0.05
 REG = {}
 for c in S['countries']: REG.setdefault(c['lid'], c['cat'])
@@ -32,7 +32,7 @@ def line_gap(prev, i):
     if i.startswith('h') and prev.startswith('h'): return 0.35
     if prev == 'h4': return 0.7
     if i.startswith('c_'): return 0.2
-    if i.startswith('x_') or i.startswith('b_'): return 0.7 if i.endswith('_0') else 0.35
+    if i.startswith('x_') or i.startswith('b_'): return 0.8 if i.endswith('_0') else 0.55
     if i.startswith('sp'): return 0.45 if prev.startswith('sp') else 0.8
     if i.startswith('n_') and prev.startswith('sp'): return 0.8
     return 0.5
@@ -42,7 +42,7 @@ for lid in S['order']:
     if g: chunks.append(np.zeros(int(g * SR), np.float32)); t += g
     t0 = t; words = []; segs = []
     for k, seg in enumerate(L['segs']):
-        a, sr = K.create(seg.strip(), voice=L['voice'], speed=1.15 if L['voice'] == 'em_alex' else 1.0, lang='es'); a = trim(a.astype(np.float32))
+        a, sr = K.create(seg.strip(), voice=L['voice'], speed=1.0, lang='es'); a = trim(a.astype(np.float32))
         ws = seg.split(); tot = sum(wlen(w) for w in ws); acc = 0.0; d = len(a) / SR
         for w in ws:
             s0 = t + d * acc / tot; acc += wlen(w); words.append({'w': w, 's': round(s0, 3), 'e': round(t + d * acc / tot, 3)})

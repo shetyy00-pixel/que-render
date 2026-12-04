@@ -56,7 +56,10 @@ def map_frame(cx, cy, w):
     cx0, cy0 = max(0, ix0), max(0, iy0); cx1, cy1 = min(A.shape[1], ix1), min(A.shape[0], iy1)
     crop = np.ascontiguousarray(A[cy0:cy1, cx0:cx1])
     M = np.array([[sk, 0, x0 - cx0], [0, sk, y0 - cy0]], np.float64)
-    return cv2.warpAffine(crop, M, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_CONSTANT, borderValue=OCEAN)
+    out = cv2.warpAffine(crop, M, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_CONSTANT, borderValue=OCEAN)
+    bg = (out[..., 0] <= 12) & (out[..., 1] < 47) & (out[..., 2] < 66)   # fuera del mapa: océano, sin borde oscuro
+    out[bg] = OCEAN
+    return out
 def poly_screen(iso, cam):
     cx, cy, w = cam; s = w / W
     tol = 0.5
