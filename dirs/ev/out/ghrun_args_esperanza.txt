@@ -1,0 +1,1 @@
+47328211948 7200 out/audio_2min.wav out/Esperanza_de_vida_2min.mp4 12 esperanza-1204-1146 /home/claude/ev 60 ev,qt,gcd tools/render_ev.py 2
