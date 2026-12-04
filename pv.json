@@ -1,0 +1,780 @@
+{
+ "US": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306,
+   "Christian Pulisic": 2931561
+  }
+ },
+ "CU": {
+  "lang": "es",
+  "views": {
+   "Cristiano Ronaldo": 2558018,
+   "Lionel Messi": 2990180,
+   "Lamine Yamal": 2923927,
+   "Kylian Mbappé": 2261514,
+   "Erling Haaland": 3215938,
+   "Neymar": 872600,
+   "Mohamed Salah": 483138,
+   "Vinícius Júnior": 594602,
+   "Harry Kane": 952770
+  }
+ },
+ "DO": {
+  "lang": "es",
+  "views": {
+   "Cristiano Ronaldo": 2558018,
+   "Lionel Messi": 2990180,
+   "Lamine Yamal": 2923927,
+   "Kylian Mbappé": 2261514,
+   "Erling Haaland": 3215938,
+   "Neymar": 872600,
+   "Mohamed Salah": 483138,
+   "Vinícius Júnior": 594602,
+   "Harry Kane": 952770
+  }
+ },
+ "BS": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "KN": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "AG": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "DM": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "LC": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "VC": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "BB": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "GD": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "TT": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "GY": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "ES": {
+  "lang": "es",
+  "views": {
+   "Cristiano Ronaldo": 2558018,
+   "Lionel Messi": 2990180,
+   "Lamine Yamal": 2923927,
+   "Kylian Mbappé": 2261514,
+   "Erling Haaland": 3215938,
+   "Neymar": 872600,
+   "Mohamed Salah": 483138,
+   "Vinícius Júnior": 594602,
+   "Harry Kane": 952770
+  }
+ },
+ "AD": {
+  "lang": "ca",
+  "views": {
+   "Cristiano Ronaldo": 11666,
+   "Lionel Messi": 23201,
+   "Lamine Yamal": 34671,
+   "Kylian Mbappé": 17035,
+   "Erling Haaland": 14202,
+   "Neymar": 5814,
+   "Mohamed Salah": 2417,
+   "Vinícius Júnior": 4229,
+   "Harry Kane": 7133
+  }
+ },
+ "MC": {
+  "lang": "fr",
+  "views": {
+   "Cristiano Ronaldo": 2444711,
+   "Lionel Messi": 4221125,
+   "Lamine Yamal": 2309998,
+   "Kylian Mbappé": 3146109,
+   "Erling Haaland": 1379594,
+   "Neymar": 894426,
+   "Mohamed Salah": 499354,
+   "Vinícius Júnior": 629269,
+   "Harry Kane": 839898
+  }
+ },
+ "GB": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "IE": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306,
+   "Caoimhín Kelleher": 237225
+  }
+ },
+ "NO": {
+  "lang": "no",
+  "views": {
+   "Cristiano Ronaldo": null,
+   "Lionel Messi": null,
+   "Lamine Yamal": null,
+   "Kylian Mbappé": null,
+   "Erling Haaland": null,
+   "Neymar": null,
+   "Mohamed Salah": null,
+   "Vinícius Júnior": null,
+   "Harry Kane": null
+  }
+ },
+ "NL": {
+  "lang": "nl",
+  "views": {
+   "Cristiano Ronaldo": 300985,
+   "Lionel Messi": 260774,
+   "Lamine Yamal": 264100,
+   "Kylian Mbappé": 196317,
+   "Erling Haaland": 259487,
+   "Neymar": 91080,
+   "Mohamed Salah": 76746,
+   "Vinícius Júnior": 37360,
+   "Harry Kane": 103071,
+   "Virgil van Dijk": 187846
+  }
+ },
+ "DE": {
+  "lang": "de",
+  "views": {
+   "Cristiano Ronaldo": 1470547,
+   "Lionel Messi": 1484159,
+   "Lamine Yamal": 1246221,
+   "Kylian Mbappé": 973173,
+   "Erling Haaland": 1483777,
+   "Neymar": 447563,
+   "Mohamed Salah": 272197,
+   "Vinícius Júnior": 181542,
+   "Harry Kane": 721895,
+   "Jamal Musiala": 722480
+  }
+ },
+ "LI": {
+  "lang": "de",
+  "views": {
+   "Cristiano Ronaldo": 1470547,
+   "Lionel Messi": 1484159,
+   "Lamine Yamal": 1246221,
+   "Kylian Mbappé": 973173,
+   "Erling Haaland": 1483777,
+   "Neymar": 447563,
+   "Mohamed Salah": 272197,
+   "Vinícius Júnior": 181542,
+   "Harry Kane": 721895
+  }
+ },
+ "AT": {
+  "lang": "de",
+  "views": {
+   "Cristiano Ronaldo": 1470547,
+   "Lionel Messi": 1484159,
+   "Lamine Yamal": 1246221,
+   "Kylian Mbappé": 973173,
+   "Erling Haaland": 1483777,
+   "Neymar": 447563,
+   "Mohamed Salah": 272197,
+   "Vinícius Júnior": 181542,
+   "Harry Kane": 721895,
+   "David Alaba": 333846
+  }
+ },
+ "IT": {
+  "lang": "it",
+  "views": {
+   "Cristiano Ronaldo": 1394986,
+   "Lionel Messi": 1330335,
+   "Lamine Yamal": 921781,
+   "Kylian Mbappé": 850419,
+   "Erling Haaland": 957043,
+   "Neymar": 584195,
+   "Mohamed Salah": 334176,
+   "Vinícius Júnior": 187128,
+   "Harry Kane": 632180,
+   "Gianluigi Donnarumma": 419538
+  }
+ },
+ "SM": {
+  "lang": "it",
+  "views": {
+   "Cristiano Ronaldo": 1394986,
+   "Lionel Messi": 1330335,
+   "Lamine Yamal": 921781,
+   "Kylian Mbappé": 850419,
+   "Erling Haaland": 957043,
+   "Neymar": 584195,
+   "Mohamed Salah": 334176,
+   "Vinícius Júnior": 187128,
+   "Harry Kane": 632180
+  }
+ },
+ "MT": {
+  "lang": "mt",
+  "views": {
+   "Cristiano Ronaldo": 412,
+   "Lionel Messi": 502,
+   "Lamine Yamal": null,
+   "Kylian Mbappé": 71,
+   "Erling Haaland": null,
+   "Neymar": 341,
+   "Mohamed Salah": null,
+   "Vinícius Júnior": null,
+   "Harry Kane": null
+  }
+ },
+ "SI": {
+  "lang": "sl",
+  "views": {
+   "Cristiano Ronaldo": 13994,
+   "Lionel Messi": 14134,
+   "Lamine Yamal": null,
+   "Kylian Mbappé": 7777,
+   "Erling Haaland": null,
+   "Neymar": 5735,
+   "Mohamed Salah": 473,
+   "Vinícius Júnior": null,
+   "Harry Kane": 3247,
+   "Jan Oblak": 8686
+  }
+ },
+ "BA": {
+  "lang": "bs",
+  "views": {
+   "Cristiano Ronaldo": 3729,
+   "Lionel Messi": 3520,
+   "Lamine Yamal": 788,
+   "Kylian Mbappé": 1217,
+   "Erling Haaland": null,
+   "Neymar": 992,
+   "Mohamed Salah": 432,
+   "Vinícius Júnior": null,
+   "Harry Kane": 1009,
+   "Edin Džeko": 9427
+  }
+ },
+ "ME": {
+  "lang": "sh",
+  "views": {
+   "Cristiano Ronaldo": 13312,
+   "Lionel Messi": 8569,
+   "Lamine Yamal": 1284,
+   "Kylian Mbappé": 564,
+   "Erling Haaland": 208,
+   "Neymar": 2579,
+   "Mohamed Salah": 127,
+   "Vinícius Júnior": 320,
+   "Harry Kane": 261,
+   "Stevan Jovetić": null
+  }
+ },
+ "XK": {
+  "lang": "sq",
+  "views": {
+   "Cristiano Ronaldo": 14276,
+   "Lionel Messi": 5972,
+   "Lamine Yamal": 2282,
+   "Kylian Mbappé": 4557,
+   "Erling Haaland": 1298,
+   "Neymar": 1148,
+   "Mohamed Salah": 449,
+   "Vinícius Júnior": null,
+   "Harry Kane": 647,
+   "Vedat Muriqi": 5253
+  }
+ },
+ "RS": {
+  "lang": "sr",
+  "views": {
+   "Cristiano Ronaldo": 64269,
+   "Lionel Messi": 53208,
+   "Lamine Yamal": 32999,
+   "Kylian Mbappé": 33990,
+   "Erling Haaland": 40954,
+   "Neymar": 28266,
+   "Mohamed Salah": 12198,
+   "Vinícius Júnior": 6991,
+   "Harry Kane": 11555,
+   "Dušan Vlahović": 22907
+  }
+ },
+ "MK": {
+  "lang": "mk",
+  "views": {
+   "Cristiano Ronaldo": 4645,
+   "Lionel Messi": 2386,
+   "Lamine Yamal": null,
+   "Kylian Mbappé": 1402,
+   "Erling Haaland": 1075,
+   "Neymar": 922,
+   "Mohamed Salah": 332,
+   "Vinícius Júnior": 241,
+   "Harry Kane": 411,
+   "Eljif Elmas": 2058
+  }
+ },
+ "PL": {
+  "lang": "pl",
+  "views": {
+   "Cristiano Ronaldo": 558383,
+   "Lionel Messi": 546669,
+   "Lamine Yamal": 397930,
+   "Kylian Mbappé": 336522,
+   "Erling Haaland": 455007,
+   "Neymar": 190356,
+   "Mohamed Salah": 88928,
+   "Vinícius Júnior": 70665,
+   "Harry Kane": 152904,
+   "Robert Lewandowski": 759709
+  }
+ },
+ "EE": {
+  "lang": "et",
+  "views": {
+   "Cristiano Ronaldo": 10657,
+   "Lionel Messi": 11028,
+   "Lamine Yamal": 6953,
+   "Kylian Mbappé": 5483,
+   "Erling Haaland": 11367,
+   "Neymar": 3163,
+   "Mohamed Salah": 1365,
+   "Vinícius Júnior": 617,
+   "Harry Kane": 2660,
+   "Karol Mets": 1149
+  }
+ },
+ "BY": {
+  "lang": "be",
+  "views": {
+   "Cristiano Ronaldo": 469,
+   "Lionel Messi": 510,
+   "Lamine Yamal": null,
+   "Kylian Mbappé": 171,
+   "Erling Haaland": null,
+   "Neymar": 207,
+   "Mohamed Salah": 123,
+   "Vinícius Júnior": null,
+   "Harry Kane": 69,
+   "Aleksandr Hleb": 1968
+  }
+ },
+ "UA": {
+  "lang": "uk",
+  "views": {
+   "Cristiano Ronaldo": 145669,
+   "Lionel Messi": 117293,
+   "Lamine Yamal": 96886,
+   "Kylian Mbappé": 50600,
+   "Erling Haaland": 88806,
+   "Neymar": 39587,
+   "Mohamed Salah": 16526,
+   "Vinícius Júnior": 14162,
+   "Harry Kane": 29749,
+   "Mykhailo Mudryk": 47899
+  }
+ },
+ "RU": {
+  "lang": "ru",
+  "views": {
+   "Cristiano Ronaldo": 2033754,
+   "Lionel Messi": 1850602,
+   "Lamine Yamal": 1079779,
+   "Kylian Mbappé": 1078806,
+   "Erling Haaland": 1081707,
+   "Neymar": 658982,
+   "Mohamed Salah": 349680,
+   "Vinícius Júnior": 236716,
+   "Harry Kane": 516222,
+   "Aleksandr Golovin": 1401
+  }
+ },
+ "GE": {
+  "lang": "ka",
+  "views": {
+   "Cristiano Ronaldo": 23773,
+   "Lionel Messi": 20854,
+   "Lamine Yamal": 7981,
+   "Kylian Mbappé": 7332,
+   "Erling Haaland": 5659,
+   "Neymar": 7788,
+   "Mohamed Salah": 1687,
+   "Vinícius Júnior": 1708,
+   "Harry Kane": 3489,
+   "Khvicha Kvaratskhelia": 30614
+  }
+ },
+ "IR": {
+  "lang": "fa",
+  "views": {
+   "Cristiano Ronaldo": 916299,
+   "Lionel Messi": 616806,
+   "Lamine Yamal": 420484,
+   "Kylian Mbappé": 368032,
+   "Erling Haaland": 309055,
+   "Neymar": 267331,
+   "Mohamed Salah": 111425,
+   "Vinícius Júnior": 187880,
+   "Harry Kane": 114791,
+   "Mehdi Taremi": 245338
+  }
+ },
+ "SY": {
+  "lang": "ar",
+  "views": {
+   "Cristiano Ronaldo": 634818,
+   "Lionel Messi": 601163,
+   "Lamine Yamal": 777632,
+   "Kylian Mbappé": 398695,
+   "Erling Haaland": 368420,
+   "Neymar": 182717,
+   "Mohamed Salah": 412269,
+   "Vinícius Júnior": 104502,
+   "Harry Kane": 128339
+  }
+ },
+ "PS": {
+  "lang": "ar",
+  "views": {
+   "Cristiano Ronaldo": 634818,
+   "Lionel Messi": 601163,
+   "Lamine Yamal": 777632,
+   "Kylian Mbappé": 398695,
+   "Erling Haaland": 368420,
+   "Neymar": 182717,
+   "Mohamed Salah": 412269,
+   "Vinícius Júnior": 104502,
+   "Harry Kane": 128339
+  }
+ },
+ "IN": {
+  "lang": "hi",
+  "views": {
+   "Cristiano Ronaldo": 39114,
+   "Lionel Messi": 28427,
+   "Lamine Yamal": 16869,
+   "Kylian Mbappé": 7176,
+   "Erling Haaland": 11031,
+   "Neymar": 7260,
+   "Mohamed Salah": 1902,
+   "Vinícius Júnior": null,
+   "Harry Kane": 1000
+  }
+ },
+ "MN": {
+  "lang": "mn",
+  "views": {
+   "Cristiano Ronaldo": 4178,
+   "Lionel Messi": 3175,
+   "Lamine Yamal": null,
+   "Kylian Mbappé": 534,
+   "Erling Haaland": 652,
+   "Neymar": 636,
+   "Mohamed Salah": null,
+   "Vinícius Júnior": null,
+   "Harry Kane": 158
+  }
+ },
+ "KP": {
+  "lang": "ko",
+  "views": {
+   "Cristiano Ronaldo": 32281,
+   "Lionel Messi": 66387,
+   "Lamine Yamal": 36354,
+   "Kylian Mbappé": 26161,
+   "Erling Haaland": 49226,
+   "Neymar": 14085,
+   "Mohamed Salah": 7745,
+   "Vinícius Júnior": 8519,
+   "Harry Kane": 9709,
+   "Han Kwang-song": 1225
+  }
+ },
+ "JP": {
+  "lang": "ja",
+  "views": {
+   "Cristiano Ronaldo": 1411870,
+   "Lionel Messi": 1590132,
+   "Lamine Yamal": 813951,
+   "Kylian Mbappé": 905219,
+   "Erling Haaland": 1578452,
+   "Neymar": 619227,
+   "Mohamed Salah": 262201,
+   "Vinícius Júnior": 400090,
+   "Harry Kane": 425216,
+   "Kaoru Mitoma": 894819
+  }
+ },
+ "TW": {
+  "lang": "zh",
+  "views": {
+   "Cristiano Ronaldo": 654092,
+   "Lionel Messi": 664616,
+   "Lamine Yamal": 393163,
+   "Kylian Mbappé": 526208,
+   "Erling Haaland": 667958,
+   "Neymar": 296923,
+   "Mohamed Salah": 94230,
+   "Vinícius Júnior": 76021,
+   "Harry Kane": 187800,
+   "Son Heung-min": 147005
+  }
+ },
+ "TH": {
+  "lang": "th",
+  "views": {
+   "Cristiano Ronaldo": 116028,
+   "Lionel Messi": 90569,
+   "Lamine Yamal": 94299,
+   "Kylian Mbappé": 25488,
+   "Erling Haaland": 75369,
+   "Neymar": 44879,
+   "Mohamed Salah": 37674,
+   "Vinícius Júnior": 10976,
+   "Harry Kane": 23340
+  }
+ },
+ "PH": {
+  "lang": "tl",
+  "views": {
+   "Cristiano Ronaldo": 1188,
+   "Lionel Messi": 701,
+   "Lamine Yamal": null,
+   "Kylian Mbappé": null,
+   "Erling Haaland": null,
+   "Neymar": null,
+   "Mohamed Salah": null,
+   "Vinícius Júnior": null,
+   "Harry Kane": null
+  }
+ },
+ "AU": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "NR": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "MH": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "FM": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "PW": {
+  "lang": "en",
+  "views": {
+   "Cristiano Ronaldo": 15530333,
+   "Lionel Messi": 15311461,
+   "Lamine Yamal": 11462691,
+   "Kylian Mbappé": 10056987,
+   "Erling Haaland": 13478498,
+   "Neymar": 5375220,
+   "Mohamed Salah": 3930140,
+   "Vinícius Júnior": 2475257,
+   "Harry Kane": 7767306
+  }
+ },
+ "VA": {
+  "lang": "la",
+  "views": {
+   "Cristiano Ronaldo": 414,
+   "Lionel Messi": 593,
+   "Lamine Yamal": 152,
+   "Kylian Mbappé": null,
+   "Erling Haaland": 115,
+   "Neymar": 215,
+   "Mohamed Salah": 107,
+   "Vinícius Júnior": null,
+   "Harry Kane": null
+  }
+ }
+}
