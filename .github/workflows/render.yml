@@ -32,8 +32,29 @@ jobs:
         run: |
           python3 -c "import json,os; o=os.environ['ONLY'].strip(); print('matrix='+json.dumps([int(x) for x in o.split(',')] if o else list(range(int(os.environ['JOBS'])))))" >> "$GITHUB_OUTPUT"
 
+  map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        uses: actions/cache/restore@v4
+        with: {path: qtmap, key: qtmap-v1, lookup-only: true}
+      - name: Construir el mapa Equal Earth (solo la primera vez; luego sale de la caché)
+        if: steps.c.outputs.cache-hit != 'true' && hashFiles('dirs/qt/tools/build_map.py') != ''
+        run: |
+          pip install -q numpy opencv-python-headless tifffile imagecodecs
+          find dirs -name '*.part-000' | while read p; do b=${p%.part-000}; cat "$b".part-* > "$b"; rm "$b".part-*; done
+          sudo mkdir -p /home/claude && sudo chown $USER /home/claude
+          mkdir -p /home/claude/qt/data && cp -r dirs/qt/tools /home/claude/qt/ && ln -s $PWD/dirs/gcd /home/claude/gcd
+          curl -sL -o /home/claude/qt/data/ne1.tif https://raw.githubusercontent.com/nvkelso/natural-earth-raster/master/10m_rasters/NE1_HR_LC_SR_W/NE1_HR_LC_SR_W.tif
+          python3 /home/claude/qt/tools/build_map.py
+          mkdir -p qtmap && mv /home/claude/qt/data/map*.npy qtmap/ && ls -la qtmap
+      - if: steps.c.outputs.cache-hit != 'true' && hashFiles('qtmap/map.npy') != ''
+        uses: actions/cache/save@v4
+        with: {path: qtmap, key: qtmap-v1}
+
   render:
-    needs: plan
+    needs: [plan, map]
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -43,6 +64,8 @@ jobs:
         i: ${{ fromJson(needs.plan.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with: {path: qtmap, key: qtmap-v1}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12', cache: pip, cache-dependency-path: deps.txt}
       - run: pip install -q -r deps.txt
@@ -54,6 +77,7 @@ jobs:
           find dirs -name '*.part-000' | while read p; do b=${p%.part-000}; cat "$b".part-* > "$b"; rm "$b".part-*; done
           sudo mkdir -p /home/claude && sudo chown $USER /home/claude
           for d in ${DIRS//,/ }; do ln -s "$PWD/dirs/$d" /home/claude/$d; done
+          [ -d qtmap ] && ln -s "$PWD/qtmap" /home/claude/qtmap || true
       - name: Render del tramo
         env:
           I: ${{ matrix.i }}
