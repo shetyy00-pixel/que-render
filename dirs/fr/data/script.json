@@ -1,0 +1,681 @@
+{
+ "order": [
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+  "n_ESP",
+  "n_PRT",
+  "c_PRT",
+  "n_AND",
+  "n_FRA",
+  "spAa",
+  "spAb",
+  "spAc",
+  "spAd",
+  "n_MCO",
+  "n_GBR",
+  "n_IRL",
+  "n_ISL",
+  "c_ISL",
+  "n_NOR",
+  "n_SWE",
+  "n_FIN",
+  "n_DNK",
+  "spBa",
+  "spBb",
+  "spBc"
+ ],
+ "lines": {
+  "h1": {
+   "id": "h1",
+   "text": "Hay países sin un solo vecino... y otros que tienen más de diez.",
+   "segs": [
+    "Hay países sin un solo vecino...",
+    "y otros que tienen más de diez."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "h2": {
+   "id": "h2",
+   "text": "Hoy vamos país por país a contar cuántos vecinos tiene cada uno.",
+   "segs": [
+    "Hoy vamos país por país",
+    "a contar cuántos vecinos tiene cada uno."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "h3": {
+   "id": "h3",
+   "text": "Ninguno. De uno a tres. De cuatro a seis. O siete o más.",
+   "segs": [
+    "Ninguno.",
+    "De uno a tres.",
+    "De cuatro a seis.",
+    "O siete o más."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "h4": {
+   "id": "h4",
+   "text": "Y ojo, que hay fronteras muy raras: una con Brasil... y otra que nació de una guerra de whisky. ¡Empezamos!",
+   "segs": [
+    "Y ojo, que hay fronteras muy raras:",
+    "una con Brasil...",
+    "y otra que nació de una guerra de whisky.",
+    "¡Empezamos!"
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_ESP": {
+   "id": "n_ESP",
+   "text": "España: cinco vecinos. Portugal, Francia y Andorra... y dos sorpresas: Reino Unido, por Gibraltar, y Marruecos, por Ceuta y Melilla.",
+   "segs": [
+    "España:",
+    "cinco vecinos.",
+    "Portugal, Francia y Andorra...",
+    "y dos sorpresas:",
+    "Reino Unido, por Gibraltar,",
+    "y Marruecos, por Ceuta y Melilla."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_PRT": {
+   "id": "n_PRT",
+   "text": "Portugal: solo uno, España.",
+   "segs": [
+    "Portugal:",
+    "solo uno, España."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "c_PRT": {
+   "id": "c_PRT",
+   "text": "¡Solo uno... pero qué vecino!",
+   "segs": [
+    "¡Solo uno... pero qué vecino!"
+   ],
+   "voice": "ef_dora",
+   "who": "PRT"
+  },
+  "n_AND": {
+   "id": "n_AND",
+   "text": "Andorra: dos, España y Francia.",
+   "segs": [
+    "Andorra:",
+    "dos, España y Francia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_FRA": {
+   "id": "n_FRA",
+   "text": "Francia: ocho vecinos en Europa.",
+   "segs": [
+    "Francia:",
+    "ocho vecinos en Europa."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spAa": {
+   "id": "spAa",
+   "text": "Pero espera, porque Francia tiene trozos repartidos por todo el mundo.",
+   "segs": [
+    "Pero espera,",
+    "porque Francia tiene trozos repartidos por todo el mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spAb": {
+   "id": "spAb",
+   "text": "En Sudamérica, la Guayana Francesa hace frontera con Brasil y con Surinam.",
+   "segs": [
+    "En Sudamérica,",
+    "la Guayana Francesa hace frontera con Brasil",
+    "y con Surinam."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spAc": {
+   "id": "spAc",
+   "text": "Y en el Caribe, la isla de San Martín está partida entre Francia y Países Bajos.",
+   "segs": [
+    "Y en el Caribe,",
+    "la isla de San Martín está partida entre Francia",
+    "y Países Bajos."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spAd": {
+   "id": "spAd",
+   "text": "Así que Francia tiene, en realidad, once vecinos. ¡Y su frontera más larga es con Brasil!",
+   "segs": [
+    "Así que Francia tiene, en realidad,",
+    "once vecinos.",
+    "¡Y su frontera más larga es con Brasil!"
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_MCO": {
+   "id": "n_MCO",
+   "text": "Mónaco: uno, Francia, que lo rodea por completo.",
+   "segs": [
+    "Mónaco:",
+    "uno, Francia,",
+    "que lo rodea por completo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_GBR": {
+   "id": "n_GBR",
+   "text": "Reino Unido: tres. Irlanda, España, por Gibraltar, y Chipre, por sus bases militares.",
+   "segs": [
+    "Reino Unido:",
+    "tres.",
+    "Irlanda,",
+    "España, por Gibraltar,",
+    "y Chipre, por sus bases militares."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_IRL": {
+   "id": "n_IRL",
+   "text": "Irlanda: uno, Reino Unido.",
+   "segs": [
+    "Irlanda:",
+    "uno, Reino Unido."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_ISL": {
+   "id": "n_ISL",
+   "text": "Islandia: cero. Es una isla en mitad del Atlántico.",
+   "segs": [
+    "Islandia:",
+    "cero.",
+    "Es una isla en mitad del Atlántico."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "c_ISL": {
+   "id": "c_ISL",
+   "text": "¿Vecinos? Aquí solo tenemos volcanes.",
+   "segs": [
+    "¿Vecinos? Aquí solo tenemos volcanes."
+   ],
+   "voice": "em_santa",
+   "who": "ISL"
+  },
+  "n_NOR": {
+   "id": "n_NOR",
+   "text": "Noruega: tres, Suecia, Finlandia y Rusia.",
+   "segs": [
+    "Noruega:",
+    "tres, Suecia, Finlandia y Rusia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_SWE": {
+   "id": "n_SWE",
+   "text": "Suecia: dos, Noruega y Finlandia.",
+   "segs": [
+    "Suecia:",
+    "dos, Noruega y Finlandia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_FIN": {
+   "id": "n_FIN",
+   "text": "Finlandia: tres, Suecia, Noruega y Rusia.",
+   "segs": [
+    "Finlandia:",
+    "tres, Suecia, Noruega y Rusia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_DNK": {
+   "id": "n_DNK",
+   "text": "Dinamarca: dos. Alemania... y Canadá.",
+   "segs": [
+    "Dinamarca:",
+    "dos.",
+    "Alemania...",
+    "y Canadá."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spBa": {
+   "id": "spBa",
+   "text": "¿Canadá? Sí. Entre Groenlandia y Canadá hay una isla diminuta: la isla Hans.",
+   "segs": [
+    "¿Canadá?",
+    "Sí.",
+    "Entre Groenlandia y Canadá hay una isla diminuta:",
+    "la isla Hans."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spBb": {
+   "id": "spBb",
+   "text": "Durante décadas, los dos países se la disputaron dejando botellas: whisky canadiense y licor danés.",
+   "segs": [
+    "Durante décadas,",
+    "los dos países se la disputaron dejando botellas:",
+    "whisky canadiense",
+    "y licor danés."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spBc": {
+   "id": "spBc",
+   "text": "En dos mil veintidós decidieron partirla por la mitad... y nació una frontera terrestre de poco más de un kilómetro.",
+   "segs": [
+    "En dos mil veintidós",
+    "decidieron partirla por la mitad...",
+    "y nació una frontera terrestre de poco más de un kilómetro."
+   ],
+   "voice": "em_alex",
+   "who": null
+  }
+ },
+ "countries": [
+  {
+   "iso": "ESP",
+   "name": "España",
+   "region": "EUROPA",
+   "n": 5,
+   "cat": 2,
+   "nb": [
+    [
+     "PRT",
+     "Portugal",
+     null,
+     "portugal"
+    ],
+    [
+     "FRA",
+     "Francia",
+     null,
+     "francia"
+    ],
+    [
+     "AND",
+     "Andorra",
+     null,
+     "andorra"
+    ],
+    [
+     "GBR",
+     "Reino Unido (Gibraltar)",
+     [
+      -5.35,
+      36.14
+     ],
+     "reino"
+    ],
+    [
+     "MAR",
+     "Marruecos (Melilla)",
+     [
+      -2.94,
+      35.29
+     ],
+     "marruecos"
+    ]
+   ]
+  },
+  {
+   "iso": "PRT",
+   "name": "Portugal",
+   "region": "EUROPA",
+   "n": 1,
+   "cat": 1,
+   "nb": [
+    [
+     "ESP",
+     "España",
+     null,
+     "españa"
+    ]
+   ]
+  },
+  {
+   "iso": "AND",
+   "name": "Andorra",
+   "region": "EUROPA",
+   "n": 2,
+   "cat": 1,
+   "nb": [
+    [
+     "ESP",
+     "España",
+     null,
+     "españa"
+    ],
+    [
+     "FRA",
+     "Francia",
+     null,
+     "francia"
+    ]
+   ]
+  },
+  {
+   "iso": "FRA",
+   "name": "Francia",
+   "region": "EUROPA",
+   "n": 8,
+   "cat": 3,
+   "nb": [
+    [
+     "ESP",
+     "España",
+     null,
+     null
+    ],
+    [
+     "AND",
+     "Andorra",
+     null,
+     null
+    ],
+    [
+     "MCO",
+     "Mónaco",
+     null,
+     null
+    ],
+    [
+     "ITA",
+     "Italia",
+     null,
+     null
+    ],
+    [
+     "CHE",
+     "Suiza",
+     null,
+     null
+    ],
+    [
+     "DEU",
+     "Alemania",
+     null,
+     null
+    ],
+    [
+     "LUX",
+     "Luxemburgo",
+     null,
+     null
+    ],
+    [
+     "BEL",
+     "Bélgica",
+     null,
+     null
+    ]
+   ],
+   "n_total": 11
+  },
+  {
+   "iso": "MCO",
+   "name": "Mónaco",
+   "region": "EUROPA",
+   "n": 1,
+   "cat": 1,
+   "nb": [
+    [
+     "FRA",
+     "Francia",
+     null,
+     "francia"
+    ]
+   ]
+  },
+  {
+   "iso": "GBR",
+   "name": "Reino Unido",
+   "region": "EUROPA",
+   "n": 3,
+   "cat": 1,
+   "nb": [
+    [
+     "IRL",
+     "Irlanda",
+     null,
+     "irlanda"
+    ],
+    [
+     "ESP",
+     "España (Gibraltar)",
+     [
+      -5.35,
+      36.14
+     ],
+     "españa"
+    ],
+    [
+     "CYP",
+     "Chipre",
+     null,
+     "chipre"
+    ]
+   ]
+  },
+  {
+   "iso": "IRL",
+   "name": "Irlanda",
+   "region": "EUROPA",
+   "n": 1,
+   "cat": 1,
+   "nb": [
+    [
+     "GBR",
+     "Reino Unido",
+     [
+      -7.0,
+      54.6
+     ],
+     "reino"
+    ]
+   ]
+  },
+  {
+   "iso": "ISL",
+   "name": "Islandia",
+   "region": "EUROPA",
+   "n": 0,
+   "cat": 0,
+   "nb": []
+  },
+  {
+   "iso": "NOR",
+   "name": "Noruega",
+   "region": "EUROPA",
+   "n": 3,
+   "cat": 1,
+   "nb": [
+    [
+     "SWE",
+     "Suecia",
+     null,
+     "suecia"
+    ],
+    [
+     "FIN",
+     "Finlandia",
+     null,
+     "finlandia"
+    ],
+    [
+     "RUS",
+     "Rusia",
+     [
+      31.5,
+      69.0
+     ],
+     "rusia"
+    ]
+   ]
+  },
+  {
+   "iso": "SWE",
+   "name": "Suecia",
+   "region": "EUROPA",
+   "n": 2,
+   "cat": 1,
+   "nb": [
+    [
+     "NOR",
+     "Noruega",
+     null,
+     "noruega"
+    ],
+    [
+     "FIN",
+     "Finlandia",
+     null,
+     "finlandia"
+    ]
+   ]
+  },
+  {
+   "iso": "FIN",
+   "name": "Finlandia",
+   "region": "EUROPA",
+   "n": 3,
+   "cat": 1,
+   "nb": [
+    [
+     "SWE",
+     "Suecia",
+     null,
+     "suecia"
+    ],
+    [
+     "NOR",
+     "Noruega",
+     null,
+     "noruega"
+    ],
+    [
+     "RUS",
+     "Rusia",
+     [
+      33.0,
+      63.0
+     ],
+     "rusia"
+    ]
+   ]
+  },
+  {
+   "iso": "DNK",
+   "name": "Dinamarca",
+   "region": "EUROPA",
+   "n": 2,
+   "cat": 1,
+   "nb": [
+    [
+     "DEU",
+     "Alemania",
+     null,
+     "alemania"
+    ],
+    [
+     "CAN",
+     "Canadá",
+     null,
+     "canadá"
+    ]
+   ]
+  }
+ ],
+ "next": [
+  [
+   "NLD",
+   "Países Bajos"
+  ],
+  [
+   "BEL",
+   "Bélgica"
+  ],
+  [
+   "LUX",
+   "Luxemburgo"
+  ],
+  [
+   "DEU",
+   "Alemania"
+  ],
+  [
+   "CHE",
+   "Suiza"
+  ],
+  [
+   "LIE",
+   "Liechtenstein"
+  ],
+  [
+   "AUT",
+   "Austria"
+  ],
+  [
+   "ITA",
+   "Italia"
+  ],
+  [
+   "SMR",
+   "San Marino"
+  ],
+  [
+   "VAT",
+   "Vaticano"
+  ]
+ ],
+ "specials": [
+  {
+   "id": "spA",
+   "after": "FRA",
+   "type": "overseas",
+   "ids": [
+    "spAa",
+    "spAb",
+    "spAc",
+    "spAd"
+   ]
+  },
+  {
+   "id": "spB",
+   "after": "DNK",
+   "type": "whisky",
+   "ids": [
+    "spBa",
+    "spBb",
+    "spBc"
+   ]
+  }
+ ]
+}
