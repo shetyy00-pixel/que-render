@@ -1,0 +1,19 @@
+name: datos
+on:
+  workflow_dispatch:
+    inputs:
+      urls: {description: 'URLs separadas por espacios', required: true}
+      tag:  {description: 'carpeta de salida', required: true}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {URLS: '${{ inputs.urls }}', TAG: '${{ inputs.tag }}'}
+        run: |
+          mkdir -p /tmp/res/$TAG && cd /tmp/res/$TAG; n=0
+          for u in $URLS; do n=$((n+1)); curl -sSL -A "Mozilla/5.0" -o "f$n" "$u" -w "%{http_code} %{size_download} $u\n" || true; done
+          cd $GITHUB_WORKSPACE
+          git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
+          git checkout --orphan datos-$TAG && git rm -rf . -q && cp -r /tmp/res/$TAG . && git add $TAG && git commit -qm "datos $TAG" && git push -q -f origin datos-$TAG
