@@ -32,33 +32,52 @@ def wt(lid, pref, k=0, end=False):
     w = hits[min(k, len(hits) - 1)]; return w['e'] if end else w['s']
 def script_words(lid): return L[lid]['words']
 
+GRP = S['groups']
+def nb4(nb): return [tuple(x) + (None,) * (4 - len(x)) for x in nb]
 CT = []
 for i, c in enumerate(S['countries']):
-    c = dict(c); lid = 'n_' + c['iso']; c['iso2'] = G[c['iso']]['iso2']
-    c['t0'] = L[lid]['t0']; c['pill'] = st(lid, 1); c['idx'] = i; c['kind_'] = 'c'
-    nbt = []
+    c = dict(c); c['iso2'] = G[c['iso']]['iso2']; c['idx'] = i; c['kind_'] = 'c'; c['nb'] = nb4(c['nb'])
+    if c.get('grp'):
+        g = c['grp']; mem = GRP[g]; k = mem.index(c['iso']); a0, a1 = st(g, 0), se(g, 0)
+        c['t0'] = a0 + (a1 - a0) * k / len(mem); c['pill'] = c['t0'] + 0.15; c['lid'] = g
+    else:
+        lid = 'n_' + c['iso']; c['lid'] = lid; c['t0'] = L[lid]['t0']; c['pill'] = st(lid, 1)
+    if c.get('hide'): c['pill'] = st('fb', 1) if c['iso'] == 'RUS' else st('fc', 1)
+    nbt = []; segtx = S['lines'][c['lid']]['segs']
     for j, (iso, lab, pt, word) in enumerate(c['nb']):
-        tt = wt(lid, word) if word else c['pill'] + 0.2 + 0.12 * j
+        tt = c['pill'] + 0.2 + 0.12 * j
+        if pt is not None and not c.get('grp'):
+            w0 = lab.split()[0].lower()
+            for k2 in range(2, len(segtx)):
+                if w0 in segtx[k2].lower(): tt = st(c['lid'], k2); break
         nbt.append(max(tt, c['pill'] - 0.05))
     c['nbt'] = nbt
     c['talk'] = L.get('c_' + c['iso'])
     CT.append(c)
+prevr = None
+for c in CT: c['newreg'] = c['region'] != prevr; prevr = c['region']
 COBY = {c['iso']: c for c in CT}
 SPS = []
-for sp in S['specials']:
+for sp in S['specials'] + [{'id': 'fin', 'type': 'final', 'badge': '¿QUIÉN TIENE MÁS VECINOS?', 'ids': ['fa', 'fb', 'fc', 'fd']},
+                           {'id': 'end', 'type': 'end', 'ids': ['e1', 'e2', 'e3']}]:
     x = dict(sp, t0=L[sp['ids'][0]]['t0'], kind_='s', tend=L[sp['ids'][-1]]['t1']); SPS.append(x)
+SPBY = {x['id']: x for x in SPS}
 ITEMS = sorted(CT + SPS, key=lambda x: x['t0'])
 for k, x in enumerate(ITEMS):
     x['next_t0'] = ITEMS[k + 1]['t0'] if k + 1 < len(ITEMS) else DUR + 5
     x['t1'] = x['next_t0'] - (0.3 if x['kind_'] == 's' else 0.0)
-SPS[-1]['t1'] = min(SPS[-1]['t1'], SPS[-1]['tend'] + 0.9)
-CT[-1]['t1'] = min(CT[-1]['t1'], DUR + 5)
+for g, mem in GRP.items():   # los de un grupo se quedan activos hasta que acaba el grupo
+    te = max(COBY[m]['t1'] for m in mem)
+    for m in mem: COBY[m]['t1'] = te
+    COBY[mem[0]]['gstart'] = True
+GSPAN = {g: (st(g, 0), max(COBY[m]['t1'] for m in mem)) for g, mem in GRP.items()}
 def sp_at(t):
     for sp in SPS:
         if sp['t0'] - 0.5 <= t <= sp['t1'] + 0.3: return sp
     return None
+T_FIN = L['fa']['t0']
 T_VAMOS = L['h4']['t1']
-UPCOMING = [(c['iso'], c['name']) for c in CT] + [tuple(x) for x in S['next']]
+UPCOMING = [(c['iso'], c['name']) for c in CT]
 
 import os
 if not os.path.exists(P + 'out/vox_env.npy'):   # envolvente de la voz a 200 Hz (el .wav no se sube al render)
@@ -89,18 +108,38 @@ def view_country(c):
         bx.append(b)
     return box_of(bx, 1.4, up=90, minw=760.0)
 HOOK_CAM = (9300.0, 3900.0, 13800.0)
+def group_view(g):
+    mem = GRP[g]
+    if g == 'g_OCE': mem = [m for m in mem if G[m]['label'][0] > 15000]
+    return box_of([mbox(m) for m in mem], 1.25, up=-60, minw=1500.0, dx=0)
+def ll_box(lo0, la0, lo1, la1):
+    x0, y0 = pt_px((lo0, la1)); x1, y1 = pt_px((lo1, la0)); return (x0, y0, x1, y1)
 SEG = [(0.0, None, HOOK_CAM, 0.0025)]
+prevr = None
 for i, c in enumerate(CT):
+    if c.get('grp') and not c.get('gstart'): continue
+    v = group_view(c['grp']) if c.get('grp') else view_country(c)
     if i == 0: st_, du = T_VAMOS - 0.05, c['t0'] + 0.6 - (T_VAMOS - 0.05)
+    elif c['newreg']: st_, du = c['t0'] - 1.05, 1.6
     else: st_, du = c['t0'] - 0.55, 1.0
-    SEG.append((st_, du, view_country(c), 0.018))
+    SEG.append((st_, du, v, 0.018 if not c.get('grp') else 0.006))
 HANS = pt_px((-66.45, 80.83)); SXM = pt_px((-63.06, 18.07)); GUF = pt_px((-53.1, 3.9)); GIB = pt_px((-5.35, 36.14))
+WORLD = (9900.0, 4500.0, 17500.0)
 def sp_view(sp):
-    if sp['type'] == 'overseas':
+    ty = sp['type']
+    if ty == 'overseas':
         b = mbox('FRA'); return box_of([b, (GUF[0] - 300, GUF[1] - 250, GUF[0] + 300, GUF[1] + 750), (SXM[0] - 450, SXM[1] - 150, SXM[0] + 150, SXM[1] + 150)], 1.2, up=-20, dx=0)
-    if sp['type'] == 'whisky':
-        return (7900.0, 250.0, 2300.0)
+    if ty == 'whisky': return (7900.0, 250.0, 2300.0)
+    if ty == 'korea': return box_of([mbox('KOR'), mbox('PRK')], 1.5, up=40, dx=0)
+    if sp.get('a') == 'USA': return box_of([ll_box(-135, 24, -60, 60)], 1.3, up=-60, dx=0)
+    if sp.get('a') == 'PNG': return box_of([ll_box(130, -11, 152, 0)], 1.2, up=-40, dx=0)
+    if ty == 'border': return box_of([mbox(sp['a']), mbox(sp['b'])], 1.5, up=-40, dx=0)
+    if ty == 'brazil': return box_of([ll_box(-82, -56, -34, 13)], 1.05, up=-20, dx=0)
+    if ty == 'enclave': return box_of([mbox('ZAF')], 1.35, up=-30, dx=0)
+    if ty == 'final': return box_of([mbox('RUS'), mbox('CHN')], 1.1, up=-60, dx=0)
+    return WORLD
 for sp in SPS: SEG.append((sp['t0'] - 0.5, 1.5, sp_view(sp), 0.004))
+SEG.append((L['fd']['t0'] - 0.3, 1.6, (12600.0, 2900.0, 11000.0), 0.002))
 SEG.sort(key=lambda x: x[0])
 def cam_hold(k, t):
     t0, dur, tgt, push = SEG[k]
@@ -192,7 +231,7 @@ def hud(t, base, cam, cur):
             panel(lay, (960 + (j - 1) * 600 - 280, 850, 960 + (j - 1) * 600 + 280, 950), tz, ap)
         if a_in < 1: lay.putalpha(lay.getchannel('A').point(lambda v: int(v * a_in)))
         base.alpha_composite(lay)
-    a_h = ease((t - CT[0]['t0'] + 0.45) / 0.45)
+    a_h = ease((t - CT[0]['t0'] + 0.45) / 0.45) * (1 - ease((t - T_FIN + 0.2) / 0.5))
     if a_h <= 0.01: return
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
     c = cur if cur is not None else CT[0]; idx = c['idx']
@@ -247,7 +286,11 @@ def hud(t, base, cam, cur):
         nm = c['name'].upper(); fsz = 38
         while fsz > 22 and font(fsz).getlength(nm) > 400: fsz -= 1
         txt(dd, (ox + 124, oy + 34), nm, font(fsz), INK, 'lm')
-        if t >= c['pill']:
+        if c.get('hide') and t < c['pill']:
+            txt(dd, (ox + 126, oy + 70), 'LO VEREMOS AL FINAL', font(23, 'SemiBold'), (140, 140, 150), 'lm')
+            dd.rounded_rectangle((ox + 720, oy + 11, ox + 870, oy + 81), 18, fill=(70, 72, 84, 255), outline=(255, 255, 255, 255), width=4)
+            txt(dd, (ox + 795, oy + 47), '?', font(52), YEL, 'mm', 3, INK)
+        elif t >= c['pill']:
             nm_, ex, col = CATS[c['cat']]
             n = c['n'] if not (c.get('n_total') and t >= wt('spAd', 'once')) else c['n_total']
             lab = ('PAÍS VECINO' if n == 1 else 'PAÍSES VECINOS') if n else 'SIN VECINOS POR TIERRA'
@@ -268,8 +311,10 @@ def hud(t, base, cam, cur):
     if sp: a_sp = ease((t - sp['t0'] + 0.3) / 0.35) * (1 - ease((t - sp['t1']) / 0.35))
     if a_sp > 0.01: lay.putalpha(lay.getchannel('A').point(lambda v: int(v * (1 - a_sp))))
     lay_main.alpha_composite(lay); lay = lay_main
-    x = CT[0]
-    if x['t0'] - 1.0 <= t <= x['t0'] + 2.2:
+    x = None
+    for c2 in CT:
+        if c2['newreg'] and c2['t0'] - 1.0 <= t <= c2['t0'] + 2.2: x = c2
+    if x:
         ap = back((t - x['t0'] + 0.6) / 0.4) * (1 - ease((t - x['t0'] - 1.8) / 0.4))
         if ap > 0.01:
             def rg(l, ox, oy, nm=x['region']):
@@ -309,22 +354,60 @@ def badge2(lay, t, t0, label):
 def sp_faces_times(sp):
     if sp['type'] == 'overseas': return {'BRA': wt('spAb', 'brasil'), 'SUR': st('spAb', 1)}
     if sp['type'] == 'whisky': return {'GRL': wt('spBa', 'groenl'), 'CAN': wt('spBa', 'canad', k=1)}
+    if sp['type'] in ('korea', 'border'): return {sp['a']: sp['t0'], sp['b']: sp['t0'] + 0.35}
+    if sp['type'] == 'brazil': return {'BRA': sp['t0']}
+    if sp['type'] == 'enclave': return {'LSO': sp['t0']}
+    if sp['type'] == 'final': return {'RUS': st('fb', 0), 'CHN': st('fc', 0)}
     return {}
 def special_map(t, sp, img, cam):
     fade = ease((t - sp['t0'] + 0.3) / 0.4) * (1 - ease((t - sp['t1']) / 0.4)); faces = []
     if sp['type'] == 'overseas':
         a = fade * ease((t - sp['t0']) / 0.5)
         fill_many(img, ['FRA'], cam, (0, 85, 190), 0.62 * a, edge=a)
+    if sp['type'] == 'brazil':
+        a = fade * ease((t - sp['t0'] - 0.3) / 0.5)
+        fill_many(img, [x[0] for x in COBY['BRA']['nb']], cam, NBCOL, 0.75 * a, edge=a)
+        for iso, k in (('CHL', 2), ('ECU', 3)):
+            a2 = fade * ease((t - st('spFa', k) + 0.1) / 0.35)
+            if a2 > 0.01: fill_many(img, [iso], cam, (226, 52, 64), 0.6 * a2, edge=a2)
+    if sp['type'] == 'enclave':
+        a = fade * ease((t - sp['t0'] - 0.4) / 0.5)
+        fill_many(img, ['ZAF'], cam, NBCOL, 0.75 * a, edge=a)
+    if sp['type'] == 'final':
+        for iso, s0, s1 in (('RUS', st('fb', 1), st('fc', 0)), ('CHN', st('fc', 1), T_END)):
+            c = COBY[iso]; aout = 1 - ease((t - s1 + 0.2) / 0.4)
+            for j, x in enumerate(c['nb']):
+                a = fade * ease((t - c['nbt'][j] + 0.05) / 0.3) * aout
+                if a > 0.01 and x[0] not in ('RUS', 'CHN'): fill_many(img, [x[0]], cam, NBCOL, 0.75 * a, edge=a)
     for iso, tt in sp_faces_times(sp).items():
         a = fade * ease((t - tt) / 0.4)
         if a <= 0.01 or not on_screen(iso, cam): continue
         P_ = poly_screen(iso, cam); M = mask_of(P_)
         if iso == 'GRL':
             flag_fill_as(img, 'GRL', 'dk', cam, a, M)
+
         else: flag_fill(img, iso, cam, a, M)
-        stroke(img, P_, (15, 18, 24), 5, 0.55 * a); stroke(img, P_, (255, 230, 80), 3.0, a, 0.9 * a)
+        stroke(img, P_, (15, 18, 24), 5, 0.55 * a); stroke(img, P_, (255, 255, 255) if sp['type'] in ('korea', 'border') else (255, 230, 80), 2.4 if sp['type'] in ('korea', 'border') else 3.0, a, 0.5 * a)
         faces.append((iso, a, tt))
+    if sp['type'] in ('korea', 'border'):
+        tg = st('spCa', 1) - 0.2 if sp['type'] == 'korea' else sp['t0'] + 0.7
+        a = fade * ease((t - tg) / 0.4)
+        if a > 0.01: border_glow(img, sp['a'], sp['b'], cam, a, t)
     return faces
+FACEPOS = {'spD': {'CAN': (-100.0, 55.0), 'USA': (-100.0, 38.0)}, 'spG': {'IDN': (137.0, -4.0), 'PNG': (144.0, -6.0)},
+           'fin': {'RUS': (95.0, 62.0), 'CHN': (100.0, 34.0)}, 'spE': {'HTI': (-72.6, 19.0), 'DOM': (-70.4, 18.8)}}
+T_END = L['e1']['t0']
+def border_glow(img, a, b, cam, alpha, t):
+    Ma = mask_of(poly_screen(a, cam)); Mb = mask_of(poly_screen(b, cam))
+    k = np.ones((7, 7), np.uint8)
+    B = cv2.bitwise_and(cv2.dilate(Ma, k), cv2.dilate(Mb, k))
+    if not B.any(): return
+    B = cv2.dilate(B, np.ones((3, 3), np.uint8))
+    puls = 0.75 + 0.25 * math.sin(t * 6)
+    g = cv2.GaussianBlur(B, (0, 0), 6).astype(np.float32)[..., None] / 255 * 0.9 * alpha * puls
+    img *= (1 - g); img += np.array((255, 225, 60), np.float32) * g
+    m = B.astype(np.float32)[..., None] / 255 * alpha
+    img *= (1 - m); img += np.array((255, 240, 120), np.float32) * m
 def flag_fill_as(img, iso, iso2, cam, alpha, mask):
     old = G[iso]['iso2']; G[iso]['iso2'] = iso2
     try: flag_fill(img, iso, cam, alpha, mask)
@@ -469,10 +552,163 @@ def special_hud(t, base, cam):
                     a2 = back((t - st('spBd', 3) - 0.9) / 0.4)
                     txt(dd, (ox + 310, oy + 272), 'NUEVA FRONTERA: 1,2 KM', font(max(8, int(32 * a2))), INK, 'mm')
             panel(lay, (650, 700, 1270, 1000), isl, back((t - tc + 0.1) / 0.4))
+    else: special_hud2(t, lay, dl, sp, cam)
     if fade < 1: lay.putalpha(lay.getchannel('A').point(lambda v: int(v * fade)))
     base.alpha_composite(lay)
 
+def info_chip(lay, text, t, t_in, cx=960, cy=900, h=74, fs=36, fl=None, col=DARK, tc=(255, 255, 255), a_out=1.0):
+    if t < t_in - 0.05: return
+    f = font(fs); nfl = (len(fl) if isinstance(fl, list) else 1) if fl else 0; w = int(f.getlength(text) + 60 + h * 0.9 * nfl)
+    def b(l, ox, oy):
+        dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, w, h, col, YEL, 4, 18); x = ox + 30
+        if fl:
+            for k, f2 in enumerate(fl if isinstance(fl, list) else [fl]):
+                l.alpha_composite(flag_small(f2, int(h * 0.8), int(h * 0.6), 5), (int(ox + 16 + k * h * 0.9), int(oy + h * 0.2)))
+            x = ox + 30 + h * 0.9 * nfl
+        txt(dd, (x + (w - (x - ox) - 30) / 2, oy + h / 2 + 1), text, f, tc, 'mm')
+    panel(lay, (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), b, back((t - t_in) / 0.4) * a_out)
+def xmark(d, x, y, r, a):
+    if a <= 0.01: return
+    r *= a
+    d.ellipse((x - r - 3, y - r + 3, x + r + 3, y + r + 9), fill=(0, 0, 0, 90))
+    d.ellipse((x - r, y - r, x + r, y + r), fill=(226, 52, 64, 255), outline=(255, 255, 255, 255), width=4)
+    q = r * 0.45; d.line((x - q, y - q, x + q, y + q), fill=(255, 255, 255, 255), width=max(2, int(r * 0.22))); d.line((x - q, y + q, x + q, y - q), fill=(255, 255, 255, 255), width=max(2, int(r * 0.22)))
+def flag_card(lay, iso2, name, t, t_in, box, sub=None, subcol=INK):
+    x0, y0, x1, y1 = box; w = x1 - x0; h = y1 - y0
+    def b(l, ox, oy):
+        dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, w, h, CREAM, YEL, 5, 20)
+        fh = int(h * (0.42 if sub else 0.55)); fw = int(fh * 4 / 3)
+        l.alpha_composite(flag_small(iso2, fw, fh, 6), (int(ox + w / 2 - fw / 2), int(oy + 16)))
+        fs = 30
+        while font(fs).getlength(name) > w - 24: fs -= 1
+        txt(dd, (ox + w / 2, oy + 16 + fh + 26), name, font(fs), INK, 'mm')
+        if sub: txt(dd, (ox + w / 2, oy + h - 40), sub, font(int(h * 0.26)), subcol, 'mm', 3, (255, 255, 255))
+    panel(lay, box, b, back((t - t_in) / 0.4))
+def special_hud2(t, lay, dl, sp, cam):
+    ty = sp['type']
+    if sp.get('badge'): badge2(lay, t, sp['t0'], sp['badge'])
+    if ty == 'korea':
+        info_chip(lay, 'ZONA DESMILITARIZADA · 4 KM DE ANCHO', t, st('spCa', 1), fs=34, a_out=1 - ease((t - st('spCb', 0) + 0.2) / 0.3))
+        info_chip(lay, '¡COMO SI FUERA UNA ISLA!', t, st('spCb', 1), fl='kr', fs=40, col=CREAM, tc=INK)
+    elif ty == 'border':
+        ti = st(sp['ids'][0], 1) if len(L[sp['ids'][0]]['segs']) > 1 and sp['a'] != 'HTI' else sp['t0'] + 0.8
+        info_chip(lay, sp['chip'], t, ti, fl=[G[sp['a']]['iso2'], G[sp['b']]['iso2']], fs=42, col=CREAM, tc=INK)
+        if sp['a'] == 'HTI': info_chip(lay, 'LOS ÚNICOS DEL CARIBE CON VECINO', t, st('spEa', 1), cy=990, fs=30)
+    elif ty == 'brazil':
+        for iso, k in (('CHL', 2), ('ECU', 3)):
+            if t >= st('spFa', k) - 0.1:
+                x, y = label_scr(iso, cam)
+                if iso == 'CHL': x, y = to_scr(*pt_px((-71.0, -30.0)), cam)
+                xmark(dl, x, y, 30, back((t - st('spFa', k) + 0.1) / 0.35))
+                info_chip(lay, 'CHILE' if iso == 'CHL' else 'ECUADOR', t, st('spFa', k), cx=x + (-170 if iso == 'CHL' else -190), cy=y, h=56, fs=28, fl=G[iso]['iso2'])
+        info_chip(lay, 'LE FALTAN SOLO 2', t, st('spFa', 1), cx=1460, cy=900, fs=40, col=CREAM, tc=INK)
+    elif ty == 'enclave':
+        for k, (iso2, nm) in enumerate((('ls', 'LESOTO'), ('sm', 'SAN MARINO'), ('va', 'VATICANO'))):
+            x0 = 1300; y0 = 220 + k * 230
+            flag_card(lay, iso2, nm, t, st('spHa', 2 + k), (x0, y0, x0 + 300, y0 + 200))
+        info_chip(lay, 'SOLO 3 EN EL MUNDO', t, st('spHa', 1), cx=760, cy=960, fs=40, col=CREAM, tc=INK)
+    elif ty == 'final':
+        for iso, s0, s1, side in (('RUS', 'fb', 'fc', 0), ('CHN', 'fc', 'fd', 1)):
+            c = COBY[iso]; aout = 1 - ease((t - L['fd']['t0'] + 0.3) / 0.4)
+            if t >= st(s0, 0) - 0.1 and aout > 0.01:
+                x0 = 70 if side == 0 else 1530
+                def pc(l, ox, oy, c=c, s0=s0):
+                    dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 320, 250, CREAM, YEL, 5, 22)
+                    l.alpha_composite(flag_small(c['iso2'], 120, 90, 6), (ox + 100, oy + 18))
+                    txt(dd, (ox + 160, oy + 136), c['name'].upper(), font(36), INK, 'mm')
+                    if t >= st(s0, 1) - 0.05:
+                        sc = back((t - st(s0, 1) + 0.05) / 0.35)
+                        txt(dd, (ox + 160, oy + 200), '14', font(max(8, int(66 * sc))), (226, 52, 64), 'mm', 4, (255, 255, 255))
+                    else: txt(dd, (ox + 160, oy + 200), '?', font(60), (150, 150, 160), 'mm')
+                panel(lay, (x0, 640, x0 + 320, 890), pc, back((t - st(s0, 0) + 0.1) / 0.4) * aout)
+            if t >= c['pill'] - 0.1 and t < L[s1]['t0'] - 0.1:   # números de sus vecinos
+                for j, x in enumerate(c['nb']):
+                    if t < c['nbt'][j] - 0.05: continue
+                    px, py = label_scr(x[0], cam)
+                    if x[0] == 'RUS': px, py = to_scr(*pt_px((90.0, 58.0)), cam)
+                    if x[0] == 'CHN': px, py = to_scr(*pt_px((96.0, 34.0)), cam)
+                    a = back((t - c['nbt'][j] + 0.05) / 0.3); r = 19 * a
+                    if r < 1: continue
+                    dl.ellipse((px - r - 2, py - r + 3, px + r + 2, py + r + 6), fill=(0, 0, 0, 90))
+                    dl.ellipse((px - r, py - r, px + r, py + r), fill=YEL + (255,), outline=INK + (255,), width=3)
+                    txt(dl, (px, py + 1), str(j + 1), font(max(8, int(24 * a))), INK, 'mm')
+        info_chip(lay, '¡EMPATE!', t, st('fc', 2), cy=960, h=90, fs=56, fl=['ru', 'cn'], col=CREAM, tc=(226, 52, 64), a_out=1 - ease((t - L['fd']['t0'] + 0.3) / 0.4))
+        if t >= L['fd']['t0'] - 0.1:
+            rows = [('ru', 'RUSIA', 14, 'fd', -1), ('cn', 'CHINA', 14, 'fd', -1), ('fr', 'FRANCIA', 11, 'fd', 0), ('br', 'BRASIL', 10, 'fd', 1), ('de', 'ALEMANIA', 9, 'fd', 2), ('cd', 'R. D. DEL CONGO', 9, 'fd', 2)]
+            def rk(l, ox, oy):
+                dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 560, 560, DARK, YEL, 5, 24)
+                txt(dd, (ox + 280, oy + 44), 'MÁS VECINOS', font(40), YEL, 'mm')
+                for k, (f2, nm, n, lid, sg) in enumerate(rows):
+                    tt = L['fd']['t0'] if sg < 0 else st(lid, sg)
+                    a = back((t - tt + 0.05) / 0.35)
+                    if a <= 0.01: continue
+                    y = oy + 100 + k * 74; xo = ox + 24 + (1 - min(1, a)) * 80
+                    dd.rounded_rectangle((xo, y, xo + 512, y + 62), 14, fill=(36, 42, 54, 255), outline=(255, 255, 255, 60), width=2)
+                    txt(dd, (xo + 30, y + 31), str([1, 1, 3, 4, 5, 5][k]), font(30), YEL, 'mm')
+                    l.alpha_composite(flag_small(f2, 56, 42, 5), (int(xo + 58), int(y + 10)))
+                    txt(dd, (xo + 130, y + 31), nm, font(29), (255, 255, 255), 'lm')
+                    dd.rounded_rectangle((xo + 420, y + 9, xo + 500, y + 53), 12, fill=CATS[3][2] + (255,), outline=(255, 255, 255, 255), width=2)
+                    txt(dd, (xo + 460, y + 32), str(n), font(32), (255, 255, 255), 'mm')
+            panel(lay, (1300, 250, 1860, 810), rk, back((t - L['fd']['t0'] + 0.1) / 0.4))
+    elif ty == 'end':
+        a = ease((t - sp['t0'] + 0.2) / 0.6)
+        veil = Image.new('RGBA', (W, H), (10, 14, 22, int(120 * a))); lay.alpha_composite(veil)
+        def ttl(l, ox, oy):
+            dd = ImageDraw.Draw(l); txt(dd, (ox + 500, oy + 50), 'RESULTADO FINAL', font(92), YEL, 'mm', 9, (14, 18, 26))
+        panel(lay, (460, 150, 1460, 250), ttl, back((t - sp['t0']) / 0.45))
+        for i, (nm, ex, col) in enumerate(CATS):
+            tt = st('e2', 2 * i + 1); x = 960 + (i - 1.5) * 400
+            if t < st('e2', 2 * i) - 0.1: continue
+            def bx(l, ox, oy, i=i, nm=nm, col=col, tt=tt, ex=ex):
+                dd = ImageDraw.Draw(l); dk = tuple(int(c * 0.45) for c in col)
+                dd.rounded_rectangle((ox, oy + 8, ox + 360, oy + 288), 26, fill=(0, 0, 0, 100))
+                dd.rounded_rectangle((ox, oy, ox + 360, oy + 280), 26, fill=col + (255,), outline=(255, 255, 255, 255), width=5)
+                txt(dd, (ox + 180, oy + 52), ex.upper(), font(28), (255, 255, 255), 'mm', 3, dk)
+                if t >= tt - 0.05:
+                    sc = back((t - tt + 0.05) / 0.35); v = int(round(S['cats'][i] * min(1, ease((t - tt + 0.05) / 0.5))))
+                    txt(dd, (ox + 180, oy + 160), str(v), font(max(8, int(120 * sc))), (255, 255, 255), 'mm', 6, dk)
+                txt(dd, (ox + 180, oy + 248), 'PAÍSES', font(28, 'SemiBold'), (255, 255, 255), 'mm', 2, dk)
+            panel(lay, (x - 180, 360, x + 180, 640), bx, back((t - st('e2', 2 * i) + 0.1) / 0.4))
+        if t >= L['e3']['t0'] - 0.1:
+            def cta(l, ox, oy):
+                dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 1100, 190, CREAM, YEL, 6, 30)
+                txt(dd, (ox + 550, oy + 70), '¿CUÁNTOS VECINOS TIENE TU PAÍS?', font(58), INK, 'mm')
+                txt(dd, (ox + 550, oy + 140), 'TE LEO EN LOS COMENTARIOS', font(36, 'SemiBold'), (200, 60, 70), 'mm')
+            panel(lay, (410, 730, 1510, 920), cta, back((t - L['e3']['t0'] + 0.1) / 0.45))
+SHORT = {'KNA': 'S. Cristóbal', 'ATG': 'Antigua', 'VCT': 'S. Vicente', 'TTO': 'Trinidad', 'SLB': 'Salomón', 'MHL': 'Marshall', 'LCA': 'Sta. Lucía', 'STP': 'Santo Tomé', 'DMA': 'Dominica'}
+def group_hud(t, base, cam):
+    for g, mem in GRP.items():
+        g0, g1 = GSPAN[g]
+        if not (g0 - 0.4 <= t <= g1 + 0.4): continue
+        a_all = ease((t - g0 + 0.4) / 0.4) * (1 - ease((t - g1) / 0.4))
+        lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
+        n = len(mem); cw = 104; w = n * cw + 40
+        def gp(l, ox, oy):
+            dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, w, 150, DARK, YEL, 4, 20)
+            for k, iso in enumerate(mem):
+                c = COBY[iso]; a = back((t - c['t0'] + 0.1) / 0.35)
+                if a <= 0.01: continue
+                x = ox + 20 + k * cw + cw / 2
+                fl = flag_small(c['iso2'], int(84 * min(1.1, a)), int(63 * min(1.1, a)), 5); l.alpha_composite(fl, (int(x - fl.width / 2), int(oy + 50 - fl.height / 2)))
+                nm = SHORT.get(iso, c['name']).upper(); fs = 17
+                while fs > 10 and font(fs).getlength(nm) > cw - 8: fs -= 1
+                txt(dd, (x, oy + 100), nm, font(fs), (255, 255, 255), 'mm')
+                if t >= c['pill']:
+                    sc = back((t - c['pill']) / 0.3)
+                    dd.ellipse((x + 22 - 15 * sc, oy + 22 - 15 * sc, x + 22 + 15 * sc, oy + 22 + 15 * sc), fill=CATS[0][2] + (255,), outline=(255, 255, 255, 255), width=2)
+                    txt(dd, (x + 22, oy + 23), '0', font(max(8, int(20 * sc))), (255, 255, 255), 'mm')
+            txt(dd, (ox + w / 2, oy + 133), 'SIN VECINOS POR TIERRA' if t >= st(g, 1) - 0.1 else '', font(18, 'SemiBold'), YEL, 'mm')
+        panel(lay, (960 - w / 2, 104, 960 + w / 2, 254), gp, 1.0)
+        for iso in mem:
+            c = COBY[iso]
+            if t >= c['t0'] and on_screen(iso, cam, 0):
+                x, y = label_scr(iso, cam); ring(dl, x, y, t + c['idx'], (255, 255, 255), 14)
+        if a_all < 1: lay.putalpha(lay.getchannel('A').point(lambda v: int(v * a_all)))
+        base.alpha_composite(lay)
+
 # ------------------------------------------------------------------ fotograma
+def seen_col(c, t):
+    return (84, 88, 104) if c.get('hide') and t < c['pill'] else CATS[c['cat']][2]
 def frame(t):
     cam = cam_at(t); s = cam[2] / W
     img = map_frame(*cam).astype(np.float32)
@@ -487,7 +723,7 @@ def frame(t):
         if a_cat < 0.999: fading.append((c, P_, a_cat)); continue
         flat = [r for p_ in P_ for r in p_]
         if flat:
-            cv2.fillPoly(colL, flat, CATS[c['cat']][2], lineType=cv2.LINE_8, shift=3)
+            cv2.fillPoly(colL, flat, seen_col(c, t), lineType=cv2.LINE_8, shift=3)
             cv2.fillPoly(mskL, flat, 255, lineType=cv2.LINE_AA, shift=3); edges += flat
     if edges:
         colL = cv2.dilate(colL, np.ones((3, 3), np.uint8))
@@ -499,7 +735,7 @@ def frame(t):
         img = img * (1 - g_) + 255 * g_; img = img * (1 - a) + 255 * a
     for c, P_, a_cat in fading:
         M = mask_of(P_); m = M.astype(np.float32)[..., None] / 255 * 0.58 * a_cat
-        img = img * (1 - m) + np.array(CATS[c['cat']][2], np.float32) * m
+        img = img * (1 - m) + np.array(seen_col(c, t), np.float32) * m
         stroke(img, P_, (255, 255, 255), 1.6, 0.85 * a_cat, 0.25 * a_cat)
     if t < T_VAMOS + 0.6:   # gancho: los países se pintan al aterrizar su bandera
         a_out = 1 - ease((t - T_VAMOS + 0.1) / 0.5)
@@ -512,7 +748,7 @@ def frame(t):
         if t < c['t0'] - 0.25 or t > c['t1'] + 0.2 or not on_screen(c['iso'], cam, 400): continue
         a_flag = ease((t - c['t0'] + 0.2) / 0.35) * (1 - ease((t - c['t1'] + 0.35) / 0.45))
         if a_flag <= 0.01: continue
-        for j, (iso, lab, pt, word) in enumerate(c['nb']):   # vecinos: se iluminan en amarillo
+        for j, (iso, lab, pt, word) in enumerate([] if c.get('hide') else c['nb']):   # vecinos: se iluminan en amarillo
             a = ease((t - c['nbt'][j] + 0.05) / 0.3) * a_flag
             if a <= 0.01: continue
             nbs.append((j, iso, lab, pt, a, c['nbt'][j]))
@@ -523,18 +759,21 @@ def frame(t):
         P_ = poly_screen(c['iso'], cam); M = mask_of(P_)
         flag_fill(img, c['iso'], cam, a_flag, M)
         stroke(img, P_, (15, 18, 24), 5, 0.55 * a_flag); stroke(img, P_, (255, 255, 255), 2.2, a_flag, 0.6 * a_flag)
-        act = (c, a_flag, P_)
+        if not c.get('grp'): act = (c, a_flag, P_)
     sp_faces = special_map(t, sp, img, cam) if sp else []
+    SPF = sp_faces_times(sp) if sp else {}
     base = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA')
     d0 = ImageDraw.Draw(base)
     # números de los países ya vistos
     hs = min(40, max(16, 80 / s))
     for c in CT:
         if c['t1'] > t or (act and act[0] is c) or not on_screen(c['iso'], cam, 50): continue
+        if sp and c['iso'] in SPF and sp['t0'] - 0.5 <= t <= sp['t1'] + 0.3: continue
         x, y = label_scr(c['iso'], cam); u = ease((t - c['t1'] + 0.1) / 0.4)
         r = (hs if u >= 1 else 34 + (hs - 34) * u) / 2
         n = c.get('n_total', c['n']) if t >= wt('spAd', 'once') else c['n']
-        col = CATS[c['cat']][2]
+        if c.get('hide') and t < c['pill']: n = '?'
+        col = seen_col(c, t)
         d0.ellipse((x - r - 1, y - r + 2, x + r + 1, y + r + 3), fill=(0, 0, 0, 80))
         d0.ellipse((x - r, y - r, x + r, y + r), fill=DARK + (235,), outline=col + (255,), width=max(2, int(r * 0.18)))
         txt(d0, (x, y + 1), str(n), font(max(8, int(r * 1.15))), (255, 255, 255), 'mm')
@@ -585,11 +824,13 @@ def frame(t):
         if iso == 'CAN': fx, fy = to_scr(*pt_px((-80.0, 77.0)), cam)
         if iso == 'BRA': fx, fy = to_scr(*pt_px((-56.0, -4.0)), cam)
         if iso == 'GRL': fx, fy = to_scr(*pt_px((-40.0, 74.0)), cam)
+        if sp and iso in FACEPOS.get(sp['id'], {}): fx, fy = to_scr(*pt_px(FACEPOS[sp['id']][iso]), cam)
         R_ = max(14, min(40, 0.09 * min(x1 - x0, y1 - y0)))
         fl = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         face(fl, fx, fy, R_ * max(0.01, back((t - tt) / 0.45)), t, look=(0.3 * math.sin(t), 0.1), blink_seed=len(iso) + ord(iso[0]), mood='ok')
         if a < 1: fl.putalpha(fl.getchannel('A').point(lambda v: int(v * a)))
         base.alpha_composite(fl)
+    group_hud(t, base, cam)
     hud(t, base, cam, cur)
     special_hud(t, base, cam)
     return np.asarray(base.convert('RGB'))
