@@ -1,0 +1,15 @@
+name: trends
+on: {workflow_dispatch: {inputs: {tag: {required: true}}}}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {k: [0, 1, 2, 3, 4, 5]}}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pytrends pandas
+      - run: timeout 80m python3 trends/trends.py ${{ matrix.k }} 6 || true
+      - run: |
+          mkdir -p /tmp/o && cp trends/out_${{ matrix.k }}.json /tmp/o/ || echo '{}' > /tmp/o/out_${{ matrix.k }}.json
+          git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
+          git checkout --orphan tr-${{ inputs.tag }}-${{ matrix.k }} && git rm -rf . -q && cp /tmp/o/* . && git add -A && git commit -qm tr && git push -q -f origin HEAD:tr-${{ inputs.tag }}-${{ matrix.k }}
