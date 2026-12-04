@@ -2,7 +2,7 @@
 import json, re, wave, numpy as np
 from kokoro_onnx import Kokoro
 SR = 24000; OSR = 48000
-S = json.load(open('/home/claude/fr/data/script.json'))
+S = json.load(open('/home/claude/ev/data/script.json'))
 K = Kokoro('/home/claude/models/kokoro-v1.0.onnx', '/home/claude/models/voices-v1.0.bin')
 def trim(a):
     env = np.convolve(np.abs(a), np.ones(240) / 240, 'same'); idx = np.where(env > 10 ** (-42 / 20))[0]
@@ -12,12 +12,12 @@ def wlen(w): return max(1, len(re.sub(r'[^a-záéíóúüñ]', '', w.lower())) +
 def gap_after(seg):
     s = seg.rstrip()
     if s.endswith('...'): return 0.3
-    if s.endswith((':',)): return 0.3
+    if s.endswith((':',)): return 0.2
     if s.endswith(('.', '!', '?')): return 0.3
     if s.endswith(','): return 0.12
     return 0.05
 REG = {}
-for c in S['countries']: REG['n_' + c['iso']] = c['region']; REG.setdefault(c.get('grp') or '-', c['region'])
+for c in S['countries']: REG['n_' + c['iso']] = c['cat']
 _last = {'r': None}
 def line_gap(prev, i):
     r = REG.get(i)
@@ -26,20 +26,21 @@ def line_gap(prev, i):
         if ch: return 1.3
     if prev is None: return 0.3
     if i in ('fa', 'e1'): return 1.0
+    if i.startswith('n_') and prev.startswith('c_'): return 0.5
     if i.startswith('f') or i.startswith('e'): return 0.45
     if i.startswith('h') and prev.startswith('h'): return 0.35
     if prev == 'h4': return 0.7
     if i.startswith('c_'): return 0.2
     if i.startswith('sp'): return 0.45 if prev.startswith('sp') else 0.8
     if i.startswith('n_') and prev.startswith('sp'): return 0.8
-    return 0.5
+    return 0.4
 out, t, chunks, prev = [], 0.3, [np.zeros(int(0.3 * SR), np.float32)], None
 for lid in S['order']:
     L = S['lines'][lid]; g = line_gap(prev, lid) if prev else 0.0
     if g: chunks.append(np.zeros(int(g * SR), np.float32)); t += g
     t0 = t; words = []; segs = []
     for k, seg in enumerate(L['segs']):
-        a, sr = K.create(seg.strip(), voice=L['voice'], speed=1.0 if L['voice'] == 'em_alex' else 1.0, lang='es'); a = trim(a.astype(np.float32))
+        a, sr = K.create(seg.strip(), voice=L['voice'], speed=1.1 if L['voice'] == 'em_alex' else 1.0, lang='es'); a = trim(a.astype(np.float32))
         ws = seg.split(); tot = sum(wlen(w) for w in ws); acc = 0.0; d = len(a) / SR
         for w in ws:
             s0 = t + d * acc / tot; acc += wlen(w); words.append({'w': w, 's': round(s0, 3), 'e': round(t + d * acc / tot, 3)})
@@ -52,7 +53,7 @@ for lid in S['order']:
 y = np.concatenate(chunks + [np.zeros(int(2.0 * SR), np.float32)])
 y = np.interp(np.arange(0, len(y), SR / OSR), np.arange(len(y)), y).astype(np.float32)
 y = y / np.abs(y).max() * 0.89
-with wave.open('/home/claude/fr/out/voice.wav', 'wb') as w:
+with wave.open('/home/claude/ev/out/voice.wav', 'wb') as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(OSR); w.writeframes((y * 32767).astype('<i2').tobytes())
-json.dump({'dur': round(len(y) / OSR, 3), 'lines': out}, open('/home/claude/fr/out/timeline.json', 'w'), ensure_ascii=False, indent=1)
+json.dump({'dur': round(len(y) / OSR, 3), 'lines': out}, open('/home/claude/ev/out/timeline.json', 'w'), ensure_ascii=False, indent=1)
 print('dur', len(y) / OSR)

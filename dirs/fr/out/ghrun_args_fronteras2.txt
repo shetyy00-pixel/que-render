@@ -1,1 +1,0 @@
-47247601235 7519 out/audio.wav out/Que_pais_tiene_mas_fronteras_2min_v2.mp4 16 fronteras2-1204-0155 /home/claude/fr 60 fr,qt,gcd tools/render_fr.py 2
