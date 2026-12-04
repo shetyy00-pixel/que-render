@@ -1,0 +1,15 @@
+name: ne1
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q tifffile imagecodecs pillow numpy
+          curl -sSL -o /tmp/ne1.tif https://raw.githubusercontent.com/nvkelso/natural-earth-raster/master/10m_rasters/NE1_HR_LC_SR_W/NE1_HR_LC_SR_W.tif
+          python3 -c "import tifffile;from PIL import Image;Image.MAX_IMAGE_PIXELS=None;a=tifffile.imread('/tmp/ne1.tif')[...,:3];Image.fromarray(a).save('/tmp/ne1.jpg',quality=97,subsampling=0)"
+          mkdir -p /tmp/o && split -b 90M -d /tmp/ne1.jpg /tmp/o/ne1.jpg.part && ls -la /tmp/o
+          git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
+          git checkout --orphan datos-ne1 && git rm -rf . -q && cp /tmp/o/* . && git add -A && git commit -qm ne1 && git push -q -f origin HEAD:datos-ne1
