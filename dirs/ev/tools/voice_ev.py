@@ -17,7 +17,8 @@ def gap_after(seg):
     if s.endswith(','): return 0.12
     return 0.05
 REG = {}
-for c in S['countries']: REG['n_' + c['iso']] = c['cat']
+for c in S['countries']: REG.setdefault(c['lid'], c['cat'])
+for b in S['blocks']: REG[b['id'] + '_0'] = REG.get(b['id'] + '_0', REG.get('x_' + b['members'][0]))
 _last = {'r': None}
 def line_gap(prev, i):
     r = REG.get(i)
@@ -31,6 +32,7 @@ def line_gap(prev, i):
     if i.startswith('h') and prev.startswith('h'): return 0.35
     if prev == 'h4': return 0.7
     if i.startswith('c_'): return 0.2
+    if i.startswith('x_') or i.startswith('b_'): return 0.6 if i.endswith('_0') else 0.25
     if i.startswith('sp'): return 0.45 if prev.startswith('sp') else 0.8
     if i.startswith('n_') and prev.startswith('sp'): return 0.8
     return 0.4

@@ -34,12 +34,16 @@ def wt(lid, pref, k=0, end=False):
     w = hits[min(k, len(hits) - 1)]; return w['e'] if end else w['s']
 def script_words(lid): return L[lid]['words']
 
-GRP = S['groups']
+GRP = {b['id']: b['members'] for b in S['blocks']}
+BLK = {b['id']: b for b in S['blocks']}
 def nb4(nb): return [tuple(x) + (None,) * (4 - len(x)) for x in nb]
 CT = []
 for i, c in enumerate(S['countries']):
     c = dict(c); c['iso2'] = G[c['iso']]['iso2'] if c['iso'] in G else 'va'; c['idx'] = i; c['kind_'] = 'c'; c['nb'] = []
-    lid = 'n_' + c['iso']; c['lid'] = lid; c['t0'] = L[lid]['t0']; c['pill'] = st(lid, 1); c['nbt'] = []
+    lid = c['lid']; c['nbt'] = []
+    if c.get('blk'):
+        c['grp'] = c['blk']; c['t0'] = st(lid, c['seg']) - (0.05 if c['seg'] else 0.0); c['pill'] = c['t0'] + 0.12
+    else: c['t0'] = L[lid]['t0']; c['pill'] = st(lid, 1)
     c['talk'] = L.get('c_' + c['iso'])
     CT.append(c)
 prevr = None
@@ -58,7 +62,11 @@ for g, mem in GRP.items():   # los de un grupo se quedan activos hasta que acaba
     te = max(COBY[m]['t1'] for m in mem)
     for m in mem: COBY[m]['t1'] = te
     COBY[mem[0]]['gstart'] = True
-GSPAN = {g: (st(g, 0), max(COBY[m]['t1'] for m in mem)) for g, mem in GRP.items()}
+GSPAN = {g: (L[g + '_0']['t0'], max(COBY[m]['t1'] for m in mem)) for g, mem in GRP.items()}
+_gs = sorted(GSPAN.items(), key=lambda x: x[1][0])
+for (g, (a0, a1)), nxt in zip(_gs, _gs[1:] + [(None, (1e9, 0))]):
+    te = min(a1, nxt[1][0] - 0.15); GSPAN[g] = (a0, te)
+    for m in GRP[g]: COBY[m]['t1'] = te
 def sp_at(t):
     for sp in SPS:
         if sp['t0'] - 0.5 <= t <= sp['t1'] + 0.3: return sp
@@ -85,22 +93,23 @@ def box_of(boxes, k=1.3, up=0.0, minw=900.0, dx=60.0):
     return ((b[0] + b[2]) / 2 + dx * s, (b[1] + b[3]) / 2 + up * s, w)
 def view_country(c):
     return box_of([mbox(c['iso'])], 2.6, up=90, minw=1700.0)
-HOOK_CAM = (10900.0, 4000.0, 15600.0)
+HOOK_CAM = (10400.0, 4450.0, 13400.0)
+WORLD = HOOK_CAM
 def group_view(g):
-    mem = GRP[g]
-    if g == 'g_OCE': mem = [m for m in mem if G[m]['label'][0] > 15000]
-    return box_of([mbox(m) for m in mem], 1.25, up=-60, minw=1500.0, dx=0)
+    v = box_of([mbox(m) for m in GRP[g] if m not in ('FJI', 'KIR', 'TUV')] or [mbox(GRP[g][0])], 1.75, up=-40, minw=3000.0, dx=420)
+    return v if v[2] < 7000 else WORLD
 def ll_box(lo0, la0, lo1, la1):
     x0, y0 = pt_px((lo0, la1)); x1, y1 = pt_px((lo1, la0)); return (x0, y0, x1, y1)
 SEG = [(0.0, None, HOOK_CAM, 0.0025)]
 prevr = None
 for i, c in enumerate(CT):
-    v = view_country(c)
+    if c.get('grp') and not c.get('gstart'): continue
+    v = group_view(c['grp']) if c.get('grp') else view_country(c)
     if i == 0: st_, du = T_VAMOS - 0.05, c['t0'] + 0.6 - (T_VAMOS - 0.05)
+    elif c.get('gstart'): st_, du = GSPAN[c['grp']][0] - 0.6, 1.4
     elif c['newreg']: st_, du = c['t0'] - 1.05, 1.6
     else: st_, du = c['t0'] - 0.55, 1.0
     SEG.append((st_, du, v, 0.018 if not c.get('grp') else 0.006))
-WORLD = (9900.0, 4500.0, 17500.0)
 BLUE = [('OKINAWA', 'JAPÓN', 'jp', (127.8, 26.4)), ('CERDEÑA', 'ITALIA', 'it', (9.0, 40.1)), ('ICARIA', 'GRECIA', 'gr', (26.15, 37.6)),
         ('NICOYA', 'COSTA RICA', 'cr', (-85.45, 10.15)), ('LOMA LINDA', 'EE. UU.', 'us', (-117.26, 34.05))]
 SP_ISO = {'child': 'NGA', 'hiv': 'ZAF', 'then': 'IND', 'gap': 'RUS'}
@@ -111,6 +120,8 @@ def sp_view(sp):
     if ty == 'versus': return box_of([ll_box(-125, 5, -65, 50)], 1.15, up=-30, dx=0)
     if ty == 'blue': return box_of([ll_box(-125, 5, 135, 48)], 1.08, up=-80, dx=0)
     if ty == 'final': return box_of([ll_box(-18, 2, 22, 48)], 1.15, up=-40, dx=0)
+    if ty == 'record': return box_of([mbox('FRA')], 2.2, up=40, dx=300, minw=2000.0)
+    if ty == 'future': return box_of([mbox('ESP')], 2.2, up=40, dx=300, minw=2000.0)
     return WORLD
 for sp in SPS: SEG.append((sp['t0'] - 0.5, 1.5, sp_view(sp), 0.004))
 SEG.sort(key=lambda x: x[0])
@@ -135,7 +146,7 @@ def cam_at(t):
 
 # ------------------------------------------------------------------ gancho
 HOOK_FL = [('MCO', '86,7'), ('JPN', '85,1'), ('ESP', '84,1'), ('USA', '79,8'), ('BRA', '76,4'), ('MEX', '75,6'), ('NGA', '55,0')]
-HOOK_OFF = {'MCO': (110, -70), 'ESP': (-170, 30), 'NGA': (0, -110), 'BRA': (-150, 0)}
+HOOK_OFF = {'MCO': (110, -70), 'ESP': (-170, 30), 'NGA': (0, -110), 'BRA': (-150, 0), 'JPN': (-150, 20), 'MEX': (90, 0), 'USA': (60, 0)}
 HOOK_N = {iso: float(n.replace(',', '.')) for iso, n in HOOK_FL}
 T_FLY = st('h2', 1) - 0.2
 T_LEG = [st('h3', k) for k in range(4)]
@@ -222,6 +233,7 @@ def hud(t, base, cam, cur):
     lay_main, dl_main = lay, dl
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
     sl = ease((t - c['t0'] + 0.2) / 0.4)
+    a_blk = max([ease((t - g0 + 0.4) / 0.35) * (1 - ease((t - g1) / 0.35)) for g0, g1 in GSPAN.values() if g0 - 0.4 <= t <= g1 + 0.4] + [0.0])
     for j in range(-1, 7):
         k = idx + j
         if k < 0 or k >= len(UPCOMING): continue
@@ -229,6 +241,8 @@ def hud(t, base, cam, cur):
         if y < 90 or y > 112 + 6 * 50: continue
         al = 1.0 if j >= 0 else max(0.0, 1 - sl)
         if j == 6: al = sl
+        al *= 1 - a_blk
+        if al <= 0.01: continue
         cur_row = (j == 0); fill = CREAM if cur_row else DARK
         dl.rounded_rectangle((1620, y, 1890, y + 42), 10, fill=fill + (int((245 if cur_row else 215) * al),), outline=(255, 255, 255, int(60 * al)), width=2)
         fl = flag_small(G[UPCOMING[k][0]]['iso2'] if UPCOMING[k][0] in G else 'va', 38, 28, 4)
@@ -325,6 +339,8 @@ def sp_faces_times(sp):
     ty = sp['type']
     if ty in SP_ISO: return {SP_ISO[ty]: sp['t0']}
     if ty == 'versus': return {'CRI': sp['t0'], 'USA': sp['t0'] + 0.4}
+    if ty == 'record': return {'FRA': sp['t0']}
+    if ty == 'future': return {'ESP': sp['t0']}
     if ty == 'final': return {'MCO': sp['t0'], 'NGA': st('fa', 1) - 0.4}
     return {}
 def special_map(t, sp, img, cam):
@@ -453,6 +469,12 @@ def special_hud2(t, lay, dl, sp, cam):
                 txt(dd, (ox + 76, oy + 28), pl, font(28), INK, 'lm'); txt(dd, (ox + 76, oy + 58), ctry, font(18, 'SemiBold'), (90, 90, 100), 'lm')
             dy = -110 if k % 2 == 0 else 40
             panel(lay, (x - 125, y + dy, x + 125, y + dy + 80), lb, back((t - tt) / 0.4))
+    elif ty == 'record':
+        val_card(lay, 'fr', 'JEANNE CALMENT', '122', t, st('spGa', 1) - 0.1, (1300, 300, 1720, 640), sub='AÑOS', valcol=CATS[3][2], t_val=st('spGa', 2))
+        info_chip(lay, '1875 - 1997', t, st('spGa', 2) + 0.6, cx=1510, cy=710, fs=38)
+    elif ty == 'future':
+        val_card(lay, 'es', 'ESPAÑA EN 2040', '¿Nº 1?', t, sp['t0'] + 0.3, (1300, 300, 1720, 640), sub='DEL MUNDO', valcol=(226, 52, 64), t_val=st('spHa', 1))
+        info_chip(lay, 'ESTUDIO: UNIV. DE WASHINGTON (2018)', t, sp['t0'] + 0.8, cx=1510, cy=710, fs=26)
     elif ty == 'final':
         val_card(lay, 'mc', 'MÓNACO', '86,7', t, sp['t0'], (120, 330, 440, 650), valcol=CATS[3][2])
         val_card(lay, 'ng', 'NIGERIA', '55,0', t, st('fa', 0) + 0.4, (1480, 330, 1800, 650), valcol=CATS[0][2])
@@ -487,29 +509,43 @@ def group_hud(t, base, cam):
     for g, mem in GRP.items():
         g0, g1 = GSPAN[g]
         if not (g0 - 0.4 <= t <= g1 + 0.4): continue
+        sp = sp_at(t)
+        if sp and sp['t0'] - 0.3 <= t: continue
         a_all = ease((t - g0 + 0.4) / 0.4) * (1 - ease((t - g1) / 0.4))
         lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
-        n = len(mem); cw = 104; w = n * cw + 40
+        n = len(mem); cols = 1 if n <= 7 else 2
+        shown = sum(1 for m in mem if t >= COBY[m]['t0'] - 0.05); rows = max(1, (shown + cols - 1) // cols)
+        cw, rh = 350, 54; w = cols * cw + 40; h = 86 + rows * rh + 16
+        cur = None
+        for m in mem:
+            if t >= COBY[m]['t0'] - 0.05: cur = m
         def gp(l, ox, oy):
-            dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, w, 150, DARK, YEL, 4, 20)
+            dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, w, h, DARK, YEL, 4, 22)
+            txt(dd, (ox + w / 2, oy + 42), BLK[g]['label'], font(36), YEL, 'mm')
             for k, iso in enumerate(mem):
-                c = COBY[iso]; a = back((t - c['t0'] + 0.1) / 0.35)
+                c = COBY[iso]; a = back((t - c['t0'] + 0.05) / 0.3)
                 if a <= 0.01: continue
-                x = ox + 20 + k * cw + cw / 2
-                fl = flag_small(c['iso2'], int(84 * min(1.1, a)), int(63 * min(1.1, a)), 5); l.alpha_composite(fl, (int(x - fl.width / 2), int(oy + 50 - fl.height / 2)))
-                nm = SHORT.get(iso, c['name']).upper(); fs = 17
-                while fs > 10 and font(fs).getlength(nm) > cw - 8: fs -= 1
-                txt(dd, (x, oy + 100), nm, font(fs), (255, 255, 255), 'mm')
-                if t >= c['pill']:
-                    sc = back((t - c['pill']) / 0.3)
-                    dd.ellipse((x + 22 - 15 * sc, oy + 22 - 15 * sc, x + 22 + 15 * sc, oy + 22 + 15 * sc), fill=CATS[0][2] + (255,), outline=(255, 255, 255, 255), width=2)
-                    txt(dd, (x + 22, oy + 23), '0', font(max(8, int(20 * sc))), (255, 255, 255), 'mm')
-            txt(dd, (ox + w / 2, oy + 133), 'SIN VECINOS POR TIERRA' if t >= st(g, 1) - 0.1 else '', font(18, 'SemiBold'), YEL, 'mm')
-        panel(lay, (960 - w / 2, 104, 960 + w / 2, 254), gp, 1.0)
-        for iso in mem:
-            c = COBY[iso]
-            if t >= c['t0'] and on_screen(iso, cam, 0):
-                x, y = label_scr(iso, cam); ring(dl, x, y, t + c['idx'], (255, 255, 255), 14)
+                col_, row = (k % cols, k // cols)
+                x = ox + 20 + col_ * cw; y = oy + 80 + row * rh
+                fl = ease(1 - (t - c['t0']) / 0.45) if t < c['t0'] + 0.45 else 0.0   # flash blanco al aparecer
+                iscur = iso == cur
+                bg = tuple(int(CREAM[j] * (1 - fl) + 255 * fl) for j in range(3)) if (iscur or fl > 0) else (36, 42, 54)
+                xo = x + (1 - min(1, a)) * 60
+                dd.rounded_rectangle((xo, y, xo + cw - 10, y + rh - 8), 12, fill=bg + (255,), outline=(255, 255, 255, 90), width=2)
+                l.alpha_composite(flag_small(c['iso2'], 44, 33, 4), (int(xo + 10), int(y + 7)))
+                nm = c['name'].upper(); fs = 22
+                while fs > 12 and font(fs).getlength(nm) > 170: fs -= 1
+                txt(dd, (xo + 66, y + 23), nm, font(fs), INK if (iscur or fl > 0) else (255, 255, 255), 'lm')
+                colv = CATS[c['cat']][2]
+                dd.rounded_rectangle((xo + cw - 112, y + 6, xo + cw - 18, y + rh - 14), 10, fill=colv + (255,), outline=(255, 255, 255, 255), width=2)
+                txt(dd, (xo + cw - 65, y + 23), c['vs'], font(24), (255, 255, 255), 'mm', 2, tuple(int(v * 0.45) for v in colv))
+        cx_ = 1880 - 760 / 2
+        panel(lay, (cx_ - w / 2, 200, cx_ + w / 2, 200 + h), gp, 1.0)
+        if cur and on_screen(cur, cam, 0):
+            c = COBY[cur]; x, y = label_scr(cur, cam); ring(dl, x, y, t * 2, (255, 255, 255), 16)
+            fl = 1 - ease((t - c['t0']) / 0.4)
+            if fl > 0:
+                r = 30 + 50 * (1 - fl); dl.ellipse((x - r, y - r, x + r, y + r), outline=(255, 255, 255, int(255 * fl)), width=6)
         if a_all < 1: lay.putalpha(lay.getchannel('A').point(lambda v: int(v * a_all)))
         base.alpha_composite(lay)
 
@@ -566,7 +602,7 @@ def frame(t):
         P_ = poly_screen(c['iso'], cam); M = mask_of(P_)
         flag_fill(img, c['iso'], cam, a_flag, M)
         stroke(img, P_, (15, 18, 24), 5, 0.55 * a_flag); stroke(img, P_, (255, 255, 255), 2.2, a_flag, 0.6 * a_flag)
-        if not c.get('grp'): act = (c, a_flag, P_)
+        if not c.get('grp') or (c['talk'] and c['t0'] - 0.1 <= t <= c['talk']['t1'] + 0.5): act = (c, a_flag, P_)
     sp_faces = special_map(t, sp, img, cam) if sp else []
     SPF = sp_faces_times(sp) if sp else {}
     base = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA')
@@ -592,7 +628,7 @@ def frame(t):
         x0, y0, x1, y1 = country_screen(c['iso'], cam); fx, fy = label_scr(c['iso'], cam)
         talk = 0.0; tk = c['talk']
         if tk and tk['t0'] <= t <= tk['t1']: talk = min(1.0, vox_env(t) * 9)
-        elif L['n_' + c['iso']]['t0'] <= t <= L['n_' + c['iso']]['segs'][0]['e']: talk = 0.0
+
         lk = (0.6, -0.2) if (tk and tk['t0'] - 0.3 <= t <= tk['t1'] + 0.5) else (0.25 * math.sin(t * 0.9), 0.1)
         fl = Image.new('RGBA', (W, H), (0, 0, 0, 0)); pa = back((t - c['t0'] + 0.1) / 0.45)
         mood = 'sad' if c['cat'] == 0 and t >= c['pill'] else 'ok'

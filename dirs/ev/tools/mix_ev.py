@@ -15,7 +15,7 @@ act = np.convolve(act, np.ones(9600) / 9600, 'same'); m *= 1 - 0.45 * act
 import render_ev as R
 ev = [c['pill'] for c in R.CT] + R.T_LEG + [x[0] for x in R.TEASE]
 ev += [R.st('spAa', 1), R.st('spBa', 1), R.st('spCa', 1) - 0.2, R.st('spCa', 2), R.wt('spDa', 'mujeres'), R.wt('spDa', 'hombres'), R.wt('spDa', 'doce'),
-       R.L['spEa']['t0'] + 0.1, R.wt('spEa', 'estados'), R.st('spEa', 1)] + [R.st('spFa', k) for k in range(1, 6)]
+       R.L['spEa']['t0'] + 0.1, R.wt('spEa', 'estados'), R.st('spEa', 1), R.st('spGa', 1), R.st('spGa', 2), R.L['spHa']['t0'] + 0.3, R.st('spHa', 1)] + [R.st('spFa', k) for k in range(1, 6)]
 ev += [R.L['fa']['t0'], R.st('fa', 0) + 0.4, R.st('fa', 1)] + [R.st('e2', k) for k in (1, 3, 5, 7)] + [R.L['e3']['t0']]
 ev += [R.T_FLY + 0.2 * i + 0.95 for i in range(len(R.HOOK_FL))]
 t = np.arange(int(0.09 * SR)) / SR
