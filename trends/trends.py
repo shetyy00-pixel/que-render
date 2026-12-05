@@ -7,7 +7,7 @@ A = ['Cristiano Ronaldo', 'Lionel Messi', 'Lamine Yamal', 'Kylian Mbappé', 'Erl
 B = ['Neymar', 'Mohamed Salah', 'Vinícius Júnior', 'Harry Kane']
 LOCAL = json.load(open('trends/local.json'))
 TF = '2025-12-01 2026-11-30'
-pt = TrendReq(hl='es-ES', tz=0, timeout=(10, 30), retries=3, backoff_factor=2)
+pt = TrendReq(hl='es-ES', tz=0, timeout=(10, 30))
 mids = {}
 def mid(name):
     if name in mids: return mids[name]

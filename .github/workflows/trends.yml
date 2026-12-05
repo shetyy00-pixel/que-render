@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q pytrends pandas
-      - run: timeout 80m python3 trends/trends.py ${{ matrix.k }} 6 || true
+      - run: timeout 40m python3 trends/trends.py ${{ matrix.k }} 6 || true
       - run: |
           mkdir -p /tmp/o && cp trends/out_${{ matrix.k }}.json /tmp/o/ || echo '{}' > /tmp/o/out_${{ matrix.k }}.json
           git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
