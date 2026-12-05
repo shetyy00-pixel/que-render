@@ -1,0 +1,12 @@
+name: pc
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 pv/pc.py
+      - run: |
+          git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
+          git checkout --orphan datos-pc && git rm -rf . -q && cp /tmp/pc.json . && git add -A && git commit -qm pv && git push -q -f origin HEAD:datos-pc
