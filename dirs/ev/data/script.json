@@ -1,0 +1,4452 @@
+{
+ "order": [
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+  "n_NGA",
+  "spAa",
+  "n_TCD",
+  "n_SDS",
+  "n_CAF",
+  "n_LSO",
+  "n_SOM",
+  "n_MLI",
+  "n_GIN",
+  "n_BEN",
+  "n_BFA",
+  "b_61_0",
+  "x_NRU",
+  "b_61_1",
+  "b_63_0",
+  "x_KEN",
+  "x_MDG",
+  "b_63_1",
+  "b_65_0",
+  "x_HTI",
+  "b_65_1",
+  "x_PNG",
+  "b_65_2",
+  "x_AFG",
+  "x_KIR",
+  "b_65_3",
+  "spBa",
+  "b_67_0",
+  "x_TUV",
+  "b_67_1",
+  "b_68_0",
+  "x_ETH",
+  "b_68_1",
+  "x_RWA",
+  "b_68_2",
+  "b_69_0",
+  "x_BOL",
+  "b_69_1",
+  "b_70_0",
+  "x_PHL",
+  "b_70_1",
+  "x_IDN",
+  "x_MDA",
+  "b_70_2",
+  "x_JAM",
+  "b_72_0",
+  "x_EGY",
+  "b_72_1",
+  "x_MNG",
+  "b_72_2",
+  "x_SLV",
+  "b_72_3",
+  "spCa",
+  "b_73_0",
+  "x_GTM",
+  "b_73_1",
+  "x_SYC",
+  "b_73_2",
+  "x_BTN",
+  "b_73_3",
+  "spDa",
+  "b_74_0",
+  "x_PRK",
+  "b_74_1",
+  "b_75_0",
+  "c_MEX",
+  "b_75_1",
+  "b_76_0",
+  "x_BRA",
+  "b_76_1",
+  "b_77_0",
+  "x_TUN",
+  "b_77_1",
+  "c_ARG",
+  "b_77_2",
+  "b_78_0",
+  "x_COL",
+  "x_PER",
+  "b_78_1",
+  "x_URY",
+  "x_CUB",
+  "b_78_2",
+  "b_79_0",
+  "x_CHN",
+  "b_79_1",
+  "x_USA",
+  "b_80_0",
+  "x_PAN",
+  "b_80_1",
+  "x_CHL",
+  "x_MDV",
+  "b_80_2",
+  "spEa",
+  "b_82_0",
+  "x_NZL",
+  "b_82_1",
+  "x_NLD",
+  "x_LUX",
+  "b_82_2",
+  "b_83_0",
+  "x_CAN",
+  "x_ISL",
+  "x_ARE",
+  "x_VAT",
+  "b_83_1",
+  "spGa",
+  "n_ESP",
+  "c_ESP",
+  "spHa",
+  "n_SGP",
+  "n_ITA",
+  "n_AUS",
+  "n_CHE",
+  "n_AND",
+  "n_KOR",
+  "n_JPN",
+  "spFa",
+  "n_SMR",
+  "n_MCO",
+  "c_MCO",
+  "fa",
+  "e1",
+  "e2",
+  "e3"
+ ],
+ "lines": {
+  "h1": {
+   "id": "h1",
+   "text": "En Mónaco se vive casi ochenta y siete años... y en Nigeria, solo cincuenta y cinco.",
+   "segs": [
+    "En Mónaco se vive casi ochenta y siete años...",
+    "y en Nigeria, solo cincuenta y cinco."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "h2": {
+   "id": "h2",
+   "text": "Hoy ordenamos todos los países del mundo por su esperanza de vida, de menor a mayor.",
+   "segs": [
+    "Hoy ordenamos todos los países del mundo",
+    "por su esperanza de vida,",
+    "de menor a mayor."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "h3": {
+   "id": "h3",
+   "text": "Menos de sesenta y cinco años. Menos de setenta y cinco. Menos de ochenta. Y ochenta o más.",
+   "segs": [
+    "Menos de sesenta y cinco años.",
+    "Menos de setenta y cinco.",
+    "Menos de ochenta.",
+    "Y ochenta o más."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "h4": {
+   "id": "h4",
+   "text": "¿Dónde quedará tu país? Y ojo: hay uno que vive más que Estados Unidos con cinco veces menos dinero. ¡Vamos!",
+   "segs": [
+    "¿Dónde quedará tu país?",
+    "Y ojo: hay uno que vive más que Estados Unidos con cinco veces menos dinero.",
+    "¡Vamos!"
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_NGA": {
+   "id": "n_NGA",
+   "text": "Nigeria: cincuenta y cinco años. El país donde menos se vive del mundo.",
+   "segs": [
+    "Nigeria:",
+    "cincuenta y cinco años.",
+    "El país donde menos se vive del mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spAa": {
+   "id": "spAa",
+   "text": "En Nigeria, uno de cada diez niños muere antes de cumplir cinco años. Por eso la media baja tanto.",
+   "segs": [
+    "En Nigeria,",
+    "uno de cada diez niños muere antes de cumplir cinco años.",
+    "Por eso la media baja tanto."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_TCD": {
+   "id": "n_TCD",
+   "text": "Chad: cincuenta y cinco coma seis. Y es el país con más hijos por mujer del mundo: casi seis.",
+   "segs": [
+    "Chad:",
+    "cincuenta y cinco coma seis.",
+    "Y es el país con más hijos por mujer del mundo: casi seis."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_SDS": {
+   "id": "n_SDS",
+   "text": "Sudán del Sur: cincuenta y ocho. El país más joven del mundo: nació en dos mil once.",
+   "segs": [
+    "Sudán del Sur:",
+    "cincuenta y ocho.",
+    "El país más joven del mundo: nació en dos mil once."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_CAF": {
+   "id": "n_CAF",
+   "text": "República Centroafricana: cincuenta y ocho coma dos. Uno de los países más pobres del planeta.",
+   "segs": [
+    "República Centroafricana:",
+    "cincuenta y ocho coma dos.",
+    "Uno de los países más pobres del planeta."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_LSO": {
+   "id": "n_LSO",
+   "text": "Lesoto: cincuenta y ocho coma seis. Y uno de cada cinco adultos tiene VIH.",
+   "segs": [
+    "Lesoto:",
+    "cincuenta y ocho coma seis.",
+    "Y uno de cada cinco adultos tiene VIH."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_SOM": {
+   "id": "n_SOM",
+   "text": "Somalia: cincuenta y nueve coma tres. Lleva más de treinta años de guerras.",
+   "segs": [
+    "Somalia:",
+    "cincuenta y nueve coma tres.",
+    "Lleva más de treinta años de guerras."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_MLI": {
+   "id": "n_MLI",
+   "text": "Malí: sesenta y uno coma uno. La tierra de la mítica Tombuctú.",
+   "segs": [
+    "Malí:",
+    "sesenta y uno coma uno.",
+    "La tierra de la mítica Tombuctú."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_GIN": {
+   "id": "n_GIN",
+   "text": "Guinea: sesenta y uno coma dos. Allí nacen dos grandes ríos de África: el Níger y el Senegal.",
+   "segs": [
+    "Guinea:",
+    "sesenta y uno coma dos.",
+    "Allí nacen dos grandes ríos de África: el Níger y el Senegal."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_BEN": {
+   "id": "n_BEN",
+   "text": "Benín: sesenta y uno coma tres. La cuna del vudú.",
+   "segs": [
+    "Benín:",
+    "sesenta y uno coma tres.",
+    "La cuna del vudú."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_BFA": {
+   "id": "n_BFA",
+   "text": "Burkina Faso: sesenta y uno coma seis. Su nombre significa «la tierra de los hombres íntegros».",
+   "segs": [
+    "Burkina Faso:",
+    "sesenta y uno coma seis.",
+    "Su nombre significa «la tierra de los hombres íntegros»."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_61_0": {
+   "id": "b_61_0",
+   "text": "Entre sesenta y uno y sesenta y tres años: Níger, Sierra Leona, República Democrática del Congo, Costa de Marfil.",
+   "segs": [
+    "Entre sesenta y uno y sesenta y tres años:",
+    "Níger,",
+    "Sierra Leona,",
+    "República Democrática del Congo,",
+    "Costa de Marfil."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_NRU": {
+   "id": "x_NRU",
+   "text": "Nauru. Uno de los países con más obesidad del mundo.",
+   "segs": [
+    "Nauru.",
+    "Uno de los países con más obesidad del mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_61_1": {
+   "id": "b_61_1",
+   "text": "Liberia.",
+   "segs": [
+    "Liberia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_63_0": {
+   "id": "b_63_0",
+   "text": "Entre sesenta y tres y sesenta y cinco años: Togo, Zimbabue, Burundi, Mozambique.",
+   "segs": [
+    "Entre sesenta y tres y sesenta y cinco años:",
+    "Togo,",
+    "Zimbabue,",
+    "Burundi,",
+    "Mozambique."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_KEN": {
+   "id": "x_KEN",
+   "text": "Kenia. La tierra de los grandes corredores de fondo.",
+   "segs": [
+    "Kenia.",
+    "La tierra de los grandes corredores de fondo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_MDG": {
+   "id": "x_MDG",
+   "text": "Madagascar. La mayoría de sus animales solo viven allí.",
+   "segs": [
+    "Madagascar.",
+    "La mayoría de sus animales solo viven allí."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_63_1": {
+   "id": "b_63_1",
+   "text": "Guinea Ecuatorial, Camerún, Esuatini, Guinea-Bisáu.",
+   "segs": [
+    "Guinea Ecuatorial,",
+    "Camerún,",
+    "Esuatini,",
+    "Guinea-Bisáu."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_65_0": {
+   "id": "b_65_0",
+   "text": "Entre sesenta y cinco y sesenta y siete años: Angola.",
+   "segs": [
+    "Entre sesenta y cinco y sesenta y siete años:",
+    "Angola."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_HTI": {
+   "id": "x_HTI",
+   "text": "Haití. El más bajo de toda América.",
+   "segs": [
+    "Haití.",
+    "El más bajo de toda América."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_65_1": {
+   "id": "b_65_1",
+   "text": "Ghana, Congo, Gambia.",
+   "segs": [
+    "Ghana,",
+    "Congo,",
+    "Gambia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_PNG": {
+   "id": "x_PNG",
+   "text": "Papúa Nueva Guinea. Allí se hablan más de ochocientas lenguas.",
+   "segs": [
+    "Papúa Nueva Guinea.",
+    "Allí se hablan más de ochocientas lenguas."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_65_2": {
+   "id": "b_65_2",
+   "text": "Yibuti, Sudáfrica.",
+   "segs": [
+    "Yibuti,",
+    "Sudáfrica."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_AFG": {
+   "id": "x_AFG",
+   "text": "Afganistán. El más bajo de Asia.",
+   "segs": [
+    "Afganistán.",
+    "El más bajo de Asia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_KIR": {
+   "id": "x_KIR",
+   "text": "Kiribati. El primer país del mundo en celebrar cada año nuevo.",
+   "segs": [
+    "Kiribati.",
+    "El primer país del mundo en celebrar cada año nuevo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_65_3": {
+   "id": "b_65_3",
+   "text": "Zambia, Sudán.",
+   "segs": [
+    "Zambia,",
+    "Sudán."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spBa": {
+   "id": "spBa",
+   "text": "Sudáfrica es el país con más personas con VIH del mundo: casi ocho millones.",
+   "segs": [
+    "Sudáfrica es el país con más personas con VIH del mundo:",
+    "casi ocho millones."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_67_0": {
+   "id": "b_67_0",
+   "text": "Entre sesenta y siete y sesenta y ocho años: Islas Marshall, Comoras, Birmania.",
+   "segs": [
+    "Entre sesenta y siete y sesenta y ocho años:",
+    "Islas Marshall,",
+    "Comoras,",
+    "Birmania."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_TUV": {
+   "id": "x_TUV",
+   "text": "Tuvalu. Uno de los más amenazados por la subida del mar.",
+   "segs": [
+    "Tuvalu.",
+    "Uno de los más amenazados por la subida del mar."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_67_1": {
+   "id": "b_67_1",
+   "text": "Tanzania, Micronesia, Fiyi, Namibia, Malaui.",
+   "segs": [
+    "Tanzania,",
+    "Micronesia,",
+    "Fiyi,",
+    "Namibia,",
+    "Malaui."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_68_0": {
+   "id": "b_68_0",
+   "text": "Entre sesenta y ocho y sesenta y nueve años: Pakistán.",
+   "segs": [
+    "Entre sesenta y ocho y sesenta y nueve años:",
+    "Pakistán."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_ETH": {
+   "id": "x_ETH",
+   "text": "Etiopía. El país donde nació el café.",
+   "segs": [
+    "Etiopía.",
+    "El país donde nació el café."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_68_1": {
+   "id": "b_68_1",
+   "text": "Timor Oriental.",
+   "segs": [
+    "Timor Oriental."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_RWA": {
+   "id": "x_RWA",
+   "text": "Ruanda. Allí las bolsas de plástico están prohibidas desde dos mil ocho.",
+   "segs": [
+    "Ruanda.",
+    "Allí las bolsas de plástico están prohibidas desde dos mil ocho."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_68_2": {
+   "id": "b_68_2",
+   "text": "Gabón, Uganda.",
+   "segs": [
+    "Gabón,",
+    "Uganda."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_69_0": {
+   "id": "b_69_0",
+   "text": "Entre sesenta y nueve y setenta años:",
+   "segs": [
+    "Entre sesenta y nueve y setenta años:"
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_BOL": {
+   "id": "x_BOL",
+   "text": "Bolivia. El más bajo de Sudamérica.",
+   "segs": [
+    "Bolivia.",
+    "El más bajo de Sudamérica."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_69_1": {
+   "id": "b_69_1",
+   "text": "Mauritania, Senegal, Eritrea, Botsuana, Palaos, Laos, Yemen.",
+   "segs": [
+    "Mauritania,",
+    "Senegal,",
+    "Eritrea,",
+    "Botsuana,",
+    "Palaos,",
+    "Laos,",
+    "Yemen."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_70_0": {
+   "id": "b_70_0",
+   "text": "Entre setenta y setenta y dos años:",
+   "segs": [
+    "Entre setenta y setenta y dos años:"
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_PHL": {
+   "id": "x_PHL",
+   "text": "Filipinas. Más de siete mil islas.",
+   "segs": [
+    "Filipinas.",
+    "Más de siete mil islas."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_70_1": {
+   "id": "b_70_1",
+   "text": "Santo Tomé y Príncipe, Turkmenistán, Guyana, Islas Salomón, Camboya, Nepal.",
+   "segs": [
+    "Santo Tomé y Príncipe,",
+    "Turkmenistán,",
+    "Guyana,",
+    "Islas Salomón,",
+    "Camboya,",
+    "Nepal."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_IDN": {
+   "id": "x_IDN",
+   "text": "Indonesia. El país con más islas del mundo, más de diecisiete mil.",
+   "segs": [
+    "Indonesia.",
+    "El país con más islas del mundo, más de diecisiete mil."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_MDA": {
+   "id": "x_MDA",
+   "text": "Moldavia. El más bajo de Europa.",
+   "segs": [
+    "Moldavia.",
+    "El más bajo de Europa."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_70_2": {
+   "id": "b_70_2",
+   "text": "Dominica, San Vicente y las Granadinas.",
+   "segs": [
+    "Dominica,",
+    "San Vicente y las Granadinas."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_JAM": {
+   "id": "x_JAM",
+   "text": "Jamaica. La tierra de Usain Bolt.",
+   "segs": [
+    "Jamaica.",
+    "La tierra de Usain Bolt."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_72_0": {
+   "id": "b_72_0",
+   "text": "Entre setenta y dos y setenta y tres años: Vanuatu, Samoa, Kirguistán.",
+   "segs": [
+    "Entre setenta y dos y setenta y tres años:",
+    "Vanuatu,",
+    "Samoa,",
+    "Kirguistán."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_EGY": {
+   "id": "x_EGY",
+   "text": "Egipto. Casi todos viven junto al Nilo.",
+   "segs": [
+    "Egipto.",
+    "Casi todos viven junto al Nilo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_72_1": {
+   "id": "b_72_1",
+   "text": "Tayikistán.",
+   "segs": [
+    "Tayikistán."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_MNG": {
+   "id": "x_MNG",
+   "text": "Mongolia. El país con menos gente por kilómetro cuadrado del mundo.",
+   "segs": [
+    "Mongolia.",
+    "El país con menos gente por kilómetro cuadrado del mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_72_2": {
+   "id": "b_72_2",
+   "text": "San Cristóbal y Nieves, Irak, India.",
+   "segs": [
+    "San Cristóbal y Nieves,",
+    "Irak,",
+    "India."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_SLV": {
+   "id": "x_SLV",
+   "text": "El Salvador. El más bajo de Centroamérica.",
+   "segs": [
+    "El Salvador.",
+    "El más bajo de Centroamérica."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_72_3": {
+   "id": "b_72_3",
+   "text": "Uzbekistán.",
+   "segs": [
+    "Uzbekistán."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spCa": {
+   "id": "spCa",
+   "text": "En mil novecientos sesenta, en India se vivían cuarenta y cinco años. Hoy, casi setenta y tres.",
+   "segs": [
+    "En mil novecientos sesenta,",
+    "en India se vivían cuarenta y cinco años.",
+    "Hoy, casi setenta y tres."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_73_0": {
+   "id": "b_73_0",
+   "text": "Entre setenta y tres y setenta y cuatro años: Venezuela.",
+   "segs": [
+    "Entre setenta y tres y setenta y cuatro años:",
+    "Venezuela."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_GTM": {
+   "id": "x_GTM",
+   "text": "Guatemala. El corazón del mundo maya.",
+   "segs": [
+    "Guatemala.",
+    "El corazón del mundo maya."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_73_1": {
+   "id": "b_73_1",
+   "text": "Santa Lucía.",
+   "segs": [
+    "Santa Lucía."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_SYC": {
+   "id": "x_SYC",
+   "text": "Seychelles. El país con menos habitantes de África.",
+   "segs": [
+    "Seychelles.",
+    "El país con menos habitantes de África."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_73_2": {
+   "id": "b_73_2",
+   "text": "Honduras, Tonga, Siria, Rusia.",
+   "segs": [
+    "Honduras,",
+    "Tonga,",
+    "Siria,",
+    "Rusia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_BTN": {
+   "id": "x_BTN",
+   "text": "Bután. El país que mide la felicidad de su gente.",
+   "segs": [
+    "Bután.",
+    "El país que mide la felicidad de su gente."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_73_3": {
+   "id": "b_73_3",
+   "text": "Trinidad y Tobago.",
+   "segs": [
+    "Trinidad y Tobago."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spDa": {
+   "id": "spDa",
+   "text": "En Rusia, las mujeres viven casi doce años más que los hombres: la mayor diferencia de Europa.",
+   "segs": [
+    "En Rusia, las mujeres viven casi doce años más que los hombres:",
+    "la mayor diferencia de Europa."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_74_0": {
+   "id": "b_74_0",
+   "text": "Entre setenta y cuatro y setenta y cinco años:",
+   "segs": [
+    "Entre setenta y cuatro y setenta y cinco años:"
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_PRK": {
+   "id": "x_PRK",
+   "text": "Corea del Norte. Más de diez años menos que Corea del Sur.",
+   "segs": [
+    "Corea del Norte.",
+    "Más de diez años menos que Corea del Sur."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_74_1": {
+   "id": "b_74_1",
+   "text": "Surinam, Belice, República Dominicana, Paraguay, Kazajistán, Azerbaiyán.",
+   "segs": [
+    "Surinam,",
+    "Belice,",
+    "República Dominicana,",
+    "Paraguay,",
+    "Kazajistán,",
+    "Azerbaiyán."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_75_0": {
+   "id": "b_75_0",
+   "text": "Entre setenta y cinco y setenta y seis años: Bielorrusia, Georgia, Bahamas, Ucrania, Vietnam, Libia, Nicaragua, Mauricio, Bangladés, México.",
+   "segs": [
+    "Entre setenta y cinco y setenta y seis años:",
+    "Bielorrusia,",
+    "Georgia,",
+    "Bahamas,",
+    "Ucrania,",
+    "Vietnam,",
+    "Libia,",
+    "Nicaragua,",
+    "Mauricio,",
+    "Bangladés,",
+    "México."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "c_MEX": {
+   "id": "c_MEX",
+   "text": "¡Pues a disfrutar cada año, güey!",
+   "segs": [
+    "¡Pues a disfrutar cada año, güey!"
+   ],
+   "voice": "em_santa",
+   "who": "MEX"
+  },
+  "b_75_1": {
+   "id": "b_75_1",
+   "text": "Granada, Brunéi, Marruecos.",
+   "segs": [
+    "Granada,",
+    "Brunéi,",
+    "Marruecos."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_76_0": {
+   "id": "b_76_0",
+   "text": "Entre setenta y seis y setenta y siete años: Bulgaria, Armenia.",
+   "segs": [
+    "Entre setenta y seis y setenta y siete años:",
+    "Bulgaria,",
+    "Armenia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_BRA": {
+   "id": "x_BRA",
+   "text": "Brasil. El que más Mundiales ha ganado, cinco.",
+   "segs": [
+    "Brasil.",
+    "El que más Mundiales ha ganado, cinco."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_76_1": {
+   "id": "b_76_1",
+   "text": "Rumanía, Lituania, Cabo Verde, Letonia, Barbados, Argelia.",
+   "segs": [
+    "Rumanía,",
+    "Lituania,",
+    "Cabo Verde,",
+    "Letonia,",
+    "Barbados,",
+    "Argelia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_77_0": {
+   "id": "b_77_0",
+   "text": "Entre setenta y siete y setenta y ocho años: Tailandia.",
+   "segs": [
+    "Entre setenta y siete y setenta y ocho años:",
+    "Tailandia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_TUN": {
+   "id": "x_TUN",
+   "text": "Túnez. El más alto de África.",
+   "segs": [
+    "Túnez.",
+    "El más alto de África."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_77_1": {
+   "id": "b_77_1",
+   "text": "Malasia, Serbia, Palestina, Hungría, Montenegro, Macedonia del Norte, Argentina.",
+   "segs": [
+    "Malasia,",
+    "Serbia,",
+    "Palestina,",
+    "Hungría,",
+    "Montenegro,",
+    "Macedonia del Norte,",
+    "Argentina."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "c_ARG": {
+   "id": "c_ARG",
+   "text": "¡Es por el asado de los domingos, che!",
+   "segs": [
+    "¡Es por el asado de los domingos, che!"
+   ],
+   "voice": "em_santa",
+   "who": "ARG"
+  },
+  "b_77_2": {
+   "id": "b_77_2",
+   "text": "Ecuador.",
+   "segs": [
+    "Ecuador."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_78_0": {
+   "id": "b_78_0",
+   "text": "Entre setenta y ocho y setenta y nueve años: Sri Lanka, Antigua y Barbuda, Líbano, Irán.",
+   "segs": [
+    "Entre setenta y ocho y setenta y nueve años:",
+    "Sri Lanka,",
+    "Antigua y Barbuda,",
+    "Líbano,",
+    "Irán."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_COL": {
+   "id": "x_COL",
+   "text": "Colombia. El mayor productor de esmeraldas del mundo.",
+   "segs": [
+    "Colombia.",
+    "El mayor productor de esmeraldas del mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_PER": {
+   "id": "x_PER",
+   "text": "Perú. La tierra de Machu Picchu.",
+   "segs": [
+    "Perú.",
+    "La tierra de Machu Picchu."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_78_1": {
+   "id": "b_78_1",
+   "text": "Jordania, Turquía, Bosnia y Herzegovina, Kosovo.",
+   "segs": [
+    "Jordania,",
+    "Turquía,",
+    "Bosnia y Herzegovina,",
+    "Kosovo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_URY": {
+   "id": "x_URY",
+   "text": "Uruguay. El primer campeón del mundo de fútbol, en mil novecientos treinta.",
+   "segs": [
+    "Uruguay.",
+    "El primer campeón del mundo de fútbol, en mil novecientos treinta."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_CUB": {
+   "id": "x_CUB",
+   "text": "Cuba. Uno de los países con más médicos por habitante del mundo.",
+   "segs": [
+    "Cuba.",
+    "Uno de los países con más médicos por habitante del mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_78_2": {
+   "id": "b_78_2",
+   "text": "Eslovaquia.",
+   "segs": [
+    "Eslovaquia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_79_0": {
+   "id": "b_79_0",
+   "text": "Entre setenta y nueve y ochenta años:",
+   "segs": [
+    "Entre setenta y nueve y ochenta años:"
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_CHN": {
+   "id": "x_CHN",
+   "text": "China. Ya casi alcanza a Estados Unidos.",
+   "segs": [
+    "China.",
+    "Ya casi alcanza a Estados Unidos."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_79_1": {
+   "id": "b_79_1",
+   "text": "Croacia, Polonia, Arabia Saudí, Estonia.",
+   "segs": [
+    "Croacia,",
+    "Polonia,",
+    "Arabia Saudí,",
+    "Estonia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_USA": {
+   "id": "x_USA",
+   "text": "Estados Unidos. El país más rico del mundo... y aun así, cuarenta y cinco países viven más.",
+   "segs": [
+    "Estados Unidos.",
+    "El país más rico del mundo... y aun así, cuarenta y cinco países viven más."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_80_0": {
+   "id": "b_80_0",
+   "text": "Entre ochenta y ochenta y dos años: Albania.",
+   "segs": [
+    "Entre ochenta y ochenta y dos años:",
+    "Albania."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_PAN": {
+   "id": "x_PAN",
+   "text": "Panamá. Por su canal pasan barcos de todo el mundo.",
+   "segs": [
+    "Panamá.",
+    "Por su canal pasan barcos de todo el mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_80_1": {
+   "id": "b_80_1",
+   "text": "Chequia, Omán, Kuwait, Taiwán, Costa Rica.",
+   "segs": [
+    "Chequia,",
+    "Omán,",
+    "Kuwait,",
+    "Taiwán,",
+    "Costa Rica."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_CHL": {
+   "id": "x_CHL",
+   "text": "Chile. El más alto de Sudamérica.",
+   "segs": [
+    "Chile.",
+    "El más alto de Sudamérica."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_MDV": {
+   "id": "x_MDV",
+   "text": "Maldivas. El país más llano del mundo.",
+   "segs": [
+    "Maldivas.",
+    "El país más llano del mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_80_2": {
+   "id": "b_80_2",
+   "text": "Baréin, Reino Unido, Alemania.",
+   "segs": [
+    "Baréin,",
+    "Reino Unido,",
+    "Alemania."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spEa": {
+   "id": "spEa",
+   "text": "Costa Rica vive más que Estados Unidos... con casi cinco veces menos dinero por persona.",
+   "segs": [
+    "Costa Rica vive más que Estados Unidos...",
+    "con casi cinco veces menos dinero por persona."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_82_0": {
+   "id": "b_82_0",
+   "text": "Entre ochenta y dos y ochenta y tres años: Eslovenia, Chipre, Dinamarca, Grecia, Finlandia, Austria.",
+   "segs": [
+    "Entre ochenta y dos y ochenta y tres años:",
+    "Eslovenia,",
+    "Chipre,",
+    "Dinamarca,",
+    "Grecia,",
+    "Finlandia,",
+    "Austria."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_NZL": {
+   "id": "x_NZL",
+   "text": "Nueva Zelanda. Hay más ovejas que personas.",
+   "segs": [
+    "Nueva Zelanda.",
+    "Hay más ovejas que personas."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_82_1": {
+   "id": "b_82_1",
+   "text": "Bélgica.",
+   "segs": [
+    "Bélgica."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_NLD": {
+   "id": "x_NLD",
+   "text": "Países Bajos. La gente más alta del mundo.",
+   "segs": [
+    "Países Bajos.",
+    "La gente más alta del mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_LUX": {
+   "id": "x_LUX",
+   "text": "Luxemburgo. Uno de los países más ricos del mundo.",
+   "segs": [
+    "Luxemburgo.",
+    "Uno de los países más ricos del mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_82_2": {
+   "id": "b_82_2",
+   "text": "Catar, Portugal, Israel, Irlanda.",
+   "segs": [
+    "Catar,",
+    "Portugal,",
+    "Israel,",
+    "Irlanda."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_83_0": {
+   "id": "b_83_0",
+   "text": "Entre ochenta y tres y ochenta y cinco años:",
+   "segs": [
+    "Entre ochenta y tres y ochenta y cinco años:"
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_CAN": {
+   "id": "x_CAN",
+   "text": "Canadá. El más alto de América.",
+   "segs": [
+    "Canadá.",
+    "El más alto de América."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_ISL": {
+   "id": "x_ISL",
+   "text": "Islandia. Un país sin ejército.",
+   "segs": [
+    "Islandia.",
+    "Un país sin ejército."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_ARE": {
+   "id": "x_ARE",
+   "text": "Emiratos Árabes Unidos. Nueve de cada diez habitantes son extranjeros.",
+   "segs": [
+    "Emiratos Árabes Unidos.",
+    "Nueve de cada diez habitantes son extranjeros."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "x_VAT": {
+   "id": "x_VAT",
+   "text": "El Vaticano. Aunque allí casi no nacen niños.",
+   "segs": [
+    "El Vaticano.",
+    "Aunque allí casi no nacen niños."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "b_83_1": {
+   "id": "b_83_1",
+   "text": "Francia, Suecia, Noruega, Malta, Liechtenstein.",
+   "segs": [
+    "Francia,",
+    "Suecia,",
+    "Noruega,",
+    "Malta,",
+    "Liechtenstein."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spGa": {
+   "id": "spGa",
+   "text": "La persona que más ha vivido de la historia era francesa: Jeanne Calment, ciento veintidós años.",
+   "segs": [
+    "La persona que más ha vivido de la historia era francesa:",
+    "Jeanne Calment,",
+    "ciento veintidós años."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_ESP": {
+   "id": "n_ESP",
+   "text": "España: ochenta y cuatro coma uno. Casi empatada con Italia en lo más alto de Europa.",
+   "segs": [
+    "España:",
+    "ochenta y cuatro coma uno.",
+    "Casi empatada con Italia en lo más alto de Europa."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "c_ESP": {
+   "id": "c_ESP",
+   "text": "¡Será el jamón... y la siesta!",
+   "segs": [
+    "¡Será el jamón... y la siesta!"
+   ],
+   "voice": "ef_dora",
+   "who": "ESP"
+  },
+  "spHa": {
+   "id": "spHa",
+   "text": "Y según un estudio de la Universidad de Washington, en dos mil cuarenta España podría ser el país donde más se vive del mundo.",
+   "segs": [
+    "Y según un estudio de la Universidad de Washington,",
+    "en dos mil cuarenta España podría ser el país donde más se vive del mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_SGP": {
+   "id": "n_SGP",
+   "text": "Singapur: ochenta y cuatro coma uno. Una ciudad que es un país entero.",
+   "segs": [
+    "Singapur:",
+    "ochenta y cuatro coma uno.",
+    "Una ciudad que es un país entero."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_ITA": {
+   "id": "n_ITA",
+   "text": "Italia: ochenta y cuatro coma dos. Y en Cerdeña hay pueblos llenos de centenarios.",
+   "segs": [
+    "Italia:",
+    "ochenta y cuatro coma dos.",
+    "Y en Cerdeña hay pueblos llenos de centenarios."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_AUS": {
+   "id": "n_AUS",
+   "text": "Australia: ochenta y cuatro coma tres. El más alto de Oceanía.",
+   "segs": [
+    "Australia:",
+    "ochenta y cuatro coma tres.",
+    "El más alto de Oceanía."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_CHE": {
+   "id": "n_CHE",
+   "text": "Suiza: ochenta y cuatro coma cuatro. El país de los Alpes... y del chocolate.",
+   "segs": [
+    "Suiza:",
+    "ochenta y cuatro coma cuatro.",
+    "El país de los Alpes... y del chocolate."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_AND": {
+   "id": "n_AND",
+   "text": "Andorra: ochenta y cuatro coma cinco. Y su punto más bajo está a ochocientos cuarenta metros de altura.",
+   "segs": [
+    "Andorra:",
+    "ochenta y cuatro coma cinco.",
+    "Y su punto más bajo está a ochocientos cuarenta metros de altura."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_KOR": {
+   "id": "n_KOR",
+   "text": "Corea del Sur: ochenta y cuatro coma seis. En mil novecientos sesenta se vivían cincuenta y cuatro años. ¡Hoy, treinta más!",
+   "segs": [
+    "Corea del Sur:",
+    "ochenta y cuatro coma seis.",
+    "En mil novecientos sesenta se vivían cincuenta y cuatro años. ¡Hoy, treinta más!"
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_JPN": {
+   "id": "n_JPN",
+   "text": "Japón: ochenta y cinco coma uno. El más alto de Asia. Y tiene casi cien mil personas de más de cien años.",
+   "segs": [
+    "Japón:",
+    "ochenta y cinco coma uno.",
+    "El más alto de Asia. Y tiene casi cien mil personas de más de cien años."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "spFa": {
+   "id": "spFa",
+   "text": "Y hay cinco lugares del mundo donde la gente vive todavía más: Okinawa, Cerdeña, Icaria, Nicoya y Loma Linda.",
+   "segs": [
+    "Y hay cinco lugares del mundo donde la gente vive todavía más:",
+    "Okinawa,",
+    "Cerdeña,",
+    "Icaria,",
+    "Nicoya",
+    "y Loma Linda."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_SMR": {
+   "id": "n_SMR",
+   "text": "San Marino: ochenta y seis. ¡Segundo del mundo! Y es la república más antigua que existe.",
+   "segs": [
+    "San Marino:",
+    "ochenta y seis.",
+    "¡Segundo del mundo! Y es la república más antigua que existe."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_MCO": {
+   "id": "n_MCO",
+   "text": "Mónaco: ochenta y seis coma siete. ¡El país donde más se vive del mundo! Y también el más densamente poblado.",
+   "segs": [
+    "Mónaco:",
+    "ochenta y seis coma siete.",
+    "¡El país donde más se vive del mundo! Y también el más densamente poblado."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "c_MCO": {
+   "id": "c_MCO",
+   "text": "¡Aquí se vive bien... y mucho!",
+   "segs": [
+    "¡Aquí se vive bien... y mucho!"
+   ],
+   "voice": "ef_dora",
+   "who": "MCO"
+  },
+  "fa": {
+   "id": "fa",
+   "text": "Entre Mónaco y Nigeria hay casi treinta y dos años de diferencia.",
+   "segs": [
+    "Entre Mónaco y Nigeria",
+    "hay casi treinta y dos años de diferencia."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "e1": {
+   "id": "e1",
+   "text": "Y este es el resultado final.",
+   "segs": [
+    "Y este es el resultado final."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "e2": {
+   "id": "e2",
+   "text": "Menos de sesenta y cinco años: veintiséis países. Menos de setenta y cinco: setenta y cinco. Menos de ochenta: cincuenta y uno. Y ochenta o más: cuarenta y cinco.",
+   "segs": [
+    "Menos de sesenta y cinco años:",
+    "veintiséis países.",
+    "Menos de setenta y cinco:",
+    "setenta y cinco.",
+    "Menos de ochenta:",
+    "cincuenta y uno.",
+    "Y ochenta o más:",
+    "cuarenta y cinco."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "e3": {
+   "id": "e3",
+   "text": "¿Cuántos años se vive en tu país? Te leo en los comentarios.",
+   "segs": [
+    "¿Cuántos años se vive en tu país?",
+    "Te leo en los comentarios."
+   ],
+   "voice": "em_alex",
+   "who": null
+  }
+ },
+ "countries": [
+  {
+   "iso": "NGA",
+   "name": "Nigeria",
+   "say": "Nigeria",
+   "region": "ÁFRICA",
+   "v": 55.0,
+   "vs": "55,0",
+   "cat": 0,
+   "rank": 1,
+   "lid": "n_NGA",
+   "seg": 0
+  },
+  {
+   "iso": "TCD",
+   "name": "Chad",
+   "say": "Chad",
+   "region": "ÁFRICA",
+   "v": 55.6,
+   "vs": "55,6",
+   "cat": 0,
+   "rank": 2,
+   "lid": "n_TCD",
+   "seg": 0
+  },
+  {
+   "iso": "SDS",
+   "name": "Sudán del Sur",
+   "say": "Sudán del Sur",
+   "region": "ÁFRICA",
+   "v": 58.0,
+   "vs": "58,0",
+   "cat": 0,
+   "rank": 3,
+   "lid": "n_SDS",
+   "seg": 0
+  },
+  {
+   "iso": "CAF",
+   "name": "República Centroafricana",
+   "say": "República Centroafricana",
+   "region": "ÁFRICA",
+   "v": 58.2,
+   "vs": "58,2",
+   "cat": 0,
+   "rank": 4,
+   "lid": "n_CAF",
+   "seg": 0
+  },
+  {
+   "iso": "LSO",
+   "name": "Lesoto",
+   "say": "Lesoto",
+   "region": "ÁFRICA",
+   "v": 58.6,
+   "vs": "58,6",
+   "cat": 0,
+   "rank": 5,
+   "lid": "n_LSO",
+   "seg": 0
+  },
+  {
+   "iso": "SOM",
+   "name": "Somalia",
+   "say": "Somalia",
+   "region": "ÁFRICA",
+   "v": 59.3,
+   "vs": "59,3",
+   "cat": 0,
+   "rank": 6,
+   "lid": "n_SOM",
+   "seg": 0
+  },
+  {
+   "iso": "MLI",
+   "name": "Malí",
+   "say": "Malí",
+   "region": "ÁFRICA",
+   "v": 61.1,
+   "vs": "61,1",
+   "cat": 0,
+   "rank": 7,
+   "lid": "n_MLI",
+   "seg": 0
+  },
+  {
+   "iso": "GIN",
+   "name": "Guinea",
+   "say": "Guinea",
+   "region": "ÁFRICA",
+   "v": 61.2,
+   "vs": "61,2",
+   "cat": 0,
+   "rank": 8,
+   "lid": "n_GIN",
+   "seg": 0
+  },
+  {
+   "iso": "BEN",
+   "name": "Benín",
+   "say": "Benín",
+   "region": "ÁFRICA",
+   "v": 61.3,
+   "vs": "61,3",
+   "cat": 0,
+   "rank": 9,
+   "lid": "n_BEN",
+   "seg": 0
+  },
+  {
+   "iso": "BFA",
+   "name": "Burkina Faso",
+   "say": "Burkina Faso",
+   "region": "ÁFRICA",
+   "v": 61.6,
+   "vs": "61,6",
+   "cat": 0,
+   "rank": 10,
+   "lid": "n_BFA",
+   "seg": 0
+  },
+  {
+   "iso": "NER",
+   "name": "Níger",
+   "say": "Níger",
+   "region": "ÁFRICA",
+   "v": 61.9,
+   "vs": "61,9",
+   "cat": 0,
+   "rank": 11,
+   "blk": "b_61",
+   "lid": "b_61_0",
+   "seg": 1
+  },
+  {
+   "iso": "SLE",
+   "name": "Sierra Leona",
+   "say": "Sierra Leona",
+   "region": "ÁFRICA",
+   "v": 62.3,
+   "vs": "62,3",
+   "cat": 0,
+   "rank": 12,
+   "blk": "b_61",
+   "lid": "b_61_0",
+   "seg": 2
+  },
+  {
+   "iso": "COD",
+   "name": "R. D. del Congo",
+   "say": "República Democrática del Congo",
+   "region": "ÁFRICA",
+   "v": 62.4,
+   "vs": "62,4",
+   "cat": 0,
+   "rank": 13,
+   "blk": "b_61",
+   "lid": "b_61_0",
+   "seg": 3
+  },
+  {
+   "iso": "CIV",
+   "name": "Costa de Marfil",
+   "say": "Costa de Marfil",
+   "region": "ÁFRICA",
+   "v": 62.4,
+   "vs": "62,4",
+   "cat": 0,
+   "rank": 14,
+   "blk": "b_61",
+   "lid": "b_61_0",
+   "seg": 4
+  },
+  {
+   "iso": "NRU",
+   "name": "Nauru",
+   "say": "Nauru",
+   "region": "OCEANÍA",
+   "v": 62.6,
+   "vs": "62,6",
+   "cat": 0,
+   "rank": 15,
+   "blk": "b_61",
+   "lid": "x_NRU",
+   "seg": 0
+  },
+  {
+   "iso": "LBR",
+   "name": "Liberia",
+   "say": "Liberia",
+   "region": "ÁFRICA",
+   "v": 62.6,
+   "vs": "62,6",
+   "cat": 0,
+   "rank": 16,
+   "blk": "b_61",
+   "lid": "b_61_1",
+   "seg": 0
+  },
+  {
+   "iso": "TGO",
+   "name": "Togo",
+   "say": "Togo",
+   "region": "ÁFRICA",
+   "v": 63.3,
+   "vs": "63,3",
+   "cat": 0,
+   "rank": 17,
+   "blk": "b_63",
+   "lid": "b_63_0",
+   "seg": 1
+  },
+  {
+   "iso": "ZWE",
+   "name": "Zimbabue",
+   "say": "Zimbabue",
+   "region": "ÁFRICA",
+   "v": 63.6,
+   "vs": "63,6",
+   "cat": 0,
+   "rank": 18,
+   "blk": "b_63",
+   "lid": "b_63_0",
+   "seg": 2
+  },
+  {
+   "iso": "BDI",
+   "name": "Burundi",
+   "say": "Burundi",
+   "region": "ÁFRICA",
+   "v": 64.1,
+   "vs": "64,1",
+   "cat": 0,
+   "rank": 19,
+   "blk": "b_63",
+   "lid": "b_63_0",
+   "seg": 3
+  },
+  {
+   "iso": "MOZ",
+   "name": "Mozambique",
+   "say": "Mozambique",
+   "region": "ÁFRICA",
+   "v": 64.1,
+   "vs": "64,1",
+   "cat": 0,
+   "rank": 20,
+   "blk": "b_63",
+   "lid": "b_63_0",
+   "seg": 4
+  },
+  {
+   "iso": "KEN",
+   "name": "Kenia",
+   "say": "Kenia",
+   "region": "ÁFRICA",
+   "v": 64.2,
+   "vs": "64,2",
+   "cat": 0,
+   "rank": 21,
+   "blk": "b_63",
+   "lid": "x_KEN",
+   "seg": 0
+  },
+  {
+   "iso": "MDG",
+   "name": "Madagascar",
+   "say": "Madagascar",
+   "region": "ÁFRICA",
+   "v": 64.3,
+   "vs": "64,3",
+   "cat": 0,
+   "rank": 22,
+   "blk": "b_63",
+   "lid": "x_MDG",
+   "seg": 0
+  },
+  {
+   "iso": "GNQ",
+   "name": "Guinea Ecuatorial",
+   "say": "Guinea Ecuatorial",
+   "region": "ÁFRICA",
+   "v": 64.3,
+   "vs": "64,3",
+   "cat": 0,
+   "rank": 23,
+   "blk": "b_63",
+   "lid": "b_63_1",
+   "seg": 0
+  },
+  {
+   "iso": "CMR",
+   "name": "Camerún",
+   "say": "Camerún",
+   "region": "ÁFRICA",
+   "v": 64.5,
+   "vs": "64,5",
+   "cat": 0,
+   "rank": 24,
+   "blk": "b_63",
+   "lid": "b_63_1",
+   "seg": 1
+  },
+  {
+   "iso": "SWZ",
+   "name": "Esuatini",
+   "say": "Esuatini",
+   "region": "ÁFRICA",
+   "v": 64.5,
+   "vs": "64,5",
+   "cat": 0,
+   "rank": 25,
+   "blk": "b_63",
+   "lid": "b_63_1",
+   "seg": 2
+  },
+  {
+   "iso": "GNB",
+   "name": "Guinea-Bisáu",
+   "say": "Guinea-Bisáu",
+   "region": "ÁFRICA",
+   "v": 64.6,
+   "vs": "64,6",
+   "cat": 0,
+   "rank": 26,
+   "blk": "b_63",
+   "lid": "b_63_1",
+   "seg": 3
+  },
+  {
+   "iso": "AGO",
+   "name": "Angola",
+   "say": "Angola",
+   "region": "ÁFRICA",
+   "v": 65.2,
+   "vs": "65,2",
+   "cat": 1,
+   "rank": 27,
+   "blk": "b_65",
+   "lid": "b_65_0",
+   "seg": 1
+  },
+  {
+   "iso": "HTI",
+   "name": "Haití",
+   "say": "Haití",
+   "region": "EL CARIBE",
+   "v": 65.5,
+   "vs": "65,5",
+   "cat": 1,
+   "rank": 28,
+   "blk": "b_65",
+   "lid": "x_HTI",
+   "seg": 0
+  },
+  {
+   "iso": "GHA",
+   "name": "Ghana",
+   "say": "Ghana",
+   "region": "ÁFRICA",
+   "v": 66.1,
+   "vs": "66,1",
+   "cat": 1,
+   "rank": 29,
+   "blk": "b_65",
+   "lid": "b_65_1",
+   "seg": 0
+  },
+  {
+   "iso": "COG",
+   "name": "Congo",
+   "say": "Congo",
+   "region": "ÁFRICA",
+   "v": 66.4,
+   "vs": "66,4",
+   "cat": 1,
+   "rank": 30,
+   "blk": "b_65",
+   "lid": "b_65_1",
+   "seg": 1
+  },
+  {
+   "iso": "GMB",
+   "name": "Gambia",
+   "say": "Gambia",
+   "region": "ÁFRICA",
+   "v": 66.5,
+   "vs": "66,5",
+   "cat": 1,
+   "rank": 31,
+   "blk": "b_65",
+   "lid": "b_65_1",
+   "seg": 2
+  },
+  {
+   "iso": "PNG",
+   "name": "Papúa Nueva Guinea",
+   "say": "Papúa Nueva Guinea",
+   "region": "OCEANÍA",
+   "v": 66.5,
+   "vs": "66,5",
+   "cat": 1,
+   "rank": 32,
+   "blk": "b_65",
+   "lid": "x_PNG",
+   "seg": 0
+  },
+  {
+   "iso": "DJI",
+   "name": "Yibuti",
+   "say": "Yibuti",
+   "region": "ÁFRICA",
+   "v": 66.6,
+   "vs": "66,6",
+   "cat": 1,
+   "rank": 33,
+   "blk": "b_65",
+   "lid": "b_65_2",
+   "seg": 0
+  },
+  {
+   "iso": "ZAF",
+   "name": "Sudáfrica",
+   "say": "Sudáfrica",
+   "region": "ÁFRICA",
+   "v": 66.7,
+   "vs": "66,7",
+   "cat": 1,
+   "rank": 34,
+   "blk": "b_65",
+   "lid": "b_65_2",
+   "seg": 1
+  },
+  {
+   "iso": "AFG",
+   "name": "Afganistán",
+   "say": "Afganistán",
+   "region": "ASIA",
+   "v": 66.8,
+   "vs": "66,8",
+   "cat": 1,
+   "rank": 35,
+   "blk": "b_65",
+   "lid": "x_AFG",
+   "seg": 0
+  },
+  {
+   "iso": "KIR",
+   "name": "Kiribati",
+   "say": "Kiribati",
+   "region": "OCEANÍA",
+   "v": 66.9,
+   "vs": "66,9",
+   "cat": 1,
+   "rank": 36,
+   "blk": "b_65",
+   "lid": "x_KIR",
+   "seg": 0
+  },
+  {
+   "iso": "ZMB",
+   "name": "Zambia",
+   "say": "Zambia",
+   "region": "ÁFRICA",
+   "v": 66.9,
+   "vs": "66,9",
+   "cat": 1,
+   "rank": 37,
+   "blk": "b_65",
+   "lid": "b_65_3",
+   "seg": 0
+  },
+  {
+   "iso": "SDN",
+   "name": "Sudán",
+   "say": "Sudán",
+   "region": "ÁFRICA",
+   "v": 66.9,
+   "vs": "66,9",
+   "cat": 1,
+   "rank": 38,
+   "blk": "b_65",
+   "lid": "b_65_3",
+   "seg": 1
+  },
+  {
+   "iso": "MHL",
+   "name": "Islas Marshall",
+   "say": "Islas Marshall",
+   "region": "OCEANÍA",
+   "v": 67.3,
+   "vs": "67,3",
+   "cat": 1,
+   "rank": 39,
+   "blk": "b_67",
+   "lid": "b_67_0",
+   "seg": 1
+  },
+  {
+   "iso": "COM",
+   "name": "Comoras",
+   "say": "Comoras",
+   "region": "ÁFRICA",
+   "v": 67.5,
+   "vs": "67,5",
+   "cat": 1,
+   "rank": 40,
+   "blk": "b_67",
+   "lid": "b_67_0",
+   "seg": 2
+  },
+  {
+   "iso": "MMR",
+   "name": "Birmania",
+   "say": "Birmania",
+   "region": "ASIA",
+   "v": 67.5,
+   "vs": "67,5",
+   "cat": 1,
+   "rank": 41,
+   "blk": "b_67",
+   "lid": "b_67_0",
+   "seg": 3
+  },
+  {
+   "iso": "TUV",
+   "name": "Tuvalu",
+   "say": "Tuvalu",
+   "region": "OCEANÍA",
+   "v": 67.6,
+   "vs": "67,6",
+   "cat": 1,
+   "rank": 42,
+   "blk": "b_67",
+   "lid": "x_TUV",
+   "seg": 0
+  },
+  {
+   "iso": "TZA",
+   "name": "Tanzania",
+   "say": "Tanzania",
+   "region": "ÁFRICA",
+   "v": 67.6,
+   "vs": "67,6",
+   "cat": 1,
+   "rank": 43,
+   "blk": "b_67",
+   "lid": "b_67_1",
+   "seg": 0
+  },
+  {
+   "iso": "FSM",
+   "name": "Micronesia",
+   "say": "Micronesia",
+   "region": "OCEANÍA",
+   "v": 67.7,
+   "vs": "67,7",
+   "cat": 1,
+   "rank": 44,
+   "blk": "b_67",
+   "lid": "b_67_1",
+   "seg": 1
+  },
+  {
+   "iso": "FJI",
+   "name": "Fiyi",
+   "say": "Fiyi",
+   "region": "OCEANÍA",
+   "v": 67.8,
+   "vs": "67,8",
+   "cat": 1,
+   "rank": 45,
+   "blk": "b_67",
+   "lid": "b_67_1",
+   "seg": 2
+  },
+  {
+   "iso": "NAM",
+   "name": "Namibia",
+   "say": "Namibia",
+   "region": "ÁFRICA",
+   "v": 67.8,
+   "vs": "67,8",
+   "cat": 1,
+   "rank": 46,
+   "blk": "b_67",
+   "lid": "b_67_1",
+   "seg": 3
+  },
+  {
+   "iso": "MWI",
+   "name": "Malaui",
+   "say": "Malaui",
+   "region": "ÁFRICA",
+   "v": 67.9,
+   "vs": "67,9",
+   "cat": 1,
+   "rank": 47,
+   "blk": "b_67",
+   "lid": "b_67_1",
+   "seg": 4
+  },
+  {
+   "iso": "PAK",
+   "name": "Pakistán",
+   "say": "Pakistán",
+   "region": "ASIA",
+   "v": 68.1,
+   "vs": "68,1",
+   "cat": 1,
+   "rank": 48,
+   "blk": "b_68",
+   "lid": "b_68_0",
+   "seg": 1
+  },
+  {
+   "iso": "ETH",
+   "name": "Etiopía",
+   "say": "Etiopía",
+   "region": "ÁFRICA",
+   "v": 68.1,
+   "vs": "68,1",
+   "cat": 1,
+   "rank": 49,
+   "blk": "b_68",
+   "lid": "x_ETH",
+   "seg": 0
+  },
+  {
+   "iso": "TLS",
+   "name": "Timor Oriental",
+   "say": "Timor Oriental",
+   "region": "ASIA",
+   "v": 68.3,
+   "vs": "68,3",
+   "cat": 1,
+   "rank": 50,
+   "blk": "b_68",
+   "lid": "b_68_1",
+   "seg": 0
+  },
+  {
+   "iso": "RWA",
+   "name": "Ruanda",
+   "say": "Ruanda",
+   "region": "ÁFRICA",
+   "v": 68.5,
+   "vs": "68,5",
+   "cat": 1,
+   "rank": 51,
+   "blk": "b_68",
+   "lid": "x_RWA",
+   "seg": 0
+  },
+  {
+   "iso": "GAB",
+   "name": "Gabón",
+   "say": "Gabón",
+   "region": "ÁFRICA",
+   "v": 68.9,
+   "vs": "68,9",
+   "cat": 1,
+   "rank": 52,
+   "blk": "b_68",
+   "lid": "b_68_2",
+   "seg": 0
+  },
+  {
+   "iso": "UGA",
+   "name": "Uganda",
+   "say": "Uganda",
+   "region": "ÁFRICA",
+   "v": 68.9,
+   "vs": "68,9",
+   "cat": 1,
+   "rank": 53,
+   "blk": "b_68",
+   "lid": "b_68_2",
+   "seg": 1
+  },
+  {
+   "iso": "BOL",
+   "name": "Bolivia",
+   "say": "Bolivia",
+   "region": "SUDAMÉRICA",
+   "v": 69.1,
+   "vs": "69,1",
+   "cat": 1,
+   "rank": 54,
+   "blk": "b_69",
+   "lid": "x_BOL",
+   "seg": 0
+  },
+  {
+   "iso": "MRT",
+   "name": "Mauritania",
+   "say": "Mauritania",
+   "region": "ÁFRICA",
+   "v": 69.2,
+   "vs": "69,2",
+   "cat": 1,
+   "rank": 55,
+   "blk": "b_69",
+   "lid": "b_69_1",
+   "seg": 0
+  },
+  {
+   "iso": "SEN",
+   "name": "Senegal",
+   "say": "Senegal",
+   "region": "ÁFRICA",
+   "v": 69.4,
+   "vs": "69,4",
+   "cat": 1,
+   "rank": 56,
+   "blk": "b_69",
+   "lid": "b_69_1",
+   "seg": 1
+  },
+  {
+   "iso": "ERI",
+   "name": "Eritrea",
+   "say": "Eritrea",
+   "region": "ÁFRICA",
+   "v": 69.4,
+   "vs": "69,4",
+   "cat": 1,
+   "rank": 57,
+   "blk": "b_69",
+   "lid": "b_69_1",
+   "seg": 2
+  },
+  {
+   "iso": "BWA",
+   "name": "Botsuana",
+   "say": "Botsuana",
+   "region": "ÁFRICA",
+   "v": 69.6,
+   "vs": "69,6",
+   "cat": 1,
+   "rank": 58,
+   "blk": "b_69",
+   "lid": "b_69_1",
+   "seg": 3
+  },
+  {
+   "iso": "PLW",
+   "name": "Palaos",
+   "say": "Palaos",
+   "region": "OCEANÍA",
+   "v": 69.6,
+   "vs": "69,6",
+   "cat": 1,
+   "rank": 59,
+   "blk": "b_69",
+   "lid": "b_69_1",
+   "seg": 4
+  },
+  {
+   "iso": "LAO",
+   "name": "Laos",
+   "say": "Laos",
+   "region": "ASIA",
+   "v": 69.7,
+   "vs": "69,7",
+   "cat": 1,
+   "rank": 60,
+   "blk": "b_69",
+   "lid": "b_69_1",
+   "seg": 5
+  },
+  {
+   "iso": "YEM",
+   "name": "Yemen",
+   "say": "Yemen",
+   "region": "ASIA",
+   "v": 69.7,
+   "vs": "69,7",
+   "cat": 1,
+   "rank": 61,
+   "blk": "b_69",
+   "lid": "b_69_1",
+   "seg": 6
+  },
+  {
+   "iso": "PHL",
+   "name": "Filipinas",
+   "say": "Filipinas",
+   "region": "ASIA",
+   "v": 70.2,
+   "vs": "70,2",
+   "cat": 1,
+   "rank": 62,
+   "blk": "b_70",
+   "lid": "x_PHL",
+   "seg": 0
+  },
+  {
+   "iso": "STP",
+   "name": "Santo Tomé y Príncipe",
+   "say": "Santo Tomé y Príncipe",
+   "region": "ÁFRICA",
+   "v": 70.3,
+   "vs": "70,3",
+   "cat": 1,
+   "rank": 63,
+   "blk": "b_70",
+   "lid": "b_70_1",
+   "seg": 0
+  },
+  {
+   "iso": "TKM",
+   "name": "Turkmenistán",
+   "say": "Turkmenistán",
+   "region": "ASIA",
+   "v": 70.5,
+   "vs": "70,5",
+   "cat": 1,
+   "rank": 64,
+   "blk": "b_70",
+   "lid": "b_70_1",
+   "seg": 1
+  },
+  {
+   "iso": "GUY",
+   "name": "Guyana",
+   "say": "Guyana",
+   "region": "SUDAMÉRICA",
+   "v": 70.6,
+   "vs": "70,6",
+   "cat": 1,
+   "rank": 65,
+   "blk": "b_70",
+   "lid": "b_70_1",
+   "seg": 2
+  },
+  {
+   "iso": "SLB",
+   "name": "Islas Salomón",
+   "say": "Islas Salomón",
+   "region": "OCEANÍA",
+   "v": 71.0,
+   "vs": "71,0",
+   "cat": 1,
+   "rank": 66,
+   "blk": "b_70",
+   "lid": "b_70_1",
+   "seg": 3
+  },
+  {
+   "iso": "KHM",
+   "name": "Camboya",
+   "say": "Camboya",
+   "region": "ASIA",
+   "v": 71.1,
+   "vs": "71,1",
+   "cat": 1,
+   "rank": 67,
+   "blk": "b_70",
+   "lid": "b_70_1",
+   "seg": 4
+  },
+  {
+   "iso": "NPL",
+   "name": "Nepal",
+   "say": "Nepal",
+   "region": "ASIA",
+   "v": 71.2,
+   "vs": "71,2",
+   "cat": 1,
+   "rank": 68,
+   "blk": "b_70",
+   "lid": "b_70_1",
+   "seg": 5
+  },
+  {
+   "iso": "IDN",
+   "name": "Indonesia",
+   "say": "Indonesia",
+   "region": "ASIA",
+   "v": 71.6,
+   "vs": "71,6",
+   "cat": 1,
+   "rank": 69,
+   "blk": "b_70",
+   "lid": "x_IDN",
+   "seg": 0
+  },
+  {
+   "iso": "MDA",
+   "name": "Moldavia",
+   "say": "Moldavia",
+   "region": "EUROPA",
+   "v": 71.6,
+   "vs": "71,6",
+   "cat": 1,
+   "rank": 70,
+   "blk": "b_70",
+   "lid": "x_MDA",
+   "seg": 0
+  },
+  {
+   "iso": "DMA",
+   "name": "Dominica",
+   "say": "Dominica",
+   "region": "EL CARIBE",
+   "v": 71.6,
+   "vs": "71,6",
+   "cat": 1,
+   "rank": 71,
+   "blk": "b_70",
+   "lid": "b_70_2",
+   "seg": 0
+  },
+  {
+   "iso": "VCT",
+   "name": "San Vicente y las Granadinas",
+   "say": "San Vicente y las Granadinas",
+   "region": "EL CARIBE",
+   "v": 71.7,
+   "vs": "71,7",
+   "cat": 1,
+   "rank": 72,
+   "blk": "b_70",
+   "lid": "b_70_2",
+   "seg": 1
+  },
+  {
+   "iso": "JAM",
+   "name": "Jamaica",
+   "say": "Jamaica",
+   "region": "EL CARIBE",
+   "v": 71.9,
+   "vs": "71,9",
+   "cat": 1,
+   "rank": 73,
+   "blk": "b_70",
+   "lid": "x_JAM",
+   "seg": 0
+  },
+  {
+   "iso": "VUT",
+   "name": "Vanuatu",
+   "say": "Vanuatu",
+   "region": "OCEANÍA",
+   "v": 72.0,
+   "vs": "72,0",
+   "cat": 1,
+   "rank": 74,
+   "blk": "b_72",
+   "lid": "b_72_0",
+   "seg": 1
+  },
+  {
+   "iso": "WSM",
+   "name": "Samoa",
+   "say": "Samoa",
+   "region": "OCEANÍA",
+   "v": 72.1,
+   "vs": "72,1",
+   "cat": 1,
+   "rank": 75,
+   "blk": "b_72",
+   "lid": "b_72_0",
+   "seg": 2
+  },
+  {
+   "iso": "KGZ",
+   "name": "Kirguistán",
+   "say": "Kirguistán",
+   "region": "ASIA",
+   "v": 72.1,
+   "vs": "72,1",
+   "cat": 1,
+   "rank": 76,
+   "blk": "b_72",
+   "lid": "b_72_0",
+   "seg": 3
+  },
+  {
+   "iso": "EGY",
+   "name": "Egipto",
+   "say": "Egipto",
+   "region": "ÁFRICA",
+   "v": 72.2,
+   "vs": "72,2",
+   "cat": 1,
+   "rank": 77,
+   "blk": "b_72",
+   "lid": "x_EGY",
+   "seg": 0
+  },
+  {
+   "iso": "TJK",
+   "name": "Tayikistán",
+   "say": "Tayikistán",
+   "region": "ASIA",
+   "v": 72.2,
+   "vs": "72,2",
+   "cat": 1,
+   "rank": 78,
+   "blk": "b_72",
+   "lid": "b_72_1",
+   "seg": 0
+  },
+  {
+   "iso": "MNG",
+   "name": "Mongolia",
+   "say": "Mongolia",
+   "region": "ASIA",
+   "v": 72.5,
+   "vs": "72,5",
+   "cat": 1,
+   "rank": 79,
+   "blk": "b_72",
+   "lid": "x_MNG",
+   "seg": 0
+  },
+  {
+   "iso": "KNA",
+   "name": "San Cristóbal y Nieves",
+   "say": "San Cristóbal y Nieves",
+   "region": "EL CARIBE",
+   "v": 72.6,
+   "vs": "72,6",
+   "cat": 1,
+   "rank": 80,
+   "blk": "b_72",
+   "lid": "b_72_2",
+   "seg": 0
+  },
+  {
+   "iso": "IRQ",
+   "name": "Irak",
+   "say": "Irak",
+   "region": "ASIA",
+   "v": 72.6,
+   "vs": "72,6",
+   "cat": 1,
+   "rank": 81,
+   "blk": "b_72",
+   "lid": "b_72_2",
+   "seg": 1
+  },
+  {
+   "iso": "IND",
+   "name": "India",
+   "say": "India",
+   "region": "ASIA",
+   "v": 72.7,
+   "vs": "72,7",
+   "cat": 1,
+   "rank": 82,
+   "blk": "b_72",
+   "lid": "b_72_2",
+   "seg": 2
+  },
+  {
+   "iso": "SLV",
+   "name": "El Salvador",
+   "say": "El Salvador",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "v": 72.7,
+   "vs": "72,7",
+   "cat": 1,
+   "rank": 83,
+   "blk": "b_72",
+   "lid": "x_SLV",
+   "seg": 0
+  },
+  {
+   "iso": "UZB",
+   "name": "Uzbekistán",
+   "say": "Uzbekistán",
+   "region": "ASIA",
+   "v": 72.8,
+   "vs": "72,8",
+   "cat": 1,
+   "rank": 84,
+   "blk": "b_72",
+   "lid": "b_72_3",
+   "seg": 0
+  },
+  {
+   "iso": "VEN",
+   "name": "Venezuela",
+   "say": "Venezuela",
+   "region": "SUDAMÉRICA",
+   "v": 73.0,
+   "vs": "73,0",
+   "cat": 1,
+   "rank": 85,
+   "blk": "b_73",
+   "lid": "b_73_0",
+   "seg": 1
+  },
+  {
+   "iso": "GTM",
+   "name": "Guatemala",
+   "say": "Guatemala",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "v": 73.0,
+   "vs": "73,0",
+   "cat": 1,
+   "rank": 86,
+   "blk": "b_73",
+   "lid": "x_GTM",
+   "seg": 0
+  },
+  {
+   "iso": "LCA",
+   "name": "Santa Lucía",
+   "say": "Santa Lucía",
+   "region": "EL CARIBE",
+   "v": 73.2,
+   "vs": "73,2",
+   "cat": 1,
+   "rank": 87,
+   "blk": "b_73",
+   "lid": "b_73_1",
+   "seg": 0
+  },
+  {
+   "iso": "SYC",
+   "name": "Seychelles",
+   "say": "Seychelles",
+   "region": "ÁFRICA",
+   "v": 73.3,
+   "vs": "73,3",
+   "cat": 1,
+   "rank": 88,
+   "blk": "b_73",
+   "lid": "x_SYC",
+   "seg": 0
+  },
+  {
+   "iso": "HND",
+   "name": "Honduras",
+   "say": "Honduras",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "v": 73.4,
+   "vs": "73,4",
+   "cat": 1,
+   "rank": 89,
+   "blk": "b_73",
+   "lid": "b_73_2",
+   "seg": 0
+  },
+  {
+   "iso": "TON",
+   "name": "Tonga",
+   "say": "Tonga",
+   "region": "OCEANÍA",
+   "v": 73.4,
+   "vs": "73,4",
+   "cat": 1,
+   "rank": 90,
+   "blk": "b_73",
+   "lid": "b_73_2",
+   "seg": 1
+  },
+  {
+   "iso": "SYR",
+   "name": "Siria",
+   "say": "Siria",
+   "region": "ASIA",
+   "v": 73.4,
+   "vs": "73,4",
+   "cat": 1,
+   "rank": 91,
+   "blk": "b_73",
+   "lid": "b_73_2",
+   "seg": 2
+  },
+  {
+   "iso": "RUS",
+   "name": "Rusia",
+   "say": "Rusia",
+   "region": "EUROPA",
+   "v": 73.7,
+   "vs": "73,7",
+   "cat": 1,
+   "rank": 92,
+   "blk": "b_73",
+   "lid": "b_73_2",
+   "seg": 3
+  },
+  {
+   "iso": "BTN",
+   "name": "Bután",
+   "say": "Bután",
+   "region": "ASIA",
+   "v": 73.8,
+   "vs": "73,8",
+   "cat": 1,
+   "rank": 93,
+   "blk": "b_73",
+   "lid": "x_BTN",
+   "seg": 0
+  },
+  {
+   "iso": "TTO",
+   "name": "Trinidad y Tobago",
+   "say": "Trinidad y Tobago",
+   "region": "EL CARIBE",
+   "v": 73.9,
+   "vs": "73,9",
+   "cat": 1,
+   "rank": 94,
+   "blk": "b_73",
+   "lid": "b_73_3",
+   "seg": 0
+  },
+  {
+   "iso": "PRK",
+   "name": "Corea del Norte",
+   "say": "Corea del Norte",
+   "region": "ASIA",
+   "v": 74.0,
+   "vs": "74,0",
+   "cat": 1,
+   "rank": 95,
+   "blk": "b_74",
+   "lid": "x_PRK",
+   "seg": 0
+  },
+  {
+   "iso": "SUR",
+   "name": "Surinam",
+   "say": "Surinam",
+   "region": "SUDAMÉRICA",
+   "v": 74.0,
+   "vs": "74,0",
+   "cat": 1,
+   "rank": 96,
+   "blk": "b_74",
+   "lid": "b_74_1",
+   "seg": 0
+  },
+  {
+   "iso": "BLZ",
+   "name": "Belice",
+   "say": "Belice",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "v": 74.1,
+   "vs": "74,1",
+   "cat": 1,
+   "rank": 97,
+   "blk": "b_74",
+   "lid": "b_74_1",
+   "seg": 1
+  },
+  {
+   "iso": "DOM",
+   "name": "República Dominicana",
+   "say": "República Dominicana",
+   "region": "EL CARIBE",
+   "v": 74.1,
+   "vs": "74,1",
+   "cat": 1,
+   "rank": 98,
+   "blk": "b_74",
+   "lid": "b_74_1",
+   "seg": 2
+  },
+  {
+   "iso": "PRY",
+   "name": "Paraguay",
+   "say": "Paraguay",
+   "region": "SUDAMÉRICA",
+   "v": 74.2,
+   "vs": "74,2",
+   "cat": 1,
+   "rank": 99,
+   "blk": "b_74",
+   "lid": "b_74_1",
+   "seg": 3
+  },
+  {
+   "iso": "KAZ",
+   "name": "Kazajistán",
+   "say": "Kazajistán",
+   "region": "ASIA",
+   "v": 74.8,
+   "vs": "74,8",
+   "cat": 1,
+   "rank": 100,
+   "blk": "b_74",
+   "lid": "b_74_1",
+   "seg": 4
+  },
+  {
+   "iso": "AZE",
+   "name": "Azerbaiyán",
+   "say": "Azerbaiyán",
+   "region": "ASIA",
+   "v": 74.9,
+   "vs": "74,9",
+   "cat": 1,
+   "rank": 101,
+   "blk": "b_74",
+   "lid": "b_74_1",
+   "seg": 5
+  },
+  {
+   "iso": "BLR",
+   "name": "Bielorrusia",
+   "say": "Bielorrusia",
+   "region": "EUROPA",
+   "v": 75.0,
+   "vs": "75,0",
+   "cat": 2,
+   "rank": 102,
+   "blk": "b_75",
+   "lid": "b_75_0",
+   "seg": 1
+  },
+  {
+   "iso": "GEO",
+   "name": "Georgia",
+   "say": "Georgia",
+   "region": "ASIA",
+   "v": 75.0,
+   "vs": "75,0",
+   "cat": 2,
+   "rank": 103,
+   "blk": "b_75",
+   "lid": "b_75_0",
+   "seg": 2
+  },
+  {
+   "iso": "BHS",
+   "name": "Bahamas",
+   "say": "Bahamas",
+   "region": "EL CARIBE",
+   "v": 75.0,
+   "vs": "75,0",
+   "cat": 2,
+   "rank": 104,
+   "blk": "b_75",
+   "lid": "b_75_0",
+   "seg": 3
+  },
+  {
+   "iso": "UKR",
+   "name": "Ucrania",
+   "say": "Ucrania",
+   "region": "EUROPA",
+   "v": 75.0,
+   "vs": "75,0",
+   "cat": 2,
+   "rank": 105,
+   "blk": "b_75",
+   "lid": "b_75_0",
+   "seg": 4
+  },
+  {
+   "iso": "VNM",
+   "name": "Vietnam",
+   "say": "Vietnam",
+   "region": "ASIA",
+   "v": 75.0,
+   "vs": "75,0",
+   "cat": 2,
+   "rank": 106,
+   "blk": "b_75",
+   "lid": "b_75_0",
+   "seg": 5
+  },
+  {
+   "iso": "LBY",
+   "name": "Libia",
+   "say": "Libia",
+   "region": "ÁFRICA",
+   "v": 75.2,
+   "vs": "75,2",
+   "cat": 2,
+   "rank": 107,
+   "blk": "b_75",
+   "lid": "b_75_0",
+   "seg": 6
+  },
+  {
+   "iso": "NIC",
+   "name": "Nicaragua",
+   "say": "Nicaragua",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "v": 75.4,
+   "vs": "75,4",
+   "cat": 2,
+   "rank": 108,
+   "blk": "b_75",
+   "lid": "b_75_0",
+   "seg": 7
+  },
+  {
+   "iso": "MUS",
+   "name": "Mauricio",
+   "say": "Mauricio",
+   "region": "ÁFRICA",
+   "v": 75.4,
+   "vs": "75,4",
+   "cat": 2,
+   "rank": 109,
+   "blk": "b_75",
+   "lid": "b_75_0",
+   "seg": 8
+  },
+  {
+   "iso": "BGD",
+   "name": "Bangladés",
+   "say": "Bangladés",
+   "region": "ASIA",
+   "v": 75.5,
+   "vs": "75,5",
+   "cat": 2,
+   "rank": 110,
+   "blk": "b_75",
+   "lid": "b_75_0",
+   "seg": 9
+  },
+  {
+   "iso": "MEX",
+   "name": "México",
+   "say": "México",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "v": 75.6,
+   "vs": "75,6",
+   "cat": 2,
+   "rank": 111,
+   "blk": "b_75",
+   "lid": "b_75_0",
+   "seg": 10
+  },
+  {
+   "iso": "GRD",
+   "name": "Granada",
+   "say": "Granada",
+   "region": "EL CARIBE",
+   "v": 75.7,
+   "vs": "75,7",
+   "cat": 2,
+   "rank": 112,
+   "blk": "b_75",
+   "lid": "b_75_1",
+   "seg": 0
+  },
+  {
+   "iso": "BRN",
+   "name": "Brunéi",
+   "say": "Brunéi",
+   "region": "ASIA",
+   "v": 75.8,
+   "vs": "75,8",
+   "cat": 2,
+   "rank": 113,
+   "blk": "b_75",
+   "lid": "b_75_1",
+   "seg": 1
+  },
+  {
+   "iso": "MAR",
+   "name": "Marruecos",
+   "say": "Marruecos",
+   "region": "ÁFRICA",
+   "v": 75.9,
+   "vs": "75,9",
+   "cat": 2,
+   "rank": 114,
+   "blk": "b_75",
+   "lid": "b_75_1",
+   "seg": 2
+  },
+  {
+   "iso": "BGR",
+   "name": "Bulgaria",
+   "say": "Bulgaria",
+   "region": "EUROPA",
+   "v": 76.1,
+   "vs": "76,1",
+   "cat": 2,
+   "rank": 115,
+   "blk": "b_76",
+   "lid": "b_76_0",
+   "seg": 1
+  },
+  {
+   "iso": "ARM",
+   "name": "Armenia",
+   "say": "Armenia",
+   "region": "ASIA",
+   "v": 76.2,
+   "vs": "76,2",
+   "cat": 2,
+   "rank": 116,
+   "blk": "b_76",
+   "lid": "b_76_0",
+   "seg": 2
+  },
+  {
+   "iso": "BRA",
+   "name": "Brasil",
+   "say": "Brasil",
+   "region": "SUDAMÉRICA",
+   "v": 76.4,
+   "vs": "76,4",
+   "cat": 2,
+   "rank": 117,
+   "blk": "b_76",
+   "lid": "x_BRA",
+   "seg": 0
+  },
+  {
+   "iso": "ROU",
+   "name": "Rumanía",
+   "say": "Rumanía",
+   "region": "EUROPA",
+   "v": 76.4,
+   "vs": "76,4",
+   "cat": 2,
+   "rank": 118,
+   "blk": "b_76",
+   "lid": "b_76_1",
+   "seg": 0
+  },
+  {
+   "iso": "LTU",
+   "name": "Lituania",
+   "say": "Lituania",
+   "region": "EUROPA",
+   "v": 76.5,
+   "vs": "76,5",
+   "cat": 2,
+   "rank": 119,
+   "blk": "b_76",
+   "lid": "b_76_1",
+   "seg": 1
+  },
+  {
+   "iso": "CPV",
+   "name": "Cabo Verde",
+   "say": "Cabo Verde",
+   "region": "ÁFRICA",
+   "v": 76.6,
+   "vs": "76,6",
+   "cat": 2,
+   "rank": 120,
+   "blk": "b_76",
+   "lid": "b_76_1",
+   "seg": 2
+  },
+  {
+   "iso": "LVA",
+   "name": "Letonia",
+   "say": "Letonia",
+   "region": "EUROPA",
+   "v": 76.6,
+   "vs": "76,6",
+   "cat": 2,
+   "rank": 121,
+   "blk": "b_76",
+   "lid": "b_76_1",
+   "seg": 3
+  },
+  {
+   "iso": "BRB",
+   "name": "Barbados",
+   "say": "Barbados",
+   "region": "EL CARIBE",
+   "v": 76.6,
+   "vs": "76,6",
+   "cat": 2,
+   "rank": 122,
+   "blk": "b_76",
+   "lid": "b_76_1",
+   "seg": 4
+  },
+  {
+   "iso": "DZA",
+   "name": "Argelia",
+   "say": "Argelia",
+   "region": "ÁFRICA",
+   "v": 76.9,
+   "vs": "76,9",
+   "cat": 2,
+   "rank": 123,
+   "blk": "b_76",
+   "lid": "b_76_1",
+   "seg": 5
+  },
+  {
+   "iso": "THA",
+   "name": "Tailandia",
+   "say": "Tailandia",
+   "region": "ASIA",
+   "v": 77.1,
+   "vs": "77,1",
+   "cat": 2,
+   "rank": 124,
+   "blk": "b_77",
+   "lid": "b_77_0",
+   "seg": 1
+  },
+  {
+   "iso": "TUN",
+   "name": "Túnez",
+   "say": "Túnez",
+   "region": "ÁFRICA",
+   "v": 77.1,
+   "vs": "77,1",
+   "cat": 2,
+   "rank": 125,
+   "blk": "b_77",
+   "lid": "x_TUN",
+   "seg": 0
+  },
+  {
+   "iso": "MYS",
+   "name": "Malasia",
+   "say": "Malasia",
+   "region": "ASIA",
+   "v": 77.2,
+   "vs": "77,2",
+   "cat": 2,
+   "rank": 126,
+   "blk": "b_77",
+   "lid": "b_77_1",
+   "seg": 0
+  },
+  {
+   "iso": "SRB",
+   "name": "Serbia",
+   "say": "Serbia",
+   "region": "EUROPA",
+   "v": 77.3,
+   "vs": "77,3",
+   "cat": 2,
+   "rank": 127,
+   "blk": "b_77",
+   "lid": "b_77_1",
+   "seg": 1
+  },
+  {
+   "iso": "PSX",
+   "name": "Palestina",
+   "say": "Palestina",
+   "region": "ASIA",
+   "v": 77.4,
+   "vs": "77,4",
+   "cat": 2,
+   "rank": 128,
+   "blk": "b_77",
+   "lid": "b_77_1",
+   "seg": 2
+  },
+  {
+   "iso": "HUN",
+   "name": "Hungría",
+   "say": "Hungría",
+   "region": "EUROPA",
+   "v": 77.5,
+   "vs": "77,5",
+   "cat": 2,
+   "rank": 129,
+   "blk": "b_77",
+   "lid": "b_77_1",
+   "seg": 3
+  },
+  {
+   "iso": "MNE",
+   "name": "Montenegro",
+   "say": "Montenegro",
+   "region": "EUROPA",
+   "v": 77.6,
+   "vs": "77,6",
+   "cat": 2,
+   "rank": 130,
+   "blk": "b_77",
+   "lid": "b_77_1",
+   "seg": 4
+  },
+  {
+   "iso": "MKD",
+   "name": "Macedonia del Norte",
+   "say": "Macedonia del Norte",
+   "region": "EUROPA",
+   "v": 77.8,
+   "vs": "77,8",
+   "cat": 2,
+   "rank": 131,
+   "blk": "b_77",
+   "lid": "b_77_1",
+   "seg": 5
+  },
+  {
+   "iso": "ARG",
+   "name": "Argentina",
+   "say": "Argentina",
+   "region": "SUDAMÉRICA",
+   "v": 77.8,
+   "vs": "77,8",
+   "cat": 2,
+   "rank": 132,
+   "blk": "b_77",
+   "lid": "b_77_1",
+   "seg": 6
+  },
+  {
+   "iso": "ECU",
+   "name": "Ecuador",
+   "say": "Ecuador",
+   "region": "SUDAMÉRICA",
+   "v": 77.9,
+   "vs": "77,9",
+   "cat": 2,
+   "rank": 133,
+   "blk": "b_77",
+   "lid": "b_77_2",
+   "seg": 0
+  },
+  {
+   "iso": "LKA",
+   "name": "Sri Lanka",
+   "say": "Sri Lanka",
+   "region": "ASIA",
+   "v": 78.0,
+   "vs": "78,0",
+   "cat": 2,
+   "rank": 134,
+   "blk": "b_78",
+   "lid": "b_78_0",
+   "seg": 1
+  },
+  {
+   "iso": "ATG",
+   "name": "Antigua y Barbuda",
+   "say": "Antigua y Barbuda",
+   "region": "EL CARIBE",
+   "v": 78.1,
+   "vs": "78,1",
+   "cat": 2,
+   "rank": 135,
+   "blk": "b_78",
+   "lid": "b_78_0",
+   "seg": 2
+  },
+  {
+   "iso": "LBN",
+   "name": "Líbano",
+   "say": "Líbano",
+   "region": "ASIA",
+   "v": 78.2,
+   "vs": "78,2",
+   "cat": 2,
+   "rank": 136,
+   "blk": "b_78",
+   "lid": "b_78_0",
+   "seg": 3
+  },
+  {
+   "iso": "IRN",
+   "name": "Irán",
+   "say": "Irán",
+   "region": "ASIA",
+   "v": 78.2,
+   "vs": "78,2",
+   "cat": 2,
+   "rank": 137,
+   "blk": "b_78",
+   "lid": "b_78_0",
+   "seg": 4
+  },
+  {
+   "iso": "COL",
+   "name": "Colombia",
+   "say": "Colombia",
+   "region": "SUDAMÉRICA",
+   "v": 78.3,
+   "vs": "78,3",
+   "cat": 2,
+   "rank": 138,
+   "blk": "b_78",
+   "lid": "x_COL",
+   "seg": 0
+  },
+  {
+   "iso": "PER",
+   "name": "Perú",
+   "say": "Perú",
+   "region": "SUDAMÉRICA",
+   "v": 78.3,
+   "vs": "78,3",
+   "cat": 2,
+   "rank": 139,
+   "blk": "b_78",
+   "lid": "x_PER",
+   "seg": 0
+  },
+  {
+   "iso": "JOR",
+   "name": "Jordania",
+   "say": "Jordania",
+   "region": "ASIA",
+   "v": 78.3,
+   "vs": "78,3",
+   "cat": 2,
+   "rank": 140,
+   "blk": "b_78",
+   "lid": "b_78_1",
+   "seg": 0
+  },
+  {
+   "iso": "TUR",
+   "name": "Turquía",
+   "say": "Turquía",
+   "region": "ASIA",
+   "v": 78.4,
+   "vs": "78,4",
+   "cat": 2,
+   "rank": 141,
+   "blk": "b_78",
+   "lid": "b_78_1",
+   "seg": 1
+  },
+  {
+   "iso": "BIH",
+   "name": "Bosnia y Herzegovina",
+   "say": "Bosnia y Herzegovina",
+   "region": "EUROPA",
+   "v": 78.4,
+   "vs": "78,4",
+   "cat": 2,
+   "rank": 142,
+   "blk": "b_78",
+   "lid": "b_78_1",
+   "seg": 2
+  },
+  {
+   "iso": "KOS",
+   "name": "Kosovo",
+   "say": "Kosovo",
+   "region": "EUROPA",
+   "v": 78.6,
+   "vs": "78,6",
+   "cat": 2,
+   "rank": 143,
+   "blk": "b_78",
+   "lid": "b_78_1",
+   "seg": 3
+  },
+  {
+   "iso": "URY",
+   "name": "Uruguay",
+   "say": "Uruguay",
+   "region": "SUDAMÉRICA",
+   "v": 78.6,
+   "vs": "78,6",
+   "cat": 2,
+   "rank": 144,
+   "blk": "b_78",
+   "lid": "x_URY",
+   "seg": 0
+  },
+  {
+   "iso": "CUB",
+   "name": "Cuba",
+   "say": "Cuba",
+   "region": "EL CARIBE",
+   "v": 78.6,
+   "vs": "78,6",
+   "cat": 2,
+   "rank": 145,
+   "blk": "b_78",
+   "lid": "x_CUB",
+   "seg": 0
+  },
+  {
+   "iso": "SVK",
+   "name": "Eslovaquia",
+   "say": "Eslovaquia",
+   "region": "EUROPA",
+   "v": 78.8,
+   "vs": "78,8",
+   "cat": 2,
+   "rank": 146,
+   "blk": "b_78",
+   "lid": "b_78_2",
+   "seg": 0
+  },
+  {
+   "iso": "CHN",
+   "name": "China",
+   "say": "China",
+   "region": "ASIA",
+   "v": 79.0,
+   "vs": "79,0",
+   "cat": 2,
+   "rank": 147,
+   "blk": "b_79",
+   "lid": "x_CHN",
+   "seg": 0
+  },
+  {
+   "iso": "HRV",
+   "name": "Croacia",
+   "say": "Croacia",
+   "region": "EUROPA",
+   "v": 79.1,
+   "vs": "79,1",
+   "cat": 2,
+   "rank": 148,
+   "blk": "b_79",
+   "lid": "b_79_1",
+   "seg": 0
+  },
+  {
+   "iso": "POL",
+   "name": "Polonia",
+   "say": "Polonia",
+   "region": "EUROPA",
+   "v": 79.2,
+   "vs": "79,2",
+   "cat": 2,
+   "rank": 149,
+   "blk": "b_79",
+   "lid": "b_79_1",
+   "seg": 1
+  },
+  {
+   "iso": "SAU",
+   "name": "Arabia Saudí",
+   "say": "Arabia Saudí",
+   "region": "ASIA",
+   "v": 79.4,
+   "vs": "79,4",
+   "cat": 2,
+   "rank": 150,
+   "blk": "b_79",
+   "lid": "b_79_1",
+   "seg": 2
+  },
+  {
+   "iso": "EST",
+   "name": "Estonia",
+   "say": "Estonia",
+   "region": "EUROPA",
+   "v": 79.6,
+   "vs": "79,6",
+   "cat": 2,
+   "rank": 151,
+   "blk": "b_79",
+   "lid": "b_79_1",
+   "seg": 3
+  },
+  {
+   "iso": "USA",
+   "name": "Estados Unidos",
+   "say": "Estados Unidos",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "v": 79.8,
+   "vs": "79,8",
+   "cat": 2,
+   "rank": 152,
+   "blk": "b_79",
+   "lid": "x_USA",
+   "seg": 0
+  },
+  {
+   "iso": "ALB",
+   "name": "Albania",
+   "say": "Albania",
+   "region": "EUROPA",
+   "v": 80.1,
+   "vs": "80,1",
+   "cat": 3,
+   "rank": 153,
+   "blk": "b_80",
+   "lid": "b_80_0",
+   "seg": 1
+  },
+  {
+   "iso": "PAN",
+   "name": "Panamá",
+   "say": "Panamá",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "v": 80.1,
+   "vs": "80,1",
+   "cat": 3,
+   "rank": 154,
+   "blk": "b_80",
+   "lid": "x_PAN",
+   "seg": 0
+  },
+  {
+   "iso": "CZE",
+   "name": "Chequia",
+   "say": "Chequia",
+   "region": "EUROPA",
+   "v": 80.3,
+   "vs": "80,3",
+   "cat": 3,
+   "rank": 155,
+   "blk": "b_80",
+   "lid": "b_80_1",
+   "seg": 0
+  },
+  {
+   "iso": "OMN",
+   "name": "Omán",
+   "say": "Omán",
+   "region": "ASIA",
+   "v": 80.7,
+   "vs": "80,7",
+   "cat": 3,
+   "rank": 156,
+   "blk": "b_80",
+   "lid": "b_80_1",
+   "seg": 1
+  },
+  {
+   "iso": "KWT",
+   "name": "Kuwait",
+   "say": "Kuwait",
+   "region": "ASIA",
+   "v": 81.0,
+   "vs": "81,0",
+   "cat": 3,
+   "rank": 157,
+   "blk": "b_80",
+   "lid": "b_80_1",
+   "seg": 2
+  },
+  {
+   "iso": "TWN",
+   "name": "Taiwán",
+   "say": "Taiwán",
+   "region": "ASIA",
+   "v": 81.1,
+   "vs": "81,1",
+   "cat": 3,
+   "rank": 158,
+   "blk": "b_80",
+   "lid": "b_80_1",
+   "seg": 3
+  },
+  {
+   "iso": "CRI",
+   "name": "Costa Rica",
+   "say": "Costa Rica",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "v": 81.4,
+   "vs": "81,4",
+   "cat": 3,
+   "rank": 159,
+   "blk": "b_80",
+   "lid": "b_80_1",
+   "seg": 4
+  },
+  {
+   "iso": "CHL",
+   "name": "Chile",
+   "say": "Chile",
+   "region": "SUDAMÉRICA",
+   "v": 81.7,
+   "vs": "81,7",
+   "cat": 3,
+   "rank": 160,
+   "blk": "b_80",
+   "lid": "x_CHL",
+   "seg": 0
+  },
+  {
+   "iso": "MDV",
+   "name": "Maldivas",
+   "say": "Maldivas",
+   "region": "ASIA",
+   "v": 81.7,
+   "vs": "81,7",
+   "cat": 3,
+   "rank": 161,
+   "blk": "b_80",
+   "lid": "x_MDV",
+   "seg": 0
+  },
+  {
+   "iso": "BHR",
+   "name": "Baréin",
+   "say": "Baréin",
+   "region": "ASIA",
+   "v": 81.7,
+   "vs": "81,7",
+   "cat": 3,
+   "rank": 162,
+   "blk": "b_80",
+   "lid": "b_80_2",
+   "seg": 0
+  },
+  {
+   "iso": "GBR",
+   "name": "Reino Unido",
+   "say": "Reino Unido",
+   "region": "EUROPA",
+   "v": 81.7,
+   "vs": "81,7",
+   "cat": 3,
+   "rank": 163,
+   "blk": "b_80",
+   "lid": "b_80_2",
+   "seg": 1
+  },
+  {
+   "iso": "DEU",
+   "name": "Alemania",
+   "say": "Alemania",
+   "region": "EUROPA",
+   "v": 81.9,
+   "vs": "81,9",
+   "cat": 3,
+   "rank": 164,
+   "blk": "b_80",
+   "lid": "b_80_2",
+   "seg": 2
+  },
+  {
+   "iso": "SVN",
+   "name": "Eslovenia",
+   "say": "Eslovenia",
+   "region": "EUROPA",
+   "v": 82.1,
+   "vs": "82,1",
+   "cat": 3,
+   "rank": 165,
+   "blk": "b_82",
+   "lid": "b_82_0",
+   "seg": 1
+  },
+  {
+   "iso": "CYP",
+   "name": "Chipre",
+   "say": "Chipre",
+   "region": "EUROPA",
+   "v": 82.2,
+   "vs": "82,2",
+   "cat": 3,
+   "rank": 166,
+   "blk": "b_82",
+   "lid": "b_82_0",
+   "seg": 2
+  },
+  {
+   "iso": "DNK",
+   "name": "Dinamarca",
+   "say": "Dinamarca",
+   "region": "EUROPA",
+   "v": 82.4,
+   "vs": "82,4",
+   "cat": 3,
+   "rank": 167,
+   "blk": "b_82",
+   "lid": "b_82_0",
+   "seg": 3
+  },
+  {
+   "iso": "GRC",
+   "name": "Grecia",
+   "say": "Grecia",
+   "region": "EUROPA",
+   "v": 82.4,
+   "vs": "82,4",
+   "cat": 3,
+   "rank": 168,
+   "blk": "b_82",
+   "lid": "b_82_0",
+   "seg": 4
+  },
+  {
+   "iso": "FIN",
+   "name": "Finlandia",
+   "say": "Finlandia",
+   "region": "EUROPA",
+   "v": 82.4,
+   "vs": "82,4",
+   "cat": 3,
+   "rank": 169,
+   "blk": "b_82",
+   "lid": "b_82_0",
+   "seg": 5
+  },
+  {
+   "iso": "AUT",
+   "name": "Austria",
+   "say": "Austria",
+   "region": "EUROPA",
+   "v": 82.5,
+   "vs": "82,5",
+   "cat": 3,
+   "rank": 170,
+   "blk": "b_82",
+   "lid": "b_82_0",
+   "seg": 6
+  },
+  {
+   "iso": "NZL",
+   "name": "Nueva Zelanda",
+   "say": "Nueva Zelanda",
+   "region": "OCEANÍA",
+   "v": 82.5,
+   "vs": "82,5",
+   "cat": 3,
+   "rank": 171,
+   "blk": "b_82",
+   "lid": "x_NZL",
+   "seg": 0
+  },
+  {
+   "iso": "BEL",
+   "name": "Bélgica",
+   "say": "Bélgica",
+   "region": "EUROPA",
+   "v": 82.6,
+   "vs": "82,6",
+   "cat": 3,
+   "rank": 172,
+   "blk": "b_82",
+   "lid": "b_82_1",
+   "seg": 0
+  },
+  {
+   "iso": "NLD",
+   "name": "Países Bajos",
+   "say": "Países Bajos",
+   "region": "EUROPA",
+   "v": 82.6,
+   "vs": "82,6",
+   "cat": 3,
+   "rank": 173,
+   "blk": "b_82",
+   "lid": "x_NLD",
+   "seg": 0
+  },
+  {
+   "iso": "LUX",
+   "name": "Luxemburgo",
+   "say": "Luxemburgo",
+   "region": "EUROPA",
+   "v": 82.6,
+   "vs": "82,6",
+   "cat": 3,
+   "rank": 174,
+   "blk": "b_82",
+   "lid": "x_LUX",
+   "seg": 0
+  },
+  {
+   "iso": "QAT",
+   "name": "Catar",
+   "say": "Catar",
+   "region": "ASIA",
+   "v": 82.8,
+   "vs": "82,8",
+   "cat": 3,
+   "rank": 175,
+   "blk": "b_82",
+   "lid": "b_82_2",
+   "seg": 0
+  },
+  {
+   "iso": "PRT",
+   "name": "Portugal",
+   "say": "Portugal",
+   "region": "EUROPA",
+   "v": 82.9,
+   "vs": "82,9",
+   "cat": 3,
+   "rank": 176,
+   "blk": "b_82",
+   "lid": "b_82_2",
+   "seg": 1
+  },
+  {
+   "iso": "ISR",
+   "name": "Israel",
+   "say": "Israel",
+   "region": "ASIA",
+   "v": 82.9,
+   "vs": "82,9",
+   "cat": 3,
+   "rank": 177,
+   "blk": "b_82",
+   "lid": "b_82_2",
+   "seg": 2
+  },
+  {
+   "iso": "IRL",
+   "name": "Irlanda",
+   "say": "Irlanda",
+   "region": "EUROPA",
+   "v": 82.9,
+   "vs": "82,9",
+   "cat": 3,
+   "rank": 178,
+   "blk": "b_82",
+   "lid": "b_82_2",
+   "seg": 3
+  },
+  {
+   "iso": "CAN",
+   "name": "Canadá",
+   "say": "Canadá",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "v": 83.1,
+   "vs": "83,1",
+   "cat": 3,
+   "rank": 179,
+   "blk": "b_83",
+   "lid": "x_CAN",
+   "seg": 0
+  },
+  {
+   "iso": "ISL",
+   "name": "Islandia",
+   "say": "Islandia",
+   "region": "EUROPA",
+   "v": 83.3,
+   "vs": "83,3",
+   "cat": 3,
+   "rank": 180,
+   "blk": "b_83",
+   "lid": "x_ISL",
+   "seg": 0
+  },
+  {
+   "iso": "ARE",
+   "name": "Emiratos Árabes Unidos",
+   "say": "Emiratos Árabes Unidos",
+   "region": "ASIA",
+   "v": 83.4,
+   "vs": "83,4",
+   "cat": 3,
+   "rank": 181,
+   "blk": "b_83",
+   "lid": "x_ARE",
+   "seg": 0
+  },
+  {
+   "iso": "VAT",
+   "name": "Vaticano",
+   "say": "Vaticano",
+   "region": "EL MÁS PEQUEÑO",
+   "v": 83.4,
+   "vs": "83,4",
+   "cat": 3,
+   "rank": 182,
+   "blk": "b_83",
+   "lid": "x_VAT",
+   "seg": 0
+  },
+  {
+   "iso": "FRA",
+   "name": "Francia",
+   "say": "Francia",
+   "region": "EUROPA",
+   "v": 83.7,
+   "vs": "83,7",
+   "cat": 3,
+   "rank": 183,
+   "blk": "b_83",
+   "lid": "b_83_1",
+   "seg": 0
+  },
+  {
+   "iso": "SWE",
+   "name": "Suecia",
+   "say": "Suecia",
+   "region": "EUROPA",
+   "v": 83.7,
+   "vs": "83,7",
+   "cat": 3,
+   "rank": 184,
+   "blk": "b_83",
+   "lid": "b_83_1",
+   "seg": 1
+  },
+  {
+   "iso": "NOR",
+   "name": "Noruega",
+   "say": "Noruega",
+   "region": "EUROPA",
+   "v": 83.8,
+   "vs": "83,8",
+   "cat": 3,
+   "rank": 185,
+   "blk": "b_83",
+   "lid": "b_83_1",
+   "seg": 2
+  },
+  {
+   "iso": "MLT",
+   "name": "Malta",
+   "say": "Malta",
+   "region": "EUROPA",
+   "v": 83.8,
+   "vs": "83,8",
+   "cat": 3,
+   "rank": 186,
+   "blk": "b_83",
+   "lid": "b_83_1",
+   "seg": 3
+  },
+  {
+   "iso": "LIE",
+   "name": "Liechtenstein",
+   "say": "Liechtenstein",
+   "region": "EUROPA",
+   "v": 84.1,
+   "vs": "84,1",
+   "cat": 3,
+   "rank": 187,
+   "blk": "b_83",
+   "lid": "b_83_1",
+   "seg": 4
+  },
+  {
+   "iso": "ESP",
+   "name": "España",
+   "say": "España",
+   "region": "EUROPA",
+   "v": 84.1,
+   "vs": "84,1",
+   "cat": 3,
+   "rank": 188,
+   "lid": "n_ESP",
+   "seg": 0
+  },
+  {
+   "iso": "SGP",
+   "name": "Singapur",
+   "say": "Singapur",
+   "region": "ASIA",
+   "v": 84.1,
+   "vs": "84,1",
+   "cat": 3,
+   "rank": 189,
+   "lid": "n_SGP",
+   "seg": 0
+  },
+  {
+   "iso": "ITA",
+   "name": "Italia",
+   "say": "Italia",
+   "region": "EUROPA",
+   "v": 84.2,
+   "vs": "84,2",
+   "cat": 3,
+   "rank": 190,
+   "lid": "n_ITA",
+   "seg": 0
+  },
+  {
+   "iso": "AUS",
+   "name": "Australia",
+   "say": "Australia",
+   "region": "OCEANÍA",
+   "v": 84.3,
+   "vs": "84,3",
+   "cat": 3,
+   "rank": 191,
+   "lid": "n_AUS",
+   "seg": 0
+  },
+  {
+   "iso": "CHE",
+   "name": "Suiza",
+   "say": "Suiza",
+   "region": "EUROPA",
+   "v": 84.4,
+   "vs": "84,4",
+   "cat": 3,
+   "rank": 192,
+   "lid": "n_CHE",
+   "seg": 0
+  },
+  {
+   "iso": "AND",
+   "name": "Andorra",
+   "say": "Andorra",
+   "region": "EUROPA",
+   "v": 84.5,
+   "vs": "84,5",
+   "cat": 3,
+   "rank": 193,
+   "lid": "n_AND",
+   "seg": 0
+  },
+  {
+   "iso": "KOR",
+   "name": "Corea del Sur",
+   "say": "Corea del Sur",
+   "region": "ASIA",
+   "v": 84.6,
+   "vs": "84,6",
+   "cat": 3,
+   "rank": 194,
+   "lid": "n_KOR",
+   "seg": 0
+  },
+  {
+   "iso": "JPN",
+   "name": "Japón",
+   "say": "Japón",
+   "region": "ASIA",
+   "v": 85.1,
+   "vs": "85,1",
+   "cat": 3,
+   "rank": 195,
+   "lid": "n_JPN",
+   "seg": 0
+  },
+  {
+   "iso": "SMR",
+   "name": "San Marino",
+   "say": "San Marino",
+   "region": "EUROPA",
+   "v": 86.0,
+   "vs": "86,0",
+   "cat": 3,
+   "rank": 196,
+   "lid": "n_SMR",
+   "seg": 0
+  },
+  {
+   "iso": "MCO",
+   "name": "Mónaco",
+   "say": "Mónaco",
+   "region": "EUROPA",
+   "v": 86.7,
+   "vs": "86,7",
+   "cat": 3,
+   "rank": 197,
+   "lid": "n_MCO",
+   "seg": 0
+  }
+ ],
+ "cats": [
+  26,
+  75,
+  51,
+  45
+ ],
+ "groups": {},
+ "blocks": [
+  {
+   "id": "b_61",
+   "lo": 61,
+   "hi": 63,
+   "label": "DE 61 A 62,9 AÑOS",
+   "members": [
+    "NER",
+    "SLE",
+    "COD",
+    "CIV",
+    "NRU",
+    "LBR"
+   ]
+  },
+  {
+   "id": "b_63",
+   "lo": 63,
+   "hi": 65,
+   "label": "DE 63 A 64,9 AÑOS",
+   "members": [
+    "TGO",
+    "ZWE",
+    "BDI",
+    "MOZ",
+    "KEN",
+    "MDG",
+    "GNQ",
+    "CMR",
+    "SWZ",
+    "GNB"
+   ]
+  },
+  {
+   "id": "b_65",
+   "lo": 65,
+   "hi": 67,
+   "label": "DE 65 A 66,9 AÑOS",
+   "members": [
+    "AGO",
+    "HTI",
+    "GHA",
+    "COG",
+    "GMB",
+    "PNG",
+    "DJI",
+    "ZAF",
+    "AFG",
+    "KIR",
+    "ZMB",
+    "SDN"
+   ]
+  },
+  {
+   "id": "b_67",
+   "lo": 67,
+   "hi": 68,
+   "label": "DE 67 A 67,9 AÑOS",
+   "members": [
+    "MHL",
+    "COM",
+    "MMR",
+    "TUV",
+    "TZA",
+    "FSM",
+    "FJI",
+    "NAM",
+    "MWI"
+   ]
+  },
+  {
+   "id": "b_68",
+   "lo": 68,
+   "hi": 69,
+   "label": "DE 68 A 68,9 AÑOS",
+   "members": [
+    "PAK",
+    "ETH",
+    "TLS",
+    "RWA",
+    "GAB",
+    "UGA"
+   ]
+  },
+  {
+   "id": "b_69",
+   "lo": 69,
+   "hi": 70,
+   "label": "DE 69 A 69,9 AÑOS",
+   "members": [
+    "BOL",
+    "MRT",
+    "SEN",
+    "ERI",
+    "BWA",
+    "PLW",
+    "LAO",
+    "YEM"
+   ]
+  },
+  {
+   "id": "b_70",
+   "lo": 70,
+   "hi": 72,
+   "label": "DE 70 A 71,9 AÑOS",
+   "members": [
+    "PHL",
+    "STP",
+    "TKM",
+    "GUY",
+    "SLB",
+    "KHM",
+    "NPL",
+    "IDN",
+    "MDA",
+    "DMA",
+    "VCT",
+    "JAM"
+   ]
+  },
+  {
+   "id": "b_72",
+   "lo": 72,
+   "hi": 73,
+   "label": "DE 72 A 72,9 AÑOS",
+   "members": [
+    "VUT",
+    "WSM",
+    "KGZ",
+    "EGY",
+    "TJK",
+    "MNG",
+    "KNA",
+    "IRQ",
+    "IND",
+    "SLV",
+    "UZB"
+   ]
+  },
+  {
+   "id": "b_73",
+   "lo": 73,
+   "hi": 74,
+   "label": "DE 73 A 73,9 AÑOS",
+   "members": [
+    "VEN",
+    "GTM",
+    "LCA",
+    "SYC",
+    "HND",
+    "TON",
+    "SYR",
+    "RUS",
+    "BTN",
+    "TTO"
+   ]
+  },
+  {
+   "id": "b_74",
+   "lo": 74,
+   "hi": 75,
+   "label": "DE 74 A 74,9 AÑOS",
+   "members": [
+    "PRK",
+    "SUR",
+    "BLZ",
+    "DOM",
+    "PRY",
+    "KAZ",
+    "AZE"
+   ]
+  },
+  {
+   "id": "b_75",
+   "lo": 75,
+   "hi": 76,
+   "label": "DE 75 A 75,9 AÑOS",
+   "members": [
+    "BLR",
+    "GEO",
+    "BHS",
+    "UKR",
+    "VNM",
+    "LBY",
+    "NIC",
+    "MUS",
+    "BGD",
+    "MEX",
+    "GRD",
+    "BRN",
+    "MAR"
+   ]
+  },
+  {
+   "id": "b_76",
+   "lo": 76,
+   "hi": 77,
+   "label": "DE 76 A 76,9 AÑOS",
+   "members": [
+    "BGR",
+    "ARM",
+    "BRA",
+    "ROU",
+    "LTU",
+    "CPV",
+    "LVA",
+    "BRB",
+    "DZA"
+   ]
+  },
+  {
+   "id": "b_77",
+   "lo": 77,
+   "hi": 78,
+   "label": "DE 77 A 77,9 AÑOS",
+   "members": [
+    "THA",
+    "TUN",
+    "MYS",
+    "SRB",
+    "PSX",
+    "HUN",
+    "MNE",
+    "MKD",
+    "ARG",
+    "ECU"
+   ]
+  },
+  {
+   "id": "b_78",
+   "lo": 78,
+   "hi": 79,
+   "label": "DE 78 A 78,9 AÑOS",
+   "members": [
+    "LKA",
+    "ATG",
+    "LBN",
+    "IRN",
+    "COL",
+    "PER",
+    "JOR",
+    "TUR",
+    "BIH",
+    "KOS",
+    "URY",
+    "CUB",
+    "SVK"
+   ]
+  },
+  {
+   "id": "b_79",
+   "lo": 79,
+   "hi": 80,
+   "label": "DE 79 A 79,9 AÑOS",
+   "members": [
+    "CHN",
+    "HRV",
+    "POL",
+    "SAU",
+    "EST",
+    "USA"
+   ]
+  },
+  {
+   "id": "b_80",
+   "lo": 80,
+   "hi": 82,
+   "label": "DE 80 A 81,9 AÑOS",
+   "members": [
+    "ALB",
+    "PAN",
+    "CZE",
+    "OMN",
+    "KWT",
+    "TWN",
+    "CRI",
+    "CHL",
+    "MDV",
+    "BHR",
+    "GBR",
+    "DEU"
+   ]
+  },
+  {
+   "id": "b_82",
+   "lo": 82,
+   "hi": 83,
+   "label": "DE 82 A 82,9 AÑOS",
+   "members": [
+    "SVN",
+    "CYP",
+    "DNK",
+    "GRC",
+    "FIN",
+    "AUT",
+    "NZL",
+    "BEL",
+    "NLD",
+    "LUX",
+    "QAT",
+    "PRT",
+    "ISR",
+    "IRL"
+   ]
+  },
+  {
+   "id": "b_83",
+   "lo": 83,
+   "hi": 85,
+   "label": "DE 83 A 84,9 AÑOS",
+   "members": [
+    "CAN",
+    "ISL",
+    "ARE",
+    "VAT",
+    "FRA",
+    "SWE",
+    "NOR",
+    "MLT",
+    "LIE"
+   ]
+  }
+ ],
+ "specials": [
+  {
+   "id": "spA",
+   "after": "NGA",
+   "type": "child",
+   "badge": "¿POR QUÉ TAN POCO?",
+   "ids": [
+    "spAa"
+   ]
+  },
+  {
+   "id": "spB",
+   "after": "ZAF",
+   "type": "hiv",
+   "badge": "¿SABÍAS QUE...?",
+   "ids": [
+    "spBa"
+   ]
+  },
+  {
+   "id": "spC",
+   "after": "IND",
+   "type": "then",
+   "badge": "ASÍ HA CAMBIADO",
+   "ids": [
+    "spCa"
+   ]
+  },
+  {
+   "id": "spD",
+   "after": "RUS",
+   "type": "gap",
+   "badge": "ELLAS VIVEN MÁS",
+   "ids": [
+    "spDa"
+   ]
+  },
+  {
+   "id": "spE",
+   "after": "CRI",
+   "type": "versus",
+   "badge": "MÁS CON MENOS",
+   "ids": [
+    "spEa"
+   ]
+  },
+  {
+   "id": "spG",
+   "after": "FRA",
+   "type": "record",
+   "badge": "EL RÉCORD",
+   "ids": [
+    "spGa"
+   ]
+  },
+  {
+   "id": "spH",
+   "after": "ESP",
+   "type": "future",
+   "badge": "¿EL NÚMERO UNO?",
+   "ids": [
+    "spHa"
+   ]
+  },
+  {
+   "id": "spF",
+   "after": "JPN",
+   "type": "blue",
+   "badge": "LAS ZONAS AZULES",
+   "ids": [
+    "spFa"
+   ]
+  }
+ ]
+}
