@@ -1,0 +1,146 @@
+{
+ "AT": {
+  "A": {
+   "Cristiano Ronaldo": 518.0,
+   "Lionel Messi": 500.0,
+   "Lamine Yamal": 286.0,
+   "Kylian Mbappé": 204.0,
+   "Erling Haaland": 315.0
+  },
+  "B": {
+   "Cristiano Ronaldo": 1264.0,
+   "Neymar": 272.0,
+   "Mohamed Salah": 140.0,
+   "Vinícius Júnior": 132.0,
+   "Harry Kane": 329.0
+  }
+ },
+ "SI": {
+  "A": {
+   "Cristiano Ronaldo": 693.0,
+   "Lionel Messi": 667.0,
+   "Lamine Yamal": 300.0,
+   "Kylian Mbappé": 317.0,
+   "Erling Haaland": 312.0
+  },
+  "B": {
+   "Cristiano Ronaldo": 1395.0,
+   "Neymar": 330.0,
+   "Mohamed Salah": 92.0,
+   "Vinícius Júnior": 122.0,
+   "Harry Kane": 137.0
+  }
+ },
+ "GD": {
+  "A": {
+   "Cristiano Ronaldo": 288.0,
+   "Lionel Messi": 494.0,
+   "Lamine Yamal": 51.0,
+   "Kylian Mbappé": 55.0,
+   "Erling Haaland": 163.0
+  },
+  "B": {
+   "Lionel Messi": 494.0,
+   "Neymar": 54.0,
+   "Mohamed Salah": 0.0,
+   "Vinícius Júnior": 0.0,
+   "Harry Kane": 34.0
+  }
+ },
+ "JP": {
+  "A": {
+   "Cristiano Ronaldo": 437.0,
+   "Lionel Messi": 542.0,
+   "Lamine Yamal": 176.0,
+   "Kylian Mbappé": 207.0,
+   "Erling Haaland": 334.0
+  },
+  "B": {
+   "Lionel Messi": 771.0,
+   "Neymar": 285.0,
+   "Mohamed Salah": 47.0,
+   "Vinícius Júnior": 86.0,
+   "Harry Kane": 84.0
+  }
+ },
+ "ME": {
+  "A": {
+   "Cristiano Ronaldo": 838.0,
+   "Lionel Messi": 718.0,
+   "Lamine Yamal": 239.0,
+   "Kylian Mbappé": 251.0,
+   "Erling Haaland": 257.0
+  },
+  "B": {
+   "Cristiano Ronaldo": 1025.0,
+   "Neymar": 152.0,
+   "Mohamed Salah": 25.0,
+   "Vinícius Júnior": 51.0,
+   "Harry Kane": 31.0
+  }
+ },
+ "PL": {
+  "A": {
+   "Cristiano Ronaldo": 675.0,
+   "Lionel Messi": 575.0,
+   "Lamine Yamal": 307.0,
+   "Kylian Mbappé": 299.0,
+   "Erling Haaland": 312.0
+  },
+  "B": {
+   "Cristiano Ronaldo": 1356.0,
+   "Neymar": 318.0,
+   "Mohamed Salah": 108.0,
+   "Vinícius Júnior": 177.0,
+   "Harry Kane": 223.0
+  }
+ },
+ "LC": {
+  "A": {
+   "Cristiano Ronaldo": 485.0,
+   "Lionel Messi": 446.0,
+   "Lamine Yamal": 154.0,
+   "Kylian Mbappé": 140.0,
+   "Erling Haaland": 72.0
+  },
+  "B": {
+   "Cristiano Ronaldo": 678.0,
+   "Neymar": 71.0,
+   "Mohamed Salah": 0.0,
+   "Vinícius Júnior": 104.0,
+   "Harry Kane": 0.0
+  }
+ },
+ "XK": {
+  "A": {
+   "Cristiano Ronaldo": 1406.0,
+   "Lionel Messi": 1077.0,
+   "Lamine Yamal": 532.0,
+   "Kylian Mbappé": 642.0,
+   "Erling Haaland": 229.0
+  },
+  "B": {
+   "Cristiano Ronaldo": 1462.0,
+   "Neymar": 213.0,
+   "Mohamed Salah": 46.0,
+   "Vinícius Júnior": 60.0,
+   "Harry Kane": 80.0
+  }
+ },
+ "TW": {
+  "A": {
+   "Cristiano Ronaldo": 328.0,
+   "Lionel Messi": 444.0,
+   "Lamine Yamal": 122.0,
+   "Kylian Mbappé": 205.0,
+   "Erling Haaland": 340.0
+  },
+  "B": {
+   "Lionel Messi": 681.0,
+   "Neymar": 237.0,
+   "Mohamed Salah": 23.0,
+   "Vinícius Júnior": 34.0,
+   "Harry Kane": 63.0
+  }
+ }
+}
