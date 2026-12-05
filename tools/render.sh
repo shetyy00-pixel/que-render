@@ -25,7 +25,7 @@ for d in $PROJ $EXTRA; do
   b=$(basename $d); DIRS="$DIRS,$b"
   mkdir -p $R/dirs/$b
   tar -C $d --exclude='.git' --exclude='out/gh_*' --exclude='*.mp4' --exclude='*.mov' --exclude='*.wav' \
-      --exclude='*.mp3' --exclude='*.m4a' --exclude='__pycache__' --exclude='node_modules' -cf - . | tar -C $R/dirs/$b -xf -
+      --exclude='*.mp3' --exclude='*.m4a' --exclude='map*.npy' --exclude='ne1.*' --exclude='__pycache__' --exclude='node_modules' -cf - . | tar -C $R/dirs/$b -xf -
 done
 DIRS=${DIRS#,}
 # GitHub no admite archivos de más de 100 MB: se trocean y el workflow los vuelve a unir
