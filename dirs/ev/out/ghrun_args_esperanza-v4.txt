@@ -1,1 +1,0 @@
-47364034689 39902 out/audio.wav out/Cuanto_se_vive_en_cada_pais.mp4 20 esperanza-v4-1204-1522 /home/claude/ev 60 ev,qt,gcd tools/render_ev.py 2
