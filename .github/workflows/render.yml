@@ -119,7 +119,8 @@ jobs:
           [ "$n" = "$(( E - S + 1 ))" ] || { echo "::error::el tramo tiene $n fotogramas"; exit 1; }
           # cifrado: solo quien tiene la clave privada puede abrir el vídeo
           openssl rand -hex 32 > k.txt
-          openssl pkeyutl -encrypt -pubin -inkey render_pub.pem -in k.txt -out k.enc
+          PUB=dirs/$MAIN/.render_pub.pem; [ -f $PUB ] || PUB=render_pub.pem
+          openssl pkeyutl -encrypt -pubin -inkey $PUB -in k.txt -out k.enc
           openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt -in seg.mp4 -out seg.bin
           rm -f k.txt seg.mp4
           mkdir -p out/seg-$I && mv seg.bin k.enc out/seg-$I/ && echo "$S $E" > out/seg-$I/range.txt
