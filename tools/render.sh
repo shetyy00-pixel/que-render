@@ -14,10 +14,14 @@ NAME=$1; PROJ=${2%/}; SCRIPT=$3; TOTAL=$4; AUDIO=$5; OUT=$6
 [ -n "$OUT" ] || { echo "Uso: render.sh NOMBRE PROYECTO SCRIPT FOTOGRAMAS AUDIO SALIDA [JOBS]"; exit 2; }
 JOBS=${7:-$(python3 -c "print(max(4,min(20,round($TOTAL/1500))))")}
 FPS=${FPS:-60}; PAR=${PAR:-2}
-REPO=${REPO:-shetyy00-pixel/que-render}; BR=${BR:-codigo}
+# cada vídeo en su propia rama (codigo-NOMBRE), así dos sesiones no se pisan el código ni la clave
+REPO=${REPO:-shetyy00-pixel/que-render}; BR=${BR:-codigo-$NAME}
 R=${R:-/home/claude/que-render}
 [ -d $R/.git ] || git clone -q https://github.com/$REPO $R
-cd $R; if git fetch -q --depth 1 origin "+refs/heads/$BR:refs/remotes/origin/$BR" 2>/dev/null; then git checkout -q -B $BR origin/$BR; else git checkout -q -B $BR; fi
+cd $R; git fetch -q --depth 1 origin "+refs/heads/codigo:refs/remotes/origin/codigo"
+if git fetch -q --depth 1 origin "+refs/heads/$BR:refs/remotes/origin/$BR" 2>/dev/null; then git checkout -q -B $BR origin/$BR; else git checkout -q -B $BR origin/codigo; fi
+# los workflows siempre al día con los de codigo
+git checkout -q origin/codigo -- .github/workflows 2>/dev/null || true
 echo "[1/3] Sincronizando código ($NAME: $TOTAL fotogramas, $JOBS máquinas)"
 rm -rf $R/dirs; mkdir -p $R/dirs
 DIRS=""
@@ -28,6 +32,8 @@ for d in $PROJ $EXTRA; do
       --exclude='*.mp3' --exclude='*.m4a' --exclude='map*.npy' --exclude='ne1.*' --exclude='__pycache__' --exclude='node_modules' -cf - . | tar -C $R/dirs/$b -xf -
 done
 DIRS=${DIRS#,}
+# clave pública de ESTA sesión dentro de la carpeta del proyecto (el workflow la usa antes que render_pub.pem)
+openssl pkey -in ~/.quetiene/render_priv.pem -pubout -out $R/dirs/$(basename $PROJ)/.render_pub.pem
 # GitHub no admite archivos de más de 100 MB: se trocean y el workflow los vuelve a unir
 find $R/dirs -type f -size +90M | while read f; do split -b 90M -d -a 3 "$f" "$f.part-"; rm "$f"; done
 [ -f $R/deps.txt ] || printf 'numpy\nopencv-python-headless\npillow\nshapely\nscipy\ntifffile\nimagecodecs\ncairosvg\nsoundfile\n' > $R/deps.txt
@@ -44,6 +50,6 @@ sleep 12
 RUN=$(gh api "repos/$REPO/actions/workflows/render.yml/runs?per_page=1&branch=$BR" -q '.workflow_runs[0].id')
 mkdir -p $PROJ/out
 echo "$RUN $TOTAL $AUDIO $OUT $JOBS $TAG $PROJ $FPS $DIRS $SCRIPT $PAR" > $PROJ/out/ghrun_args_$NAME.txt
-mkdir -p ~/.quetiene && echo "$PROJ" > ~/.quetiene/proj_$NAME
+mkdir -p ~/.quetiene && echo "$PROJ" > ~/.quetiene/proj_$NAME && echo "$BR" > ~/.quetiene/br_$NAME
 echo "[3/3] RUN $RUN  TAG $TAG  -> argumentos en $PROJ/out/ghrun_args_$NAME.txt"
 echo "Siguiente: estado.sh $NAME (progreso) y fetch.sh $NAME (descarga y QA)"
