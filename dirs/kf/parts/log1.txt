@@ -1,0 +1,42 @@
+5679 1.013 s/f
+5979 0.413 s/f
+6279 0.402 s/f
+6579 0.499 s/f
+6879 0.483 s/f
+7179 0.467 s/f
+7479 0.459 s/f
+7779 0.449 s/f
+8079 0.441 s/f
+8379 0.434 s/f
+8679 0.431 s/f
+8979 0.435 s/f
+9279 0.431 s/f
+9579 0.428 s/f
+Traceback (most recent call last):
+  File "/home/claude/kf/tools/render_kf.py", line 1085, in <module>
+    p.stdin.write(frame(fr / FPS).tobytes())
+                  ~~~~~^^^^^^^^^^
+  File "/home/claude/kf/tools/render_kf.py", line 1067, in frame
+    special_hud(t, base, cam)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/claude/kf/tools/render_kf.py", line 788, in special_hud
+    panel(lay, (460, 770, 1460, 1020), pn, back((t - sp['t0'] - 0.3) / 0.4))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/kf/tools/render_kf.py", line 274, in panel
+    def panel(base, box, draw, ap): scaled_layer(base, draw, box, max(0.01, ap))
+                                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/kf/tools/render_kf.py", line 268, in scaled_layer
+    lay = Image.new('RGBA', (x1 - x0 + 40, y1 - y0 + 40), (0, 0, 0, 0)); draw_fn(lay, 20, 20)
+                                                                         ~~~~~~~^^^^^^^^^^^^^
+  File "/home/claude/kf/tools/render_kf.py", line 786, in pn
+    if u2 > 0: txt(dd, (ox + 40, oy + 200), '×4 ESTADOS UNIDOS', font(int(34 * min(1.1, u2))), INK, 'lm')
+                                                                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/kf/tools/render_kf.py", line 130, in font
+    f = ImageFont.truetype(FONT, size); f.set_variation_by_name(weight); return f
+  File "/usr/local/lib/python3.13/site-packages/PIL/ImageFont.py", line 891, in truetype
+    return freetype(font)
+  File "/usr/local/lib/python3.13/site-packages/PIL/ImageFont.py", line 888, in freetype
+    return FreeTypeFont(font, size, index, encoding, layout_engine)
+  File "/usr/local/lib/python3.13/site-packages/PIL/ImageFont.py", line 264, in __init__
+    raise ValueError(msg)
+ValueError: font size must be greater than 0, not 0

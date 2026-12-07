@@ -1,0 +1,2952 @@
+{
+ "order": [
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+  "n_ESP",
+  "c_ESP",
+  "n_PRT",
+  "n_FRA",
+  "n_GBR",
+  "r_NOR",
+  "n_NOR",
+  "n_DNK",
+  "n_NLD",
+  "r_BNL",
+  "n_DEU",
+  "n_ITA",
+  "n_MLT",
+  "n_POL",
+  "n_CZE",
+  "n_HUN",
+  "r_BAL",
+  "n_ROU",
+  "r_BAT",
+  "n_UKR",
+  "n_RUS",
+  "s_RUS",
+  "n_CYP",
+  "g_EUR",
+  "n_TUR",
+  "r_CAU",
+  "r_CAS",
+  "n_IRN",
+  "r_ORI",
+  "n_SAU",
+  "r_GOL",
+  "n_BHR",
+  "n_IND",
+  "r_SAS",
+  "n_CHN",
+  "s_CHN",
+  "n_MNG",
+  "n_PRK",
+  "c_PRK",
+  "n_KOR",
+  "n_JPN",
+  "s_JPN",
+  "n_TWN",
+  "n_THA",
+  "r_IND",
+  "n_MYS",
+  "n_SGP",
+  "s_SGP",
+  "r_ISL",
+  "g_ASI",
+  "n_USA",
+  "s_USA",
+  "n_CAN",
+  "n_MEX",
+  "c_MEX",
+  "r_CAM",
+  "n_CRI",
+  "n_PAN",
+  "n_CUB",
+  "r_ESP2",
+  "n_JAM",
+  "n_TTO",
+  "r_ANT",
+  "n_BRB",
+  "n_COL",
+  "r_NSA",
+  "n_ECU",
+  "n_PER",
+  "n_BRA",
+  "n_ARG",
+  "c_ARG",
+  "n_CHL",
+  "r_SUR",
+  "n_AUS",
+  "n_NZL",
+  "n_FJI",
+  "g_OCE",
+  "n_EGY",
+  "r_NAF",
+  "r_ESA",
+  "n_NGA",
+  "r_WAF",
+  "r_SAF",
+  "n_ZAF",
+  "s_ZAF",
+  "r_ENC",
+  "n_MUS",
+  "g_AFR",
+  "s_rank",
+  "e1",
+  "e2",
+  "e3"
+ ],
+ "lines": {
+  "h1": {
+   "id": "h1",
+   "text": "¿Cómo sería el mundo si cada país midiera según sus KFC?",
+   "say": "¿Cómo sería el mundo si cada país midiera según sus Ka Efe Ce?",
+   "who": null,
+   "kind": "h"
+  },
+  "h2": {
+   "id": "h2",
+   "text": "China se haría seis veces más grande... y Rusia, el país más grande del planeta, desaparecería.",
+   "say": "China se haría seis veces más grande... y Rusia, el país más grande del planeta, desaparecería.",
+   "who": null,
+   "kind": "h"
+  },
+  "h3": {
+   "id": "h3",
+   "text": "Y te adelanto algo: hay un país diminuto que se haría casi quinientas veces más grande.",
+   "say": "Y te adelanto algo: hay un país diminuto que se haría casi quinientas veces más grande.",
+   "who": null,
+   "kind": "h"
+  },
+  "h4": {
+   "id": "h4",
+   "text": "Hoy vamos país por país: cuántos KFC tiene, a cuánta gente le toca cada uno... y si crece, encoge o desaparece. ¡Empezamos!",
+   "say": "Hoy vamos país por país: cuántos Ka Efe Ce tiene, a cuánta gente le toca cada uno... y si crece, encoge o desaparece. ¡Empezamos!",
+   "who": null,
+   "kind": "h"
+  },
+  "n_ESP": {
+   "id": "n_ESP",
+   "text": "España: 307 KFC. Uno cada 160.000 personas. Y crece: dos veces y media más grande.",
+   "say": "España: trescientos siete Ka Efe Ce. Uno cada ciento sesenta mil personas. Y crece: dos veces y media más grande.",
+   "who": null,
+   "kind": "n"
+  },
+  "c_ESP": {
+   "id": "c_ESP",
+   "text": "¡Pues yo sigo prefiriendo el pollo de mi abuela, tío!",
+   "say": "¡Pues yo sigo prefiriendo el pollo de mi abuela, tío!",
+   "who": "ESP",
+   "kind": "c"
+  },
+  "n_PRT": {
+   "id": "n_PRT",
+   "text": "Portugal: 82. Uno cada 130.000 personas: le tocan más que a España. Crece casi cuatro veces.",
+   "say": "Portugal: ochenta y dos. Uno cada ciento treinta mil personas: le tocan más que a España. Crece casi cuatro veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_FRA": {
+   "id": "n_FRA",
+   "text": "Francia: 402. Uno cada 170.000. Y crece tres veces. Llegó en 1991, cerró todos al año siguiente... y volvió en 2001.",
+   "say": "Francia: cuatrocientos dos. Uno cada ciento setenta mil. Y crece tres veces. Llegó en mil novecientos noventa y uno, cerró todos al año siguiente... y volvió en dos mil uno.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_GBR": {
+   "id": "n_GBR",
+   "text": "Reino Unido: 994, casi mil. Uno cada 70.000 personas, y crece diecisiete veces. Fue el primer país de Europa con KFC, en 1965.",
+   "say": "Reino Unido: novecientos noventa y cuatro, casi mil. Uno cada setenta mil personas, y crece diecisiete veces. Fue el primer país de Europa con Ka Efe Ce, en mil novecientos sesenta y cinco.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_NOR": {
+   "id": "r_NOR",
+   "text": "Ráfaga del norte: Irlanda, 35: crece. Islandia, 8: encoge. Suecia, 25: encoge. Finlandia, 8: encoge.",
+   "say": "Ráfaga del norte: Irlanda, treinta y cinco: crece. Islandia, ocho: encoge. Suecia, veinticinco: encoge. Finlandia, ocho: encoge.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_NOR": {
+   "id": "n_NOR",
+   "text": "Noruega: uno. Un solo KFC para cinco millones y medio de personas. Abrió en noviembre de 2026... y Noruega se queda casi en nada.",
+   "say": "Noruega: uno. Un solo Ka Efe Ce para cinco millones y medio de personas. Abrió en noviembre de dos mil veintiséis... y Noruega se queda casi en nada.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_DNK": {
+   "id": "n_DNK",
+   "text": "Dinamarca: también uno. En 2025 cerraron los once que tenía por problemas de higiene, y este año ha vuelto a abrir uno. Uno cada seis millones de daneses.",
+   "say": "Dinamarca: también uno. En dos mil veinticinco cerraron los once que tenía por problemas de higiene, y este año ha vuelto a abrir uno. Uno cada seis millones de daneses.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_NLD": {
+   "id": "n_NLD",
+   "text": "Países Bajos: 96. Crece más de nueve veces.",
+   "say": "Países Bajos: noventa y seis. Crece más de nueve veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_BNL": {
+   "id": "r_BNL",
+   "text": "Ráfaga alpina y del Benelux: Bélgica, 21: crece. Luxemburgo, 2: crece. Suiza, 17: crece. Y Austria, 24: crece.",
+   "say": "Ráfaga alpina y del Benelux: Bélgica, veintiuno: crece. Luxemburgo, dos: crece. Suiza, diecisiete: crece. Y Austria, veinticuatro: crece.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_DEU": {
+   "id": "n_DEU",
+   "text": "Alemania: 216. Uno cada 387.000 personas. Y crece dos veces y media. Fue el primer país de Europa continental con KFC, en 1968.",
+   "say": "Alemania: doscientos dieciséis. Uno cada trescientos ochenta y siete mil personas. Y crece dos veces y media. Fue el primer país de Europa continental con Ka Efe Ce, en mil novecientos sesenta y ocho.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_ITA": {
+   "id": "n_ITA",
+   "text": "Italia: 159. Uno cada 370.000. Crece el doble. Abrió uno en 1975, cerró... y no volvió hasta 2014.",
+   "say": "Italia: ciento cincuenta y nueve. Uno cada trescientos setenta mil. Crece el doble. Abrió uno en mil novecientos setenta y cinco, cerró... y no volvió hasta dos mil catorce.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_MLT": {
+   "id": "n_MLT",
+   "text": "Malta: solo 4. Pero es tan pequeña que crece ¡cincuenta y dos veces!",
+   "say": "Malta: solo cuatro. Pero es tan pequeña que crece ¡cincuenta y dos veces!",
+   "who": null,
+   "kind": "n"
+  },
+  "n_POL": {
+   "id": "n_POL",
+   "text": "Polonia: 315, más que Alemania e Italia. Uno cada 116.000 personas. Crece cuatro veces.",
+   "say": "Polonia: trescientos quince, más que Alemania e Italia. Uno cada ciento dieciséis mil personas. Crece cuatro veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_CZE": {
+   "id": "n_CZE",
+   "text": "Chequia: 138. Uno cada 79.000. Crece siete veces.",
+   "say": "Chequia: ciento treinta y ocho. Uno cada setenta y nueve mil. Crece siete veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_HUN": {
+   "id": "n_HUN",
+   "text": "Hungría: 106. Uno cada 90.000. Crece casi cinco veces.",
+   "say": "Hungría: ciento seis. Uno cada noventa mil. Crece casi cinco veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_BAL": {
+   "id": "r_BAL",
+   "text": "Ráfaga del centro y los Balcanes: Eslovaquia, 17. Eslovenia, 5. Croacia, 15. Serbia, 22. Kosovo, 13. Macedonia del Norte, 8. Albania, 11. Y Bulgaria, 40. Todos crecen. Bosnia, 6, y Grecia, 22, encogen.",
+   "say": "Ráfaga del centro y los Balcanes: Eslovaquia, diecisiete. Eslovenia, cinco. Croacia, quince. Serbia, veintidós. Kosovo, trece. Macedonia del Norte, ocho. Albania, once. Y Bulgaria, cuarenta. Todos crecen. Bosnia, seis, y Grecia, veintidós, encogen.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_ROU": {
+   "id": "n_ROU",
+   "text": "Rumanía: 112. Uno cada 170.000. Crece casi el doble.",
+   "say": "Rumanía: ciento doce. Uno cada ciento setenta mil. Crece casi el doble.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_BAT": {
+   "id": "r_BAT",
+   "text": "Ráfaga del este: Lituania, 12. Letonia, 8. Estonia, 10. Moldavia, 4. Todos encogen. Y Bielorrusia, 91: crece.",
+   "say": "Ráfaga del este: Lituania, doce. Letonia, ocho. Estonia, diez. Moldavia, cuatro. Todos encogen. Y Bielorrusia, noventa y uno: crece.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_UKR": {
+   "id": "n_UKR",
+   "text": "Ucrania: 72. Uno cada 540.000. Encoge a la mitad.",
+   "say": "Ucrania: setenta y dos. Uno cada quinientos cuarenta mil. Encoge a la mitad.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_RUS": {
+   "id": "n_RUS",
+   "text": "Rusia: cero. ¡Desaparece!",
+   "say": "Rusia: cero. ¡Desaparece!",
+   "who": null,
+   "kind": "n"
+  },
+  "s_RUS": {
+   "id": "s_RUS",
+   "text": "¿Sabías que KFC llegó a tener más de mil restaurantes en Rusia? En 2023 se marchó, y los mismos locales siguen abiertos con otro nombre: Rostic's. Mismo pollo, otro cartel.",
+   "say": "¿Sabías que Ka Efe Ce llegó a tener más de mil restaurantes en Rusia? En dos mil veintitrés se marchó, y los mismos locales siguen abiertos con otro nombre: Róstics. Mismo pollo, otro cartel.",
+   "who": null,
+   "kind": "s"
+  },
+  "n_CYP": {
+   "id": "n_CYP",
+   "text": "Chipre: 26. Uno cada 53.000. Crece once veces.",
+   "say": "Chipre: veintiséis. Uno cada cincuenta y tres mil. Crece once veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "g_EUR": {
+   "id": "g_EUR",
+   "text": "Y en Europa desaparecen: Andorra, que cerró el suyo en 2014, Mónaco, Liechtenstein, San Marino, Montenegro y el Vaticano.",
+   "say": "Y en Europa desaparecen: Andorra, que cerró el suyo en dos mil catorce, Mónaco, Liechtenstein, San Marino, Montenegro y el Vaticano.",
+   "who": null,
+   "kind": "g"
+  },
+  "n_TUR": {
+   "id": "n_TUR",
+   "text": "Turquía: 36. En enero de 2025 cerró los doscientos ochenta y tres que tenía... y ha vuelto a empezar casi de cero. Encoge a una quinta parte.",
+   "say": "Turquía: treinta y seis. En enero de dos mil veinticinco cerró los doscientos ochenta y tres que tenía... y ha vuelto a empezar casi de cero. Encoge a una quinta parte.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_CAU": {
+   "id": "r_CAU",
+   "text": "Ráfaga del Cáucaso: Georgia, 20. Armenia, 14. Azerbaiyán, 31. Los tres crecen.",
+   "say": "Ráfaga del Cáucaso: Georgia, veinte. Armenia, catorce. Azerbaiyán, treinta y uno. Los tres crecen.",
+   "who": null,
+   "kind": "r"
+  },
+  "r_CAS": {
+   "id": "r_CAS",
+   "text": "Asia Central: Kazajistán, 70. Uzbekistán, 27. Kirguistán, 20. Tayikistán, 9. Todos encogen. Y Turkmenistán y Afganistán: desaparecen.",
+   "say": "Asia Central: Kazajistán, setenta. Uzbekistán, veintisiete. Kirguistán, veinte. Tayikistán, nueve. Todos encogen. Y Turkmenistán y Afganistán: desaparecen.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_IRN": {
+   "id": "n_IRN",
+   "text": "Irán: cero. Desaparece. Tenía KFC... hasta la revolución de 1979.",
+   "say": "Irán: cero. Desaparece. Tenía Ka Efe Ce... hasta la revolución de mil novecientos setenta y nueve.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_ORI": {
+   "id": "r_ORI",
+   "text": "Oriente Próximo: Irak, 20: encoge. Siria, cero: se fue en 2013, en plena guerra. Líbano, 23. Israel, 19. Palestina, 15. Y Jordania, 27. Esos cuatro, crecen.",
+   "say": "Oriente Próximo: Irak, veinte: encoge. Siria, cero: se fue en dos mil trece, en plena guerra. Líbano, veintitrés. Israel, diecinueve. Palestina, quince. Y Jordania, veintisiete. Esos cuatro, crecen.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_SAU": {
+   "id": "n_SAU",
+   "text": "Arabia Saudí: 220. Uno cada 168.000 personas. Pero el país es tan grande que encoge a menos de la mitad.",
+   "say": "Arabia Saudí: doscientos veinte. Uno cada ciento sesenta y ocho mil personas. Pero el país es tan grande que encoge a menos de la mitad.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_GOL": {
+   "id": "r_GOL",
+   "text": "Ráfaga del Golfo: Kuwait, 66. Catar, 39. Emiratos, 151. Todos crecen más de siete veces. Omán, 36: encoge. Y Yemen: un solo KFC, en Saná.",
+   "say": "Ráfaga del Golfo: Kuwait, sesenta y seis. Catar, treinta y nueve. Emiratos, ciento cincuenta y uno. Todos crecen más de siete veces. Omán, treinta y seis: encoge. Y Yemen: un solo Ka Efe Ce, en Saná.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_BHR": {
+   "id": "n_BHR",
+   "text": "Baréin: 24. Y como es una isla diminuta... ¡crece ciento veintiocho veces!",
+   "say": "Baréin: veinticuatro. Y como es una isla diminuta... ¡crece ciento veintiocho veces!",
+   "who": null,
+   "kind": "n"
+  },
+  "n_IND": {
+   "id": "n_IND",
+   "text": "India: 1.187. Muchísimos... pero para mil cuatrocientos millones de personas: uno cada 1,2 millones. Aun así, crece un poco.",
+   "say": "India: mil ciento ochenta y siete. Muchísimos... pero para mil cuatrocientos millones de personas: uno cada uno coma dos millones. Aun así, crece un poco.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_SAS": {
+   "id": "r_SAS",
+   "text": "Sur de Asia: Pakistán, 152: encoge. Nepal, 32: encoge. Bangladés, 47: crece. Sri Lanka, 62: crece. Maldivas, uno, en el aeropuerto: crece. Y Bután: desaparece.",
+   "say": "Sur de Asia: Pakistán, ciento cincuenta y dos: encoge. Nepal, treinta y dos: encoge. Bangladés, cuarenta y siete: crece. Sri Lanka, sesenta y dos: crece. Maldivas, uno, en el aeropuerto: crece. Y Bután: desaparece.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_CHN": {
+   "id": "n_CHN",
+   "text": "China: 14.307 KFC. Uno cada 98.000 personas. Y crece seis veces.",
+   "say": "China: catorce mil trescientos siete Ka Efe Ce. Uno cada noventa y ocho mil personas. Y crece seis veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "s_CHN": {
+   "id": "s_CHN",
+   "text": "Casi la mitad de todos los KFC del planeta están en China: el cuarenta y cuatro por ciento. Cuatro veces más que en Estados Unidos, donde nació. Y abre más de mil nuevos cada año.",
+   "say": "Casi la mitad de todos los Ka Efe Ce del planeta están en China: el cuarenta y cuatro por ciento. Cuatro veces más que en Estados Unidos, donde nació. Y abre más de mil nuevos cada año.",
+   "who": null,
+   "kind": "s"
+  },
+  "n_MNG": {
+   "id": "n_MNG",
+   "text": "Mongolia: 12. Encoge casi hasta desaparecer.",
+   "say": "Mongolia: doce. Encoge casi hasta desaparecer.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_PRK": {
+   "id": "n_PRK",
+   "text": "Corea del Norte: cero. Desaparece.",
+   "say": "Corea del Norte: cero. Desaparece.",
+   "who": null,
+   "kind": "n"
+  },
+  "c_PRK": {
+   "id": "c_PRK",
+   "text": "¿Pollo frito americano? Aquí no, gracias.",
+   "say": "¿Pollo frito americano? Aquí no, gracias.",
+   "who": "PRK",
+   "kind": "c"
+  },
+  "n_KOR": {
+   "id": "n_KOR",
+   "text": "Corea del Sur: 190. Crece casi ocho veces.",
+   "say": "Corea del Sur: ciento noventa. Crece casi ocho veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_JPN": {
+   "id": "n_JPN",
+   "text": "Japón: 1.277. Uno cada 97.000. Y crece catorce veces.",
+   "say": "Japón: mil doscientos setenta y siete. Uno cada noventa y siete mil. Y crece catorce veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "s_JPN": {
+   "id": "s_JPN",
+   "text": "En Japón, cenar KFC en Navidad es tradición desde 1974. Millones de familias encargan su cubo con semanas de antelación... y las colas en Nochebuena son de horas.",
+   "say": "En Japón, cenar Ka Efe Ce en Navidad es tradición desde mil novecientos setenta y cuatro. Millones de familias encargan su cubo con semanas de antelación... y las colas en Nochebuena son de horas.",
+   "who": null,
+   "kind": "s"
+  },
+  "n_TWN": {
+   "id": "n_TWN",
+   "text": "Taiwán: 153. Crece diecisiete veces.",
+   "say": "Taiwán: ciento cincuenta y tres. Crece diecisiete veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_THA": {
+   "id": "n_THA",
+   "text": "Tailandia: 717. Uno cada 100.000 personas. Crece casi seis veces.",
+   "say": "Tailandia: setecientos diecisiete. Uno cada cien mil personas. Crece casi seis veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_IND": {
+   "id": "r_IND",
+   "text": "Ráfaga de Indochina: Birmania, 36. Camboya, 13. Los dos encogen. Vietnam, 136: crece. Y Laos: desaparece.",
+   "say": "Ráfaga de Indochina: Birmania, treinta y seis. Camboya, trece. Los dos encogen. Vietnam, ciento treinta y seis: crece. Y Laos: desaparece.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_MYS": {
+   "id": "n_MYS",
+   "text": "Malasia: 770. Uno cada 47.000 personas. Crece nueve veces y media.",
+   "say": "Malasia: setecientos setenta. Uno cada cuarenta y siete mil personas. Crece nueve veces y media.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_SGP": {
+   "id": "n_SGP",
+   "text": "Singapur: 84. Uno cada 73.000. Y como es una ciudad entera de solo setecientos kilómetros cuadrados...",
+   "say": "Singapur: ochenta y cuatro. Uno cada setenta y tres mil. Y como es una ciudad entera de solo setecientos kilómetros cuadrados...",
+   "who": null,
+   "kind": "n"
+  },
+  "s_SGP": {
+   "id": "s_SGP",
+   "text": "¡Crece cuatrocientas ochenta y tres veces! El que más crece de todo el mundo.",
+   "say": "¡Crece cuatrocientas ochenta y tres veces! El que más crece de todo el mundo.",
+   "who": null,
+   "kind": "s"
+  },
+  "r_ISL": {
+   "id": "r_ISL",
+   "text": "Ráfaga de las islas: Brunéi, 17: uno cada 27.000 personas, crece doce veces. Filipinas, 332: crece cuatro veces. E Indonesia, 690: crece.",
+   "say": "Ráfaga de las islas: Brunéi, diecisiete: uno cada veintisiete mil personas, crece doce veces. Filipinas, trescientos treinta y dos: crece cuatro veces. E Indonesia, seiscientos noventa: crece.",
+   "who": null,
+   "kind": "r"
+  },
+  "g_ASI": {
+   "id": "g_ASI",
+   "text": "Y en Asia desaparecen también: Timor Oriental.",
+   "say": "Y en Asia desaparecen también: Timor Oriental.",
+   "who": null,
+   "kind": "g"
+  },
+  "n_USA": {
+   "id": "n_USA",
+   "text": "Estados Unidos: 3.424. Uno cada 100.000 personas. Y crece una vez y media.",
+   "say": "Estados Unidos: tres mil cuatrocientos veinticuatro. Uno cada cien mil personas. Y crece una vez y media.",
+   "who": null,
+   "kind": "n"
+  },
+  "s_USA": {
+   "id": "s_USA",
+   "text": "Aquí nació todo: el coronel Sanders empezó a vender su pollo en una gasolinera de Kentucky en 1930. Pero hoy en Estados Unidos cierran más KFC de los que abren.",
+   "say": "Aquí nació todo: el coronel Sanders empezó a vender su pollo en una gasolinera de Kentucky en mil novecientos treinta. Pero hoy en Estados Unidos cierran más Ka Efe Ce de los que abren.",
+   "who": null,
+   "kind": "s"
+  },
+  "n_CAN": {
+   "id": "n_CAN",
+   "text": "Canadá: 639. Uno cada 65.000 personas, más que en Estados Unidos. Pero Canadá es tan enorme... que encoge a la cuarta parte.",
+   "say": "Canadá: seiscientos treinta y nueve. Uno cada sesenta y cinco mil personas, más que en Estados Unidos. Pero Canadá es tan enorme... que encoge a la cuarta parte.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_MEX": {
+   "id": "n_MEX",
+   "text": "México: 393. Uno cada 336.000 personas. Y encoge un poco. Fue el primer país de Latinoamérica con KFC, en 1963.",
+   "say": "México: trescientos noventa y tres. Uno cada trescientos treinta y seis mil personas. Y encoge un poco. Fue el primer país de Latinoamérica con Ka Efe Ce, en mil novecientos sesenta y tres.",
+   "who": null,
+   "kind": "n"
+  },
+  "c_MEX": {
+   "id": "c_MEX",
+   "text": "¿Cómo que encojo? ¡Si aquí hay pollo en cada esquina, güey!",
+   "say": "¿Cómo que encojo? ¡Si aquí hay pollo en cada esquina, güey!",
+   "who": "MEX",
+   "kind": "c"
+  },
+  "r_CAM": {
+   "id": "r_CAM",
+   "text": "Ráfaga de Centroamérica: Guatemala, 7: encoge. Belice, cero: desaparece. El Salvador, 7: crece. Honduras, 15: encoge. Y Nicaragua, 3: recién llegado este año... y encoge.",
+   "say": "Ráfaga de Centroamérica: Guatemala, siete: encoge. Belice, cero: desaparece. El Salvador, siete: crece. Honduras, quince: encoge. Y Nicaragua, tres: recién llegado este año... y encoge.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_CRI": {
+   "id": "n_CRI",
+   "text": "Costa Rica: 70. Uno cada 74.000 personas. Crece más de cinco veces.",
+   "say": "Costa Rica: setenta. Uno cada setenta y cuatro mil personas. Crece más de cinco veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_PAN": {
+   "id": "n_PAN",
+   "text": "Panamá: 44. Crece más del doble.",
+   "say": "Panamá: cuarenta y cuatro. Crece más del doble.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_CUB": {
+   "id": "n_CUB",
+   "text": "Cuba: cero. Desaparece. Bueno... hay uno, pero dentro de la base de Guantánamo.",
+   "say": "Cuba: cero. Desaparece. Bueno... hay uno, pero dentro de la base de Guantánamo.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_ESP2": {
+   "id": "r_ESP2",
+   "text": "La Española: Haití, cero: se fue en 1997. República Dominicana, 27: crece.",
+   "say": "La Española: Haití, cero: se fue en mil novecientos noventa y siete. República Dominicana, veintisiete: crece.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_JAM": {
+   "id": "n_JAM",
+   "text": "Jamaica: 42. Uno cada 68.000. Crece dieciséis veces.",
+   "say": "Jamaica: cuarenta y dos. Uno cada sesenta y ocho mil. Crece dieciséis veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_TTO": {
+   "id": "n_TTO",
+   "text": "Trinidad y Tobago: 60. Uno cada 23.000 personas. ¡El récord del mundo! Y crece cuarenta y ocho veces.",
+   "say": "Trinidad y Tobago: sesenta. Uno cada veintitrés mil personas. ¡El récord del mundo! Y crece cuarenta y ocho veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_ANT": {
+   "id": "r_ANT",
+   "text": "Ráfaga de las Antillas: Bahamas, 13. San Cristóbal, uno. Antigua, 3. Dominica, uno. Santa Lucía, 4. San Vicente, 2. Granada, 4. Todos crecen.",
+   "say": "Ráfaga de las Antillas: Bahamas, trece. San Cristóbal, uno. Antigua, tres. Dominica, uno. Santa Lucía, cuatro. San Vicente, dos. Granada, cuatro. Todos crecen.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_BRB": {
+   "id": "n_BRB",
+   "text": "Barbados: 12. Uno cada 24.000 personas, casi el récord. Y crece ¡ciento catorce veces!",
+   "say": "Barbados: doce. Uno cada veinticuatro mil personas, casi el récord. Y crece ¡ciento catorce veces!",
+   "who": null,
+   "kind": "n"
+  },
+  "n_COL": {
+   "id": "n_COL",
+   "text": "Colombia: 180. Uno cada 300.000 personas. Encoge un poco.",
+   "say": "Colombia: ciento ochenta. Uno cada trescientos mil personas. Encoge un poco.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_NSA": {
+   "id": "r_NSA",
+   "text": "Ráfaga del norte: Venezuela, 25. Guyana, 5. Surinam, 6. Los tres encogen.",
+   "say": "Ráfaga del norte: Venezuela, veinticinco. Guyana, cinco. Surinam, seis. Los tres encogen.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_ECU": {
+   "id": "n_ECU",
+   "text": "Ecuador: 180, igual que Colombia... con la tercera parte de gente. Uno cada 100.000 personas. Y crece casi tres veces: el único de Sudamérica que crece.",
+   "say": "Ecuador: ciento ochenta, igual que Colombia... con la tercera parte de gente. Uno cada cien mil personas. Y crece casi tres veces: el único de Sudamérica que crece.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_PER": {
+   "id": "n_PER",
+   "text": "Perú: 140. Uno cada 250.000. Encoge a menos de la mitad.",
+   "say": "Perú: ciento cuarenta. Uno cada doscientos cincuenta mil. Encoge a menos de la mitad.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_BRA": {
+   "id": "n_BRA",
+   "text": "Brasil: solo 60. Para doscientos trece millones de personas: uno cada 3,5 millones. Brasil se queda en un trocito.",
+   "say": "Brasil: solo sesenta. Para doscientos trece millones de personas: uno cada tres coma cinco millones. Brasil se queda en un trocito.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_ARG": {
+   "id": "n_ARG",
+   "text": "Argentina: 45. Uno cada millón de personas. Encoge muchísimo.",
+   "say": "Argentina: cuarenta y cinco. Uno cada millón de personas. Encoge muchísimo.",
+   "who": null,
+   "kind": "n"
+  },
+  "c_ARG": {
+   "id": "c_ARG",
+   "text": "¡Che, acá el pollo lo hacemos a la parrilla!",
+   "say": "¡Che, acá el pollo lo hacemos a la parrilla!",
+   "who": "ARG",
+   "kind": "c"
+  },
+  "n_CHL": {
+   "id": "n_CHL",
+   "text": "Chile: 97. Uno cada 205.000. Encoge a la mitad.",
+   "say": "Chile: noventa y siete. Uno cada doscientos cinco mil. Encoge a la mitad.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_SUR": {
+   "id": "r_SUR",
+   "text": "Y el corazón de Sudamérica: Bolivia, 3. Paraguay, 3. Y Uruguay, 4: llegó en 2025, el último de Sudamérica. Los tres encogen.",
+   "say": "Y el corazón de Sudamérica: Bolivia, tres. Paraguay, tres. Y Uruguay, cuatro: llegó en dos mil veinticinco, el último de Sudamérica. Los tres encogen.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_AUS": {
+   "id": "n_AUS",
+   "text": "Australia: 800. Uno cada 35.000 personas: de los que más tocan en el mundo. Pero Australia es tan grande... que encoge.",
+   "say": "Australia: ochocientos. Uno cada treinta y cinco mil personas: de los que más tocan en el mundo. Pero Australia es tan grande... que encoge.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_NZL": {
+   "id": "n_NZL",
+   "text": "Nueva Zelanda: 119. Uno cada 45.000. Crece casi el doble.",
+   "say": "Nueva Zelanda: ciento diecinueve. Uno cada cuarenta y cinco mil. Crece casi el doble.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_FJI": {
+   "id": "n_FJI",
+   "text": "Fiyi: cero. Desaparece. Tuvo KFC hasta 2011, pero se fue por un lío con la importación del rebozado.",
+   "say": "Fiyi: cero. Desaparece. Tuvo Ka Efe Ce hasta dos mil once, pero se fue por un lío con la importación del rebozado.",
+   "who": null,
+   "kind": "n"
+  },
+  "g_OCE": {
+   "id": "g_OCE",
+   "text": "Y en Oceanía desaparecen todos los demás: Papúa Nueva Guinea, Islas Salomón, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Islas Marshall, Micronesia y Palaos.",
+   "say": "Y en Oceanía desaparecen todos los demás: Papúa Nueva Guinea, Islas Salomón, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Islas Marshall, Micronesia y Palaos.",
+   "who": null,
+   "kind": "g"
+  },
+  "n_EGY": {
+   "id": "n_EGY",
+   "text": "Egipto: 164. Uno cada 720.000. Encoge.",
+   "say": "Egipto: ciento sesenta y cuatro. Uno cada setecientos veinte mil. Encoge.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_NAF": {
+   "id": "r_NAF",
+   "text": "Ráfaga del norte de África: Túnez, 11. Argelia, 5. Marruecos, 39. Todos encogen. Y Libia: desaparece.",
+   "say": "Ráfaga del norte de África: Túnez, once. Argelia, cinco. Marruecos, treinta y nueve. Todos encogen. Y Libia: desaparece.",
+   "who": null,
+   "kind": "r"
+  },
+  "r_ESA": {
+   "id": "r_ESA",
+   "text": "África del Este: Sudán, 8: volvió en 2025. Kenia, 39. Uganda, 23. Tanzania, 9. Y Ruanda: uno, para catorce millones de personas. Todos encogen.",
+   "say": "África del Este: Sudán, ocho: volvió en dos mil veinticinco. Kenia, treinta y nueve. Uganda, veintitrés. Tanzania, nueve. Y Ruanda: uno, para catorce millones de personas. Todos encogen.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_NGA": {
+   "id": "n_NGA",
+   "text": "Nigeria: 24. Para doscientos treinta millones de personas: uno cada 10 millones. Encoge muchísimo.",
+   "say": "Nigeria: veinticuatro. Para doscientos treinta millones de personas: uno cada diez millones. Encoge muchísimo.",
+   "who": null,
+   "kind": "n"
+  },
+  "r_WAF": {
+   "id": "r_WAF",
+   "text": "Ráfaga del oeste: Ghana, 34. Costa de Marfil, 6. Senegal, 3. Gabón, 5. Todos encogen.",
+   "say": "Ráfaga del oeste: Ghana, treinta y cuatro. Costa de Marfil, seis. Senegal, tres. Gabón, cinco. Todos encogen.",
+   "who": null,
+   "kind": "r"
+  },
+  "r_SAF": {
+   "id": "r_SAF",
+   "text": "África austral: Angola, 9. Zambia, 7. Malaui, 3. Mozambique, 12. Zimbabue, 10. Botsuana, 16. Y Namibia, 22. Todos encogen. Madagascar, 3, también.",
+   "say": "África austral: Angola, nueve. Zambia, siete. Malaui, tres. Mozambique, doce. Zimbabue, diez. Botsuana, dieciséis. Y Namibia, veintidós. Todos encogen. Madagascar, tres, también.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_ZAF": {
+   "id": "n_ZAF",
+   "text": "Sudáfrica: 1.200 KFC. Uno cada 54.000 personas. Y crece cuatro veces.",
+   "say": "Sudáfrica: mil doscientos Ka Efe Ce. Uno cada cincuenta y cuatro mil personas. Y crece cuatro veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "s_ZAF": {
+   "id": "s_ZAF",
+   "text": "Siete de cada diez KFC de toda África están en Sudáfrica. Es el cuarto país con más KFC del mundo.",
+   "say": "Siete de cada diez Ka Efe Ce de toda África están en Sudáfrica. Es el cuarto país con más Ka Efe Ce del mundo.",
+   "who": null,
+   "kind": "s"
+  },
+  "r_ENC": {
+   "id": "r_ENC",
+   "text": "Y sus vecinos: Lesoto, 8, y Esuatini, 10. Los dos crecen.",
+   "say": "Y sus vecinos: Lesoto, ocho, y Esuatini, diez. Los dos crecen.",
+   "who": null,
+   "kind": "r"
+  },
+  "n_MUS": {
+   "id": "n_MUS",
+   "text": "Mauricio: 22. Uno cada 57.000. Crece cuarenta y cuatro veces.",
+   "say": "Mauricio: veintidós. Uno cada cincuenta y siete mil. Crece cuarenta y cuatro veces.",
+   "who": null,
+   "kind": "n"
+  },
+  "g_AFR": {
+   "id": "g_AFR",
+   "text": "Y desaparecen veintisiete países africanos más: Mauritania, Malí, Níger, Chad, Sudán del Sur, Etiopía, Somalia, Eritrea, Yibuti, el Congo, la República Democrática del Congo, Camerún, Burundi, Benín, Togo, Guinea, Liberia, Sierra Leona, Cabo Verde y Seychelles... entre otros.",
+   "say": "Y desaparecen veintisiete países africanos más: Mauritania, Malí, Níger, Chad, Sudán del Sur, Etiopía, Somalia, Eritrea, Yibuti, el Congo, la República Democrática del Congo, Camerún, Burundi, Benín, Togo, Guinea, Liberia, Sierra Leona, Cabo Verde y Seychelles... entre otros.",
+   "who": null,
+   "kind": "g"
+  },
+  "s_rank": {
+   "id": "s_rank",
+   "text": "El top diez de países con más KFC: China, 14.307. Estados Unidos, 3.424. Japón, 1.277. Sudáfrica, 1.200. India, 1.187. Reino Unido, 994. Australia, 800. Malasia, 770. Tailandia, 717. E Indonesia, 690.",
+   "say": "El top diez de países con más Ka Efe Ce: China, catorce mil trescientos siete. Estados Unidos, tres mil cuatrocientos veinticuatro. Japón, mil doscientos setenta y siete. Sudáfrica, mil doscientos. India, mil ciento ochenta y siete. Reino Unido, novecientos noventa y cuatro. Australia, ochocientos. Malasia, setecientos setenta. Tailandia, setecientos diecisiete. E Indonesia, seiscientos noventa.",
+   "who": null,
+   "kind": "s"
+  },
+  "e1": {
+   "id": "e1",
+   "text": "Y este es el mundo según KFC.",
+   "say": "Y este es el mundo según Ka Efe Ce.",
+   "who": null,
+   "kind": "e"
+  },
+  "e2": {
+   "id": "e2",
+   "text": "Setenta y cuatro países crecen. Sesenta y cinco encogen. Y cincuenta y ocho desaparecen.",
+   "say": "Setenta y cuatro países crecen. Sesenta y cinco encogen. Y cincuenta y ocho desaparecen.",
+   "who": null,
+   "kind": "e"
+  },
+  "e3": {
+   "id": "e3",
+   "text": "¿Y tu país? ¿Cuántos KFC tiene? Te leo en los comentarios.",
+   "say": "¿Y tu país? ¿Cuántos Ka Efe Ce tiene? Te leo en los comentarios.",
+   "who": null,
+   "kind": "e"
+  }
+ },
+ "items": [
+  {
+   "kind": "c",
+   "id": "n_ESP",
+   "iso": "ESP",
+   "region": "EUROPA",
+   "name": "España",
+   "n": 307,
+   "per": "161.000",
+   "fac": 2.47930609343582,
+   "facs": "×2,5",
+   "cat": 0,
+   "numkey": "307",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "c",
+   "id": "n_PRT",
+   "iso": "PRT",
+   "region": "EUROPA",
+   "name": "Portugal",
+   "n": 82,
+   "per": "132.000",
+   "fac": 3.6386208366493817,
+   "facs": "×3,6",
+   "cat": 0,
+   "numkey": "82",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "c",
+   "id": "n_FRA",
+   "iso": "FRA",
+   "region": "EUROPA",
+   "name": "Francia",
+   "n": 402,
+   "per": "171.000",
+   "fac": 2.9775730697018368,
+   "facs": "×3,0",
+   "cat": 0,
+   "numkey": "402",
+   "perkey": "cada",
+   "sizekey": "crece",
+   "fact": "volvio",
+   "chip": "SE FUE EN 1992 · VOLVIÓ EN 2001"
+  },
+  {
+   "kind": "c",
+   "id": "n_GBR",
+   "iso": "GBR",
+   "region": "EUROPA",
+   "name": "Reino Unido",
+   "n": 994,
+   "per": "70.000",
+   "fac": 16.722233845603395,
+   "facs": "×17",
+   "cat": 0,
+   "numkey": "unido",
+   "perkey": "cada",
+   "sizekey": "crece",
+   "fact": "primer",
+   "chip": "EL PRIMERO DE EUROPA · 1965"
+  },
+  {
+   "kind": "b",
+   "id": "r_NOR",
+   "region": "EUROPA",
+   "title": "RÁFAGA DEL NORTE",
+   "mem": [
+    {
+     "iso": "IRL",
+     "key": "irlanda",
+     "name": "Irlanda",
+     "n": 35,
+     "per": "157.000",
+     "fac": 2.035236922630045,
+     "facs": "×2,0",
+     "cat": 0
+    },
+    {
+     "iso": "ISL",
+     "key": "islandia",
+     "name": "Islandia",
+     "n": 8,
+     "per": "49.000",
+     "fac": 0.31738630627235764,
+     "facs": "×0,3",
+     "cat": 1
+    },
+    {
+     "iso": "SWE",
+     "key": "suecia",
+     "name": "Suecia",
+     "n": 25,
+     "per": "424.000",
+     "fac": 0.22687064553551586,
+     "facs": "×0,2",
+     "cat": 1
+    },
+    {
+     "iso": "FIN",
+     "key": "finlandia",
+     "name": "Finlandia",
+     "n": 8,
+     "per": "706.000",
+     "fac": 0.09659713715945925,
+     "facs": "×0,10",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_NOR",
+   "iso": "NOR",
+   "region": "EUROPA",
+   "name": "Noruega",
+   "n": 1,
+   "per": "5,6 MILLONES",
+   "fac": 0.012619899485662858,
+   "facs": "×0,01",
+   "cat": 1,
+   "numkey": "uno",
+   "perkey": null,
+   "sizekey": "queda",
+   "fact": "abrio",
+   "chip": "ABRIÓ EN NOVIEMBRE DE 2026"
+  },
+  {
+   "kind": "c",
+   "id": "n_DNK",
+   "iso": "DNK",
+   "region": "EUROPA",
+   "name": "Dinamarca",
+   "n": 1,
+   "per": "6 MILLONES",
+   "fac": 0.09482407512081971,
+   "facs": "×0,09",
+   "cat": 1,
+   "numkey": "tambien",
+   "perkey": "cada",
+   "sizekey": null,
+   "fact": "cerraron",
+   "chip": "11 CERRADOS EN 2025"
+  },
+  {
+   "kind": "c",
+   "id": "n_NLD",
+   "iso": "NLD",
+   "region": "EUROPA",
+   "name": "Países Bajos",
+   "n": 96,
+   "per": "188.000",
+   "fac": 9.37370309564239,
+   "facs": "×9,4",
+   "cat": 0,
+   "numkey": "bajos",
+   "perkey": null,
+   "sizekey": "crece"
+  },
+  {
+   "kind": "b",
+   "id": "r_BNL",
+   "region": "EUROPA",
+   "title": "ALPES Y BENELUX",
+   "mem": [
+    {
+     "iso": "BEL",
+     "key": "belgica",
+     "name": "Bélgica",
+     "n": 21,
+     "per": "569.000",
+     "fac": 2.8109709957543467,
+     "facs": "×2,8",
+     "cat": 0
+    },
+    {
+     "iso": "LUX",
+     "key": "luxemburgo",
+     "name": "Luxemburgo",
+     "n": 2,
+     "per": "343.000",
+     "fac": 3.1603624851172505,
+     "facs": "×3,2",
+     "cat": 0
+    },
+    {
+     "iso": "CHE",
+     "key": "suiza",
+     "name": "Suiza",
+     "n": 17,
+     "per": "535.000",
+     "fac": 1.682684037044915,
+     "facs": "×1,7",
+     "cat": 0
+    },
+    {
+     "iso": "AUT",
+     "key": "austria",
+     "name": "Austria",
+     "n": 24,
+     "per": "384.000",
+     "fac": 1.1693239455611415,
+     "facs": "×1,2",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_DEU",
+   "iso": "DEU",
+   "region": "EUROPA",
+   "name": "Alemania",
+   "n": 216,
+   "per": "387.000",
+   "fac": 2.47162339685206,
+   "facs": "×2,5",
+   "cat": 0,
+   "numkey": "216",
+   "perkey": "cada",
+   "sizekey": "crece",
+   "fact": "primer",
+   "chip": "DESDE 1968"
+  },
+  {
+   "kind": "c",
+   "id": "n_ITA",
+   "iso": "ITA",
+   "region": "EUROPA",
+   "name": "Italia",
+   "n": 159,
+   "per": "371.000",
+   "fac": 2.156162696218839,
+   "facs": "×2,2",
+   "cat": 0,
+   "numkey": "159",
+   "perkey": "cada",
+   "sizekey": "crece",
+   "fact": "abrio",
+   "chip": "VOLVIÓ EN 2014"
+  },
+  {
+   "kind": "c",
+   "id": "n_MLT",
+   "iso": "MLT",
+   "region": "EUROPA",
+   "name": "Malta",
+   "n": 4,
+   "per": "145.000",
+   "fac": 51.72593282603297,
+   "facs": "×52",
+   "cat": 0,
+   "numkey": "solo",
+   "perkey": null,
+   "sizekey": "crece",
+   "fact": "pero",
+   "chip": "ISLA DIMINUTA"
+  },
+  {
+   "kind": "c",
+   "id": "n_POL",
+   "iso": "POL",
+   "region": "EUROPA",
+   "name": "Polonia",
+   "n": 315,
+   "per": "116.000",
+   "fac": 4.116681447669432,
+   "facs": "×4,1",
+   "cat": 0,
+   "numkey": "315",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "c",
+   "id": "n_CZE",
+   "iso": "CZE",
+   "region": "EUROPA",
+   "name": "Chequia",
+   "n": 138,
+   "per": "79.000",
+   "fac": 7.15039776414647,
+   "facs": "×7,2",
+   "cat": 0,
+   "numkey": "138",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "c",
+   "id": "n_HUN",
+   "iso": "HUN",
+   "region": "EUROPA",
+   "name": "Hungría",
+   "n": 106,
+   "per": "90.000",
+   "fac": 4.656156871965431,
+   "facs": "×4,7",
+   "cat": 0,
+   "numkey": "106",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "b",
+   "id": "r_BAL",
+   "region": "EUROPA",
+   "title": "CENTRO Y BALCANES",
+   "mem": [
+    {
+     "iso": "SVK",
+     "key": "eslovaquia",
+     "name": "Eslovaquia",
+     "n": 17,
+     "per": "318.000",
+     "fac": 1.4166431018488546,
+     "facs": "×1,4",
+     "cat": 0
+    },
+    {
+     "iso": "SVN",
+     "key": "eslovenia",
+     "name": "Eslovenia",
+     "n": 5,
+     "per": "426.000",
+     "fac": 1.0078302898575948,
+     "facs": "×1,0",
+     "cat": 0
+    },
+    {
+     "iso": "HRV",
+     "key": "croacia",
+     "name": "Croacia",
+     "n": 15,
+     "per": "258.000",
+     "fac": 1.0830694136984322,
+     "facs": "×1,1",
+     "cat": 0
+    },
+    {
+     "iso": "SRB",
+     "key": "serbia",
+     "name": "Serbia",
+     "n": 22,
+     "per": "298.000",
+     "fac": 1.0174134658010354,
+     "facs": "×1,0",
+     "cat": 0
+    },
+    {
+     "iso": "KOS",
+     "key": "kosovo",
+     "name": "Kosovo",
+     "n": 13,
+     "per": "121.000",
+     "fac": 4.870052531383926,
+     "facs": "×4,9",
+     "cat": 0
+    },
+    {
+     "iso": "MKD",
+     "key": "macedonia",
+     "name": "Macedonia del Norte",
+     "n": 8,
+     "per": "228.000",
+     "fac": 1.2713720509490467,
+     "facs": "×1,3",
+     "cat": 0
+    },
+    {
+     "iso": "ALB",
+     "key": "albania",
+     "name": "Albania",
+     "n": 11,
+     "per": "214.000",
+     "fac": 1.5635813143809187,
+     "facs": "×1,6",
+     "cat": 0
+    },
+    {
+     "iso": "BGR",
+     "key": "bulgaria",
+     "name": "Bulgaria",
+     "n": 40,
+     "per": "161.000",
+     "fac": 1.4741650603835186,
+     "facs": "×1,5",
+     "cat": 0
+    },
+    {
+     "iso": "BIH",
+     "key": "bosnia",
+     "name": "Bosnia y Herzegovina",
+     "n": 6,
+     "per": "523.000",
+     "fac": 0.47878482609579615,
+     "facs": "×0,5",
+     "cat": 1
+    },
+    {
+     "iso": "GRC",
+     "key": "grecia",
+     "name": "Grecia",
+     "n": 22,
+     "per": "473.000",
+     "fac": 0.6811097147635828,
+     "facs": "×0,7",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_ROU",
+   "iso": "ROU",
+   "region": "EUROPA",
+   "name": "Rumanía",
+   "n": 112,
+   "per": "170.000",
+   "fac": 1.919833608000049,
+   "facs": "×1,9",
+   "cat": 0,
+   "numkey": "112",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "b",
+   "id": "r_BAT",
+   "region": "EUROPA",
+   "title": "RÁFAGA DEL ESTE",
+   "mem": [
+    {
+     "iso": "LTU",
+     "key": "lituania",
+     "name": "Lituania",
+     "n": 12,
+     "per": "241.000",
+     "fac": 0.7509369727270941,
+     "facs": "×0,8",
+     "cat": 1
+    },
+    {
+     "iso": "LVA",
+     "key": "letonia",
+     "name": "Letonia",
+     "n": 8,
+     "per": "231.000",
+     "fac": 0.506370754597389,
+     "facs": "×0,5",
+     "cat": 1
+    },
+    {
+     "iso": "EST",
+     "key": "estonia",
+     "name": "Estonia",
+     "n": 10,
+     "per": "137.000",
+     "fac": 0.9035197322963283,
+     "facs": "×0,9",
+     "cat": 1
+    },
+    {
+     "iso": "MDA",
+     "key": "moldavia",
+     "name": "Moldavia",
+     "n": 4,
+     "per": "590.000",
+     "fac": 0.4829343134499326,
+     "facs": "×0,5",
+     "cat": 1
+    },
+    {
+     "iso": "BLR",
+     "key": "bielorrusia",
+     "name": "Bielorrusia",
+     "n": 91,
+     "per": "100.000",
+     "fac": 1.7912222113986078,
+     "facs": "×1,8",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_UKR",
+   "iso": "UKR",
+   "region": "EUROPA",
+   "name": "Ucrania",
+   "n": 72,
+   "per": "541.000",
+   "fac": 0.48751798825928006,
+   "facs": "×0,5",
+   "cat": 1,
+   "numkey": "72",
+   "perkey": "cada",
+   "sizekey": "encoge"
+  },
+  {
+   "kind": "c",
+   "id": "n_RUS",
+   "iso": "RUS",
+   "region": "EUROPA",
+   "name": "Rusia",
+   "n": 0,
+   "per": null,
+   "fac": 0.0,
+   "facs": "×0",
+   "cat": 2,
+   "numkey": "cero",
+   "perkey": null,
+   "sizekey": "desaparece"
+  },
+  {
+   "kind": "s",
+   "id": "s_RUS",
+   "region": "EUROPA",
+   "type": "rus",
+   "title": "¿SABÍAS QUE...?"
+  },
+  {
+   "kind": "c",
+   "id": "n_CYP",
+   "iso": "CYP",
+   "region": "EUROPA",
+   "name": "Chipre",
+   "n": 26,
+   "per": "53.000",
+   "fac": 11.484711493316585,
+   "facs": "×11",
+   "cat": 0,
+   "numkey": "26",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "g",
+   "id": "g_EUR",
+   "region": "EUROPA",
+   "isos": [
+    "AND",
+    "MCO",
+    "LIE",
+    "SMR",
+    "MNE",
+    "VAT"
+   ],
+   "keys": [
+    "andorra",
+    "monaco",
+    "liechtenstein",
+    "san",
+    "montenegro",
+    "vaticano"
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_TUR",
+   "iso": "TUR",
+   "region": "ASIA",
+   "name": "Turquía",
+   "n": 36,
+   "per": "2,4 MILLONES",
+   "fac": 0.18774334763201603,
+   "facs": "×0,2",
+   "cat": 1,
+   "numkey": "36",
+   "perkey": null,
+   "sizekey": "encoge",
+   "fact": "cerro",
+   "chip": "283 CERRADOS EN 2025"
+  },
+  {
+   "kind": "b",
+   "id": "r_CAU",
+   "region": "ASIA",
+   "title": "EL CÁUCASO",
+   "mem": [
+    {
+     "iso": "GEO",
+     "key": "georgia",
+     "name": "Georgia",
+     "n": 20,
+     "per": "197.000",
+     "fac": 1.1725534270463716,
+     "facs": "×1,2",
+     "cat": 0
+    },
+    {
+     "iso": "ARM",
+     "key": "armenia",
+     "name": "Armenia",
+     "n": 14,
+     "per": "220.000",
+     "fac": 1.9234401945194655,
+     "facs": "×1,9",
+     "cat": 0
+    },
+    {
+     "iso": "AZE",
+     "key": "azerbaiyan",
+     "name": "Azerbaiyán",
+     "n": 31,
+     "per": "331.000",
+     "fac": 1.462780710057214,
+     "facs": "×1,5",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "kind": "b",
+   "id": "r_CAS",
+   "region": "ASIA",
+   "title": "ASIA CENTRAL",
+   "mem": [
+    {
+     "iso": "KAZ",
+     "key": "kazajistan",
+     "name": "Kazajistán",
+     "n": 70,
+     "per": "298.000",
+     "fac": 0.10497427741493719,
+     "facs": "×0,1",
+     "cat": 1
+    },
+    {
+     "iso": "UZB",
+     "key": "uzbekistan",
+     "name": "Uzbekistán",
+     "n": 27,
+     "per": "1,4 MILLONES",
+     "fac": 0.24660575484561537,
+     "facs": "×0,2",
+     "cat": 1
+    },
+    {
+     "iso": "KGZ",
+     "key": "kirguistan",
+     "name": "Kirguistán",
+     "n": 20,
+     "per": "367.000",
+     "fac": 0.4087350094029641,
+     "facs": "×0,4",
+     "cat": 1
+    },
+    {
+     "iso": "TJK",
+     "key": "tayikistan",
+     "name": "Tayikistán",
+     "n": 9,
+     "per": "1,2 MILLONES",
+     "fac": 0.2570030624689688,
+     "facs": "×0,3",
+     "cat": 1
+    },
+    {
+     "iso": "TKM",
+     "key": "turkmenistan",
+     "name": "Turkmenistán",
+     "n": 0,
+     "per": null,
+     "fac": 0.0,
+     "facs": "×0",
+     "cat": 2
+    },
+    {
+     "iso": "AFG",
+     "key": "afganistan",
+     "name": "Afganistán",
+     "n": 0,
+     "per": null,
+     "fac": 0.0,
+     "facs": "×0",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_IRN",
+   "iso": "IRN",
+   "region": "ASIA",
+   "name": "Irán",
+   "n": 0,
+   "per": null,
+   "fac": 0.0,
+   "facs": "×0",
+   "cat": 2,
+   "numkey": "cero",
+   "perkey": null,
+   "sizekey": "desaparece",
+   "fact": "tenia",
+   "chip": "HASTA 1979"
+  },
+  {
+   "kind": "b",
+   "id": "r_ORI",
+   "region": "ASIA",
+   "title": "ORIENTE PRÓXIMO",
+   "mem": [
+    {
+     "iso": "IRQ",
+     "key": "irak",
+     "name": "Irak",
+     "n": 20,
+     "per": "2,4 MILLONES",
+     "fac": 0.18645631783647926,
+     "facs": "×0,2",
+     "cat": 1
+    },
+    {
+     "iso": "SYR",
+     "key": "siria",
+     "name": "Siria",
+     "n": 0,
+     "per": null,
+     "fac": 0.0,
+     "facs": "×0",
+     "cat": 2
+    },
+    {
+     "iso": "LBN",
+     "key": "libano",
+     "name": "Líbano",
+     "n": 23,
+     "per": "254.000",
+     "fac": 8.992156519795437,
+     "facs": "×9,0",
+     "cat": 0
+    },
+    {
+     "iso": "ISR",
+     "key": "israel",
+     "name": "Israel",
+     "n": 19,
+     "per": "533.000",
+     "fac": 3.738113874428285,
+     "facs": "×3,7",
+     "cat": 0
+    },
+    {
+     "iso": "PSX",
+     "key": "palestina",
+     "name": "Palestina",
+     "n": 15,
+     "per": "361.000",
+     "fac": 9.854538649332648,
+     "facs": "×9,9",
+     "cat": 0
+    },
+    {
+     "iso": "JOR",
+     "key": "jordania",
+     "name": "Jordania",
+     "n": 27,
+     "per": "427.000",
+     "fac": 1.2349333428614573,
+     "facs": "×1,2",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_SAU",
+   "iso": "SAU",
+   "region": "ASIA",
+   "name": "Arabia Saudí",
+   "n": 220,
+   "per": "168.000",
+   "fac": 0.4181983041817439,
+   "facs": "×0,4",
+   "cat": 1,
+   "numkey": "saudi",
+   "perkey": "cada",
+   "sizekey": "encoge"
+  },
+  {
+   "kind": "b",
+   "id": "r_GOL",
+   "region": "ASIA",
+   "title": "EL GOLFO",
+   "mem": [
+    {
+     "iso": "KWT",
+     "key": "kuwait",
+     "name": "Kuwait",
+     "n": 66,
+     "per": "74.000",
+     "fac": 15.136323591589173,
+     "facs": "×15",
+     "cat": 0
+    },
+    {
+     "iso": "QAT",
+     "key": "catar",
+     "name": "Catar",
+     "n": 39,
+     "per": "76.000",
+     "fac": 13.755187211894318,
+     "facs": "×14",
+     "cat": 0
+    },
+    {
+     "iso": "ARE",
+     "key": "emiratos",
+     "name": "Emiratos Árabes Unidos",
+     "n": 151,
+     "per": "76.000",
+     "fac": 7.380845127772096,
+     "facs": "×7,4",
+     "cat": 0
+    },
+    {
+     "iso": "OMN",
+     "key": "oman",
+     "name": "Omán",
+     "n": 36,
+     "per": "153.000",
+     "fac": 0.47531034881175366,
+     "facs": "×0,5",
+     "cat": 1
+    },
+    {
+     "iso": "YEM",
+     "key": "yemen",
+     "name": "Yemen",
+     "n": 1,
+     "per": "41,8 MILLONES",
+     "fac": 0.007739765844249281,
+     "facs": "×0,01",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_BHR",
+   "iso": "BHR",
+   "region": "ASIA",
+   "name": "Baréin",
+   "n": 24,
+   "per": "67.000",
+   "fac": 128.19917469040328,
+   "facs": "×128",
+   "cat": 0,
+   "numkey": "24",
+   "perkey": null,
+   "sizekey": "crece",
+   "fact": "como",
+   "chip": "ISLA DIMINUTA"
+  },
+  {
+   "kind": "c",
+   "id": "n_IND",
+   "iso": "IND",
+   "region": "ASIA",
+   "name": "India",
+   "n": 1187,
+   "per": "1,2 MILLONES",
+   "fac": 1.47539562381428,
+   "facs": "×1,5",
+   "cat": 0,
+   "numkey": "1.187",
+   "perkey": "cada",
+   "sizekey": "crece",
+   "fact": "pero",
+   "chip": "1.400 MILLONES DE PERSONAS"
+  },
+  {
+   "kind": "b",
+   "id": "r_SAS",
+   "region": "ASIA",
+   "title": "SUR DE ASIA",
+   "mem": [
+    {
+     "iso": "PAK",
+     "key": "pakistan",
+     "name": "Pakistán",
+     "n": 152,
+     "per": "1,7 MILLONES",
+     "fac": 0.704293627226984,
+     "facs": "×0,7",
+     "cat": 1
+    },
+    {
+     "iso": "NPL",
+     "key": "nepal",
+     "name": "Nepal",
+     "n": 32,
+     "per": "926.000",
+     "fac": 0.888451350270832,
+     "facs": "×0,9",
+     "cat": 1
+    },
+    {
+     "iso": "BGD",
+     "key": "banglades",
+     "name": "Bangladés",
+     "n": 47,
+     "per": "3,7 MILLONES",
+     "fac": 1.3014731217934568,
+     "facs": "×1,3",
+     "cat": 0
+    },
+    {
+     "iso": "LKA",
+     "key": "sri",
+     "name": "Sri Lanka",
+     "n": 62,
+     "per": "351.000",
+     "fac": 3.8615092056380043,
+     "facs": "×3,9",
+     "cat": 0
+    },
+    {
+     "iso": "MDV",
+     "key": "maldivas",
+     "name": "Maldivas",
+     "n": 1,
+     "per": "530.000",
+     "fac": 13.621162310855349,
+     "facs": "×14",
+     "cat": 0
+    },
+    {
+     "iso": "BTN",
+     "key": "butan",
+     "name": "Bután",
+     "n": 0,
+     "per": null,
+     "fac": 0.0,
+     "facs": "×0",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_CHN",
+   "iso": "CHN",
+   "region": "ASIA",
+   "name": "China",
+   "n": 14307,
+   "per": "98.000",
+   "fac": 6.022831528263299,
+   "facs": "×6,0",
+   "cat": 0,
+   "numkey": "14.307",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "s",
+   "id": "s_CHN",
+   "region": "ASIA",
+   "type": "chn",
+   "title": "EL GIGANTE DEL POLLO"
+  },
+  {
+   "kind": "c",
+   "id": "n_MNG",
+   "iso": "MNG",
+   "region": "ASIA",
+   "name": "Mongolia",
+   "n": 12,
+   "per": "297.000",
+   "fac": 0.031350854044203576,
+   "facs": "×0,03",
+   "cat": 1,
+   "numkey": "12",
+   "perkey": null,
+   "sizekey": "encoge"
+  },
+  {
+   "kind": "c",
+   "id": "n_PRK",
+   "iso": "PRK",
+   "region": "ASIA",
+   "name": "Corea del Norte",
+   "n": 0,
+   "per": null,
+   "fac": 0.0,
+   "facs": "×0",
+   "cat": 2,
+   "numkey": "del",
+   "perkey": null,
+   "sizekey": "desaparece"
+  },
+  {
+   "kind": "c",
+   "id": "n_KOR",
+   "iso": "KOR",
+   "region": "ASIA",
+   "name": "Corea del Sur",
+   "n": 190,
+   "per": "272.000",
+   "fac": 7.747792153664852,
+   "facs": "×7,7",
+   "cat": 0,
+   "numkey": "del",
+   "perkey": null,
+   "sizekey": "crece"
+  },
+  {
+   "kind": "c",
+   "id": "n_JPN",
+   "iso": "JPN",
+   "region": "ASIA",
+   "name": "Japón",
+   "n": 1277,
+   "per": "97.000",
+   "fac": 13.80749684144864,
+   "facs": "×14",
+   "cat": 0,
+   "numkey": "1.277",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "s",
+   "id": "s_JPN",
+   "region": "ASIA",
+   "type": "jpn",
+   "title": "NAVIDAD CON KFC"
+  },
+  {
+   "kind": "c",
+   "id": "n_TWN",
+   "iso": "TWN",
+   "region": "ASIA",
+   "name": "Taiwán",
+   "n": 153,
+   "per": "153.000",
+   "fac": 17.27437211804107,
+   "facs": "×17",
+   "cat": 0,
+   "numkey": "153",
+   "perkey": null,
+   "sizekey": "crece"
+  },
+  {
+   "kind": "c",
+   "id": "n_THA",
+   "iso": "THA",
+   "region": "ASIA",
+   "name": "Tailandia",
+   "n": 717,
+   "per": "100.000",
+   "fac": 5.709993789103885,
+   "facs": "×5,7",
+   "cat": 0,
+   "numkey": "717",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "b",
+   "id": "r_IND",
+   "region": "ASIA",
+   "title": "INDOCHINA",
+   "mem": [
+    {
+     "iso": "MMR",
+     "key": "birmania",
+     "name": "Birmania",
+     "n": 36,
+     "per": "1,5 MILLONES",
+     "fac": 0.21743029326587288,
+     "facs": "×0,2",
+     "cat": 1
+    },
+    {
+     "iso": "KHM",
+     "key": "camboya",
+     "name": "Camboya",
+     "n": 13,
+     "per": "1,4 MILLONES",
+     "fac": 0.2934379153883827,
+     "facs": "×0,3",
+     "cat": 1
+    },
+    {
+     "iso": "VNM",
+     "key": "vietnam",
+     "name": "Vietnam",
+     "n": 136,
+     "per": "747.000",
+     "fac": 1.677908476392456,
+     "facs": "×1,7",
+     "cat": 0
+    },
+    {
+     "iso": "LAO",
+     "key": "laos",
+     "name": "Laos",
+     "n": 0,
+     "per": null,
+     "fac": 0.0,
+     "facs": "×0",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_MYS",
+   "iso": "MYS",
+   "region": "ASIA",
+   "name": "Malasia",
+   "n": 770,
+   "per": "47.000",
+   "fac": 9.5116685574423,
+   "facs": "×9,5",
+   "cat": 0,
+   "numkey": "770",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "c",
+   "id": "n_SGP",
+   "iso": "SGP",
+   "region": "ASIA",
+   "name": "Singapur",
+   "n": 84,
+   "per": "73.000",
+   "fac": 483.4553383571194,
+   "facs": "×483",
+   "cat": 0,
+   "numkey": "84",
+   "perkey": "cada",
+   "sizekey": null
+  },
+  {
+   "kind": "s",
+   "id": "s_SGP",
+   "region": "ASIA",
+   "type": "sgp",
+   "title": "EL QUE MÁS CRECE"
+  },
+  {
+   "kind": "b",
+   "id": "r_ISL",
+   "region": "ASIA",
+   "title": "LAS ISLAS",
+   "mem": [
+    {
+     "iso": "BRN",
+     "key": "brunei",
+     "name": "Brunéi",
+     "n": 17,
+     "per": "27.000",
+     "fac": 12.049944108475676,
+     "facs": "×12",
+     "cat": 0
+    },
+    {
+     "iso": "PHL",
+     "key": "filipinas",
+     "name": "Filipinas",
+     "n": 332,
+     "per": "352.000",
+     "fac": 3.962774581093762,
+     "facs": "×4,0",
+     "cat": 0
+    },
+    {
+     "iso": "IDN",
+     "key": "indonesia",
+     "name": "Indonesia",
+     "n": 690,
+     "per": "414.000",
+     "fac": 1.4804297446545949,
+     "facs": "×1,5",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "kind": "g",
+   "id": "g_ASI",
+   "region": "ASIA",
+   "isos": [
+    "TLS"
+   ],
+   "keys": [
+    "timor"
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_USA",
+   "iso": "USA",
+   "region": "NORTEAMÉRICA",
+   "name": "Estados Unidos",
+   "n": 3424,
+   "per": "100.000",
+   "fac": 1.4928240826952803,
+   "facs": "×1,5",
+   "cat": 0,
+   "numkey": "unidos",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "s",
+   "id": "s_USA",
+   "region": "NORTEAMÉRICA",
+   "type": "usa",
+   "title": "DONDE NACIÓ TODO"
+  },
+  {
+   "kind": "c",
+   "id": "n_CAN",
+   "iso": "CAN",
+   "region": "NORTEAMÉRICA",
+   "name": "Canadá",
+   "n": 639,
+   "per": "65.000",
+   "fac": 0.26151858949679563,
+   "facs": "×0,3",
+   "cat": 1,
+   "numkey": "639",
+   "perkey": "cada",
+   "sizekey": "encoge",
+   "fact": "pero",
+   "chip": "MÁS QUE EN EE. UU."
+  },
+  {
+   "kind": "c",
+   "id": "n_MEX",
+   "iso": "MEX",
+   "region": "NORTEAMÉRICA",
+   "name": "México",
+   "n": 393,
+   "per": "336.000",
+   "fac": 0.8175297672032302,
+   "facs": "×0,8",
+   "cat": 1,
+   "numkey": "393",
+   "perkey": "cada",
+   "sizekey": "encoge",
+   "fact": "primer",
+   "chip": "EL PRIMERO DE LATAM · 1963"
+  },
+  {
+   "kind": "b",
+   "id": "r_CAM",
+   "region": "NORTEAMÉRICA",
+   "title": "CENTROAMÉRICA",
+   "mem": [
+    {
+     "iso": "GTM",
+     "key": "guatemala",
+     "name": "Guatemala",
+     "n": 7,
+     "per": "2,7 MILLONES",
+     "fac": 0.26269357651182607,
+     "facs": "×0,3",
+     "cat": 1
+    },
+    {
+     "iso": "BLZ",
+     "key": "belice",
+     "name": "Belice",
+     "n": 0,
+     "per": null,
+     "fac": 0.0,
+     "facs": "×0",
+     "cat": 2
+    },
+    {
+     "iso": "SLV",
+     "key": "salvador",
+     "name": "El Salvador",
+     "n": 7,
+     "per": "909.000",
+     "fac": 1.3594620432867368,
+     "facs": "×1,4",
+     "cat": 0
+    },
+    {
+     "iso": "HND",
+     "key": "honduras",
+     "name": "Honduras",
+     "n": 15,
+     "per": "734.000",
+     "fac": 0.5448852398290462,
+     "facs": "×0,5",
+     "cat": 1
+    },
+    {
+     "iso": "NIC",
+     "key": "nicaragua",
+     "name": "Nicaragua",
+     "n": 3,
+     "per": "2,3 MILLONES",
+     "fac": 0.09403055908638916,
+     "facs": "×0,09",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_CRI",
+   "iso": "CRI",
+   "region": "NORTEAMÉRICA",
+   "name": "Costa Rica",
+   "n": 70,
+   "per": "74.000",
+   "fac": 5.597737935967952,
+   "facs": "×5,6",
+   "cat": 0,
+   "numkey": "rica",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "c",
+   "id": "n_PAN",
+   "iso": "PAN",
+   "region": "NORTEAMÉRICA",
+   "name": "Panamá",
+   "n": 44,
+   "per": "104.000",
+   "fac": 2.3840691422794675,
+   "facs": "×2,4",
+   "cat": 0,
+   "numkey": "44",
+   "perkey": null,
+   "sizekey": "crece"
+  },
+  {
+   "kind": "c",
+   "id": "n_CUB",
+   "iso": "CUB",
+   "region": "EL CARIBE",
+   "name": "Cuba",
+   "n": 0,
+   "per": null,
+   "fac": 0.0,
+   "facs": "×0",
+   "cat": 2,
+   "numkey": "cero",
+   "perkey": null,
+   "sizekey": "desaparece",
+   "fact": "dentro",
+   "chip": "SOLO EN GUANTÁNAMO"
+  },
+  {
+   "kind": "b",
+   "id": "r_ESP2",
+   "region": "EL CARIBE",
+   "title": "LA ESPAÑOLA",
+   "mem": [
+    {
+     "iso": "HTI",
+     "key": "haiti",
+     "name": "Haití",
+     "n": 0,
+     "per": null,
+     "fac": 0.0,
+     "facs": "×0",
+     "cat": 2
+    },
+    {
+     "iso": "DOM",
+     "key": "republica",
+     "name": "República Dominicana",
+     "n": 27,
+     "per": "427.000",
+     "fac": 2.266882018407847,
+     "facs": "×2,3",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_JAM",
+   "iso": "JAM",
+   "region": "EL CARIBE",
+   "name": "Jamaica",
+   "n": 42,
+   "per": "68.000",
+   "fac": 15.615198354724537,
+   "facs": "×16",
+   "cat": 0,
+   "numkey": "42",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "c",
+   "id": "n_TTO",
+   "iso": "TTO",
+   "region": "EL CARIBE",
+   "name": "Trinidad y Tobago",
+   "n": 60,
+   "per": "23.000",
+   "fac": 47.7935519679135,
+   "facs": "×48",
+   "cat": 0,
+   "numkey": "y",
+   "perkey": "cada",
+   "sizekey": "crece",
+   "fact": "record",
+   "chip": "RÉCORD MUNDIAL"
+  },
+  {
+   "kind": "b",
+   "id": "r_ANT",
+   "region": "EL CARIBE",
+   "title": "LAS ANTILLAS",
+   "mem": [
+    {
+     "iso": "BHS",
+     "key": "bahamas",
+     "name": "Bahamas",
+     "n": 13,
+     "per": "31.000",
+     "fac": 3.809978699873475,
+     "facs": "×3,8",
+     "cat": 0
+    },
+    {
+     "iso": "KNA",
+     "key": "cristobal",
+     "name": "San Cristóbal y Nieves",
+     "n": 1,
+     "per": "47.000",
+     "fac": 15.65650840328201,
+     "facs": "×16",
+     "cat": 0
+    },
+    {
+     "iso": "ATG",
+     "key": "antigua",
+     "name": "Antigua y Barbuda",
+     "n": 3,
+     "per": "31.000",
+     "fac": 27.735398370519942,
+     "facs": "×28",
+     "cat": 0
+    },
+    {
+     "iso": "DMA",
+     "key": "dominica",
+     "name": "Dominica",
+     "n": 1,
+     "per": "66.000",
+     "fac": 5.441209977705198,
+     "facs": "×5,4",
+     "cat": 0
+    },
+    {
+     "iso": "LCA",
+     "key": "lucia",
+     "name": "Santa Lucía",
+     "n": 4,
+     "per": "45.000",
+     "fac": 26.534731774393535,
+     "facs": "×27",
+     "cat": 0
+    },
+    {
+     "iso": "VCT",
+     "key": "vicente",
+     "name": "San Vicente y las Granadinas",
+     "n": 2,
+     "per": "50.000",
+     "fac": 21.00950484964835,
+     "facs": "×21",
+     "cat": 0
+    },
+    {
+     "iso": "GRD",
+     "key": "granada",
+     "name": "Granada",
+     "n": 4,
+     "per": "29.000",
+     "fac": 47.515682479727964,
+     "facs": "×48",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_BRB",
+   "iso": "BRB",
+   "region": "EL CARIBE",
+   "name": "Barbados",
+   "n": 12,
+   "per": "24.000",
+   "fac": 114.03763795134711,
+   "facs": "×114",
+   "cat": 0,
+   "numkey": "12",
+   "perkey": "cada",
+   "sizekey": "crece",
+   "fact": "casi",
+   "chip": "CASI EL RÉCORD"
+  },
+  {
+   "kind": "c",
+   "id": "n_COL",
+   "iso": "COL",
+   "region": "SUDAMÉRICA",
+   "name": "Colombia",
+   "n": 180,
+   "per": "297.000",
+   "fac": 0.6442251396859804,
+   "facs": "×0,6",
+   "cat": 1,
+   "numkey": "180",
+   "perkey": "cada",
+   "sizekey": "encoge"
+  },
+  {
+   "kind": "b",
+   "id": "r_NSA",
+   "region": "SUDAMÉRICA",
+   "title": "NORTE DE SUDAMÉRICA",
+   "mem": [
+    {
+     "iso": "VEN",
+     "key": "venezuela",
+     "name": "Venezuela",
+     "n": 25,
+     "per": "1,1 MILLONES",
+     "fac": 0.11147282960943113,
+     "facs": "×0,1",
+     "cat": 1
+    },
+    {
+     "iso": "GUY",
+     "key": "guyana",
+     "name": "Guyana",
+     "n": 5,
+     "per": "167.000",
+     "fac": 0.0950450691322145,
+     "facs": "×0,10",
+     "cat": 1
+    },
+    {
+     "iso": "SUR",
+     "key": "surinam",
+     "name": "Surinam",
+     "n": 6,
+     "per": "107.000",
+     "fac": 0.14966482822329158,
+     "facs": "×0,1",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_ECU",
+   "iso": "ECU",
+   "region": "SUDAMÉRICA",
+   "name": "Ecuador",
+   "n": 180,
+   "per": "102.000",
+   "fac": 2.656914130443788,
+   "facs": "×2,7",
+   "cat": 0,
+   "numkey": "180",
+   "perkey": "cada",
+   "sizekey": "crece",
+   "fact": "igual",
+   "chip": "IGUAL QUE COLOMBIA"
+  },
+  {
+   "kind": "c",
+   "id": "n_PER",
+   "iso": "PER",
+   "region": "SUDAMÉRICA",
+   "name": "Perú",
+   "n": 140,
+   "per": "247.000",
+   "fac": 0.44513048161237073,
+   "facs": "×0,4",
+   "cat": 1,
+   "numkey": "140",
+   "perkey": "cada",
+   "sizekey": "encoge"
+  },
+  {
+   "kind": "c",
+   "id": "n_BRA",
+   "iso": "BRA",
+   "region": "SUDAMÉRICA",
+   "name": "Brasil",
+   "n": 60,
+   "per": "3,5 MILLONES",
+   "fac": 0.02879140793722941,
+   "facs": "×0,03",
+   "cat": 1,
+   "numkey": "solo",
+   "perkey": "cada",
+   "sizekey": "queda",
+   "fact": "para",
+   "chip": "213 MILLONES DE PERSONAS"
+  },
+  {
+   "kind": "c",
+   "id": "n_ARG",
+   "iso": "ARG",
+   "region": "SUDAMÉRICA",
+   "name": "Argentina",
+   "n": 45,
+   "per": "1 MILLONES",
+   "fac": 0.066136416054002,
+   "facs": "×0,07",
+   "cat": 1,
+   "numkey": "45",
+   "perkey": "cada",
+   "sizekey": "encoge"
+  },
+  {
+   "kind": "c",
+   "id": "n_CHL",
+   "iso": "CHL",
+   "region": "SUDAMÉRICA",
+   "name": "Chile",
+   "n": 97,
+   "per": "205.000",
+   "fac": 0.5242359142627459,
+   "facs": "×0,5",
+   "cat": 1,
+   "numkey": "97",
+   "perkey": "cada",
+   "sizekey": "encoge"
+  },
+  {
+   "kind": "b",
+   "id": "r_SUR",
+   "region": "SUDAMÉRICA",
+   "title": "EL CORAZÓN DEL SUR",
+   "mem": [
+    {
+     "iso": "BOL",
+     "key": "bolivia",
+     "name": "Bolivia",
+     "n": 3,
+     "per": "4,2 MILLONES",
+     "fac": 0.011158982432583318,
+     "facs": "×0,01",
+     "cat": 1
+    },
+    {
+     "iso": "PRY",
+     "key": "paraguay",
+     "name": "Paraguay",
+     "n": 3,
+     "per": "2,3 MILLONES",
+     "fac": 0.030138871055999265,
+     "facs": "×0,03",
+     "cat": 1
+    },
+    {
+     "iso": "URY",
+     "key": "uruguay",
+     "name": "Uruguay",
+     "n": 4,
+     "per": "846.000",
+     "fac": 0.0902890880885713,
+     "facs": "×0,09",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_AUS",
+   "iso": "AUS",
+   "region": "OCEANÍA",
+   "name": "Australia",
+   "n": 800,
+   "per": "35.000",
+   "fac": 0.4249959379488784,
+   "facs": "×0,4",
+   "cat": 1,
+   "numkey": "800",
+   "perkey": "cada",
+   "sizekey": "encoge",
+   "fact": "de",
+   "chip": "DE LOS QUE MÁS TOCAN"
+  },
+  {
+   "kind": "c",
+   "id": "n_NZL",
+   "iso": "NZL",
+   "region": "OCEANÍA",
+   "name": "Nueva Zelanda",
+   "n": 119,
+   "per": "45.000",
+   "fac": 1.7979106304929473,
+   "facs": "×1,8",
+   "cat": 0,
+   "numkey": "zelanda",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "c",
+   "id": "n_FJI",
+   "iso": "FJI",
+   "region": "OCEANÍA",
+   "name": "Fiyi",
+   "n": 0,
+   "per": null,
+   "fac": 0.0,
+   "facs": "×0",
+   "cat": 2,
+   "numkey": "cero",
+   "perkey": null,
+   "sizekey": "desaparece",
+   "fact": "tuvo",
+   "chip": "SE FUE EN 2011"
+  },
+  {
+   "kind": "g",
+   "id": "g_OCE",
+   "region": "OCEANÍA",
+   "isos": [
+    "PNG",
+    "SLB",
+    "VUT",
+    "WSM",
+    "TON",
+    "KIR",
+    "TUV",
+    "NRU",
+    "MHL",
+    "FSM",
+    "PLW"
+   ],
+   "keys": [
+    "papua",
+    "salomon",
+    "vanuatu",
+    "samoa",
+    "tonga",
+    "kiribati",
+    "tuvalu",
+    "nauru",
+    "marshall",
+    "micronesia",
+    "palaos"
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_EGY",
+   "iso": "EGY",
+   "region": "ÁFRICA",
+   "name": "Egipto",
+   "n": 164,
+   "per": "722.000",
+   "fac": 0.6685233036002625,
+   "facs": "×0,7",
+   "cat": 1,
+   "numkey": "164",
+   "perkey": "cada",
+   "sizekey": "encoge"
+  },
+  {
+   "kind": "b",
+   "id": "r_NAF",
+   "region": "ÁFRICA",
+   "title": "NORTE DE ÁFRICA",
+   "mem": [
+    {
+     "iso": "TUN",
+     "key": "tunez",
+     "name": "Túnez",
+     "n": 11,
+     "per": "1,1 MILLONES",
+     "fac": 0.2747377032322147,
+     "facs": "×0,3",
+     "cat": 1
+    },
+    {
+     "iso": "DZA",
+     "key": "argelia",
+     "name": "Argelia",
+     "n": 5,
+     "per": "9,5 MILLONES",
+     "fac": 0.008578490888086916,
+     "facs": "×0,01",
+     "cat": 1
+    },
+    {
+     "iso": "MAR",
+     "key": "marruecos",
+     "name": "Marruecos",
+     "n": 39,
+     "per": "985.000",
+     "fac": 0.3568863487560353,
+     "facs": "×0,4",
+     "cat": 1
+    },
+    {
+     "iso": "LBY",
+     "key": "libia",
+     "name": "Libia",
+     "n": 0,
+     "per": null,
+     "fac": 0.0,
+     "facs": "×0",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "kind": "b",
+   "id": "r_ESA",
+   "region": "ÁFRICA",
+   "title": "ÁFRICA DEL ESTE",
+   "mem": [
+    {
+     "iso": "SDN",
+     "key": "sudan",
+     "name": "Sudán",
+     "n": 8,
+     "per": "6,5 MILLONES",
+     "fac": 0.0173327735511407,
+     "facs": "×0,02",
+     "cat": 1
+    },
+    {
+     "iso": "KEN",
+     "key": "kenia",
+     "name": "Kenia",
+     "n": 39,
+     "per": "1,5 MILLONES",
+     "fac": 0.27459796824596777,
+     "facs": "×0,3",
+     "cat": 1
+    },
+    {
+     "iso": "UGA",
+     "key": "uganda",
+     "name": "Uganda",
+     "n": 23,
+     "per": "2,2 MILLONES",
+     "fac": 0.38909550794825876,
+     "facs": "×0,4",
+     "cat": 1
+    },
+    {
+     "iso": "TZA",
+     "key": "tanzania",
+     "name": "Tanzania",
+     "n": 9,
+     "per": "7,8 MILLONES",
+     "fac": 0.03891402404150034,
+     "facs": "×0,04",
+     "cat": 1
+    },
+    {
+     "iso": "RWA",
+     "key": "ruanda",
+     "name": "Ruanda",
+     "n": 1,
+     "per": "14,6 MILLONES",
+     "fac": 0.15515030348760742,
+     "facs": "×0,2",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_NGA",
+   "iso": "NGA",
+   "region": "ÁFRICA",
+   "name": "Nigeria",
+   "n": 24,
+   "per": "9,9 MILLONES",
+   "fac": 0.10616558339123948,
+   "facs": "×0,1",
+   "cat": 1,
+   "numkey": "24",
+   "perkey": "cada",
+   "sizekey": "encoge",
+   "fact": "para",
+   "chip": "230 MILLONES DE PERSONAS"
+  },
+  {
+   "kind": "b",
+   "id": "r_WAF",
+   "region": "ÁFRICA",
+   "title": "ÁFRICA DEL OESTE",
+   "mem": [
+    {
+     "iso": "GHA",
+     "key": "ghana",
+     "name": "Ghana",
+     "n": 34,
+     "per": "1 MILLONES",
+     "fac": 0.5824596830238354,
+     "facs": "×0,6",
+     "cat": 1
+    },
+    {
+     "iso": "CIV",
+     "key": "costa",
+     "name": "Costa de Marfil",
+     "n": 6,
+     "per": "5,5 MILLONES",
+     "fac": 0.07603381522698613,
+     "facs": "×0,08",
+     "cat": 1
+    },
+    {
+     "iso": "SEN",
+     "key": "senegal",
+     "name": "Senegal",
+     "n": 3,
+     "per": "6,3 MILLONES",
+     "fac": 0.06231659946406509,
+     "facs": "×0,06",
+     "cat": 1
+    },
+    {
+     "iso": "GAB",
+     "key": "gabon",
+     "name": "Gabón",
+     "n": 5,
+     "per": "519.000",
+     "fac": 0.07633240979976322,
+     "facs": "×0,08",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "kind": "b",
+   "id": "r_SAF",
+   "region": "ÁFRICA",
+   "title": "ÁFRICA AUSTRAL",
+   "mem": [
+    {
+     "iso": "AGO",
+     "key": "angola",
+     "name": "Angola",
+     "n": 9,
+     "per": "4,3 MILLONES",
+     "fac": 0.029499589507748003,
+     "facs": "×0,03",
+     "cat": 1
+    },
+    {
+     "iso": "ZMB",
+     "key": "zambia",
+     "name": "Zambia",
+     "n": 7,
+     "per": "3,1 MILLONES",
+     "fac": 0.03800688914446784,
+     "facs": "×0,04",
+     "cat": 1
+    },
+    {
+     "iso": "MWI",
+     "key": "malaui",
+     "name": "Malaui",
+     "n": 3,
+     "per": "7,4 MILLONES",
+     "fac": 0.10346583572271204,
+     "facs": "×0,1",
+     "cat": 1
+    },
+    {
+     "iso": "MOZ",
+     "key": "mozambique",
+     "name": "Mozambique",
+     "n": 12,
+     "per": "3 MILLONES",
+     "fac": 0.06117364777389844,
+     "facs": "×0,06",
+     "cat": 1
+    },
+    {
+     "iso": "ZWE",
+     "key": "zimbabue",
+     "name": "Zimbabue",
+     "n": 10,
+     "per": "1,7 MILLONES",
+     "fac": 0.10457518849967126,
+     "facs": "×0,1",
+     "cat": 1
+    },
+    {
+     "iso": "BWA",
+     "key": "botsuana",
+     "name": "Botsuana",
+     "n": 16,
+     "per": "160.000",
+     "fac": 0.11233948297612657,
+     "facs": "×0,1",
+     "cat": 1
+    },
+    {
+     "iso": "NAM",
+     "key": "namibia",
+     "name": "Namibia",
+     "n": 22,
+     "per": "141.000",
+     "fac": 0.10888812733737312,
+     "facs": "×0,1",
+     "cat": 1
+    },
+    {
+     "iso": "MDG",
+     "key": "madagascar",
+     "name": "Madagascar",
+     "n": 3,
+     "per": "10,9 MILLONES",
+     "fac": 0.020882776637014815,
+     "facs": "×0,02",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_ZAF",
+   "iso": "ZAF",
+   "region": "ÁFRICA",
+   "name": "Sudáfrica",
+   "n": 1200,
+   "per": "54.000",
+   "fac": 4.015945816472331,
+   "facs": "×4,0",
+   "cat": 0,
+   "numkey": "1.200",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "s",
+   "id": "s_ZAF",
+   "region": "ÁFRICA",
+   "type": "zaf",
+   "title": "7 DE CADA 10"
+  },
+  {
+   "kind": "b",
+   "id": "r_ENC",
+   "region": "ÁFRICA",
+   "title": "SUS VECINOS",
+   "mem": [
+    {
+     "iso": "LSO",
+     "key": "lesoto",
+     "name": "Lesoto",
+     "n": 8,
+     "per": "295.000",
+     "fac": 1.076949087334964,
+     "facs": "×1,1",
+     "cat": 0
+    },
+    {
+     "iso": "SWZ",
+     "key": "esuatini",
+     "name": "Esuatini",
+     "n": 10,
+     "per": "126.000",
+     "fac": 2.3533452506660932,
+     "facs": "×2,4",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_MUS",
+   "iso": "MUS",
+   "region": "ÁFRICA",
+   "name": "Mauricio",
+   "n": 22,
+   "per": "57.000",
+   "fac": 44.06846629982612,
+   "facs": "×44",
+   "cat": 0,
+   "numkey": "22",
+   "perkey": "cada",
+   "sizekey": "crece"
+  },
+  {
+   "kind": "g",
+   "id": "g_AFR",
+   "region": "ÁFRICA",
+   "isos": [
+    "MRT",
+    "MLI",
+    "NER",
+    "TCD",
+    "SDS",
+    "ETH",
+    "SOM",
+    "ERI",
+    "DJI",
+    "COG",
+    "COD",
+    "CMR",
+    "BDI",
+    "BEN",
+    "TGO",
+    "GIN",
+    "LBR",
+    "SLE",
+    "CPV",
+    "SYC",
+    "GNB",
+    "GMB",
+    "BFA",
+    "CAF",
+    "GNQ",
+    "STP",
+    "COM"
+   ],
+   "keys": [
+    "mauritania",
+    "mali",
+    "niger",
+    "chad",
+    "sudan",
+    "etiopia",
+    "somalia",
+    "eritrea",
+    "yibuti",
+    "congo",
+    "democratica",
+    "camerun",
+    "burundi",
+    "benin",
+    "togo",
+    "guinea",
+    "liberia",
+    "sierra",
+    "cabo",
+    "seychelles",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "kind": "s",
+   "id": "s_rank",
+   "region": "ÁFRICA",
+   "type": "rank",
+   "title": "TOP 10 · MÁS KFC"
+  }
+ ],
+ "cat": [
+  74,
+  65,
+  58
+ ],
+ "total": 32669
+}
