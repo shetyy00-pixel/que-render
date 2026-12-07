@@ -661,6 +661,7 @@ def group_hud(t, base):
 # ------------------------------------------------------------------ escenas especiales
 RANK = [('AUS', 'australia'), ('NZL', 'nueva'), ('LUX', 'luxemburgo'), ('TWN', 'taiwan'), ('NLD', 'paises'), ('GBR', 'reino'), ('IRL', 'irlanda'), ('DEU', 'alemania'), ('JPN', 'japon'), ('CAN', 'canada')]
 MINS = {c['iso']: c['n'] for c in CT}
+def rank_t(lid, key): return find(lid, key, k=1 if key == 'paises' else 0)
 AFR4 = [('EGY', 'egipto'), ('MAR', 'marruecos'), ('ZAF', 'sudafrica'), ('MUS', 'mauricio')]
 def special_map(t, sp, img, cam):
     fade = ease((t - sp['t0'] + 0.3) / 0.4) * (1 - ease((t - sp['t1']) / 0.4)); faces = []
@@ -676,7 +677,7 @@ def special_map(t, sp, img, cam):
                 if iso != 'MUS': faces.append((iso, a, tt))
     if sp['type'] == 'rank':
         for iso, key in RANK:
-            tt = find(sp['id'], key); a = fade * ease((t - tt) / 0.4)
+            tt = rank_t(sp['id'], key); a = fade * ease((t - tt) / 0.4)
             if a > 0.01 and on_screen(iso, cam):
                 P_ = poly_screen(iso, cam); flag_fill(img, iso, cam, a, mask_of(P_)); stroke(img, P_, (255, 214, 40), 3, a, 0.9 * a)
                 if iso in ('AUS', 'CAN'): faces.append((iso, a, tt))
@@ -748,7 +749,7 @@ def special_hud(t, base, cam):
         def pn(l, ox, oy):
             dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 760, 520)
             for j, (iso, key) in enumerate(RANK):
-                tt = find(sp['id'], key); u = ease((t - tt) / 0.5)
+                tt = rank_t(sp['id'], key); u = ease((t - tt) / 0.5)
                 if u <= 0: continue
                 n = MINS[iso]; y = oy + 22 + j * 49
                 txt(dd, (ox + 36, y + 22), f'{j + 1}', font(28), (120, 120, 130), 'mm')
