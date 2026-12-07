@@ -116,12 +116,10 @@ T_START = ITEMS[0]['t0']
 T_AUS = wt('h2', 'australia'); T_20 = wt('h2', 'veinte'); T_IND = wt('h2', 'india'); T_10 = find('h2', 'diez', after=T_IND)
 T_PAIS3 = wt('h3', 'pais'); T_ANOS = wt('h3', 'anos')
 T_PP = wt('h4', 'pais'); T_LEG = [T_PP - 0.2 + 0.22 * i for i in range(4)]
-with wave.open(P + 'out/voice.wav') as wf:
-    VOX = np.frombuffer(wf.readframes(wf.getnframes()), '<i2').astype(np.float32) / 32768
-VSR = 48000
+VRMS = np.load(P + 'data/vox_rms.npy')
 def vox_env(t):
-    i = int(t * VSR); a = VOX[max(0, i - 900): i + 900]
-    return float(np.sqrt(np.mean(a * a))) if len(a) else 0.0
+    k = int(round(t * 1000))
+    return float(VRMS[k]) if 0 <= k < len(VRMS) else 0.0
 # ------------------------------------------------------------------ utilidades
 def ease(u): u = min(1, max(0, u)); return u * u * u * (u * (u * 6 - 15) + 10)
 def back(u):
