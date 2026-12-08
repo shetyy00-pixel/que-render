@@ -1,0 +1,1 @@
+48170431994 27073 out/audio.wav out/Que exporta Latinoamerica.mp4 20 latamx-1208-2154 /home/claude/lx 60 lx,qt,gcd tools/render_lx.py 2

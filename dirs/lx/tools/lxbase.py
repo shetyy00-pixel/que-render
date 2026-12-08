@@ -8,7 +8,8 @@ W, H, FPS = 1920, 1080, 60
 P = '/home/claude/lx/'
 D = '/home/claude/qt/data/'
 G = pickle.load(open(D + 'geo.pkl', 'rb'))
-LV = {k: np.load(D + ('map.npy' if k == 1 else f'map_{k}.npy'), mmap_mode='r') for k in (1, 2, 4, 8, 16)}
+MD = D if os.path.exists(D + 'map.npy') else '/home/claude/qtmap/'
+LV = {k: np.load(MD + ('map.npy' if k == 1 else f'map_{k}.npy'), mmap_mode='r') for k in (1, 2, 4, 8, 16)}
 FONT = D + 'Fredoka.ttf'
 OCEAN = (12, 47, 66)
 def ease(u): u = min(1, max(0, u)); return u * u * u * (u * (u * 6 - 15) + 10)
