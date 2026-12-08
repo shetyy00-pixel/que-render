@@ -1,0 +1,50 @@
+{
+ "azucar": {
+  "file": "Würfelzucker -- 2018 -- 3582.jpg",
+  "author": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3582.jpg",
+  "w": 5472,
+  "h": 3648
+ },
+ "cobre": {
+  "file": "NatCopper.jpg",
+  "author": "Native_Copper_Macro_Digon3.jpg: “Jonathan Zander (Digon3)\"\nderivative work: Materialscientist (talk)",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:NatCopper.jpg",
+  "w": 1534,
+  "h": 1452
+ },
+ "oro": {
+  "file": "Bullion Gold bar at Swiss Money Museum (Ank Kumar, Infosys).jpg",
+  "author": "Ank Kumar",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bullion_Gold_bar_at_Swiss_Money_Museum_(Ank_Kumar,_Infosys).jpg",
+  "w": 6000,
+  "h": 4000
+ },
+ "electricidad": {
+  "file": "ItaipuAerea2AAL.jpg",
+  "author": "Angelo Leithold",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:ItaipuAerea2AAL.jpg",
+  "w": 718,
+  "h": 467
+ },
+ "camiseta": {
+  "file": "Ringflash Tshirt Blank Template (3214240974).jpg",
+  "author": "THOR",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ringflash_Tshirt_Blank_Template_(3214240974).jpg",
+  "w": 1356,
+  "h": 2048
+ },
+ "pollo": {
+  "file": "Max's Roasted Chicken - Evan Swigart.jpg",
+  "author": "Evan Swigart from Chicago, USA",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg",
+  "w": 2033,
+  "h": 3060
+ }
+}
