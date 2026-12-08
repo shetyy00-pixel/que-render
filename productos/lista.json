@@ -1,146 +1,92 @@
 {
- "cafe": [
-  "Coffee bean",
-  "roasted coffee beans"
- ],
- "cobre": [
-  "Copper",
-  "copper cathode"
- ],
- "coche": [
-  "Car",
-  "red car side view studio"
- ],
- "aguacate": [
-  "Avocado",
-  "avocado fruit halved"
- ],
- "cerveza": [
-  "Beer",
-  "beer bottle"
- ],
- "cardamomo": [
-  "Cardamom",
-  "green cardamom pods"
- ],
- "azucar": [
-  "Sugar",
-  "sugar cubes"
- ],
- "camiseta": [
-  "T-shirt",
-  "white t-shirt"
- ],
- "carne": [
-  "Beef",
-  "raw beef steak"
- ],
- "pina": [
-  "Pineapple",
-  "pineapple fruit"
- ],
- "puro": [
-  "Cigar",
-  "cigar isolated"
- ],
  "alumina": [
-  "Aluminium oxide",
-  "aluminium oxide powder"
- ],
- "amoniaco": [
-  "Ammonia",
-  "fertilizer granules"
- ],
- "petroleo": [
-  "Barrel (unit)",
-  "oil barrel drum"
- ],
- "oro": [
-  "Gold bar",
-  "gold bar ingot"
- ],
- "platano": [
-  "Banana",
-  "banana bunch"
+  "Bauxite",
+  [
+   "bauxite ore sample",
+   "aluminium oxide powder",
+   "alumina powder",
+   "bauxite incategory:Quality_images"
+  ]
  ],
  "camaron": [
   "Shrimp",
-  "shrimp cooked"
+  [
+   "cooked shrimp white background",
+   "shrimp isolated",
+   "Litopenaeus vannamei",
+   "prawns on plate"
+  ]
  ],
- "arandanos": [
-  "Blueberry",
-  "blueberries"
- ],
- "castana": [
-  "Brazil nut",
-  "brazil nuts"
- ],
- "cerezas": [
-  "Cherry",
-  "cherries fruit"
- ],
- "salmon": [
-  "Salmon as food",
-  "salmon fillet"
- ],
- "harina_soja": [
-  "Soybean meal",
-  "soybean meal"
- ],
- "soja": [
-  "Soybean",
-  "soybeans"
+ "camiseta": [
+  "T-shirt",
+  [
+   "white t-shirt isolated",
+   "t-shirt on white background",
+   "blank t-shirt",
+   "T-shirt flat"
+  ]
  ],
  "celulosa": [
   "Pulp (paper)",
-  "paper roll"
- ],
- "electricidad": [
-  "Itaipu Dam",
-  "Itaipu dam"
- ],
- "zumo": [
-  "Orange juice",
-  "glass of orange juice"
- ],
- "hierro": [
-  "Iron ore",
-  "iron ore pellets"
- ],
- "avion": [
-  "Embraer E-Jet E2 family",
-  "Embraer E195-E2"
- ],
- "flores": [
-  "Rose",
-  "red roses bouquet"
- ],
- "litio": [
-  "Lithium carbonate",
-  "lithium carbonate"
- ],
- "playa": [
-  "Beach",
-  "caribbean beach palm"
- ],
- "ron": [
-  "Rum",
-  "rum bottle"
- ],
- "nuez": [
-  "Nutmeg",
-  "nutmeg mace"
- ],
- "gas": [
-  "Liquefied natural gas",
-  "LNG carrier"
+  [
+   "pulp bales",
+   "cellulose pulp sheets",
+   "wood pulp bale",
+   "paper pulp sheets"
+  ]
  ],
  "medico": [
   "Catheter",
-  "medical catheter isolated"
+  [
+   "medical device stent",
+   "pacemaker",
+   "syringe isolated",
+   "catheter white background"
+  ]
+ ],
+ "petroleo": [
+  "Barrel (unit)",
+  [
+   "oil barrel",
+   "oil drum blue",
+   "petroleum barrels",
+   "crude oil drum"
+  ]
+ ],
+ "pina": [
+  "Pineapple",
+  [
+   "pineapple fruit isolated",
+   "pineapple white background",
+   "Ananas comosus fruit",
+   "pineapple incategory:Quality_images"
+  ]
  ],
  "pollo": [
   "Chicken as food",
-  "raw whole chicken"
+  [
+   "raw chicken white background",
+   "whole chicken roasted",
+   "frozen chicken",
+   "chicken meat raw"
+  ]
+ ],
+ "soja": [
+  "Soybean",
+  [
+   "soybeans white background",
+   "soy beans seeds",
+   "Glycine max seeds",
+   "soybean seeds macro"
+  ]
+ ],
+ "cerveza": [
+  "Beer bottle",
+  [
+   "beer bottle white background",
+   "beer bottle isolated",
+   "mexican beer bottle",
+   "beer glass white background"
+  ]
  ]
 }

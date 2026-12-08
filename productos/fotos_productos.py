@@ -34,7 +34,7 @@ if mode in ('cand', 'toro'):
         qs = q if isinstance(q, list) else [f'{q} incategory:Featured_pictures_on_Wikimedia_Commons', f'{q} incategory:Quality_images', f'{q} filetype:bitmap']
         for qq in qs:
             try:
-                r = api('commons.wikimedia.org', action='query', list='search', srsearch=qq, srnamespace=6, srlimit=6)
+                r = api('commons.wikimedia.org', action='query', list='search', srsearch=qq, srnamespace=6, srlimit=4)
                 for s in r['query']['search']:
                     fn = s['title'][5:]
                     if fn.lower().endswith(('.jpg', '.jpeg', '.png')) and fn not in files: files.append(fn)
