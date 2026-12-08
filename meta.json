@@ -1,0 +1,26 @@
+{
+ "huemul0": {
+  "file": "Huemul verdadero.JPG",
+  "author": "magical-world",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Huemul_verdadero.JPG",
+  "w": 500,
+  "h": 336
+ },
+ "huemul1": {
+  "file": "Hippocamelus bisulcus 32268026.jpg",
+  "author": "Philipp Pavelka",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hippocamelus_bisulcus_32268026.jpg",
+  "w": 2048,
+  "h": 1485
+ },
+ "huemul5": {
+  "file": "Hippocamelus bisulcus, Parque Nacional Torres del Paine, Chile.jpg",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hippocamelus_bisulcus,_Parque_Nacional_Torres_del_Paine,_Chile.jpg",
+  "w": 3888,
+  "h": 2592
+ }
+}
