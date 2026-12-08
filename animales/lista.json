@@ -1,0 +1,17 @@
+{
+ "aguilacalva": ["Bald eagle", "Haliaeetus leucocephalus"],
+ "bisonte": ["American bison", "Bison bison"],
+ "aguilareal": ["Golden eagle", "Aquila chrysaetos"],
+ "condor": ["Andean condor", "Vultur gryphus"],
+ "vicuna": ["Vicuña", "Vicugna vicugna"],
+ "huemul": ["South Andean deer", "Hippocamelus bisulcus"],
+ "hornero": ["Rufous hornero", "Furnarius rufus"],
+ "jaguar": ["Jaguar", "Panthera onca"],
+ "toro": ["Spanish Fighting Bull", "toro bravo"],
+ "leon": ["Lion", "Panthera leo male"],
+ "gallo": ["Rooster", "Gallus gallus domesticus rooster"],
+ "oso": ["Brown bear", "Ursus arctos"],
+ "tigre": ["Bengal tiger", "Panthera tigris tigris"],
+ "panda": ["Giant panda", "Ailuropoda melanoleuca"],
+ "canguro": ["Red kangaroo", "Osphranter rufus"]
+}
