@@ -1,0 +1,34 @@
+{
+ "toro": {
+  "file": "Toro-elPuerto.jpg",
+  "author": "Panarria",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Toro-elPuerto.jpg",
+  "w": 907,
+  "h": 501
+ },
+ "huemul": {
+  "file": "Hippocamelus bisulcus 265573913.jpg",
+  "author": "Sebastián Saiter V.",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hippocamelus_bisulcus_265573913.jpg",
+  "w": 699,
+  "h": 1024
+ },
+ "panda": {
+  "file": "Grosser_Panda.JPG",
+  "author": "J. Patrick Fischer",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG",
+  "w": 4272,
+  "h": 2848
+ },
+ "aguilacalva": {
+  "file": "Bald_eagle_about_to_fly_in_Alaska_(2016).jpg",
+  "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg",
+  "w": 4007,
+  "h": 3206
+ }
+}
