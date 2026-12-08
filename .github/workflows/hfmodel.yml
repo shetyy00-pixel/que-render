@@ -1,0 +1,21 @@
+name: hfmodel
+on:
+  workflow_dispatch:
+    inputs:
+      repo: {required: true}
+      tag:  {required: true}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {REPO: '${{ inputs.repo }}'}
+        run: |
+          pip install -q huggingface_hub
+          python3 -c "import os;from huggingface_hub import snapshot_download as s;print(s(os.environ['REPO'],local_dir='/tmp/m'))"
+          rm -rf /tmp/m/.cache; mkdir -p /tmp/o; cd /tmp/m
+          for f in *; do if [ $(stat -c%s "$f") -gt 90000000 ]; then split -b 90M -d "$f" "/tmp/o/$f.part"; else cp "$f" /tmp/o/; fi; done; ls -la /tmp/o
+      - run: |
+          git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
+          git checkout --orphan datos-${{ inputs.tag }} && git rm -rf . -q && cp /tmp/o/* . && git add -A && git commit -qm model && git push -q -f origin HEAD:datos-${{ inputs.tag }}
