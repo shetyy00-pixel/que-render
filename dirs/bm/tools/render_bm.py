@@ -114,7 +114,7 @@ def at(lst, t, pre=0.5, post=0.3):
 T_VAMOS = L['h4']['t1']
 T_START = ITEMS[0]['t0']
 T_AUS = wt('h2', 'australia'); T_20 = wt('h2', 'veinte'); T_IND = wt('h2', 'india'); T_10 = find('h2', 'diez', after=T_IND)
-T_PAIS3 = wt('h3', 'pais'); T_ANOS = wt('h3', 'anos')
+T_PAIS3 = wt('h3', 'pais'); T_ANOS = wt('h3', 'anos'); T_SUEL = wt('h3', 'sueldo'); T_TRAB = wt('h3', 'trabajar'); T_MAS = wt('h3', 'mas')
 T_PP = wt('h4', 'pais'); T_LEG = [T_PP - 0.2 + 0.22 * i for i in range(4)]
 VRMS = np.load(P + 'data/vox_rms.npy')
 def vox_env(t):
@@ -398,7 +398,7 @@ CAMS = {
 SEG = [(0.0, None, (10550.0, 4380.0, 15800.0), 0.0015)]
 SEG.append((T_AUS - 0.6, 1.0, view_box(['AUS', 'NZL'], 1.25, up=-60), 0.004))
 SEG.append((T_IND - 0.6, 1.0, view_box(['IND'], 1.7, up=-60), 0.004))
-SEG.append((T_PAIS3 - 0.6, 1.3, view_box(['VEN', 'COL', 'BRA', 'PER'], 1.25, up=40), 0.004))
+SEG.append((T_PAIS3 - 0.6, 1.3, view_box(['VEN', 'COL', 'GUY', 'ECU'], 1.25, up=-70, extra=[(-36.0, 2.0)]), 0.014))
 SEG.append((T_PP - 0.5, 1.2, (10450.0, 4500.0, 15400.0), 0.004))
 for x in ITEMS:
     if x['kind_'] == 'c':
@@ -661,6 +661,7 @@ def group_hud(t, base):
 # ------------------------------------------------------------------ escenas especiales
 RANK = [('AUS', 'australia'), ('NZL', 'nueva'), ('LUX', 'luxemburgo'), ('TWN', 'taiwan'), ('NLD', 'paises'), ('GBR', 'reino'), ('IRL', 'irlanda'), ('DEU', 'alemania'), ('JPN', 'japon'), ('CAN', 'canada')]
 MINS = {c['iso']: c['n'] for c in CT}
+HVEN = MINS['VEN'] // 60
 def rank_t(lid, key): return find(lid, key, k=1 if key == 'paises' else 0)
 AFR4 = [('EGY', 'egipto'), ('MAR', 'marruecos'), ('ZAF', 'sudafrica'), ('MUS', 'mauricio')]
 def special_map(t, sp, img, cam):
@@ -799,14 +800,64 @@ def hook_hud(t, base, cam, faces):
     if T_PAIS3 - 0.2 <= t <= T_PP:
         a = fio(t, T_PAIS3 - 0.2, T_PP - 0.3, 0.3, 0.3)
         p1 = label_scr('VEN', cam)
+        shock = t >= T_MAS
+        # vecinos curiosos mirando a Venezuela; con «más de dos años» se asustan
+        for j, iso in enumerate(('COL', 'GUY', 'BRA', 'ECU', 'PER')):
+            tt = T_PAIS3 + 0.25 + 0.18 * j; u = back((t - tt) / 0.35)
+            if u <= 0: continue
+            x, y = label_scr(iso, cam)
+            if not (-50 < x < W + 50 and 40 < y < H - 40): continue
+            dx, dy = p1[0] - x, p1[1] - y; nn = max(1.0, (dx * dx + dy * dy) ** 0.5)
+            jy = -10 * abs(np.sin((t - T_MAS) * 18)) * (1 - ease((t - T_MAS) / 0.8)) if shock else 0
+            fl = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+            face(fl, x, y + jy, 22 * max(0.01, u), t, look=(dx / nn, dy / nn), blink_seed=j * 0.7, mood='shock' if shock else 'ok')
+            if a < 1: fl.putalpha(fl.getchannel('A').point(lambda v: int(v * a)))
+            lay.alpha_composite(fl)
+            ch = '!' if shock else '?'; ub = back((t - (T_MAS + 0.06 * j if shock else tt + 0.2)) / 0.3)
+            if ub > 0:
+                def bb(l, ox, oy, ch=ch):
+                    dd = ImageDraw.Draw(l); dd.ellipse((ox, oy, ox + 56, oy + 56), fill=(255, 255, 255, 255), outline=(20, 20, 24, 255), width=3)
+                    dd.polygon([(ox + 14, oy + 48), (ox + 8, oy + 66), (ox + 28, oy + 54)], fill=(255, 255, 255, 255))
+                    txt(dd, (ox + 28, oy + 29), ch, font(38), (225, 60, 60) if ch == '!' else INK, 'mm')
+                scaled_layer(lay, bb, (x + 18, y - 98 + jy, x + 74, y - 42 + jy), max(0.02, ub), a)
+        # caja «¿DÓNDE?» que late
         u = back((t - T_PAIS3) / 0.35)
         if u > 0:
             def q(l, ox, oy):
                 dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 200, 200, DARK, YEL, 5)
                 txt(dd, (ox + 100, oy + 88), '?', font(130), YEL, 'mm'); txt(dd, (ox + 100, oy + 168), '¿DÓNDE?', font(26), (255, 255, 255), 'mm')
-            scaled_layer(lay, q, (p1[0] - 100, p1[1] - 100, p1[0] + 100, p1[1] + 100), u, a)
+            pul = 1 + 0.05 * np.sin((t - T_PAIS3) * 6.5); bob = 8 * np.sin((t - T_PAIS3) * 3.2)
+            scaled_layer(lay, q, (p1[0] - 100, p1[1] - 100 + bob, p1[0] + 100, p1[1] + 100 + bob), u * pul, a)
         u2 = back((t - T_ANOS + 0.1) / 0.35)
-        if u2 > 0: tpill(lay, p1[0], p1[1] + 150, 9999, max(0.02, u2 * 1.2), a)
+        if u2 > 0:
+            sh = 7 * np.sin((t - T_ANOS) * 40) * (1 - ease((t - T_ANOS) / 0.6))
+            tpill(lay, p1[0] + sh, p1[1] + 150, 9999, max(0.02, u2 * 1.25), a)
+        # tarjeta: sueldo mínimo -> horas de trabajo -> 1 Big Mac
+        uc = back((t - T_SUEL + 0.05) / 0.4)
+        if uc > 0:
+            def card(l, ox, oy):
+                dd = ImageDraw.Draw(l); hh = 130 + 100 * ease((t - T_TRAB + 0.1) / 0.35) + 100 * ease((t - T_MAS + 0.05) / 0.35); card_bg(dd, ox, oy, 560, hh)
+                # billete
+                bx, by = ox + 34, oy + 34
+                dd.rounded_rectangle((bx, by, bx + 92, by + 52), 8, fill=(120, 190, 110, 255), outline=(40, 100, 50, 255), width=3)
+                dd.ellipse((bx + 32, by + 12, bx + 60, by + 40), outline=(40, 100, 50, 255), width=3)
+                txt(dd, (bx + 46, by + 26), '$', font(22), (40, 100, 50), 'mm')
+                txt(dd, (ox + 150, oy + 60), 'SUELDO MÍNIMO', font(34), INK, 'lm')
+                txt(dd, (ox + 150, oy + 94), 'OFICIAL', font(24, 'SemiBold'), (120, 120, 130), 'lm')
+                ur = ease((t - T_TRAB + 0.1) / 0.35)
+                if ur > 0:
+                    cx_, cy_ = ox + 80, oy + 178; ang = (t - T_TRAB) * 9.0
+                    dd.ellipse((cx_ - 34, cy_ - 34, cx_ + 34, cy_ + 34), fill=(255, 255, 255, 255), outline=INK, width=5)
+                    dd.line((cx_, cy_, cx_ + 24 * np.sin(ang), cy_ - 24 * np.cos(ang)), fill=(225, 60, 60), width=4)
+                    dd.line((cx_, cy_, cx_ + 15 * np.sin(ang / 12), cy_ - 15 * np.cos(ang / 12)), fill=INK, width=5)
+                    hrs = int(HVEN * ease((t - T_TRAB) / max(0.4, T_ANOS + 0.3 - T_TRAB)))
+                    txt(dd, (ox + 150, oy + 166), f'{hrs:,}'.replace(',', '.') + ' H', font(54), (225, 60, 60), 'lm')
+                    txt(dd, (ox + 152, oy + 206), 'DE TRABAJO', font(24, 'SemiBold'), (120, 120, 130), 'lm')
+                ub2 = ease((t - T_MAS + 0.05) / 0.35)
+                if ub2 > 0:
+                    burger(dd, ox + 80, oy + 272, 1.6)
+                    txt(dd, (ox + 150, oy + 272), 'POR 1 BIG MAC', font(36), INK, 'lm')
+            scaled_layer(lay, card, (1250, 330, 1810, 660), max(0.02, uc), a)  # crece hacia abajo
     for i, (lab, col, ex) in enumerate(CAT):
         ap = back((t - T_LEG[i]) / 0.38) * (1 - ease((t - T_VAMOS + 0.2) / 0.35))
         if ap <= 0.01: continue

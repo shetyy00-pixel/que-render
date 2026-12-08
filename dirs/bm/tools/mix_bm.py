@@ -24,8 +24,9 @@ ev = [c['pill'] for c in R.CT]
 for g in R.GR: ev += list(g['times'].values())
 for sp in R.SPS:
     if sp['type'] == 'india': ev += [R.find(sp['id'], 'jornada'), R.find(sp['id'], 'big')]
-    if sp['type'] == 'rank': ev += [R.find(sp['id'], k) for _, k in R.RANK]
+    if sp['type'] == 'rank': ev += [R.rank_t(sp['id'], k) for _, k in R.RANK]
     if sp['type'] == 'africa': ev += [R.find(sp['id'], k) for _, k in R.AFR4]
+ev += [R.T_SUEL, R.T_TRAB, R.T_MAS - 0.05, R.T_ANOS] + [R.T_PAIS3 + 0.45 + 0.18 * j for j in range(5)]
 ev += [R.find('e2', k, k=j) for k, j in [('once', 0), ('doce', 0), ('veintiseis', 0), ('doce', 1)]]
 ev = sorted(set(round(e, 2) for e in ev if e is not None and e > 0))
 ev2 = []
