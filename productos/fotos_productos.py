@@ -23,6 +23,8 @@ mode = sys.argv[1]
 meta = {}
 if mode in ('cand', 'toro'):
     L = json.load(open(os.environ.get('LISTA', 'productos/lista.json')))
+    SH, NS = int(os.environ.get('SHARD', '0')), int(os.environ.get('NSHARD', '1'))
+    L = {k: v for j, (k, v) in enumerate(L.items()) if j % NS == SH}
     for key, (title, q) in L.items():
         files = []
         try:
@@ -53,6 +55,8 @@ else:
     import io
     sess = new_session(os.environ.get('MODEL', 'birefnet-general'))
     E = json.load(open('productos/elegidas.json'))
+    SH, NS = int(os.environ.get('SHARD', '0')), int(os.environ.get('NSHARD', '1'))
+    E = {k: v for j, (k, v) in enumerate(E.items()) if j % NS == SH}
     for key, fn in E.items():
         try:
             ii, m = info(fn, 1280)
@@ -62,4 +66,4 @@ else:
             cut.save(f'{OUT}/{key}.png'); meta[key] = m; print('OK', key, fn, cut.size)
             time.sleep(1)
         except Exception as e: print('ERR', key, fn, e)
-json.dump(meta, open(f'{OUT}/meta.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(meta, open(f'{OUT}/meta_{os.environ.get("SHARD", "0")}.json', 'w'), ensure_ascii=False, indent=1)
