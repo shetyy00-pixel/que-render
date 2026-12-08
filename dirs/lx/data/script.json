@@ -1,0 +1,1973 @@
+{
+ "order": [
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+  "n_MEX",
+  "c_MEX",
+  "n_GTM",
+  "r_CAM",
+  "n_HND",
+  "n_NIC",
+  "n_CRI",
+  "n_PAN",
+  "n_CUB",
+  "n_JAM",
+  "n_HTI",
+  "n_DOM",
+  "sp_puros",
+  "n_TTO",
+  "g_TUR",
+  "n_COL",
+  "n_VEN",
+  "n_GUY",
+  "n_SUR",
+  "n_ECU",
+  "n_PER",
+  "n_BOL",
+  "n_CHL",
+  "n_ARG",
+  "c_ARG",
+  "sp_litio",
+  "n_URY",
+  "n_PRY",
+  "n_BRA",
+  "sp_brasil",
+  "sp_clientes",
+  "sp_rank",
+  "e1",
+  "e2",
+  "e3"
+ ],
+ "lines": {
+  "h1": {
+   "id": "h1",
+   "text": "¿Qué exporta cada país de Latinoamérica al mundo?",
+   "say": "¿Qué exporta cada país de Latinoamérica al mundo?",
+   "segs": [
+    "¿Qué exporta cada país de Latinoamérica al mundo?"
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "h2": {
+   "id": "h2",
+   "text": "El café de tu desayuno, el cobre de los cables de tu casa, el coche de tu garaje... muchas de las cosas que usas cada día salen de aquí.",
+   "say": "El café de tu desayuno, el cobre de los cables de tu casa, el coche de tu garaje... muchas de las cosas que usas cada día salen de aquí.",
+   "segs": [
+    "El café de tu desayuno,",
+    "el cobre de los cables de tu casa,",
+    "el coche de tu garaje...",
+    "muchas de las cosas que usas cada día salen de aquí."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "h3": {
+   "id": "h3",
+   "text": "Y te adelanto algo: el país que más puros vende al mundo... no es Cuba.",
+   "say": "Y te adelanto algo: el país que más puros vende al mundo... no es Cuba.",
+   "segs": [
+    "Y te adelanto algo:",
+    "el país que más puros vende al mundo...",
+    "no es Cuba."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "h4": {
+   "id": "h4",
+   "text": "Hoy vamos país por país: qué vende cada uno, y a dónde va. ¡Empezamos!",
+   "say": "Hoy vamos país por país: qué vende cada uno, y a dónde va. ¡Empezamos!",
+   "segs": [
+    "Hoy vamos país por país:",
+    "qué vende cada uno,",
+    "y a dónde va.",
+    "¡Empezamos!"
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_MEX": {
+   "id": "n_MEX",
+   "text": "México: aguacates... y cerveza. En los dos es el número uno del mundo. Vende más de cuatro mil millones de dólares en aguacate y fruta tropical, y casi todo va a un solo sitio: Estados Unidos. Allí casi nueve de cada diez aguacates que se comen son mexicanos, y el día de la Super Bowl se acaban en guacamole. La mayoría sale de Michoacán, donde lo llaman el oro verde. Con la cerveza pasa lo mismo: Corona y Modelo se beben en todo el planeta, pero el gran cliente vuelve a ser Estados Unidos, y muy de lejos, Guatemala y Australia. Y ojo: si contamos el dinero, lo que más vende México son coches. Por el norte del país hay fábricas de casi todas las marcas. Es el sexto exportador de coches del mundo, y además de a Estados Unidos, los manda a Canadá y a Alemania.",
+   "say": "México: aguacates... y cerveza. En los dos es el número uno del mundo. Vende más de cuatro mil millones de dólares en aguacate y fruta tropical, y casi todo va a un solo sitio: Estados Unidos. Allí casi nueve de cada diez aguacates que se comen son mexicanos, y el día de la Super Bowl se acaban en guacamole. La mayoría sale de Michoacán, donde lo llaman el oro verde. Con la cerveza pasa lo mismo: Corona y Modelo se beben en todo el planeta, pero el gran cliente vuelve a ser Estados Unidos, y muy de lejos, Guatemala y Australia. Y ojo: si contamos el dinero, lo que más vende México son coches. Por el norte del país hay fábricas de casi todas las marcas. Es el sexto exportador de coches del mundo, y además de a Estados Unidos, los manda a Canadá y a Alemania.",
+   "segs": [
+    "México: aguacates...",
+    "y cerveza.",
+    "En los dos es el número uno del mundo.",
+    "Vende más de cuatro mil millones de dólares en aguacate y fruta tropical,",
+    "y casi todo va a un solo sitio:",
+    "Estados Unidos.",
+    "Allí casi nueve de cada diez aguacates que se comen son mexicanos,",
+    "y el día de la Super Bowl se acaban en guacamole.",
+    "La mayoría sale de Michoacán, donde lo llaman el oro verde.",
+    "Con la cerveza pasa lo mismo:",
+    "Corona y Modelo se beben en todo el planeta,",
+    "pero el gran cliente vuelve a ser Estados Unidos,",
+    "y muy de lejos, Guatemala y Australia.",
+    "Y ojo:",
+    "si contamos el dinero, lo que más vende México son coches.",
+    "Por el norte del país hay fábricas de casi todas las marcas.",
+    "Es el sexto exportador de coches del mundo,",
+    "y además de a Estados Unidos, los manda a Canadá y a Alemania."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "c_MEX": {
+   "id": "c_MEX",
+   "text": "¡Y el tequila también es nuestro, güey!",
+   "say": "¡Y el tequila también es nuestro, güey!",
+   "segs": [
+    "¡Y el tequila también es nuestro, güey!"
+   ],
+   "voice": "em_santa",
+   "who": "MEX"
+  },
+  "n_GTM": {
+   "id": "n_GTM",
+   "text": "Guatemala: plátanos y cardamomo. Los plátanos van casi todos a Estados Unidos y Canadá. Si compras plátanos en Estados Unidos, hay muchas papeletas de que sean guatemaltecos. Pero lo curioso es el cardamomo: Guatemala es el mayor exportador del mundo, y casi nadie lo consume allí. ¿A dónde va? A Arabia Saudí, Emiratos y Jordania, porque es la especia que da sabor al café árabe.",
+   "say": "Guatemala: plátanos y cardamomo. Los plátanos van casi todos a Estados Unidos y Canadá. Si compras plátanos en Estados Unidos, hay muchas papeletas de que sean guatemaltecos. Pero lo curioso es el cardamomo: Guatemala es el mayor exportador del mundo, y casi nadie lo consume allí. ¿A dónde va? A Arabia Saudí, Emiratos y Jordania, porque es la especia que da sabor al café árabe.",
+   "segs": [
+    "Guatemala: plátanos y cardamomo.",
+    "Los plátanos van casi todos a Estados Unidos y Canadá.",
+    "Si compras plátanos en Estados Unidos, hay muchas papeletas de que sean guatemaltecos.",
+    "Pero lo curioso es el cardamomo:",
+    "Guatemala es el mayor exportador del mundo,",
+    "y casi nadie lo consume allí.",
+    "¿A dónde va?",
+    "A Arabia Saudí, Emiratos y Jordania,",
+    "porque es la especia que da sabor al café árabe."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "r_CAM": {
+   "id": "r_CAM",
+   "text": "Ráfaga centroamericana: Belice, azúcar, rumbo a Reino Unido y España. Y El Salvador, camisetas, casi todas para Estados Unidos.",
+   "say": "Ráfaga centroamericana: Belice, azúcar, rumbo a Reino Unido y España. Y El Salvador, camisetas, casi todas para Estados Unidos.",
+   "segs": [
+    "Ráfaga centroamericana:",
+    "Belice, azúcar, rumbo a Reino Unido y España.",
+    "Y El Salvador, camisetas, casi todas para Estados Unidos."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_HND": {
+   "id": "n_HND",
+   "text": "Honduras: café... y camisetas. Es el mayor productor de café de Centroamérica, cultivado en las montañas por miles de pequeños productores. Su café viaja a Estados Unidos, Alemania y Canadá. Y la camiseta que llevas puesta... mira la etiqueta, que a lo mejor pone Honduras.",
+   "say": "Honduras: café... y camisetas. Es el mayor productor de café de Centroamérica, cultivado en las montañas por miles de pequeños productores. Su café viaja a Estados Unidos, Alemania y Canadá. Y la camiseta que llevas puesta... mira la etiqueta, que a lo mejor pone Honduras.",
+   "segs": [
+    "Honduras: café...",
+    "y camisetas.",
+    "Es el mayor productor de café de Centroamérica,",
+    "cultivado en las montañas por miles de pequeños productores.",
+    "Su café viaja a Estados Unidos, Alemania y Canadá.",
+    "Y la camiseta que llevas puesta...",
+    "mira la etiqueta, que a lo mejor pone Honduras."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_NIC": {
+   "id": "n_NIC",
+   "text": "Nicaragua: oro y carne de vaca. En pocos años el oro ha pasado por delante del café, y hoy es lo que más vende. El oro viaja a Estados Unidos, Canadá y Suiza. Y la carne, a Estados Unidos y a sus vecinos de Centroamérica.",
+   "say": "Nicaragua: oro y carne de vaca. En pocos años el oro ha pasado por delante del café, y hoy es lo que más vende. El oro viaja a Estados Unidos, Canadá y Suiza. Y la carne, a Estados Unidos y a sus vecinos de Centroamérica.",
+   "segs": [
+    "Nicaragua: oro y carne de vaca.",
+    "En pocos años el oro ha pasado por delante del café,",
+    "y hoy es lo que más vende.",
+    "El oro viaja a Estados Unidos, Canadá y Suiza.",
+    "Y la carne, a Estados Unidos y a sus vecinos de Centroamérica."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_CRI": {
+   "id": "n_CRI",
+   "text": "Costa Rica: piña... y material médico. Es el mayor exportador de piña del planeta, y la manda a Estados Unidos, España, Italia y Países Bajos. Y aunque no lo parezca, lo que más dinero le da son válvulas, catéteres y prótesis: más de seis mil millones al año, para hospitales de Estados Unidos y Europa.",
+   "say": "Costa Rica: piña... y material médico. Es el mayor exportador de piña del planeta, y la manda a Estados Unidos, España, Italia y Países Bajos. Y aunque no lo parezca, lo que más dinero le da son válvulas, catéteres y prótesis: más de seis mil millones al año, para hospitales de Estados Unidos y Europa.",
+   "segs": [
+    "Costa Rica: piña...",
+    "y material médico.",
+    "Es el mayor exportador de piña del planeta,",
+    "y la manda a Estados Unidos, España, Italia y Países Bajos.",
+    "Y aunque no lo parezca, lo que más dinero le da son válvulas, catéteres y prótesis:",
+    "más de seis mil millones al año,",
+    "para hospitales de Estados Unidos y Europa."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_PAN": {
+   "id": "n_PAN",
+   "text": "Panamá: cobre. Y esto es nuevo: hace diez años Panamá casi no vendía cobre. Casi tres mil millones, sobre todo para China y Japón... de una sola mina, que se cerró a finales de dos mil veintitrés tras unas protestas enormes. Aunque lo que de verdad le da dinero a Panamá no cabe en un barco: es el canal.",
+   "say": "Panamá: cobre. Y esto es nuevo: hace diez años Panamá casi no vendía cobre. Casi tres mil millones, sobre todo para China y Japón... de una sola mina, que se cerró a finales de dos mil veintitrés tras unas protestas enormes. Aunque lo que de verdad le da dinero a Panamá no cabe en un barco: es el canal.",
+   "segs": [
+    "Panamá: cobre.",
+    "Y esto es nuevo:",
+    "hace diez años Panamá casi no vendía cobre.",
+    "Casi tres mil millones, sobre todo para China y Japón...",
+    "de una sola mina,",
+    "que se cerró a finales de dos mil veintitrés tras unas protestas enormes.",
+    "Aunque lo que de verdad le da dinero a Panamá no cabe en un barco:",
+    "es el canal."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_CUB": {
+   "id": "n_CUB",
+   "text": "Cuba: puros y ron. Los habanos son los más famosos del mundo, y todavía se lían a mano, hoja a hoja. y viajan a Alemania, Suiza, España y Hong Kong. El ron, sobre todo a España.",
+   "say": "Cuba: puros y ron. Los habanos son los más famosos del mundo, y todavía se lían a mano, hoja a hoja. y viajan a Alemania, Suiza, España y Hong Kong. El ron, sobre todo a España.",
+   "segs": [
+    "Cuba: puros y ron.",
+    "Los habanos son los más famosos del mundo,",
+    "y todavía se lían a mano, hoja a hoja.",
+    "y viajan a Alemania, Suiza, España y Hong Kong.",
+    "El ron, sobre todo a España."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_JAM": {
+   "id": "n_JAM",
+   "text": "Jamaica: alúmina, el polvo blanco que sale de la bauxita y con el que se fabrica el aluminio. ¿Y a dónde va? A Rusia, Letonia e Islandia, que la convierten en aluminio. Y Jamaica tiene otro tesoro: el café Blue Mountain, uno de los más caros del mundo, que va casi todo a Japón.",
+   "say": "Jamaica: alúmina, el polvo blanco que sale de la bauxita y con el que se fabrica el aluminio. ¿Y a dónde va? A Rusia, Letonia e Islandia, que la convierten en aluminio. Y Jamaica tiene otro tesoro: el café Blue Mountain, uno de los más caros del mundo, que va casi todo a Japón.",
+   "segs": [
+    "Jamaica: alúmina,",
+    "el polvo blanco que sale de la bauxita y con el que se fabrica el aluminio.",
+    "¿Y a dónde va?",
+    "A Rusia, Letonia e Islandia,",
+    "que la convierten en aluminio.",
+    "Y Jamaica tiene otro tesoro:",
+    "el café Blue Mountain, uno de los más caros del mundo,",
+    "que va casi todo a Japón."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_HTI": {
+   "id": "n_HTI",
+   "text": "Haití: camisetas, casi todas para Estados Unidos. Las cosen en fábricas textiles junto a la capital, y entran en Estados Unidos sin pagar aranceles.",
+   "say": "Haití: camisetas, casi todas para Estados Unidos. Las cosen en fábricas textiles junto a la capital, y entran en Estados Unidos sin pagar aranceles.",
+   "segs": [
+    "Haití: camisetas,",
+    "casi todas para Estados Unidos.",
+    "Las cosen en fábricas textiles junto a la capital,",
+    "y entran en Estados Unidos sin pagar aranceles."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_DOM": {
+   "id": "n_DOM",
+   "text": "República Dominicana: puros... y material médico. Y aquí viene el dato bueno...",
+   "say": "República Dominicana: puros... y material médico. Y aquí viene el dato bueno...",
+   "segs": [
+    "República Dominicana: puros...",
+    "y material médico.",
+    "Y aquí viene el dato bueno..."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "sp_puros": {
+   "id": "sp_puros",
+   "text": "¿Quién vende más puros: Cuba o República Dominicana? Cuba: trescientos setenta millones. República Dominicana: más de mil cien millones. ¡Tres veces más! Y casi todos van a Estados Unidos, donde los habanos están prohibidos por el embargo.",
+   "say": "¿Quién vende más puros: Cuba o República Dominicana? Cuba: trescientos setenta millones. República Dominicana: más de mil cien millones. ¡Tres veces más! Y casi todos van a Estados Unidos, donde los habanos están prohibidos por el embargo.",
+   "segs": [
+    "¿Quién vende más puros:",
+    "Cuba o República Dominicana?",
+    "Cuba:",
+    "trescientos setenta millones.",
+    "República Dominicana:",
+    "más de mil cien millones.",
+    "¡Tres veces más!",
+    "Y casi todos van a Estados Unidos,",
+    "donde los habanos están prohibidos por el embargo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_TTO": {
+   "id": "n_TTO",
+   "text": "Trinidad y Tobago: gas natural... y amoníaco. Su gas viaja en barco hasta Chile, Estados Unidos y Europa. Y con ese gas fabrica amoníaco para fertilizantes: es el mayor exportador de amoníaco del mundo, y lo vende a Estados Unidos, Marruecos y México.",
+   "say": "Trinidad y Tobago: gas natural... y amoníaco. Su gas viaja en barco hasta Chile, Estados Unidos y Europa. Y con ese gas fabrica amoníaco para fertilizantes: es el mayor exportador de amoníaco del mundo, y lo vende a Estados Unidos, Marruecos y México.",
+   "segs": [
+    "Trinidad y Tobago: gas natural...",
+    "y amoníaco.",
+    "Su gas viaja en barco hasta Chile, Estados Unidos y Europa.",
+    "Y con ese gas fabrica amoníaco para fertilizantes:",
+    "es el mayor exportador de amoníaco del mundo,",
+    "y lo vende a Estados Unidos, Marruecos y México."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "g_TUR": {
+   "id": "g_TUR",
+   "text": "Y en el resto de islas del Caribe, lo que más venden no cabe en un barco: el turismo. Bahamas, Barbados, Antigua y Barbuda, Dominica, Granada, San Cristóbal y Nieves, Santa Lucía y San Vicente. De lo que sí va en barco, destacan el ron de Barbados... y la nuez moscada de Granada, que la lleva hasta en la bandera.",
+   "say": "Y en el resto de islas del Caribe, lo que más venden no cabe en un barco: el turismo. Bahamas, Barbados, Antigua y Barbuda, Dominica, Granada, San Cristóbal y Nieves, Santa Lucía y San Vicente. De lo que sí va en barco, destacan el ron de Barbados... y la nuez moscada de Granada, que la lleva hasta en la bandera.",
+   "segs": [
+    "Y en el resto de islas del Caribe, lo que más venden no cabe en un barco:",
+    "el turismo.",
+    "Bahamas, Barbados, Antigua y Barbuda, Dominica, Granada, San Cristóbal y Nieves, Santa Lucía y San Vicente.",
+    "De lo que sí va en barco, destacan el ron de Barbados...",
+    "y la nuez moscada de Granada, que la lleva hasta en la bandera."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_COL": {
+   "id": "n_COL",
+   "text": "Colombia: café y flores. Es el cuarto exportador de café del mundo, y el segundo de flores, solo por detrás de los Países Bajos. El café colombiano crece en el Eje Cafetero, entre montañas, y es tan famoso que tiene hasta su propio personaje: Juan Valdez. Y aquí el cliente está clarísimo: Estados Unidos. Allí, la mayoría de las flores que se compran por San Valentín salen de Bogotá. El café va también a Canadá, Alemania y Japón. Eso sí: lo que más dinero le da a Colombia es el petróleo, que va a Estados Unidos, Panamá e India.",
+   "say": "Colombia: café y flores. Es el cuarto exportador de café del mundo, y el segundo de flores, solo por detrás de los Países Bajos. El café colombiano crece en el Eje Cafetero, entre montañas, y es tan famoso que tiene hasta su propio personaje: Juan Valdez. Y aquí el cliente está clarísimo: Estados Unidos. Allí, la mayoría de las flores que se compran por San Valentín salen de Bogotá. El café va también a Canadá, Alemania y Japón. Eso sí: lo que más dinero le da a Colombia es el petróleo, que va a Estados Unidos, Panamá e India.",
+   "segs": [
+    "Colombia: café y flores.",
+    "Es el cuarto exportador de café del mundo,",
+    "y el segundo de flores, solo por detrás de los Países Bajos.",
+    "El café colombiano crece en el Eje Cafetero, entre montañas,",
+    "y es tan famoso que tiene hasta su propio personaje: Juan Valdez.",
+    "Y aquí el cliente está clarísimo:",
+    "Estados Unidos.",
+    "Allí, la mayoría de las flores que se compran por San Valentín salen de Bogotá.",
+    "El café va también a Canadá, Alemania y Japón.",
+    "Eso sí:",
+    "lo que más dinero le da a Colombia es el petróleo,",
+    "que va a Estados Unidos, Panamá e India."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_VEN": {
+   "id": "n_VEN",
+   "text": "Venezuela: petróleo. Tiene las mayores reservas del planeta... pero en dos mil veintitrés solo vendió unos cuatro mil millones, sobre todo a Estados Unidos y a España.",
+   "say": "Venezuela: petróleo. Tiene las mayores reservas del planeta... pero en dos mil veintitrés solo vendió unos cuatro mil millones, sobre todo a Estados Unidos y a España.",
+   "segs": [
+    "Venezuela: petróleo.",
+    "Tiene las mayores reservas del planeta...",
+    "pero en dos mil veintitrés solo vendió unos cuatro mil millones,",
+    "sobre todo a Estados Unidos y a España."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_GUY": {
+   "id": "n_GUY",
+   "text": "Guyana: también petróleo, y más de trece mil millones. Es la historia más loca de todo el vídeo. Hasta dos mil diecinueve no sacaba ni una gota, y hoy ya vende tres veces más que Venezuela: a Estados Unidos, Países Bajos, Singapur y Alemania.",
+   "say": "Guyana: también petróleo, y más de trece mil millones. Es la historia más loca de todo el vídeo. Hasta dos mil diecinueve no sacaba ni una gota, y hoy ya vende tres veces más que Venezuela: a Estados Unidos, Países Bajos, Singapur y Alemania.",
+   "segs": [
+    "Guyana: también petróleo,",
+    "y más de trece mil millones.",
+    "Es la historia más loca de todo el vídeo.",
+    "Hasta dos mil diecinueve no sacaba ni una gota,",
+    "y hoy ya vende tres veces más que Venezuela:",
+    "a Estados Unidos, Países Bajos, Singapur y Alemania."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_SUR": {
+   "id": "n_SUR",
+   "text": "Surinam: oro, casi mil novecientos millones, que acaban en Suiza y en Emiratos.",
+   "say": "Surinam: oro, casi mil novecientos millones, que acaban en Suiza y en Emiratos.",
+   "segs": [
+    "Surinam: oro,",
+    "casi mil novecientos millones,",
+    "que acaban en Suiza y en Emiratos."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_ECU": {
+   "id": "n_ECU",
+   "text": "Ecuador: plátanos y camarones, y en los dos es el número uno del mundo. ¿Y a dónde van? Uno de cada cuatro plátanos que se venden en el mundo sale de Ecuador. Los plátanos, a Rusia, Estados Unidos y Países Bajos. Y los camarones... a China. Casi cuatro mil millones de dólares en camarones, solo para China.",
+   "say": "Ecuador: plátanos y camarones, y en los dos es el número uno del mundo. ¿Y a dónde van? Uno de cada cuatro plátanos que se venden en el mundo sale de Ecuador. Los plátanos, a Rusia, Estados Unidos y Países Bajos. Y los camarones... a China. Casi cuatro mil millones de dólares en camarones, solo para China.",
+   "segs": [
+    "Ecuador: plátanos y camarones,",
+    "y en los dos es el número uno del mundo.",
+    "¿Y a dónde van?",
+    "Uno de cada cuatro plátanos que se venden en el mundo sale de Ecuador.",
+    "Los plátanos, a Rusia, Estados Unidos y Países Bajos.",
+    "Y los camarones...",
+    "a China.",
+    "Casi cuatro mil millones de dólares en camarones, solo para China."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_PER": {
+   "id": "n_PER",
+   "text": "Perú: cobre... y fruta. Es el segundo exportador de mineral de cobre del mundo, y casi todo va a China. Pero lo sorprendente es la fruta: es el número uno del mundo en uvas y en arándanos. Y los cultiva en pleno desierto de la costa, gracias al riego. Hace quince años casi no exportaba arándanos, y hoy llenan los supermercados de Estados Unidos, Países Bajos y China.",
+   "say": "Perú: cobre... y fruta. Es el segundo exportador de mineral de cobre del mundo, y casi todo va a China. Pero lo sorprendente es la fruta: es el número uno del mundo en uvas y en arándanos. Y los cultiva en pleno desierto de la costa, gracias al riego. Hace quince años casi no exportaba arándanos, y hoy llenan los supermercados de Estados Unidos, Países Bajos y China.",
+   "segs": [
+    "Perú: cobre...",
+    "y fruta.",
+    "Es el segundo exportador de mineral de cobre del mundo,",
+    "y casi todo va a China.",
+    "Pero lo sorprendente es la fruta:",
+    "es el número uno del mundo en uvas y en arándanos.",
+    "Y los cultiva en pleno desierto de la costa, gracias al riego.",
+    "Hace quince años casi no exportaba arándanos,",
+    "y hoy llenan los supermercados de Estados Unidos, Países Bajos y China."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_BOL": {
+   "id": "n_BOL",
+   "text": "Bolivia: oro... y castañas. El oro va a India y a Emiratos. Y la castaña amazónica, la que muchos llaman nuez de Brasil... en realidad sale sobre todo de Bolivia, el mayor exportador del mundo. Va a Países Bajos, Estados Unidos y Alemania.",
+   "say": "Bolivia: oro... y castañas. El oro va a India y a Emiratos. Y la castaña amazónica, la que muchos llaman nuez de Brasil... en realidad sale sobre todo de Bolivia, el mayor exportador del mundo. Va a Países Bajos, Estados Unidos y Alemania.",
+   "segs": [
+    "Bolivia: oro...",
+    "y castañas.",
+    "El oro va a India y a Emiratos.",
+    "Y la castaña amazónica, la que muchos llaman nuez de Brasil...",
+    "en realidad sale sobre todo de Bolivia,",
+    "el mayor exportador del mundo.",
+    "Va a Países Bajos, Estados Unidos y Alemania."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_CHL": {
+   "id": "n_CHL",
+   "text": "Chile: cobre. Es el mayor exportador del mundo: más de cuarenta mil millones entre mineral y cobre refinado, y la mayoría va a China, Japón y Corea del Sur. Pero Chile tiene más: el salmón, que va a Estados Unidos y Japón... y las cerezas. Es el número uno del mundo, y casi todas acaban en China, porque llegan justo para el Año Nuevo chino, donde se regalan como símbolo de buena suerte.",
+   "say": "Chile: cobre. Es el mayor exportador del mundo: más de cuarenta mil millones entre mineral y cobre refinado, y la mayoría va a China, Japón y Corea del Sur. Pero Chile tiene más: el salmón, que va a Estados Unidos y Japón... y las cerezas. Es el número uno del mundo, y casi todas acaban en China, porque llegan justo para el Año Nuevo chino, donde se regalan como símbolo de buena suerte.",
+   "segs": [
+    "Chile: cobre.",
+    "Es el mayor exportador del mundo:",
+    "más de cuarenta mil millones entre mineral y cobre refinado,",
+    "y la mayoría va a China, Japón y Corea del Sur.",
+    "Pero Chile tiene más:",
+    "el salmón, que va a Estados Unidos y Japón...",
+    "y las cerezas.",
+    "Es el número uno del mundo,",
+    "y casi todas acaban en China,",
+    "porque llegan justo para el Año Nuevo chino, donde se regalan como símbolo de buena suerte."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_ARG": {
+   "id": "n_ARG",
+   "text": "Argentina: harina de soja, la que se usa para alimentar animales. Es uno de los dos mayores exportadores del mundo. Durante años fue el número uno, pero la gran sequía de dos mil veintitrés la dejó segunda, por detrás de Brasil. Su harina de soja va a Vietnam, Indonesia y Malasia, para dar de comer a los pollos y cerdos de Asia. También vende maíz, carne... y litio.",
+   "say": "Argentina: harina de soja, la que se usa para alimentar animales. Es uno de los dos mayores exportadores del mundo. Durante años fue el número uno, pero la gran sequía de dos mil veintitrés la dejó segunda, por detrás de Brasil. Su harina de soja va a Vietnam, Indonesia y Malasia, para dar de comer a los pollos y cerdos de Asia. También vende maíz, carne... y litio.",
+   "segs": [
+    "Argentina: harina de soja,",
+    "la que se usa para alimentar animales.",
+    "Es uno de los dos mayores exportadores del mundo.",
+    "Durante años fue el número uno,",
+    "pero la gran sequía de dos mil veintitrés la dejó segunda, por detrás de Brasil.",
+    "Su harina de soja va a Vietnam, Indonesia y Malasia,",
+    "para dar de comer a los pollos y cerdos de Asia.",
+    "También vende maíz, carne...",
+    "y litio."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "c_ARG": {
+   "id": "c_ARG",
+   "text": "¡Che, y el asado? ¡El mejor del mundo, eh!",
+   "say": "¡Che, y el asado? ¡El mejor del mundo, eh!",
+   "segs": [
+    "¡Che, y el asado? ¡El mejor del mundo, eh!"
+   ],
+   "voice": "em_santa",
+   "who": "ARG"
+  },
+  "sp_litio": {
+   "id": "sp_litio",
+   "text": "¿Sabías que... entre Chile, Argentina y Bolivia está cerca de la mitad del litio conocido del planeta? Chile ya es el mayor exportador del mundo de carbonato de litio, y casi todo va a China, Corea del Sur y Japón, donde se fabrican las baterías de móviles y coches eléctricos.",
+   "say": "¿Sabías que... entre Chile, Argentina y Bolivia está cerca de la mitad del litio conocido del planeta? Chile ya es el mayor exportador del mundo de carbonato de litio, y casi todo va a China, Corea del Sur y Japón, donde se fabrican las baterías de móviles y coches eléctricos.",
+   "segs": [
+    "¿Sabías que...",
+    "entre Chile, Argentina y Bolivia está cerca de la mitad del litio conocido del planeta?",
+    "Chile ya es el mayor exportador del mundo de carbonato de litio,",
+    "y casi todo va a China, Corea del Sur y Japón,",
+    "donde se fabrican las baterías de móviles y coches eléctricos."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_URY": {
+   "id": "n_URY",
+   "text": "Uruguay: carne de vaca y celulosa. En Uruguay hay más de tres vacas por habitante, y la carne viaja sobre todo a China y Estados Unidos. La celulosa, la pasta para hacer papel, también va a China, a Italia y a Países Bajos.",
+   "say": "Uruguay: carne de vaca y celulosa. En Uruguay hay más de tres vacas por habitante, y la carne viaja sobre todo a China y Estados Unidos. La celulosa, la pasta para hacer papel, también va a China, a Italia y a Países Bajos.",
+   "segs": [
+    "Uruguay: carne de vaca y celulosa.",
+    "En Uruguay hay más de tres vacas por habitante,",
+    "y la carne viaja sobre todo a China y Estados Unidos.",
+    "La celulosa, la pasta para hacer papel, también va a China, a Italia y a Países Bajos."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_PRY": {
+   "id": "n_PRY",
+   "text": "Paraguay: soja y electricidad. Y aquí hay una sorpresa: casi toda su soja va... a Argentina, que la procesa y la vuelve a vender. Y la electricidad sale de Itaipú, una de las presas más grandes del mundo, y se la vende a Brasil y a Argentina.",
+   "say": "Paraguay: soja y electricidad. Y aquí hay una sorpresa: casi toda su soja va... a Argentina, que la procesa y la vuelve a vender. Y la electricidad sale de Itaipú, una de las presas más grandes del mundo, y se la vende a Brasil y a Argentina.",
+   "segs": [
+    "Paraguay: soja y electricidad.",
+    "Y aquí hay una sorpresa:",
+    "casi toda su soja va...",
+    "a Argentina,",
+    "que la procesa y la vuelve a vender.",
+    "Y la electricidad sale de Itaipú, una de las presas más grandes del mundo,",
+    "y se la vende a Brasil y a Argentina."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "n_BRA": {
+   "id": "n_BRA",
+   "text": "Y Brasil: soja. Es el número uno del mundo, con más de cincuenta y tres mil millones de dólares. ¿Y sabes a dónde va casi toda? A China: treinta y ocho mil millones solo allí, para alimentar a sus cerdos y pollos. Más de la mitad de la soja que compra China es brasileña. Y el hierro, lo mismo: casi todo, a China.",
+   "say": "Y Brasil: soja. Es el número uno del mundo, con más de cincuenta y tres mil millones de dólares. ¿Y sabes a dónde va casi toda? A China: treinta y ocho mil millones solo allí, para alimentar a sus cerdos y pollos. Más de la mitad de la soja que compra China es brasileña. Y el hierro, lo mismo: casi todo, a China.",
+   "segs": [
+    "Y Brasil: soja.",
+    "Es el número uno del mundo, con más de cincuenta y tres mil millones de dólares.",
+    "¿Y sabes a dónde va casi toda?",
+    "A China:",
+    "treinta y ocho mil millones solo allí,",
+    "para alimentar a sus cerdos y pollos.",
+    "Más de la mitad de la soja que compra China es brasileña.",
+    "Y el hierro, lo mismo:",
+    "casi todo, a China."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "sp_brasil": {
+   "id": "sp_brasil",
+   "text": "Y no solo soja: Brasil es el número uno del mundo en café, azúcar, zumo de naranja, carne de vaca y pollo. El café va a Estados Unidos, Alemania e Italia. El zumo, a Estados Unidos y Bélgica. Y pensar que hace cincuenta años Brasil tenía que comprar comida fuera... Y vende hasta aviones: Embraer es el tercer fabricante de aviones comerciales del mundo.",
+   "say": "Y no solo soja: Brasil es el número uno del mundo en café, azúcar, zumo de naranja, carne de vaca y pollo. El café va a Estados Unidos, Alemania e Italia. El zumo, a Estados Unidos y Bélgica. Y pensar que hace cincuenta años Brasil tenía que comprar comida fuera... Y vende hasta aviones: Embraer es el tercer fabricante de aviones comerciales del mundo.",
+   "segs": [
+    "Y no solo soja:",
+    "Brasil es el número uno del mundo en café,",
+    "azúcar,",
+    "zumo de naranja,",
+    "carne de vaca",
+    "y pollo.",
+    "El café va a Estados Unidos, Alemania e Italia.",
+    "El zumo, a Estados Unidos y Bélgica.",
+    "Y pensar que hace cincuenta años Brasil tenía que comprar comida fuera...",
+    "Y vende hasta aviones:",
+    "Embraer es el tercer fabricante de aviones comerciales del mundo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "sp_clientes": {
+   "id": "sp_clientes",
+   "text": "¿Te has dado cuenta? Cobre de Chile y Perú, soja de Brasil, camarones de Ecuador, carne de Uruguay... el gran cliente de Sudamérica es China. Y el de México, Centroamérica y el Caribe... es Estados Unidos.",
+   "say": "¿Te has dado cuenta? Cobre de Chile y Perú, soja de Brasil, camarones de Ecuador, carne de Uruguay... el gran cliente de Sudamérica es China. Y el de México, Centroamérica y el Caribe... es Estados Unidos.",
+   "segs": [
+    "¿Te has dado cuenta?",
+    "Cobre de Chile y Perú,",
+    "soja de Brasil,",
+    "camarones de Ecuador,",
+    "carne de Uruguay...",
+    "el gran cliente de Sudamérica es China.",
+    "Y el de México, Centroamérica y el Caribe...",
+    "es Estados Unidos."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "sp_rank": {
+   "id": "sp_rank",
+   "text": "Y ahora, el ranking por dinero: las diez exportaciones más grandes de Latinoamérica. Número diez: Venezuela, petróleo. Nueve: Costa Rica, material. Ocho: Argentina, harina de soja. Siete: Ecuador, petróleo. Seis: Colombia, petróleo. Cinco: Guyana, petróleo. Cuatro: Perú, cobre. Tres: Chile, cobre. Dos: Brasil, soja. Y el número uno... México, coches. Cuatro de las diez son petróleo.",
+   "say": "Y ahora, el ranking por dinero: las diez exportaciones más grandes de Latinoamérica. Número diez: Venezuela, petróleo. Nueve: Costa Rica, material. Ocho: Argentina, harina de soja. Siete: Ecuador, petróleo. Seis: Colombia, petróleo. Cinco: Guyana, petróleo. Cuatro: Perú, cobre. Tres: Chile, cobre. Dos: Brasil, soja. Y el número uno... México, coches. Cuatro de las diez son petróleo.",
+   "segs": [
+    "Y ahora, el ranking por dinero:",
+    "las diez exportaciones más grandes de Latinoamérica.",
+    "Número diez: Venezuela, petróleo.",
+    "Nueve: Costa Rica, material.",
+    "Ocho: Argentina, harina de soja.",
+    "Siete: Ecuador, petróleo.",
+    "Seis: Colombia, petróleo.",
+    "Cinco: Guyana, petróleo.",
+    "Cuatro: Perú, cobre.",
+    "Tres: Chile, cobre.",
+    "Dos: Brasil, soja.",
+    "Y el número uno... México, coches.",
+    "Cuatro de las diez son petróleo."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "e1": {
+   "id": "e1",
+   "text": "Y este es el resultado final.",
+   "say": "Y este es el resultado final.",
+   "segs": [
+    "Y este es el resultado final."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "e2": {
+   "id": "e2",
+   "text": "Campo: trece países. Minería: siete. Petróleo y gas: tres. Fábricas: dos. Y turismo: ocho.",
+   "say": "Campo: trece países. Minería: siete. Petróleo y gas: tres. Fábricas: dos. Y turismo: ocho.",
+   "segs": [
+    "Campo:",
+    "trece países.",
+    "Minería:",
+    "siete.",
+    "Petróleo y gas:",
+    "tres.",
+    "Fábricas:",
+    "dos.",
+    "Y turismo:",
+    "ocho."
+   ],
+   "voice": "em_alex",
+   "who": null
+  },
+  "e3": {
+   "id": "e3",
+   "text": "¿Y tu país? ¿Sabías a dónde van sus productos? Te leo en los comentarios.",
+   "say": "¿Y tu país? ¿Sabías a dónde van sus productos? Te leo en los comentarios.",
+   "segs": [
+    "¿Y tu país?",
+    "¿Sabías a dónde van sus productos?",
+    "Te leo en los comentarios."
+   ],
+   "voice": "em_alex",
+   "who": null
+  }
+ },
+ "items": [
+  {
+   "kind": "c",
+   "id": "n_MEX",
+   "iso": "MEX",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "name": "México",
+   "p": "aguacate",
+   "p2": "cerveza",
+   "key": "aguacates",
+   "key2": "cerveza",
+   "extra": {
+    "coches": "coche"
+   },
+   "dests": [
+    [
+     "sitio",
+     [
+      [
+       "USA",
+       "unidos"
+      ]
+     ]
+    ],
+    [
+     "cliente",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "GTM",
+       "guatemala"
+      ],
+      [
+       "AUS",
+       "australia"
+      ]
+     ]
+    ],
+    [
+     "sexto",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "CAN",
+       "canadá"
+      ],
+      [
+       "DEU",
+       "alemania"
+      ]
+     ]
+    ]
+   ],
+   "fact": "mundo",
+   "chip": "Nº 1 DEL MUNDO EN LOS DOS"
+  },
+  {
+   "kind": "c",
+   "id": "n_GTM",
+   "iso": "GTM",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "name": "Guatemala",
+   "p": "platano",
+   "p2": "cardamomo",
+   "key": "plátanos",
+   "key2": "cardamomo",
+   "extra": {},
+   "dests": [
+    [
+     "plátanos",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "CAN",
+       "canadá"
+      ]
+     ]
+    ],
+    [
+     "dónde",
+     [
+      [
+       "SAU",
+       "arabia"
+      ],
+      [
+       "ARE",
+       "emiratos"
+      ],
+      [
+       "JOR",
+       "jordania"
+      ]
+     ]
+    ]
+   ],
+   "fact": "mayor",
+   "chip": "Nº 1 DEL MUNDO EN CARDAMOMO"
+  },
+  {
+   "kind": "b",
+   "id": "r_CAM",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "title": "RÁFAGA CENTROAMERICANA",
+   "mem": [
+    {
+     "iso": "BLZ",
+     "name": "Belice",
+     "key": "Belice",
+     "p": "azucar",
+     "pkey": "azúcar"
+    },
+    {
+     "iso": "SLV",
+     "name": "El Salvador",
+     "key": "Salvador",
+     "p": "camiseta",
+     "pkey": "camisetas"
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_HND",
+   "iso": "HND",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "name": "Honduras",
+   "p": "cafe",
+   "p2": "camiseta",
+   "key": "café",
+   "key2": "camisetas",
+   "extra": {},
+   "dests": [
+    [
+     "viaja",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "DEU",
+       "alemania"
+      ],
+      [
+       "CAN",
+       "canadá"
+      ]
+     ]
+    ]
+   ],
+   "fact": "etiqueta",
+   "chip": "MIRA TU ETIQUETA"
+  },
+  {
+   "kind": "c",
+   "id": "n_NIC",
+   "iso": "NIC",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "name": "Nicaragua",
+   "p": "oro",
+   "p2": "carne",
+   "key": "oro",
+   "key2": "carne",
+   "extra": {},
+   "dests": [
+    [
+     "viaja",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "CAN",
+       "canadá"
+      ],
+      [
+       "CHE",
+       "suiza"
+      ]
+     ]
+    ],
+    [
+     "carne",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "SLV",
+       "vecinos"
+      ],
+      [
+       "GTM",
+       "vecinos"
+      ],
+      [
+       "CRI",
+       "vecinos"
+      ]
+     ]
+    ]
+   ],
+   "fact": null,
+   "chip": null
+  },
+  {
+   "kind": "c",
+   "id": "n_CRI",
+   "iso": "CRI",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "name": "Costa Rica",
+   "p": "pina",
+   "p2": "medico",
+   "key": "piña",
+   "key2": "material",
+   "extra": {},
+   "dests": [
+    [
+     "manda",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "ESP",
+       "españa"
+      ],
+      [
+       "ITA",
+       "italia"
+      ],
+      [
+       "NLD",
+       "países"
+      ]
+     ]
+    ],
+    [
+     "hospitales",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "NLD",
+       "países"
+      ],
+      [
+       "BEL",
+       "europa"
+      ],
+      [
+       "DEU",
+       "alemania"
+      ]
+     ]
+    ]
+   ],
+   "fact": "mayor",
+   "chip": "Nº 1 DEL MUNDO EN PIÑA"
+  },
+  {
+   "kind": "c",
+   "id": "n_PAN",
+   "iso": "PAN",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "name": "Panamá",
+   "p": "cobre",
+   "p2": null,
+   "key": "cobre",
+   "key2": null,
+   "extra": {},
+   "dests": [
+    [
+     "millones",
+     [
+      [
+       "CHN",
+       "china"
+      ],
+      [
+       "JPN",
+       "japón"
+      ]
+     ]
+    ]
+   ],
+   "fact": "cerró",
+   "chip": "MINA CERRADA EN 2023"
+  },
+  {
+   "kind": "c",
+   "id": "n_CUB",
+   "iso": "CUB",
+   "region": "EL CARIBE",
+   "name": "Cuba",
+   "p": "puro",
+   "p2": "ron",
+   "key": "puros",
+   "key2": "ron",
+   "extra": {},
+   "dests": [
+    [
+     "viajan",
+     [
+      [
+       "DEU",
+       "alemania"
+      ],
+      [
+       "CHE",
+       "suiza"
+      ],
+      [
+       "ESP",
+       "españa"
+      ],
+      [
+       "CHN",
+       "hong"
+      ]
+     ]
+    ],
+    [
+     "ron",
+     [
+      [
+       "ESP",
+       "españa"
+      ]
+     ]
+    ]
+   ],
+   "fact": null,
+   "chip": null
+  },
+  {
+   "kind": "c",
+   "id": "n_JAM",
+   "iso": "JAM",
+   "region": "EL CARIBE",
+   "name": "Jamaica",
+   "p": "alumina",
+   "p2": null,
+   "key": "alúmina",
+   "key2": null,
+   "extra": {
+    "café": "cafe"
+   },
+   "dests": [
+    [
+     "dónde",
+     [
+      [
+       "RUS",
+       "rusia"
+      ],
+      [
+       "LVA",
+       "letonia"
+      ],
+      [
+       "ISL",
+       "islandia"
+      ]
+     ]
+    ],
+    [
+     "caros",
+     [
+      [
+       "JPN",
+       "japón"
+      ]
+     ]
+    ]
+   ],
+   "fact": "blue",
+   "chip": "CAFÉ BLUE MOUNTAIN"
+  },
+  {
+   "kind": "c",
+   "id": "n_HTI",
+   "iso": "HTI",
+   "region": "EL CARIBE",
+   "name": "Haití",
+   "p": "camiseta",
+   "p2": null,
+   "key": "camisetas",
+   "key2": null,
+   "extra": {},
+   "dests": [
+    [
+     "casi",
+     [
+      [
+       "USA",
+       "unidos"
+      ]
+     ]
+    ]
+   ],
+   "fact": null,
+   "chip": null
+  },
+  {
+   "kind": "c",
+   "id": "n_DOM",
+   "iso": "DOM",
+   "region": "EL CARIBE",
+   "name": "Rep. Dominicana",
+   "p": "puro",
+   "p2": "medico",
+   "key": "puros",
+   "key2": "material",
+   "extra": {},
+   "dests": [],
+   "fact": null,
+   "chip": null
+  },
+  {
+   "kind": "s",
+   "id": "sp_puros",
+   "region": "EL CARIBE",
+   "type": "puros",
+   "title": "¿QUIÉN VENDE MÁS PUROS?"
+  },
+  {
+   "kind": "c",
+   "id": "n_TTO",
+   "iso": "TTO",
+   "region": "EL CARIBE",
+   "name": "Trinidad y Tobago",
+   "p": "gas",
+   "p2": "amoniaco",
+   "key": "gas",
+   "key2": "amoníaco",
+   "extra": {},
+   "dests": [
+    [
+     "barco",
+     [
+      [
+       "CHL",
+       "chile"
+      ],
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "FRA",
+       "europa"
+      ],
+      [
+       "NLD",
+       "europa"
+      ]
+     ]
+    ],
+    [
+     "vende",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "MAR",
+       "marruecos"
+      ],
+      [
+       "MEX",
+       "méxico"
+      ]
+     ]
+    ]
+   ],
+   "fact": "mayor",
+   "chip": "Nº 1 DEL MUNDO EN AMONÍACO"
+  },
+  {
+   "kind": "g",
+   "id": "g_TUR",
+   "region": "EL CARIBE",
+   "title": "VIVEN DEL TURISMO",
+   "p": "playa",
+   "mem": [
+    {
+     "iso": "BHS",
+     "name": "Bahamas",
+     "key": "Bahamas"
+    },
+    {
+     "iso": "BRB",
+     "name": "Barbados",
+     "key": "Barbados"
+    },
+    {
+     "iso": "ATG",
+     "name": "Antigua y Barbuda",
+     "key": "Antigua"
+    },
+    {
+     "iso": "DMA",
+     "name": "Dominica",
+     "key": "Dominica"
+    },
+    {
+     "iso": "GRD",
+     "name": "Granada",
+     "key": "Granada"
+    },
+    {
+     "iso": "KNA",
+     "name": "San Cristóbal y Nieves",
+     "key": "Cristóbal"
+    },
+    {
+     "iso": "LCA",
+     "name": "Santa Lucía",
+     "key": "Santa"
+    },
+    {
+     "iso": "VCT",
+     "name": "San Vicente",
+     "key": "Vicente"
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_COL",
+   "iso": "COL",
+   "region": "SUDAMÉRICA",
+   "name": "Colombia",
+   "p": "cafe",
+   "p2": "flores",
+   "key": "café",
+   "key2": "flores",
+   "extra": {
+    "petróleo": "petroleo"
+   },
+   "dests": [
+    [
+     "clarísimo",
+     [
+      [
+       "USA",
+       "unidos"
+      ]
+     ]
+    ],
+    [
+     "también",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "CAN",
+       "canadá"
+      ],
+      [
+       "DEU",
+       "alemania"
+      ],
+      [
+       "JPN",
+       "japón"
+      ]
+     ]
+    ],
+    [
+     "petróleo",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "PAN",
+       "panamá"
+      ],
+      [
+       "IND",
+       "india"
+      ]
+     ]
+    ]
+   ],
+   "fact": "segundo",
+   "chip": "Nº 2 DEL MUNDO EN FLORES"
+  },
+  {
+   "kind": "c",
+   "id": "n_VEN",
+   "iso": "VEN",
+   "region": "SUDAMÉRICA",
+   "name": "Venezuela",
+   "p": "petroleo",
+   "p2": null,
+   "key": "petróleo",
+   "key2": null,
+   "extra": {},
+   "dests": [
+    [
+     "sobre",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "ESP",
+       "españa"
+      ]
+     ]
+    ]
+   ],
+   "fact": "reservas",
+   "chip": "MAYORES RESERVAS DEL MUNDO"
+  },
+  {
+   "kind": "c",
+   "id": "n_GUY",
+   "iso": "GUY",
+   "region": "SUDAMÉRICA",
+   "name": "Guyana",
+   "p": "petroleo",
+   "p2": null,
+   "key": "petróleo",
+   "key2": null,
+   "extra": {},
+   "dests": [
+    [
+     "venezuela",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "NLD",
+       "países"
+      ],
+      [
+       "SGP",
+       "singapur"
+      ],
+      [
+       "DEU",
+       "alemania"
+      ]
+     ]
+    ]
+   ],
+   "fact": "gota",
+   "chip": "2019: NI UNA GOTA"
+  },
+  {
+   "kind": "c",
+   "id": "n_SUR",
+   "iso": "SUR",
+   "region": "SUDAMÉRICA",
+   "name": "Surinam",
+   "p": "oro",
+   "p2": null,
+   "key": "oro",
+   "key2": null,
+   "extra": {},
+   "dests": [
+    [
+     "acaban",
+     [
+      [
+       "CHE",
+       "suiza"
+      ],
+      [
+       "ARE",
+       "emiratos"
+      ]
+     ]
+    ]
+   ],
+   "fact": null,
+   "chip": null
+  },
+  {
+   "kind": "c",
+   "id": "n_ECU",
+   "iso": "ECU",
+   "region": "SUDAMÉRICA",
+   "name": "Ecuador",
+   "p": "platano",
+   "p2": "camaron",
+   "key": "plátanos",
+   "key2": "camarones",
+   "extra": {},
+   "dests": [
+    [
+     "plátanos",
+     [
+      [
+       "RUS",
+       "rusia"
+      ],
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "NLD",
+       "países"
+      ]
+     ]
+    ],
+    [
+     "camarones",
+     [
+      [
+       "CHN",
+       "china"
+      ]
+     ]
+    ]
+   ],
+   "fact": "mundo",
+   "chip": "Nº 1 DEL MUNDO EN LOS DOS"
+  },
+  {
+   "kind": "c",
+   "id": "n_PER",
+   "iso": "PER",
+   "region": "SUDAMÉRICA",
+   "name": "Perú",
+   "p": "cobre",
+   "p2": "arandanos",
+   "key": "cobre",
+   "key2": "fruta",
+   "extra": {},
+   "dests": [
+    [
+     "casi",
+     [
+      [
+       "CHN",
+       "china"
+      ]
+     ]
+    ],
+    [
+     "llenan",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "NLD",
+       "países"
+      ],
+      [
+       "CHN",
+       "china"
+      ]
+     ]
+    ]
+   ],
+   "fact": "uvas",
+   "chip": "Nº 1 DEL MUNDO EN UVAS Y ARÁNDANOS"
+  },
+  {
+   "kind": "c",
+   "id": "n_BOL",
+   "iso": "BOL",
+   "region": "SUDAMÉRICA",
+   "name": "Bolivia",
+   "p": "oro",
+   "p2": "castana",
+   "key": "oro",
+   "key2": "castañas",
+   "extra": {},
+   "dests": [
+    [
+     "oro",
+     [
+      [
+       "IND",
+       "india"
+      ],
+      [
+       "ARE",
+       "emiratos"
+      ]
+     ]
+    ],
+    [
+     "mundo",
+     [
+      [
+       "NLD",
+       "países"
+      ],
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "DEU",
+       "alemania"
+      ]
+     ]
+    ]
+   ],
+   "fact": "mayor",
+   "chip": "Nº 1 DEL MUNDO EN CASTAÑA"
+  },
+  {
+   "kind": "c",
+   "id": "n_CHL",
+   "iso": "CHL",
+   "region": "SUDAMÉRICA",
+   "name": "Chile",
+   "p": "cobre",
+   "p2": "cerezas",
+   "key": "cobre",
+   "key2": "cerezas",
+   "extra": {
+    "salmón": "salmon"
+   },
+   "dests": [
+    [
+     "mayoría",
+     [
+      [
+       "CHN",
+       "china"
+      ],
+      [
+       "JPN",
+       "japón"
+      ],
+      [
+       "KOR",
+       "corea"
+      ]
+     ]
+    ],
+    [
+     "salmón",
+     [
+      [
+       "USA",
+       "unidos"
+      ],
+      [
+       "JPN",
+       "japón"
+      ]
+     ]
+    ],
+    [
+     "acaban",
+     [
+      [
+       "CHN",
+       "china"
+      ]
+     ]
+    ]
+   ],
+   "fact": "cerezas",
+   "chip": "Nº 1 DEL MUNDO EN CEREZAS"
+  },
+  {
+   "kind": "c",
+   "id": "n_ARG",
+   "iso": "ARG",
+   "region": "SUDAMÉRICA",
+   "name": "Argentina",
+   "p": "harina_soja",
+   "p2": null,
+   "key": "harina",
+   "key2": null,
+   "extra": {},
+   "dests": [
+    [
+     "vietnam",
+     [
+      [
+       "VNM",
+       "vietnam"
+      ],
+      [
+       "IDN",
+       "indonesia"
+      ],
+      [
+       "MYS",
+       "malasia"
+      ]
+     ]
+    ]
+   ],
+   "fact": "dos",
+   "chip": "TOP 2 DEL MUNDO"
+  },
+  {
+   "kind": "s",
+   "id": "sp_litio",
+   "region": "SUDAMÉRICA",
+   "type": "litio",
+   "title": "EL TRIÁNGULO DEL LITIO"
+  },
+  {
+   "kind": "c",
+   "id": "n_URY",
+   "iso": "URY",
+   "region": "SUDAMÉRICA",
+   "name": "Uruguay",
+   "p": "carne",
+   "p2": "celulosa",
+   "key": "carne",
+   "key2": "celulosa",
+   "extra": {},
+   "dests": [
+    [
+     "viaja",
+     [
+      [
+       "CHN",
+       "china"
+      ],
+      [
+       "USA",
+       "unidos"
+      ]
+     ]
+    ],
+    [
+     "pasta",
+     [
+      [
+       "CHN",
+       "china"
+      ],
+      [
+       "ITA",
+       "italia"
+      ],
+      [
+       "NLD",
+       "países"
+      ]
+     ]
+    ]
+   ],
+   "fact": "vacas",
+   "chip": "+3 VACAS POR HABITANTE"
+  },
+  {
+   "kind": "c",
+   "id": "n_PRY",
+   "iso": "PRY",
+   "region": "SUDAMÉRICA",
+   "name": "Paraguay",
+   "p": "soja",
+   "p2": "electricidad",
+   "key": "soja",
+   "key2": "electricidad",
+   "extra": {},
+   "dests": [
+    [
+     "sorpresa",
+     [
+      [
+       "ARG",
+       "argentina"
+      ]
+     ]
+    ],
+    [
+     "itaipú",
+     [
+      [
+       "BRA",
+       "brasil"
+      ],
+      [
+       "ARG",
+       "argentina"
+      ]
+     ]
+    ]
+   ],
+   "fact": "itaipú",
+   "chip": "ITAIPÚ: LUZ PARA BRASIL"
+  },
+  {
+   "kind": "c",
+   "id": "n_BRA",
+   "iso": "BRA",
+   "region": "SUDAMÉRICA",
+   "name": "Brasil",
+   "p": "soja",
+   "p2": null,
+   "key": "soja",
+   "key2": null,
+   "extra": {
+    "hierro": "hierro"
+   },
+   "dests": [
+    [
+     "sabes",
+     [
+      [
+       "CHN",
+       "china"
+      ]
+     ]
+    ]
+   ],
+   "fact": "número",
+   "chip": "Nº 1 DEL MUNDO EN SOJA"
+  },
+  {
+   "kind": "s",
+   "id": "sp_brasil",
+   "region": "SUDAMÉRICA",
+   "type": "brasil",
+   "title": "EL SUPERMERCADO DEL MUNDO"
+  },
+  {
+   "kind": "s",
+   "id": "sp_clientes",
+   "region": "SUDAMÉRICA",
+   "type": "clientes",
+   "title": "LOS DOS GRANDES CLIENTES"
+  },
+  {
+   "kind": "s",
+   "id": "sp_rank",
+   "region": "SUDAMÉRICA",
+   "type": "rank",
+   "title": "EL RANKING POR DINERO"
+  }
+ ],
+ "cat": [
+  13,
+  7,
+  3,
+  2,
+  8
+ ],
+ "players": {
+  "aguacate": [
+   "AGUACATE",
+   "aguacates",
+   0
+  ],
+  "cerveza": [
+   "CERVEZA",
+   "cerveza",
+   0
+  ],
+  "coche": [
+   "COCHES",
+   "coches",
+   3
+  ],
+  "platano": [
+   "PLÁTANOS",
+   "plátanos",
+   0
+  ],
+  "cardamomo": [
+   "CARDAMOMO",
+   "cardamomo",
+   0
+  ],
+  "azucar": [
+   "AZÚCAR",
+   "azúcar",
+   0
+  ],
+  "camiseta": [
+   "CAMISETAS",
+   "camisetas",
+   3
+  ],
+  "cafe": [
+   "CAFÉ",
+   "café",
+   0
+  ],
+  "oro": [
+   "ORO",
+   "oro",
+   1
+  ],
+  "carne": [
+   "CARNE DE VACA",
+   "carne",
+   0
+  ],
+  "pina": [
+   "PIÑA",
+   "piña",
+   0
+  ],
+  "medico": [
+   "MATERIAL MÉDICO",
+   "material",
+   3
+  ],
+  "cobre": [
+   "COBRE",
+   "cobre",
+   1
+  ],
+  "puro": [
+   "PUROS",
+   "puros",
+   0
+  ],
+  "ron": [
+   "RON",
+   "ron",
+   0
+  ],
+  "alumina": [
+   "ALÚMINA",
+   "alúmina",
+   1
+  ],
+  "gas": [
+   "GAS NATURAL",
+   "gas",
+   2
+  ],
+  "amoniaco": [
+   "AMONÍACO",
+   "amoníaco",
+   2
+  ],
+  "flores": [
+   "FLORES",
+   "flores",
+   0
+  ],
+  "petroleo": [
+   "PETRÓLEO",
+   "petróleo",
+   2
+  ],
+  "camaron": [
+   "CAMARONES",
+   "camarones",
+   0
+  ],
+  "arandanos": [
+   "UVAS Y ARÁNDANOS",
+   "fruta",
+   0
+  ],
+  "castana": [
+   "CASTAÑAS",
+   "castañas",
+   0
+  ],
+  "cerezas": [
+   "CEREZAS",
+   "cerezas",
+   0
+  ],
+  "salmon": [
+   "SALMÓN",
+   "salmón",
+   0
+  ],
+  "harina_soja": [
+   "HARINA DE SOJA",
+   "harina",
+   0
+  ],
+  "celulosa": [
+   "CELULOSA",
+   "celulosa",
+   3
+  ],
+  "soja": [
+   "SOJA",
+   "soja",
+   0
+  ],
+  "electricidad": [
+   "ELECTRICIDAD",
+   "electricidad",
+   2
+  ],
+  "hierro": [
+   "HIERRO",
+   "hierro",
+   1
+  ],
+  "zumo": [
+   "ZUMO DE NARANJA",
+   "naranja",
+   0
+  ],
+  "avion": [
+   "AVIONES",
+   "aviones",
+   3
+  ],
+  "litio": [
+   "LITIO",
+   "litio",
+   1
+  ],
+  "playa": [
+   "TURISMO",
+   "turismo",
+   4
+  ],
+  "pollo": [
+   "POLLO",
+   "pollo",
+   0
+  ],
+  "nuez": [
+   "NUEZ MOSCADA",
+   "nuez",
+   0
+  ]
+ },
+ "catdef": [
+  [
+   "CAMPO",
+   "comida, bebida y tabaco"
+  ],
+  [
+   "MINERÍA",
+   "cobre, oro, alúmina"
+  ],
+  [
+   "PETRÓLEO Y GAS",
+   "crudo, gas, electricidad"
+  ],
+  [
+   "FÁBRICAS",
+   "ropa"
+  ],
+  [
+   "TURISMO",
+   "islas del Caribe"
+  ]
+ ],
+ "rank": [
+  [
+   "MEX",
+   "coche",
+   63133
+  ],
+  [
+   "BRA",
+   "soja",
+   53197
+  ],
+  [
+   "CHL",
+   "cobre",
+   24153
+  ],
+  [
+   "PER",
+   "cobre",
+   19859
+  ],
+  [
+   "GUY",
+   "petroleo",
+   13332
+  ],
+  [
+   "COL",
+   "petroleo",
+   13084
+  ],
+  [
+   "ECU",
+   "petroleo",
+   12990
+  ],
+  [
+   "ARG",
+   "harina_soja",
+   8489
+  ],
+  [
+   "CRI",
+   "medico",
+   6145
+  ],
+  [
+   "VEN",
+   "petroleo",
+   4045
+  ]
+ ]
+}
