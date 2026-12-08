@@ -4,10 +4,11 @@ permissions: {contents: write}
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q "rembg[cpu]" pillow
-      - run: python3 latam/fotos.py
+      - run: python3 -u latam/fotos.py
       - run: |
           git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
           git checkout --orphan datos-latamfotos && git rm -rf . -q && cp -r /tmp/fotos/* . && git add -A && git commit -qm fotos && git push -q -f origin HEAD:datos-latamfotos
