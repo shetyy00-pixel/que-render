@@ -1,0 +1,216 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><!-- InstanceBegin template="/Templates/ERROR.dwt.asp" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" /> 
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Erreur 403</title>
+<!-- InstanceEndEditable -->
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link rel="shortcut icon" type="image/x-icon"  width="16" height="16" href="https://www.cepii.fr/CEPII/cepii_favicon.ico" />
+<link href="/CEPII/css/cepii.css" rel="stylesheet" type="text/css" />
+<link href="/CEPII/css/styles.css" rel="stylesheet" type="text/css" />
+<link href="/CEPII/css/general.css" rel="stylesheet" type="text/css" />
+
+</head>
+
+<body>
+
+<div class="container">
+  <div class="header">
+  	<link href="../../css/styles.css" rel="stylesheet" type="text/css" />
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="20%" valign="top">
+      <div class="logoHeader">
+        <a href="/CEPII/fr/welcome.asp"><img src="/CEPII/css/img/header/logo_header_fr.png" alt="CEPII, Recherche et Expertise sur l'&eacute;conomie mondiale"/></a>
+  </div>
+</td>
+    <td rowspan="2" align="center" valign="middle"><img src="/logo/publicat/publi.png" width="322" height="148" border="0" />
+    </td>
+    <td width="20%" valign="top" >
+      <div class="logoHeader"><a href="/CEPII/fr/welcome.asp"><img src="/CEPII/css/img/header/logo_header_en.png" alt="CEPII, Recherche et Expertise sur l'économie mondiale"/></a></div>
+    </td>
+  </tr>
+  <tr>
+    <td height="67"></td>
+    <td width="20%" align="right"></td>
+  </tr>
+  <tr>
+    <td height="35" colspan="3" align="center" bgcolor="#018172"><img src="/CEPII/include/banniere_themes.png" width="683" height="46" /></td>
+  </tr>
+</table>
+  </div><!-- end .header -->
+  <div class="content">
+
+  <!-- InstanceBeginEditable name="contenu" -->
+
+
+                
+<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+  	<td align="center" height="60px"><h2>Erreur 403</h2></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+          <table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td align="center" class="titre-actu" width="50%" style="font-size:16px;">
+              	La page que vous avez demand&eacute;e est indisponible.<br /><br /><br />Veuillez nous en excuser
+              </td>
+              <td align="center" class="titre-actu" width="50%" style="font-size:16px;">
+              	The page you asked for is unavailable.<br /><br /><br />Sorry for the inconvenience
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+</table>
+  <!-- InstanceEndEditable -->
+  </div>
+
+
+  <div class="footer">
+  	<!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+<!--<script src="/jquery/jquery-1.7.2.min.js"></script>-->
+<script src="/jquery/jquery-1.10.2.min.js"></script>
+
+	<script src="/CEPII/js/lightbox-2.6.min.js"></script>
+
+<link href="/CEPII/css/lightbox.css" rel="stylesheet" />
+
+<!-- Include all compiled plugins (below), or include individual files as needed -->
+<script src="/bootstrap-4.1.2-dist/js/bootstrap.min.js"></script>
+<link href="/bootstrap-4.1.2-dist/css/bootstrap-glyphicons.css" rel="stylesheet" type="text/css" media="all" />
+
+
+
+<script src="/jquery/jquery-ui.min.js" type="text/javascript"></script>
+<link href="/jquery/jquery-ui.css" rel="stylesheet" type="text/css" media="all" />
+
+<!--
+<script src="/jquery/jquery-ui-timepicker-addon.js" type="text/javascript"></script>
+-->
+
+<script language="javascript">
+/* A la fin du chargement de JQuery */	
+$(document).ready(function(){
+
+	//*************tarteaucitron********************************//
+	tarteaucitron.init({
+		"hashtag": "#tarteaucitron", /* Ouverture automatique du panel avec le hashtag */
+		"highPrivacy": false, /* désactiver le consentement implicite (en naviguant) ? */
+		"orientation": "bottom", /* le bandeau doit être en haut (top) ou en bas (bottom) ? */
+		"adblocker": false, /* Afficher un message si un adblocker est détecté */
+		"showAlertSmall": true, /* afficher le petit bandeau en bas à droite ? */
+		"cookieslist": false, /* Afficher la liste des cookies installés ? */
+		"removeCredit": false, /* supprimer le lien vers la source ? */
+		//"cookieDomain": ".example.com" /* Nom de domaine sur lequel sera posé le cookie pour les sous-domaines */
+	});
+
+    /**
+     * Integration Eulerian / TarteAuCitron
+     *
+     */
+ 
+    tarteaucitron.services.eulerian = {
+        "key": "eulerian",
+        "type": "analytic",
+        "name": "Eulerian Analytics",
+        "needConsent": true,
+        "cookies": ["etuix"],
+        "uri" : "https://eulerian.com/vie-privee",
+        "js": function () {
+            "use strict";
+            (function(x,w){ if (!x._ld){ x._ld = 1;
+              let ff = function() { if(x._f){x._f('tac',tarteaucitron,1)} };
+              w.__eaGenericCmpApi = function(f) { x._f = f; ff(); };
+              w.addEventListener("tac.close_alert", ff);
+              w.addEventListener("tac.close_panel", ff);
+             }})(this,window);
+        },
+        "fallback": function () { this.js(); }
+    };
+    (tarteaucitron.job = tarteaucitron.job || []).push('eulerian');
+    // fin script
+	
+	$(".titre-actu").each(function(){
+		var htmlTxt = $(this).html().replace(" ." , "&nbsp;.")
+									.replace(" :" , "&nbsp;:")
+									.replace(" !" , "&nbsp;!")
+									.replace(" ?" , "&nbsp;?")
+									.replace(" ," , "&nbsp;,")
+									.replace("« " , "«&nbsp;")
+									.replace(" »" , "&nbsp;»")											
+									.replace("( " , "(&nbsp;")
+									.replace(" )" , "&nbsp;)");											
+		$(this).html( htmlTxt );
+	});	
+	
+	$('.carousel').carousel({
+		interval: 4000
+	});
+	
+	$('.more').hide();	
+	$(".moreButton").click(function(){
+		dataMore = $(this).attr('data-more');
+		$("#" + dataMore).toggle("slow");
+		
+        console.log($(this).html());
+		if($(this).html() == "Suite") $(this).html("Masquer");
+		else if($(this).html() == "More") $(this).html("Less");
+		else if($(this).html() == "Masquer") $(this).html("Suite");		
+		else if($(this).html() == "Less") $(this).html("More");
+        else if($(this).html() == "-") $(this).html("+");
+        else if($(this).html() == "+") $(this).html("-");
+	});
+		
+});
+
+</script>
+<style>
+#tarteaucitron {}
+#tarteaucitronAlertBig {}
+#tarteaucitronAlertSmall {}
+#tarteaucitronAlertBig #tarteaucitronPersonalize { background:#008271; color:#FFF; }
+#tarteaucitronAlertBig #tarteaucitronCloseAlert { }
+</style>
+<script type="text/javascript" src="/tarteaucitron/tarteaucitron.js"></script>
+
+<table cellpadding="5" cellspacing="0" border="0" width="100%" class="tabFooter1">
+<tr align="center">
+	<td width="25%" valign="middle">
+    	<a href="/BLOG/bi/blog.asp" title="Le Blog du CEPII" target="_blank">
+      <img src="/CEPII/css/img/footer/footerBLOG_blanc.png" alt="Le Blog du CEPII" border="0" align="absmiddle"  />
+      </a>
+    </td> 
+  <td width="25%" valign="middle">
+      <a href="https://cepii-dataviz.shinyapps.io/home/" target="_blank">
+      <img src="/CEPII/css/img/footer/footerVisualData.png" alt="Visual Data" />
+      </a>
+  </td>      
+  <td width="25%" valign="middle">
+      <a href="https://db.nomics.world/CEPII" target="_blank">
+      <img src="/CEPII/css/img/footer/chelemvd.png" width="62" height="20" alt="CHELEM" />
+      </a>
+  </td>
+	<td width="25%" valign="middle">
+    	<a href="https://www.cepii.fr/IE/index.asp " title="International Economics" class="lkFooter" target="_blank" >
+      <img src="/CEPII/css/img/footer/footerInterEco.png" alt="International Economics" width="150" height="15" border="0" align="absmiddle" />
+      </a>
+    </td>
+  </tr>
+</table>
+  </div>
+    <div  align="center">
+	
+	<!-- InstanceBeginEditable name="new_xiti" -->
+    
+    <!-- InstanceEndEditable --> 
+    </div><!-- end .footer -->
+</div><!-- end .container -->
+</body>
+<!-- InstanceEnd --></html>

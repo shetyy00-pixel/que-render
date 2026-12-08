@@ -1,0 +1,693 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><!-- #BeginTemplate "/Templates/2012_en.dwt.asp" --><!-- DW6 -->
+
+<head>
+
+
+
+<!-- Tag standard - Eulerian Analytics  -->
+<script type="text/javascript">
+    (function(e,a){var i=e.length,y=5381,k='script',s=window,v=document,o=v.createElement(k);for(;i;){i-=1;y=(y*33)^e.charCodeAt(i)}y='_EA_'+(y>>>=0);(function(e,a,s,y){s[a]=s[a]||function(){(s[y]=s[y]||[]).push(arguments);s[y].eah=e;};}(e,a,s,y));i=new Date/1E7|0;o.ea=y;y=i%26;o.async=1;o.src='//'+e+'/'+String.fromCharCode(97+y,122-y,65+y)+(i%1E3)+'.js?2';s=v.getElementsByTagName(k)[0];s.parentNode.insertBefore(o,s);})
+    ('goee.cepii.fr','EA_push');
+</script>
+
+
+
+<script type="text/javascript">
+EA_push([
+    "site_environment", "prod",
+    "site_language", "EN",
+    "site_entity", "Premier Ministre",
+    "site_target", "Contenu",
+    "site_type", "Standard",
+    "segment-site", "bdd",
+    "pagegroup", "bdd",
+    "pagelabel", "bdd",
+    "page_template", "", 
+    "page_name", "",
+
+    /*
+    "isearchengine", "",
+    "isearchresults", "",
+    "isearchkey", "",
+    "isearchdata", ""    
+    */
+    
+    "page_category1", "",
+    "page_pagination", "", 
+    "page_filters", "", 
+    "content_id", "",
+    "content_name", "",
+    "content_type", "",
+    "content_category", "",
+    "content_author", "",
+    "content_date", "",
+    "content_tags", "",
+    "content_topic", ""
+
+]);
+</script>
+
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" /> 
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+<!-- #BeginEditable "doctitle" -->
+<title>CEPII - BACI</title>
+<!-- #EndEditable -->
+<!-- #BeginEditable "head" -->
+<meta name="robots" content="all" />
+<meta name="Keywords" content="Centre d'Etudes Prospectives et d'Informations Internationales" />
+<meta name="Description" content="" />
+<meta name="title" content="Actualites du CEPII" />
+<meta name="Language" content="en" />
+<meta name="owner" content="cepii" />
+
+
+<!-- #EndEditable -->
+<link rel="shortcut icon" type="image/x-icon"  width="16" height="16" href="https://www.cepii.fr/CEPII/cepii_favicon.ico" />
+<link href="/CEPII/css/cepii.css" rel="stylesheet" type="text/css" />
+<link href="/CEPII/css/styles.css" rel="stylesheet" type="text/css" />
+<link href="/CEPII/css/general.css" rel="stylesheet" type="text/css" />
+<link href="/CEPII/css/cepii_print.css" rel="stylesheet" type="text/css" media="print" />
+
+
+</head>
+
+<body>
+
+<div class="container">
+    <div class="header">
+	    
+<!--
+<link href="../../css/cepii.css" rel="stylesheet" type="text/css" />
+<link href="../../css/styles.css" rel="stylesheet" type="text/css" />
+-->
+
+<div class="logoHeader">
+	<a href="/CEPII/en/welcome.asp"><!--<img src="/CEPII/css/img/header/logo_header_en.png" alt="CEPII, Recherche et Expertise sur l'economie mondiale"/>--><img src="/CEPII/css/img/header/IFE-CEPII_logo_noir.png" alt="IFE-CEPII, Institut français d'économie"/></a>
+</div>
+
+<div class="rechercheHeader">
+    <div class="infoHeader">
+		<!--
+		
+        	<a href="/CEPII/en/cepii/emploi_tous.asp">Jobs</a>
+        
+		-->
+        <div class="flagHeader">
+            
+            <a href="/CEPII/fr/bdd_modele/bdd_modele_item.asp?id=37"><img src="/CEPII/css/img/drapeaux/France.png" width="20" height="15" /></a>&nbsp;<a href="/CEPII/es/cepii.asp"><img src="/CEPII/css/img/drapeaux/Spain.png" width="20" height="15" /></a>
+        </div>
+    </div><br />
+    <div class="infoHeader">
+    	<a href="/CEPII/en/abonnements/NL_form.asp">Subscribe and Stay Informed</a>
+    </div><br /><div class="infoHeader"><a href="https://www.cepii.fr/CEPII/newsletter/nl.asp?lang=EN" target="_blank">View The CEPII Newsletter</a></div> 
+    <div class="infoHeader">
+    	<form action="/CEPII/en/resultatsform.asp" id="cse-search-box" ><input id="q" name="q" type="text" value="Search..." onclick="if (this.value == 'Search...') {this.value ='';}"  />
+        <!--
+        <input type="hidden" name="cx" value="015187243746815261194:-ipzmjiyvwc" />
+        <input type="hidden" name="cof" value="FORID:9" />
+        <input type="hidden" name="ie" value="UTF-8" />        
+        <input type="radio" name="typeSearch" id="googleSearch" value="2"  onclick="this.form.action = '/CEPII/en/recherchegoogle.asp'; if (q.value != 'Search...'  && q.value.length > 2) this.form.submit();" /><label for="googleSearch">site</label>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      
+        <input type="radio" name="typeSearch" id="docSearch" value="1" checked='checked' onclick="this.form.action = '/CEPII/en/resultatsform.asp'; if (q.value != 'Search...' && q.value.length > 2) this.form.submit();"  /><label for="docSearch">documents</label>
+          -->
+        </form>
+    </div>
+</div>
+
+
+<table cellpadding="0" cellspacing="0" border="0" width="100%" id="menuHeader">
+<tr>
+	<td class=""><a href="/CEPII/en/welcome.asp" title="HOME">HOME</a></td>
+	<td class=""><a href="/CEPII/en/cepii/cepii.asp" title="CEPII">ABOUT CEPII</a></td>
+	<td class=""><a href="/CEPII/en/recherche/programmes_scientifiques.asp" title="RESEARCH">RESEARCH</a></td>		
+    <td class=""><a href="/CEPII/en/publications/publicat.asp" title="PUBLICATIONS">PUBLICATIONS</a></td>
+	<td class=""><a href="/CEPII/en/evenements/conf.asp" title="EVENTS">EVENTS</a></td>
+	<td class="currentMenu"><a href="/CEPII/en/bdd_modele/bdd_modele.asp" title="DATA">DATA</a></td>
+	<td class=""><a href="/CEPII/en/experts/experts.asp" title="EXPERTS">EXPERTS</a></td>
+	<td class=""><a href="/CEPII/en/presse/espace_presse.asp" title="PRESS">PRESS</a></td>
+</tr>
+</table>
+    </div><!-- end .header -->
+    <div class="content">
+		<div id='menuGauche'>
+
+<div>
+	<div class="titreMenu" style="font-weight:bold; text-align:center;">Data visualization</div>
+</div>
+
+
+    <div class="menu1">
+        <div class='titreMenu'>Profiles</div>        
+        
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=30">				
+            <div>Profils Pays / Country Profiles
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=39">				
+            <div>Profils Régions / Region Profiles
+            </div>
+            </a>  	
+		
+    </div>
+	
+    <br />
+	
+
+<div>
+	<div class="titreMenu" style="font-weight:bold; text-align:center;">Databases</div>
+</div>
+
+
+    <div class="menu1">
+        <div class='titreMenu'>International Trade</div>        
+        
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=33">				
+            <div>AVEs-Services
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37">				
+            <div class='currentMenu'>BACI
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=17">				
+            <div>CHELEM
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=12">				
+            <div>MAcMap-HS6
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=35">				
+            <div>Product Level Trade Elasticities
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=2">				
+            <div>Trade Unit Values
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=42">				
+            <div>Trade-Volume
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=32">				
+            <div>TRADHIST
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=44">				
+            <div>U.S. Import Tariffs 2025-2026
+            </div>
+            </a>  	
+		
+    </div>
+	
+    <div class="menu2">
+        <div class='titreMenu'>Gravity</div>        
+        
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=8">				
+            <div>Gravity
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=19">				
+            <div>Language
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=5">				
+            <div>TradeProd
+            </div>
+            </a>  	
+		
+    </div>
+	
+    <div class="menu3">
+        <div class='titreMenu'>Indicators</div>        
+        
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=41">				
+            <div>GeoDep
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=43">				
+            <div>IntenSE
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=29">				
+            <div>World Trade Flows Characterization
+            </div>
+            </a>  	
+		
+    </div>
+	
+    <div class="menu4">
+        <div class='titreMenu'>Macroeconomics</div>        
+        
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=11">				
+            <div>EconMap
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=34">				
+            <div>EQCHANGE
+            </div>
+            </a>  	
+		
+            	<a href="http://www.cepii.fr/IPD.asp" target="_blank">
+			<div>Institutional Profiles
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=40">				
+            <div>RPROD
+            </div>
+            </a>  	
+		
+    </div>
+	
+    <div class="menu5">
+        <div class='titreMenu'>Legacy</div>        
+        
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=10">				
+            <div>Export Sophistication
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=4">				
+            <div>FDIMap
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=6">				
+            <div>GeoDist
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=9">				
+            <div>Market Potentials
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=27">				
+            <div>Network Trade
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=28">				
+            <div>NTM-MAP
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=7">				
+            <div>ProdComp
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=26">				
+            <div>RCA
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=31">				
+            <div>Séries longues macroéconomiques
+            </div>
+            </a>  	
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=3">				
+            <div>TradePrices
+            </div>
+            </a>  	
+		
+    </div>
+	
+    <br />
+	
+
+<div>
+	<div class="titreMenu" style="font-weight:bold; text-align:center;">Models</div>
+</div>
+
+
+    <div class="menu1">
+        <div class='titreMenu'>Long Term Growth</div>        
+        
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=13">				
+            <div>MaGE
+            </div>
+            </a>  	
+		
+    </div>
+	
+    <div class="menu2">
+        <div class='titreMenu'>Trade Policy</div>        
+        
+		
+            	<a href="/CEPII/en/bdd_modele/bdd_modele_item.asp?id=14">				
+            <div>MIRAGE
+            </div>
+            </a>  	
+		
+    </div>
+	</div>
+        <!-- #BeginEditable "contenu" --> 
+
+
+<div class="colonnepage735px">
+  <div id="bdd">
+    <div class="titre-page">
+        BACI
+    </div>
+    
+    <br /><br />
+
+     
+    <!--
+    <div class="msgBox">
+    <span class="titre-rubrique">Last update : January 2026</span>
+    <span class="sstitre-actu">
+        
+    </span>
+    </div>
+    -->
+     
+    <div class="content_box">
+        <div class="titre-rubrique">Description</div>
+        <br clear="both" /><br clear="both" />
+        
+        <p>BACI provides data on bilateral trade flows for 200 countries at the product level (5000 products). Products correspond to the &quot;Harmonized System&quot; nomenclature (6 digit code).<br />
+&nbsp;
+<h3 style="text-align:center">See the <strong><a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html" target="_blank">BACI webpage</a></strong>.</h3>
+</p><br />
+        <b>Reference document to cite:</b>&nbsp;<a href="http://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=2726">Gaulier, G. and Zignago, S. (2010) BACI: International Trade Database at the Product-Level. The 1994-2007 Version. CEPII Working Paper, N&deg;2010-23.</a> <a href="http://www.cepii.fr/CEPII/fr/publications/wp/BibTeX.asp?abstract=true&amp;NoDoc=2726">BibTex</a><br /><br />
+        <b>Person in charge & contact:</b>&nbsp;Pierre Cotterlaz,&nbsp;baci<img src='/logo/frames/at.png' width='13' height='13' align='absmiddle' />cepii.fr
+        <br /><br />
+        <b>Licence:</b>&nbsp;<a href="https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf" target="_blank">Etalab 2.0</a><br /><br />        
+    </div>
+     
+    <div class="content_box">
+        <div class="titre-rubrique moreButton" data-more="telechargement">Download</div>
+        <div class="bouton-rubrique moreButton" data-more="telechargement">-</div>        
+        <br clear="both" /><br clear="both" />
+        
+        <div class="moreOLD" id="telechargement">        
+            <strong>Last update: January 30, 2026</strong><strong>.</strong> See the <a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/release_notes_202601.pdf" target="_blank">release notes</a>.<br />
+<br />
+This is the <em>202601</em> version.<br />
+&nbsp;
+<ul>
+	<li><a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS92_V202601.zip">HS92</a> (1995-2024)</li>
+	<li><a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS96_V202601.zip">HS96</a> (1996-2024)</li>
+	<li><a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip">HS02</a> (2002-2024)</li>
+	<li><a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS07_V202601.zip">HS07</a> (2007-2024)</li>
+	<li><a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS12_V202601.zip">HS12</a> (2012-2024)</li>
+	<li><a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS17_V202601.zip">HS17</a> (2017-2024)</li>
+	<li><a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS22_V202601.zip">HS22</a> (2022-2024)</li>
+</ul>
+<br /><br />
+        </div>
+    </div>
+     
+    <div class="content_box">
+        <div class="titre-rubrique moreButton" data-more="methodologie">Methodology</div>
+        <div class="bouton-rubrique moreButton" data-more="methodologie">-</div>
+        <br clear="both" /><br clear="both" />
+        
+        <div class="moreOLD" id="methodologie">BACI relies on data from the United Nations Statistical Division (<a href="https://comtrade.un.org/" target="_blank">Comtrade</a> dataset). Since countries report both their imports and their exports to the United Nations, the raw data we use may have duplicates flows: trade from country <em>i</em> to country <em>j</em> may be reported by <em>i</em> as an export to <em>j</em> and by <em>j</em> as an import from <em>i</em>. The reported values should match, but in practice are virtually never identical, for two reasons:<br />
+<br />
+1) Import values are reported CIF (cost, insurance and freight) while exports are reported FOB (free on board).<br />
+2) Mistakes are made, because of uncertainty on the final destination of exports, discrepancies in the classification of a given product, etc...<br />
+<br />
+BACI provides a unique, reconciled trade flow by implementing an harmonization procedure whose two main ingredients are:<br />
+<br />
+1) CIF costs are estimated and removed from import values to compute FOB import values.<br />
+2) The reliability of each country as a reporter of trade data is assessed. If a reporter tends to provide data that are very different from the ones of its partners, it will be considered as unreliable and will be assigned a lower weight in the determination of the reconciled trade flow value.</div>
+    </div>
+    
+    <div class="content_box" id="blcVersion">
+        <div class="titre-rubrique moreButton" data-more="faq">F.A.Q.</div>
+        <div class="bouton-rubrique moreButton" data-more="faq">-</div>        
+        <br clear="both" /><br clear="both" />
+        
+        <div class="moreOLD" id="faq">See the <strong><a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html" target="_blank">BACI webpage</a></strong>.</div>
+    </div>
+    
+    <div class="content_box" id="blcVersion">
+        <div class="titre-rubrique moreButton" data-more="version">Archives</div>
+        <div class="bouton-rubrique moreButton" data-more="version">-</div>        
+        <br clear="both" /><br clear="both" />
+        
+        <div class="moreOLD" id="version">See the <strong><a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html" target="_blank">BACI webpage</a></strong>.</div>
+    </div>
+    
+
+    <br /><br />
+
+    
+    
+  </div>
+</div>
+
+<!-- #EndEditable -->
+    </div>
+    <div><!-- #BeginEditable "notebaspage" --><!-- #EndEditable --></div>
+    
+    <div class="footer">
+	    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+<!--<script src="/jquery/jquery-1.7.2.min.js"></script>-->
+<script src="/jquery/jquery-1.10.2.min.js"></script>
+
+	<script src="/CEPII/js/lightbox-2.6_en.min.js"></script>
+
+<link href="/CEPII/css/lightbox.css" rel="stylesheet" />
+
+<!-- Include all compiled plugins (below), or include individual files as needed -->
+<script src="/bootstrap-4.1.2-dist/js/bootstrap.min.js"></script>
+<link href="/bootstrap-4.1.2-dist/css/bootstrap-glyphicons.css" rel="stylesheet" type="text/css" media="all" />
+
+
+
+<script src="/jquery/jquery-ui.min.js" type="text/javascript"></script>
+<link href="/jquery/jquery-ui.css" rel="stylesheet" type="text/css" media="all" />
+
+<!--
+<script src="/jquery/jquery-ui-timepicker-addon.js" type="text/javascript"></script>
+-->
+
+<script language="javascript">
+/* A la fin du chargement de JQuery */	
+$(document).ready(function(){
+
+	//*************tarteaucitron********************************//
+	tarteaucitron.init({
+		"hashtag": "#tarteaucitron", /* Ouverture automatique du panel avec le hashtag */
+		"highPrivacy": false, /* désactiver le consentement implicite (en naviguant) ? */
+		"orientation": "bottom", /* le bandeau doit être en haut (top) ou en bas (bottom) ? */
+		"adblocker": false, /* Afficher un message si un adblocker est détecté */
+		"showAlertSmall": true, /* afficher le petit bandeau en bas à droite ? */
+		"cookieslist": false, /* Afficher la liste des cookies installés ? */
+		"removeCredit": false, /* supprimer le lien vers la source ? */
+		//"cookieDomain": ".example.com" /* Nom de domaine sur lequel sera posé le cookie pour les sous-domaines */
+	});
+
+    /**
+     * Integration Eulerian / TarteAuCitron
+     *
+     */
+ 
+    tarteaucitron.services.eulerian = {
+        "key": "eulerian",
+        "type": "analytic",
+        "name": "Eulerian Analytics",
+        "needConsent": true,
+        "cookies": ["etuix"],
+        "uri" : "https://eulerian.com/vie-privee",
+        "js": function () {
+            "use strict";
+            (function(x,w){ if (!x._ld){ x._ld = 1;
+              let ff = function() { if(x._f){x._f('tac',tarteaucitron,1)} };
+              w.__eaGenericCmpApi = function(f) { x._f = f; ff(); };
+              w.addEventListener("tac.close_alert", ff);
+              w.addEventListener("tac.close_panel", ff);
+             }})(this,window);
+        },
+        "fallback": function () { this.js(); }
+    };
+    (tarteaucitron.job = tarteaucitron.job || []).push('eulerian');
+    // fin script
+	
+	$(".titre-actu").each(function(){
+		var htmlTxt = $(this).html().replace(" ." , "&nbsp;.")
+									.replace(" :" , "&nbsp;:")
+									.replace(" !" , "&nbsp;!")
+									.replace(" ?" , "&nbsp;?")
+									.replace(" ," , "&nbsp;,")
+									.replace("« " , "«&nbsp;")
+									.replace(" »" , "&nbsp;»")											
+									.replace("( " , "(&nbsp;")
+									.replace(" )" , "&nbsp;)");											
+		$(this).html( htmlTxt );
+	});	
+	
+	$('.carousel').carousel({
+		interval: 4000
+	});
+	
+	$('.more').hide();	
+	$(".moreButton").click(function(){
+		dataMore = $(this).attr('data-more');
+		$("#" + dataMore).toggle("slow");
+		
+        console.log($(this).html());
+		if($(this).html() == "Suite") $(this).html("Masquer");
+		else if($(this).html() == "More") $(this).html("Less");
+		else if($(this).html() == "Masquer") $(this).html("Suite");		
+		else if($(this).html() == "Less") $(this).html("More");
+        else if($(this).html() == "-") $(this).html("+");
+        else if($(this).html() == "+") $(this).html("-");
+	});
+		
+});
+
+</script>
+<style>
+#tarteaucitron {}
+#tarteaucitronAlertBig {}
+#tarteaucitronAlertSmall {}
+#tarteaucitronAlertBig #tarteaucitronPersonalize { background:#008271; color:#FFF; }
+#tarteaucitronAlertBig #tarteaucitronCloseAlert { }
+</style>
+<script type="text/javascript" src="/tarteaucitron/tarteaucitron.js"></script>
+
+
+<table cellpadding="0" cellspacing="2" border="0" align="right" height="30px">
+<tr>
+    
+    <td valign="top">
+        <a href="#" id="bluesky-share-link">
+            <img src="/CEPII/css/img/social/bluesky_share.png" alt="Partager sur Bluesky" height="20px">
+        </a>    
+        <script>
+          (function(){
+            const pageTitle = encodeURIComponent(document.title);
+            const pageUrl = encodeURIComponent(window.location.href);
+            const blueskyUrl = "https://bsky.app/intent/compose?text="+ pageTitle + "%20" + pageUrl;
+            document.getElementById('bluesky-share-link').href = blueskyUrl;
+          })();
+        </script>        
+    </td>
+    
+    <td valign="top">
+        <a href="https://twitter.com/share" class="twitter-share-button" data-via="CEPII_Paris">Tweet</a> <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+'://platform.twitter.com/widgets.js';fjs.parentNode.insertBefore(js,fjs);}}(document, 'script', 'twitter-wjs');</script>
+    </td> 
+    <td valign="top">
+		<script src="//platform.linkedin.com/in.js" type="text/javascript"> lang: en_US</script>
+        <script type="IN/Share" data-url="https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"></script>        
+    </td>     
+</tr>
+</table>
+
+<table cellpadding="5" cellspacing="0" border="0" width="100%" class="tabFooter1">
+<tr align="center">
+	<td width="25%" valign="middle">
+    	<a href="/BLOG/bi/blog.asp" title="Le Blog du CEPII" target="_blank">
+        <img src="/CEPII/css/img/footer/footerBLOG_blanc.png" alt="Le Blog du CEPII" border="0" align="absmiddle"  />
+        </a>
+    </td> 
+  <td width="25%" valign="middle">
+      <a href="https://cepii-dataviz.shinyapps.io/home/" target="_blank">
+      <img src="/CEPII/css/img/footer/footerVisualData.png" alt="Visual Data" />
+      </a>
+  </td>
+    <!--
+	<td width="20%" valign="middle">
+    	<a href="http://www.leclubducepii.fr/" title="Le Club du CEPII" class="lkFooter" target="_blank" >
+        <img src="/CEPII/css/img/footer/footerClubCEPII.png" alt="le club du CEPII" width="80" height="30" border="0" align="absbottom" />
+        </a>
+    </td>
+    -->
+	<td width="25%" valign="middle"><a href="https://db.nomics.world/CEPII" target="_blank"><img src="/CEPII/css/img/footer/chelemvd.png" width="62" height="20" alt="CHELEM" /></a></td>
+	<td width="25%" valign="middle">
+    	<a href="http://www.journals.elsevier.com/international-economics" title="International Economics" class="lkFooter" target="_blank" >
+        <img src="/CEPII/css/img/footer/footerInterEco.png" alt="International Economics" width="150" height="15" border="0" align="absmiddle" />
+        </a>
+    </td>
+  </tr>
+</table>
+<table cellpadding="0" cellspacing="0" border="0" width="70%" class="tabFooter2" align="center">
+    <tr>
+      <td width="20%" height="30"><a href="/CEPII/en/contacts/contacts.asp" title="Contact" class="lkFooter" >Contact</a></td>
+      <td width="20%"><a href="/CEPII/en/mentions_legales.asp" title="Legal Mentions" class="lkFooter" >Legal Mentions</a></td>
+      <td width="20%"><a href="/CEPII/en/plan_du_site.asp" title="Site Map" class="lkFooter">Site Map</a></td>
+      <td width="20%"><a href="/CEPII/en/cepii/acces.asp" title="Get to CEPII" class="lkFooter" >Get to CEPII</a></td>
+    </tr>
+    <tr>
+      <td colspan="4">
+          <table border="0" cellspacing="10" align="center">
+            <tr>
+            <td align="center" valign="top">
+	            <a href="https://bsky.app/profile/cepii-paris.bsky.social" class="lkFooter" target="_blank">
+                <img src="/CEPII/css/img/social/blueskyIcon.png" height="25px" alt="Bluesky" /><!--&nbsp;RSS-->
+                </a>
+            </td>
+            <td align="center" valign="top">
+	            <a href="/CEPII/en/fluxRSS.asp" class="lkFooter">
+                <img src="/CEPII/css/img/social/RSS.png" height="25px" alt="RSS" /><!--&nbsp;RSS-->
+                </a>
+            </td>
+            <td align="center" valign="top">
+            	<a href="https://vimeo.com/cepii" class="lkFooter" target="_blank">
+                <img src="/CEPII/css/img/social/vimeo.png" height="25px" alt="Vimeo"/>
+                </a>
+            </td>            
+            </tr>
+          </table>
+      </td>
+    </tr>
+</table>
+    </div>
+    <div align="center">
+    </div><!-- end .footer -->
+    
+    <script type="text/javascript">
+    $( document ).ready(function() {	
+    
+	   // ajouter le compteur Eulerian des téléchargements sur tous les liens Hors CEPII ou les liens vers fichiers pdf et xls.    
+        $('a').each(function(){
+    		var dataHref = $(this).attr('href'); 	
+    		if (dataHref) {
+    			if ((dataHref.indexOf("http") >= 0 && dataHref.indexOf("cepii.fr") == -1) || dataHref.indexOf(".pdf") >= 0 || dataHref.indexOf(".xls") >= 0 || dataHref.indexOf(".avi") >= 0 || dataHref.indexOf(".mp3") >= 0 || dataHref.indexOf(".mp4") >= 0 || dataHref.indexOf(".csv") >= 0) {
+    				$(this).click(function() {
+                        console.log("dataHref=" + dataHref);
+    					return EA_push('download', [dataHref]);
+    				});
+    			}
+    		}
+    	});
+    });
+</script>
+    
+</div><!-- end .container -->
+</body>
+<!-- #EndTemplate --></html>
+
