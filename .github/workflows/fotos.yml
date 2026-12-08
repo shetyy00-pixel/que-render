@@ -16,7 +16,7 @@ jobs:
       - if: inputs.modo == 'cut'
         run: pip install -q "rembg[cpu]" pillow
       - if: hashFiles('productos/fotos_productos.py') != ''
-        env: {MAXC: '4', SHARD: '${{ matrix.shard }}', NSHARD: '6'}
+        env: {MAXC: '8', SHARD: '${{ matrix.shard }}', NSHARD: '6'}
         run: python3 productos/fotos_productos.py ${{ inputs.modo }}
       - if: hashFiles('productos/fotos_productos.py') == ''
         run: python3 fotos/fotos.py
