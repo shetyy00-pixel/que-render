@@ -1,0 +1,50 @@
+{
+ "arandanos": {
+  "file": "Dish of blueberries.jpg",
+  "author": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dish_of_blueberries.jpg",
+  "w": 4592,
+  "h": 3448
+ },
+ "castana": {
+  "file": "Bertholletia excelsa seeds closeup.jpg",
+  "author": "רנדום",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bertholletia_excelsa_seeds_closeup.jpg",
+  "w": 2495,
+  "h": 1660
+ },
+ "hierro": {
+  "file": "HematitaEZ.jpg",
+  "author": "Eurico Zimbres",
+  "license": "CC BY-SA 2.0 br",
+  "url": "https://commons.wikimedia.org/wiki/File:HematitaEZ.jpg",
+  "w": 960,
+  "h": 500
+ },
+ "salmon": {
+  "file": "Sashimi_-_Maguro_Restaurant,_Bangna,_Bangkok_(44856596864).jpg",
+  "author": "Vee Satayamas from Bangkok, Thailand",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sashimi_-_Maguro_Restaurant,_Bangna,_Bangkok_(44856596864).jpg",
+  "w": 6000,
+  "h": 4000
+ },
+ "alumina": {
+  "file": "Bauxite_hérault.JPG",
+  "author": "saphon",
+  "license": "CC BY-SA 1.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bauxite_h%C3%A9rault.JPG",
+  "w": 2048,
+  "h": 1536
+ },
+ "petroleo": {
+  "file": "Drum (container).jpg",
+  "author": "Meggar at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Drum_(container).jpg",
+  "w": 800,
+  "h": 986
+ }
+}
