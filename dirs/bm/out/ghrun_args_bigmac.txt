@@ -1,1 +1,1 @@
-47939873679 38409 out/audio.wav out/Big_Mac_horas.mp4 20 bigmac-1207-2259 /home/claude/bm 60 bm,qt,gcd tools/render_bm.py 2
+47961600975 38409 out/audio.wav out/Big_Mac_horas.mp4 20 bigmac-1208-0119 /home/claude/bm 60 bm,qt,gcd tools/render_bm.py 2

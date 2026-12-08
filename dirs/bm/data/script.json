@@ -13,8 +13,14 @@
   "n_IRL",
   "n_GBR",
   "c_GBR",
-  "g_NOM_EUR",
+  "n_NOR",
+  "n_SWE",
+  "n_DNK",
+  "n_FIN",
+  "n_CHE",
   "sp_suiza",
+  "n_AUT",
+  "n_ITA",
   "r_MED",
   "r_CEN",
   "n_ROU",
@@ -23,15 +29,22 @@
   "n_MDA",
   "n_UKR",
   "g_CER_EUR",
-  "g_SP_EUR",
+  "n_AND",
+  "n_MCO",
+  "n_LIE",
+  "n_SRB",
   "g_MCD_EUR",
   "n_TUR",
   "n_AZE",
+  "n_GEO",
   "n_ISR",
   "n_JOR",
   "n_LBN",
   "r_GOL",
-  "g_NOM_ASI",
+  "n_ARE",
+  "n_SAU",
+  "n_OMN",
+  "n_BHR",
   "n_PAK",
   "n_IND",
   "sp_india",
@@ -39,6 +52,8 @@
   "n_KOR",
   "n_JPN",
   "n_TWN",
+  "n_SGP",
+  "n_BRN",
   "r_SEA",
   "g_CER_ASI",
   "g_MCD_ASI",
@@ -48,9 +63,13 @@
   "n_MEX",
   "c_MEX",
   "r_CAM",
+  "n_SLV",
+  "n_PAN",
   "g_SP_CAM",
   "g_CER_CAR",
-  "g_SP_CAR",
+  "n_DOM",
+  "n_BHS",
+  "n_TTO",
   "g_MCD_CAR",
   "n_COL",
   "n_PER",
@@ -62,17 +81,21 @@
   "c_ARG",
   "n_VEN",
   "sp_ven",
+  "n_ECU",
+  "n_PRY",
+  "n_SUR",
   "g_SAM",
   "n_AUS",
   "n_NZL",
+  "n_FJI",
+  "n_WSM",
   "g_OCE",
   "sp_africa",
   "n_EGY",
   "n_ZAF",
-  "g_SP_AFR",
-  "g_MCD_AFN",
-  "g_MCD_AFO",
-  "g_MCD_AFC",
+  "n_MAR",
+  "n_MUS",
+  "g_MCD_AF",
   "sp_rank",
   "e1",
   "e2",
@@ -170,12 +193,40 @@
    "who": "GBR",
    "kind": "c"
   },
-  "g_NOM_EUR": {
-   "id": "g_NOM_EUR",
-   "text": "Y en Europa hay siete países sin salario mínimo por ley: Noruega, Suecia, Dinamarca, Finlandia, Suiza, Austria e Italia. Allí los sueldos se pactan sector por sector.",
-   "say": "Y en Europa hay siete países sin salario mínimo por ley: Noruega, Suecia, Dinamarca, Finlandia, Suiza, Austria e Italia. Allí los sueldos se pactan sector por sector.",
+  "n_NOR": {
+   "id": "n_NOR",
+   "text": "Noruega: 23 min. No tiene salario mínimo por ley, así que usamos el sueldo más bajo de sus convenios.",
+   "say": "Noruega: veintitrés minutos. No tiene salario mínimo por ley, así que usamos el sueldo más bajo de sus convenios.",
    "who": null,
-   "kind": "g"
+   "kind": "n"
+  },
+  "n_SWE": {
+   "id": "n_SWE",
+   "text": "Suecia: 28 min. Tampoco tiene mínimo por ley: el convenio más bajo paga unas 25.856 coronas al mes.",
+   "say": "Suecia: veintiocho minutos. Tampoco tiene mínimo por ley: el convenio más bajo paga unas veinticinco mil ochocientas cincuenta y seis coronas al mes.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_DNK": {
+   "id": "n_DNK",
+   "text": "Dinamarca: 20 min. Con el convenio más bajo, 141 coronas la hora... y el Big Mac cuesta 46.",
+   "say": "Dinamarca: veinte minutos. Con el convenio más bajo, ciento cuarenta y una coronas la hora... y el Big Mac cuesta cuarenta y seis.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_FIN": {
+   "id": "n_FIN",
+   "text": "Finlandia: 31 min.",
+   "say": "Finlandia: treinta y un minutos.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_CHE": {
+   "id": "n_CHE",
+   "text": "Suiza: 21 min. Sin mínimo nacional, pero su convenio más bajo paga más de 20 francos la hora.",
+   "say": "Suiza: veintiún minutos. Sin mínimo nacional, pero su convenio más bajo paga más de veinte francos la hora.",
+   "who": null,
+   "kind": "n"
   },
   "sp_suiza": {
    "id": "sp_suiza",
@@ -183,6 +234,20 @@
    "say": "¿Sabías que el Big Mac más caro del mundo está en Suiza? Más de nueve dólares.",
    "who": null,
    "kind": "s"
+  },
+  "n_AUT": {
+   "id": "n_AUT",
+   "text": "Austria: 28 min. Allí los convenios no bajan de 2.000 euros al mes.",
+   "say": "Austria: veintiocho minutos. Allí los convenios no bajan de dos mil euros al mes.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_ITA": {
+   "id": "n_ITA",
+   "text": "Italia: 39 min. No tiene salario mínimo: el convenio del comercio paga unos 9 euros y medio la hora.",
+   "say": "Italia: treinta y nueve minutos. No tiene salario mínimo: el convenio del comercio paga unos nueve euros y medio la hora.",
+   "who": null,
+   "kind": "n"
   },
   "r_MED": {
    "id": "r_MED",
@@ -240,12 +305,33 @@
    "who": null,
    "kind": "g"
   },
-  "g_SP_EUR": {
-   "id": "g_SP_EUR",
-   "text": "Andorra, Mónaco, Liechtenstein y Serbia sí tienen McDonald's, pero no hay precio oficial del Big Mac.",
-   "say": "Andorra, Mónaco, Liechtenstein y Serbia sí tienen McDonald's, pero no hay precio oficial del Big Mac.",
+  "n_AND": {
+   "id": "n_AND",
+   "text": "Andorra: 41 min. Aquí el Big Mac no tiene precio oficial, así que usamos el de la zona euro.",
+   "say": "Andorra: cuarenta y un minutos. Aquí el Big Mac no tiene precio oficial, así que usamos el de la zona euro.",
    "who": null,
-   "kind": "g"
+   "kind": "n"
+  },
+  "n_MCO": {
+   "id": "n_MCO",
+   "text": "Mónaco: 30 min. Con el mismo precio... y un mínimo más alto que el de Francia.",
+   "say": "Mónaco: treinta minutos. Con el mismo precio... y un mínimo más alto que el de Francia.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_LIE": {
+   "id": "n_LIE",
+   "text": "Liechtenstein: 21 min. Ni mínimo ni precio oficial: usamos los de Suiza.",
+   "say": "Liechtenstein: veintiún minutos. Ni mínimo ni precio oficial: usamos los de Suiza.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_SRB": {
+   "id": "n_SRB",
+   "text": "Serbia: 57 min. No hay precio oficial del Big Mac, así que usamos el de sus vecinos.",
+   "say": "Serbia: cincuenta y siete minutos. No hay precio oficial del Big Mac, así que usamos el de sus vecinos.",
+   "who": null,
+   "kind": "n"
   },
   "g_MCD_EUR": {
    "id": "g_MCD_EUR",
@@ -265,6 +351,13 @@
    "id": "n_AZE",
    "text": "Azerbaiyán: 3 h 09 min.",
    "say": "Azerbaiyán: tres horas y nueve minutos.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_GEO": {
+   "id": "n_GEO",
+   "text": "Georgia: más de 125 horas. Su salario mínimo legal es de 20 laris al mes... ¡y no ha cambiado desde 1999!",
+   "say": "Georgia: más de ciento veinticinco horas. Su salario mínimo legal es de veinte laris al mes... ¡y no ha cambiado desde mil novecientos noventa y nueve!",
    "who": null,
    "kind": "n"
   },
@@ -296,12 +389,33 @@
    "who": null,
    "kind": "r"
   },
-  "g_NOM_ASI": {
-   "id": "g_NOM_ASI",
-   "text": "Y sin salario mínimo general: Arabia Saudí, Emiratos, Baréin, Omán y Singapur.",
-   "say": "Y sin salario mínimo general: Arabia Saudí, Emiratos, Baréin, Omán y Singapur.",
+  "n_ARE": {
+   "id": "n_ARE",
+   "text": "Emiratos: 40 min. Allí solo hay salario mínimo para los emiratíes: 6.000 dírhams al mes.",
+   "say": "Emiratos: cuarenta minutos. Allí solo hay salario mínimo para los emiratíes: seis mil dírhams al mes.",
    "who": null,
-   "kind": "g"
+   "kind": "n"
+  },
+  "n_SAU": {
+   "id": "n_SAU",
+   "text": "Arabia Saudí: 59 min. Con el mínimo que solo vale para los saudíes.",
+   "say": "Arabia Saudí: cincuenta y nueve minutos. Con el mínimo que solo vale para los saudíes.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_OMN": {
+   "id": "n_OMN",
+   "text": "Omán: 59 min. También con el mínimo solo para omaníes.",
+   "say": "Omán: cincuenta y nueve minutos. También con el mínimo solo para omaníes.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_BHR": {
+   "id": "n_BHR",
+   "text": "Baréin: 1 h 15 min. Y su mínimo es solo para los bareiníes que trabajan para el Estado.",
+   "say": "Baréin: una hora y quince minutos. Y su mínimo es solo para los bareiníes que trabajan para el Estado.",
+   "who": null,
+   "kind": "n"
   },
   "n_PAK": {
    "id": "n_PAK",
@@ -349,6 +463,20 @@
    "id": "n_TWN",
    "text": "Taiwán: 24 min. El más rápido de Asia: allí el Big Mac cuesta solo 78 dólares taiwaneses.",
    "say": "Taiwán: veinticuatro minutos. El más rápido de Asia: allí el Big Mac cuesta solo setenta y ocho dólares taiwaneses.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_SGP": {
+   "id": "n_SGP",
+   "text": "Singapur: 47 min. Con el sueldo mínimo que se exige para los trabajadores del país.",
+   "say": "Singapur: cuarenta y siete minutos. Con el sueldo mínimo que se exige para los trabajadores del país.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_BRN": {
+   "id": "n_BRN",
+   "text": "Brunéi: 46 min. Con su mínimo, que solo vale en algunos sectores, y el precio de sus vecinos.",
+   "say": "Brunéi: cuarenta y seis minutos. Con su mínimo, que solo vale en algunos sectores, y el precio de sus vecinos.",
    "who": null,
    "kind": "n"
   },
@@ -415,10 +543,24 @@
    "who": null,
    "kind": "r"
   },
+  "n_SLV": {
+   "id": "n_SLV",
+   "text": "El Salvador: 2 h 15 min. No hay precio oficial del Big Mac, así que usamos el de sus vecinos.",
+   "say": "El Salvador: dos horas y quince minutos. No hay precio oficial del Big Mac, así que usamos el de sus vecinos.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_PAN": {
+   "id": "n_PAN",
+   "text": "Panamá: 2 h 14 min. Con el precio de Costa Rica.",
+   "say": "Panamá: dos horas y catorce minutos. Con el precio de Costa Rica.",
+   "who": null,
+   "kind": "n"
+  },
   "g_SP_CAM": {
    "id": "g_SP_CAM",
-   "text": "El Salvador y Panamá tienen McDonald's, pero no hay precio oficial del Big Mac. Y en Belice... no hay McDonald's.",
-   "say": "El Salvador y Panamá tienen McDonald's, pero no hay precio oficial del Big Mac. Y en Belice... no hay McDonald's.",
+   "text": "Y en Belice... no hay McDonald's.",
+   "say": "Y en Belice... no hay McDonald's.",
    "who": null,
    "kind": "g"
   },
@@ -429,12 +571,26 @@
    "who": null,
    "kind": "g"
   },
-  "g_SP_CAR": {
-   "id": "g_SP_CAR",
-   "text": "República Dominicana, Bahamas y Trinidad y Tobago sí tienen, pero sin precio oficial.",
-   "say": "República Dominicana, Bahamas y Trinidad y Tobago sí tienen, pero sin precio oficial.",
+  "n_DOM": {
+   "id": "n_DOM",
+   "text": "República Dominicana: 3 h 45 min. No hay precio oficial del Big Mac, así que usamos el de sus vecinos.",
+   "say": "República Dominicana: tres horas y cuarenta y cinco minutos. No hay precio oficial del Big Mac, así que usamos el de sus vecinos.",
    "who": null,
-   "kind": "g"
+   "kind": "n"
+  },
+  "n_BHS": {
+   "id": "n_BHS",
+   "text": "Bahamas: 57 min. Con el precio de Estados Unidos.",
+   "say": "Bahamas: cincuenta y siete minutos. Con el precio de Estados Unidos.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_TTO": {
+   "id": "n_TTO",
+   "text": "Trinidad y Tobago: 1 h 48 min.",
+   "say": "Trinidad y Tobago: una hora y cuarenta y ocho minutos.",
+   "who": null,
+   "kind": "n"
   },
   "g_MCD_CAR": {
    "id": "g_MCD_CAR",
@@ -513,10 +669,31 @@
    "who": null,
    "kind": "s"
   },
+  "n_ECU": {
+   "id": "n_ECU",
+   "text": "Ecuador: 2 h 20 min. No hay precio oficial del Big Mac, así que usamos el de sus vecinos.",
+   "say": "Ecuador: dos horas y veinte minutos. No hay precio oficial del Big Mac, así que usamos el de sus vecinos.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_PRY": {
+   "id": "n_PRY",
+   "text": "Paraguay: 2 h 18 min.",
+   "say": "Paraguay: dos horas y dieciocho minutos.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_SUR": {
+   "id": "n_SUR",
+   "text": "Surinam: 2 h 52 min.",
+   "say": "Surinam: dos horas y cincuenta y dos minutos.",
+   "who": null,
+   "kind": "n"
+  },
   "g_SAM": {
    "id": "g_SAM",
-   "text": "Bolivia se quedó sin McDonald's en 2002. Ecuador, Paraguay y Surinam sí tienen, pero sin precio oficial. Y en Guyana... no hay.",
-   "say": "Bolivia se quedó sin McDonald's en dos mil dos. Ecuador, Paraguay y Surinam sí tienen, pero sin precio oficial. Y en Guyana... no hay.",
+   "text": "Bolivia se quedó sin McDonald's en 2002. Y en Guyana... no hay.",
+   "say": "Bolivia se quedó sin McDonald's en dos mil dos. Y en Guyana... no hay.",
    "who": null,
    "kind": "g"
   },
@@ -529,15 +706,29 @@
   },
   "n_NZL": {
    "id": "n_NZL",
-   "text": "Nueva Zelanda: 22 min. El segundo del mundo.",
-   "say": "Nueva Zelanda: veintidós minutos. El segundo del mundo.",
+   "text": "Nueva Zelanda: 22 min. Entre los cinco más rápidos del mundo.",
+   "say": "Nueva Zelanda: veintidós minutos. Entre los cinco más rápidos del mundo.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_FJI": {
+   "id": "n_FJI",
+   "text": "Fiyi: 2 h 22 min. Con el precio de Nueva Zelanda.",
+   "say": "Fiyi: dos horas y veintidós minutos. Con el precio de Nueva Zelanda.",
+   "who": null,
+   "kind": "n"
+  },
+  "n_WSM": {
+   "id": "n_WSM",
+   "text": "Samoa: 2 h 45 min.",
+   "say": "Samoa: dos horas y cuarenta y cinco minutos.",
    "who": null,
    "kind": "n"
   },
   "g_OCE": {
    "id": "g_OCE",
-   "text": "Fiyi y Samoa tienen McDonald's, pero sin precio oficial. Y en el resto de Oceanía no hay ni uno: Papúa Nueva Guinea, Islas Salomón, Vanuatu, Tonga, Kiribati, Tuvalu, Nauru, Islas Marshall, Micronesia y Palaos.",
-   "say": "Fiyi y Samoa tienen McDonald's, pero sin precio oficial. Y en el resto de Oceanía no hay ni uno: Papúa Nueva Guinea, Islas Salomón, Vanuatu, Tonga, Kiribati, Tuvalu, Nauru, Islas Marshall, Micronesia y Palaos.",
+   "text": "Y en el resto de Oceanía no hay ni un McDonald's: Papúa Nueva Guinea, Islas Salomón, Vanuatu, Tonga, Kiribati, Tuvalu, Nauru, Islas Marshall, Micronesia y Palaos.",
+   "say": "Y en el resto de Oceanía no hay ni un McDonald's: Papúa Nueva Guinea, Islas Salomón, Vanuatu, Tonga, Kiribati, Tuvalu, Nauru, Islas Marshall, Micronesia y Palaos.",
    "who": null,
    "kind": "g"
   },
@@ -557,43 +748,36 @@
   },
   "n_ZAF": {
    "id": "n_ZAF",
-   "text": "Sudáfrica: 1 h 53 min. El más rápido de África.",
-   "say": "Sudáfrica: una hora y cincuenta y tres minutos. El más rápido de África.",
+   "text": "Sudáfrica: 1 h 53 min.",
+   "say": "Sudáfrica: una hora y cincuenta y tres minutos.",
    "who": null,
    "kind": "n"
   },
-  "g_SP_AFR": {
-   "id": "g_SP_AFR",
-   "text": "Marruecos y Mauricio, sin precio oficial.",
-   "say": "Marruecos y Mauricio, sin precio oficial.",
+  "n_MAR": {
+   "id": "n_MAR",
+   "text": "Marruecos: 1 h 49 min. No hay precio oficial del Big Mac, así que usamos el de sus vecinos.",
+   "say": "Marruecos: una hora y cuarenta y nueve minutos. No hay precio oficial del Big Mac, así que usamos el de sus vecinos.",
    "who": null,
-   "kind": "g"
+   "kind": "n"
   },
-  "g_MCD_AFN": {
-   "id": "g_MCD_AFN",
-   "text": "Y sin McDonald's, en el norte y el Sahel: Libia, Túnez, Argelia, Mauritania, Malí, Níger, Chad, Sudán, Sudán del Sur, Eritrea, Yibuti, Etiopía y Somalia.",
-   "say": "Y sin McDonald's, en el norte y el Sahel: Libia, Túnez, Argelia, Mauritania, Malí, Níger, Chad, Sudán, Sudán del Sur, Eritrea, Yibuti, Etiopía y Somalia.",
+  "n_MUS": {
+   "id": "n_MUS",
+   "text": "Mauricio: 1 h 52 min. Con el precio de Sudáfrica.",
+   "say": "Mauricio: una hora y cincuenta y dos minutos. Con el precio de Sudáfrica.",
    "who": null,
-   "kind": "g"
+   "kind": "n"
   },
-  "g_MCD_AFO": {
-   "id": "g_MCD_AFO",
-   "text": "En el oeste: Nigeria, Benín, Togo, Ghana, Costa de Marfil, Liberia, Sierra Leona, Guinea, Guinea-Bisáu, Senegal, Gambia, Cabo Verde y Burkina Faso.",
-   "say": "En el oeste: Nigeria, Benín, Togo, Ghana, Costa de Marfil, Liberia, Sierra Leona, Guinea, Guinea-Bisáu, Senegal, Gambia, Cabo Verde y Burkina Faso.",
-   "who": null,
-   "kind": "g"
-  },
-  "g_MCD_AFC": {
-   "id": "g_MCD_AFC",
-   "text": "Y en el centro, el este y el sur: Kenia, Uganda, Ruanda, Burundi, Tanzania, los dos Congos, República Centroafricana, Camerún, Gabón, Guinea Ecuatorial, Santo Tomé, Angola, Zambia, Malaui, Mozambique, Zimbabue, Botsuana, Namibia, Lesoto, Esuatini, Madagascar, Comoras y Seychelles.",
-   "say": "Y en el centro, el este y el sur: Kenia, Uganda, Ruanda, Burundi, Tanzania, los dos Congos, República Centroafricana, Camerún, Gabón, Guinea Ecuatorial, Santo Tomé, Angola, Zambia, Malaui, Mozambique, Zimbabue, Botsuana, Namibia, Lesoto, Esuatini, Madagascar, Comoras y Seychelles.",
+  "g_MCD_AF": {
+   "id": "g_MCD_AF",
+   "text": "Y en estos cincuenta países africanos... no hay ni un McDonald's.",
+   "say": "Y en estos cincuenta países africanos... no hay ni un McDonald's.",
    "who": null,
    "kind": "g"
   },
   "sp_rank": {
    "id": "sp_rank",
-   "text": "Y estos son los diez países donde menos tienes que trabajar por un Big Mac: Australia, Nueva Zelanda, Luxemburgo, Taiwán, Países Bajos, Reino Unido, Irlanda, Alemania, Japón y Canadá.",
-   "say": "Y estos son los diez países donde menos tienes que trabajar por un Big Mac: Australia, Nueva Zelanda, Luxemburgo, Taiwán, Países Bajos, Reino Unido, Irlanda, Alemania, Japón y Canadá.",
+   "text": "Y estos son los diez países donde menos tienes que trabajar por un Big Mac: Australia, Dinamarca, Suiza, Nueva Zelanda, Noruega, Luxemburgo, Taiwán, Países Bajos, Reino Unido e Irlanda.",
+   "say": "Y estos son los diez países donde menos tienes que trabajar por un Big Mac: Australia, Dinamarca, Suiza, Nueva Zelanda, Noruega, Luxemburgo, Taiwán, Países Bajos, Reino Unido e Irlanda.",
    "who": null,
    "kind": "s"
   },
@@ -606,8 +790,8 @@
   },
   "e2": {
    "id": "e2",
-   "text": "11 países donde te basta con menos de media hora. 12 entre media hora y una hora. 26 entre una y tres horas. Y 12 donde necesitas más de tres horas.",
-   "say": "Once países donde te basta con menos de media hora. doce entre media hora y una hora. veintiséis entre una y tres horas. Y doce donde necesitas más de tres horas.",
+   "text": "17 países donde te basta con menos de media hora. 23 entre media hora y una hora. 37 entre una y tres horas. Y 14 donde necesitas más de tres horas.",
+   "say": "Diecisiete países donde te basta con menos de media hora. Veintitrés entre media hora y una hora. Treinta y siete entre una y tres horas. Y catorce donde necesitas más de tres horas.",
    "who": null,
    "kind": "e"
   },
@@ -738,38 +922,69 @@
    "chip": "BIG MAC: 5,49 £"
   },
   {
-   "kind": "g",
-   "id": "g_NOM_EUR",
+   "kind": "c",
+   "id": "n_NOR",
+   "iso": "NOR",
    "region": "EUROPA",
-   "title": "SIN SALARIO MÍNIMO",
-   "type": "nomin",
-   "isos": [
-    "NOR",
-    "SWE",
-    "DNK",
-    "FIN",
-    "CHE",
-    "AUT",
-    "ITA"
-   ],
-   "keys": [
-    "noruega",
-    "suecia",
-    "dinamarca",
-    "finlandia",
-    "suiza",
-    "austria",
-    "italia"
-   ],
-   "status": {
-    "NOR": "sin_minimo",
-    "SWE": "sin_minimo",
-    "DNK": "sin_minimo",
-    "FIN": "sin_minimo",
-    "CHE": "sin_minimo",
-    "AUT": "sin_minimo",
-    "ITA": "sin_minimo"
-   }
+   "name": "Noruega",
+   "n": 23,
+   "label": "23 MIN",
+   "short": "23'",
+   "cat": 0,
+   "sub": "CONVENIO MÁS BAJO: 205 kr/H · BIG MAC: 78 kr",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_SWE",
+   "iso": "SWE",
+   "region": "EUROPA",
+   "name": "Suecia",
+   "n": 28,
+   "label": "28 MIN",
+   "short": "28'",
+   "cat": 0,
+   "sub": "CONVENIO MÁS BAJO: 149 kr/H · BIG MAC: 69 kr",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_DNK",
+   "iso": "DNK",
+   "region": "EUROPA",
+   "name": "Dinamarca",
+   "n": 20,
+   "label": "20 MIN",
+   "short": "20'",
+   "cat": 0,
+   "sub": "CONVENIO MÁS BAJO: 141 kr/H · BIG MAC: 46 kr",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_FIN",
+   "iso": "FIN",
+   "region": "EUROPA",
+   "name": "Finlandia",
+   "n": 31,
+   "label": "31 MIN",
+   "short": "31'",
+   "cat": 1,
+   "sub": "CONVENIO MÁS BAJO: 12,07 €/H · BIG MAC: 6,19 €",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_CHE",
+   "iso": "CHE",
+   "region": "EUROPA",
+   "name": "Suiza",
+   "n": 21,
+   "label": "21 MIN",
+   "short": "21'",
+   "cat": 0,
+   "sub": "CONVENIO MÁS BAJO: 20,40 CHF/H · BIG MAC: 7,30 CHF",
+   "ntok": 1
   },
   {
    "kind": "s",
@@ -777,6 +992,34 @@
    "region": "EUROPA",
    "type": "suiza",
    "title": "¿SABÍAS QUE...?"
+  },
+  {
+   "kind": "c",
+   "id": "n_AUT",
+   "iso": "AUT",
+   "region": "EUROPA",
+   "name": "Austria",
+   "n": 28,
+   "label": "28 MIN",
+   "short": "28'",
+   "cat": 0,
+   "sub": "CONVENIO MÁS BAJO: 13,46 €/H · BIG MAC: 6,19 €",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_ITA",
+   "iso": "ITA",
+   "region": "EUROPA",
+   "name": "Italia",
+   "n": 39,
+   "label": "39 MIN",
+   "short": "39'",
+   "cat": 1,
+   "sub": "CONVENIO MÁS BAJO: 9,56 €/H · BIG MAC: 6,19 €",
+   "ntok": 1,
+   "fact": "comercio",
+   "chip": "CONVENIO DEL COMERCIO"
   },
   {
    "kind": "b",
@@ -999,29 +1242,56 @@
    }
   },
   {
-   "kind": "g",
-   "id": "g_SP_EUR",
+   "kind": "c",
+   "id": "n_AND",
+   "iso": "AND",
    "region": "EUROPA",
-   "title": "SIN PRECIO OFICIAL",
-   "type": "sinprecio",
-   "isos": [
-    "AND",
-    "MCO",
-    "LIE",
-    "SRB"
-   ],
-   "keys": [
-    "andorra",
-    "monaco",
-    "liechtenstein",
-    "serbia"
-   ],
-   "status": {
-    "AND": "sin_precio",
-    "MCO": "sin_precio",
-    "LIE": "sin_precio",
-    "SRB": "sin_precio"
-   }
+   "name": "Andorra",
+   "n": 41,
+   "label": "41 MIN",
+   "short": "41'",
+   "cat": 1,
+   "sub": "MÍNIMO: 9,05 €/H · BIG MAC APROX.: 6,19 €",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_MCO",
+   "iso": "MCO",
+   "region": "EUROPA",
+   "name": "Mónaco",
+   "n": 30,
+   "label": "30 MIN",
+   "short": "30'",
+   "cat": 1,
+   "sub": "MÍNIMO: 12,47 €/H · BIG MAC APROX.: 6,19 €",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_LIE",
+   "iso": "LIE",
+   "region": "EUROPA",
+   "name": "Liechtenstein",
+   "n": 21,
+   "label": "21 MIN",
+   "short": "21'",
+   "cat": 0,
+   "sub": "CONVENIO SUIZO: 20,40 CHF/H · BIG MAC APROX.: 7,30 CHF",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_SRB",
+   "iso": "SRB",
+   "region": "EUROPA",
+   "name": "Serbia",
+   "n": 57,
+   "label": "57 MIN",
+   "short": "57'",
+   "cat": 1,
+   "sub": "MÍNIMO: 4,29 €/H · BIG MAC APROX.: 4,07 €",
+   "ntok": 1
   },
   {
    "kind": "g",
@@ -1070,6 +1340,21 @@
    "cat": 3,
    "sub": "MÍNIMO: AZN2,31/H · BIG MAC: AZN7,25",
    "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_GEO",
+   "iso": "GEO",
+   "region": "ASIA",
+   "name": "Georgia",
+   "n": 7524,
+   "label": "+125 H",
+   "short": "125h",
+   "cat": 3,
+   "sub": "MÍNIMO: 20 GEL/MES · BIG MAC APROX.: 14,47 GEL",
+   "ntok": 1,
+   "fact": "cambiado",
+   "chip": "MÍNIMO DE 1999: 20 LARIS/MES"
   },
   {
    "kind": "c",
@@ -1141,32 +1426,60 @@
    ]
   },
   {
-   "kind": "g",
-   "id": "g_NOM_ASI",
+   "kind": "c",
+   "id": "n_ARE",
+   "iso": "ARE",
    "region": "ASIA",
-   "title": "SIN SALARIO MÍNIMO",
-   "type": "nomin",
-   "isos": [
-    "SAU",
-    "ARE",
-    "BHR",
-    "OMN",
-    "SGP"
-   ],
-   "keys": [
-    "arabia",
-    "emiratos",
-    "barein",
-    "oman",
-    "singapur"
-   ],
-   "status": {
-    "SAU": "sin_minimo",
-    "ARE": "sin_minimo",
-    "BHR": "sin_minimo",
-    "OMN": "sin_minimo",
-    "SGP": "sin_minimo"
-   }
+   "name": "Emiratos Árabes Unidos",
+   "n": 40,
+   "label": "40 MIN",
+   "short": "40'",
+   "cat": 1,
+   "sub": "MÍNIMO SOLO PARA NACIONALES: 28,85 AED/H · BIG MAC: 19 AED",
+   "ntok": 3,
+   "fact": "dirhams",
+   "chip": "SOLO PARA EMIRATÍES"
+  },
+  {
+   "kind": "c",
+   "id": "n_SAU",
+   "iso": "SAU",
+   "region": "ASIA",
+   "name": "Arabia Saudí",
+   "n": 59,
+   "label": "59 MIN",
+   "short": "59'",
+   "cat": 1,
+   "sub": "MÍNIMO SOLO PARA NACIONALES: 19,23 SAR/H · BIG MAC: 19 SAR",
+   "ntok": 2
+  },
+  {
+   "kind": "c",
+   "id": "n_OMN",
+   "iso": "OMN",
+   "region": "ASIA",
+   "name": "Omán",
+   "n": 59,
+   "label": "59 MIN",
+   "short": "59'",
+   "cat": 1,
+   "sub": "MÍNIMO SOLO PARA NACIONALES: 1,56 OMR/H · BIG MAC: 1,53 OMR",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_BHR",
+   "iso": "BHR",
+   "region": "ASIA",
+   "name": "Baréin",
+   "n": 75,
+   "label": "1 H 15",
+   "short": "1h15",
+   "cat": 2,
+   "sub": "MÍNIMO SOLO PARA NACIONALES: 1,44 BHD/H · BIG MAC: 1,80 BHD",
+   "ntok": 1,
+   "fact": "estado",
+   "chip": "SOLO SECTOR PÚBLICO"
   },
   {
    "kind": "c",
@@ -1262,6 +1575,32 @@
    "chip": "EL MÁS RÁPIDO DE ASIA"
   },
   {
+   "kind": "c",
+   "id": "n_SGP",
+   "iso": "SGP",
+   "region": "ASIA",
+   "name": "Singapur",
+   "n": 47,
+   "label": "47 MIN",
+   "short": "47'",
+   "cat": 1,
+   "sub": "MÍNIMO SOLO PARA NACIONALES: 9,44 S$/H · BIG MAC: 7,45 S$",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_BRN",
+   "iso": "BRN",
+   "region": "ASIA",
+   "name": "Brunéi",
+   "n": 46,
+   "label": "46 MIN",
+   "short": "46'",
+   "cat": 1,
+   "sub": "MÍNIMO SECTORIAL: B$7,87/H · BIG MAC APROX.: B$6,05",
+   "ntok": 1
+  },
+  {
    "kind": "b",
    "id": "r_SEA",
    "region": "ASIA",
@@ -1318,25 +1657,19 @@
    "kind": "g",
    "id": "g_CER_ASI",
    "region": "ASIA",
-   "title": "SIN DATO DEL BIG MAC",
-   "type": "mix",
+   "title": "McDONALD'S SE FUE",
+   "type": "cerro",
    "isos": [
     "KAZ",
-    "LKA",
-    "GEO",
-    "BRN"
+    "LKA"
    ],
    "keys": [
     "kazajistan",
-    "sri",
-    null,
-    null
+    "sri"
    ],
    "status": {
     "KAZ": "cerro",
-    "LKA": "cerro",
-    "GEO": "sin_precio",
-    "BRN": "sin_precio"
+    "LKA": "cerro"
    }
   },
   {
@@ -1505,24 +1838,44 @@
    ]
   },
   {
+   "kind": "c",
+   "id": "n_SLV",
+   "iso": "SLV",
+   "region": "NORTEAMÉRICA",
+   "name": "El Salvador",
+   "n": 135,
+   "label": "2 H 15",
+   "short": "2h15",
+   "cat": 2,
+   "sub": "MÍNIMO: $2,14/H · BIG MAC APROX.: $4,83",
+   "ntok": 2
+  },
+  {
+   "kind": "c",
+   "id": "n_PAN",
+   "iso": "PAN",
+   "region": "NORTEAMÉRICA",
+   "name": "Panamá",
+   "n": 134,
+   "label": "2 H 14",
+   "short": "2h14",
+   "cat": 2,
+   "sub": "MÍNIMO: $3,13/H · BIG MAC APROX.: $7",
+   "ntok": 1
+  },
+  {
    "kind": "g",
    "id": "g_SP_CAM",
    "region": "NORTEAMÉRICA",
-   "title": "SIN DATO DEL BIG MAC",
-   "type": "mix",
+   "title": "SIN McDONALD'S",
+   "type": "sinmcd",
    "isos": [
-    "SLV",
-    "PAN",
     "BLZ"
    ],
    "keys": [
-    "salvador",
-    "panama",
     "belice"
    ],
    "status": {
-    "SLV": "sin_precio",
-    "PAN": "sin_precio",
     "BLZ": "sin_mcd"
    }
   },
@@ -1546,26 +1899,43 @@
    }
   },
   {
-   "kind": "g",
-   "id": "g_SP_CAR",
+   "kind": "c",
+   "id": "n_DOM",
+   "iso": "DOM",
    "region": "EL CARIBE",
-   "title": "SIN PRECIO OFICIAL",
-   "type": "sinprecio",
-   "isos": [
-    "DOM",
-    "BHS",
-    "TTO"
-   ],
-   "keys": [
-    "republica",
-    "bahamas",
-    "trinidad"
-   ],
-   "status": {
-    "DOM": "sin_precio",
-    "BHS": "sin_precio",
-    "TTO": "sin_precio"
-   }
+   "name": "República Dominicana",
+   "n": 225,
+   "label": "3 H 45",
+   "short": "3h45",
+   "cat": 3,
+   "sub": "MÍNIMO: RD$89,13/H · BIG MAC APROX.: RD$334",
+   "ntok": 2
+  },
+  {
+   "kind": "c",
+   "id": "n_BHS",
+   "iso": "BHS",
+   "region": "EL CARIBE",
+   "name": "Bahamas",
+   "n": 57,
+   "label": "57 MIN",
+   "short": "57'",
+   "cat": 1,
+   "sub": "MÍNIMO: B$6,50/H · BIG MAC APROX.: B$6,22",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_TTO",
+   "iso": "TTO",
+   "region": "EL CARIBE",
+   "name": "Trinidad y Tobago",
+   "n": 108,
+   "label": "1 H 48",
+   "short": "1h48",
+   "cat": 2,
+   "sub": "MÍNIMO: TT$20,50/H · BIG MAC APROX.: TT$36,92",
+   "ntok": 3
   },
   {
    "kind": "g",
@@ -1713,30 +2083,60 @@
    "title": "EL CASO DE VENEZUELA"
   },
   {
+   "kind": "c",
+   "id": "n_ECU",
+   "iso": "ECU",
+   "region": "SUDAMÉRICA",
+   "name": "Ecuador",
+   "n": 140,
+   "label": "2 H 20",
+   "short": "2h20",
+   "cat": 2,
+   "sub": "MÍNIMO: $2,78/H · BIG MAC APROX.: $6,50",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_PRY",
+   "iso": "PRY",
+   "region": "SUDAMÉRICA",
+   "name": "Paraguay",
+   "n": 138,
+   "label": "2 H 18",
+   "short": "2h18",
+   "cat": 2,
+   "sub": "MÍNIMO: ₲14.635/H · BIG MAC APROX.: ₲33.741",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_SUR",
+   "iso": "SUR",
+   "region": "SUDAMÉRICA",
+   "name": "Surinam",
+   "n": 172,
+   "label": "2 H 52",
+   "short": "2h52",
+   "cat": 2,
+   "sub": "MÍNIMO: 61,25 SRD/H · BIG MAC APROX.: 175 SRD",
+   "ntok": 1
+  },
+  {
    "kind": "g",
    "id": "g_SAM",
    "region": "SUDAMÉRICA",
-   "title": "SIN DATO DEL BIG MAC",
+   "title": "SIN McDONALD'S",
    "type": "mix",
    "isos": [
     "BOL",
-    "ECU",
-    "PRY",
-    "SUR",
     "GUY"
    ],
    "keys": [
     "bolivia",
-    "ecuador",
-    "paraguay",
-    "surinam",
     "guyana"
    ],
    "status": {
     "BOL": "cerro",
-    "ECU": "sin_precio",
-    "PRY": "sin_precio",
-    "SUR": "sin_precio",
     "GUY": "sin_mcd"
    }
   },
@@ -1767,18 +2167,42 @@
    "cat": 0,
    "sub": "MÍNIMO: NZ$23,95/H · BIG MAC: NZ$8,80",
    "ntok": 2,
-   "fact": "segundo",
-   "chip": "2.º DEL MUNDO"
+   "fact": "cinco",
+   "chip": "TOP 5 DEL MUNDO"
+  },
+  {
+   "kind": "c",
+   "id": "n_FJI",
+   "iso": "FJI",
+   "region": "OCEANÍA",
+   "name": "Fiyi",
+   "n": 142,
+   "label": "2 H 22",
+   "short": "2h22",
+   "cat": 2,
+   "sub": "MÍNIMO: FJ$5/H · BIG MAC APROX.: FJ$11,87",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_WSM",
+   "iso": "WSM",
+   "region": "OCEANÍA",
+   "name": "Samoa",
+   "n": 165,
+   "label": "2 H 45",
+   "short": "2h45",
+   "cat": 2,
+   "sub": "MÍNIMO: WS$5,24/H · BIG MAC APROX.: WS$14,45",
+   "ntok": 1
   },
   {
    "kind": "g",
    "id": "g_OCE",
    "region": "OCEANÍA",
-   "title": "SIN DATO DEL BIG MAC",
-   "type": "mix",
+   "title": "SIN McDONALD'S",
+   "type": "sinmcd",
    "isos": [
-    "FJI",
-    "WSM",
     "PNG",
     "SLB",
     "VUT",
@@ -1791,8 +2215,6 @@
     "PLW"
    ],
    "keys": [
-    "fiyi",
-    "samoa",
     "papua",
     "salomon",
     "vanuatu",
@@ -1805,8 +2227,6 @@
     "palaos"
    ],
    "status": {
-    "FJI": "sin_precio",
-    "WSM": "sin_precio",
     "PNG": "sin_mcd",
     "SLB": "sin_mcd",
     "VUT": "sin_mcd",
@@ -1852,35 +2272,40 @@
    "short": "1h53",
    "cat": 2,
    "sub": "MÍNIMO: R30,23/H · BIG MAC: R56,90",
-   "ntok": 1,
-   "fact": "rapido",
-   "chip": "EL MÁS RÁPIDO DE ÁFRICA"
+   "ntok": 1
   },
   {
-   "kind": "g",
-   "id": "g_SP_AFR",
+   "kind": "c",
+   "id": "n_MAR",
+   "iso": "MAR",
    "region": "ÁFRICA",
-   "title": "SIN PRECIO OFICIAL",
-   "type": "sinprecio",
-   "isos": [
-    "MAR",
-    "MUS"
-   ],
-   "keys": [
-    "marruecos",
-    "mauricio"
-   ],
-   "status": {
-    "MAR": "sin_precio",
-    "MUS": "sin_precio"
-   }
+   "name": "Marruecos",
+   "n": 109,
+   "label": "1 H 49",
+   "short": "1h49",
+   "cat": 2,
+   "sub": "MÍNIMO: 17,95 MAD/H · BIG MAC APROX.: 32,55 MAD",
+   "ntok": 1
+  },
+  {
+   "kind": "c",
+   "id": "n_MUS",
+   "iso": "MUS",
+   "region": "ÁFRICA",
+   "name": "Mauricio",
+   "n": 112,
+   "label": "1 H 52",
+   "short": "1h52",
+   "cat": 2,
+   "sub": "MÍNIMO: 87,74 MUR/H · BIG MAC APROX.: 163 MUR",
+   "ntok": 1
   },
   {
    "kind": "g",
-   "id": "g_MCD_AFN",
+   "id": "g_MCD_AF",
    "region": "ÁFRICA",
    "title": "SIN McDONALD'S",
-   "type": "sinmcd",
+   "type": "rafaga",
    "isos": [
     "LBY",
     "TUN",
@@ -1894,46 +2319,7 @@
     "ERI",
     "DJI",
     "ETH",
-    "SOM"
-   ],
-   "keys": [
-    "libia",
-    "tunez",
-    "argelia",
-    "mauritania",
-    "mali",
-    "niger",
-    "chad",
-    "sudan",
-    "sudan",
-    "eritrea",
-    "yibuti",
-    "etiopia",
-    "somalia"
-   ],
-   "status": {
-    "LBY": "sin_mcd",
-    "TUN": "sin_mcd",
-    "DZA": "sin_mcd",
-    "MRT": "sin_mcd",
-    "MLI": "sin_mcd",
-    "NER": "sin_mcd",
-    "TCD": "sin_mcd",
-    "SDN": "sin_mcd",
-    "SDS": "sin_mcd",
-    "ERI": "sin_mcd",
-    "DJI": "sin_mcd",
-    "ETH": "sin_mcd",
-    "SOM": "sin_mcd"
-   }
-  },
-  {
-   "kind": "g",
-   "id": "g_MCD_AFO",
-   "region": "ÁFRICA",
-   "title": "SIN McDONALD'S",
-   "type": "sinmcd",
-   "isos": [
+    "SOM",
     "NGA",
     "BEN",
     "TGO",
@@ -1946,46 +2332,7 @@
     "SEN",
     "GMB",
     "CPV",
-    "BFA"
-   ],
-   "keys": [
-    "nigeria",
-    "benin",
-    "togo",
-    "ghana",
-    "costa",
-    "liberia",
-    "sierra",
-    "guinea",
-    "guinea-bisau",
-    "senegal",
-    "gambia",
-    "cabo",
-    "burkina"
-   ],
-   "status": {
-    "NGA": "sin_mcd",
-    "BEN": "sin_mcd",
-    "TGO": "sin_mcd",
-    "GHA": "sin_mcd",
-    "CIV": "sin_mcd",
-    "LBR": "sin_mcd",
-    "SLE": "sin_mcd",
-    "GIN": "sin_mcd",
-    "GNB": "sin_mcd",
-    "SEN": "sin_mcd",
-    "GMB": "sin_mcd",
-    "CPV": "sin_mcd",
-    "BFA": "sin_mcd"
-   }
-  },
-  {
-   "kind": "g",
-   "id": "g_MCD_AFC",
-   "region": "ÁFRICA",
-   "title": "SIN McDONALD'S",
-   "type": "sinmcd",
-   "isos": [
+    "BFA",
     "KEN",
     "UGA",
     "RWA",
@@ -2012,32 +2359,84 @@
     "SYC"
    ],
    "keys": [
-    "kenia",
-    "uganda",
-    "ruanda",
-    "burundi",
-    "tanzania",
-    "congos",
-    "congos",
-    "republica",
-    "camerun",
-    "gabon",
-    "guinea",
-    "santo",
-    "angola",
-    "zambia",
-    "malaui",
-    "mozambique",
-    "zimbabue",
-    "botsuana",
-    "namibia",
-    "lesoto",
-    "esuatini",
-    "madagascar",
-    "comoras",
-    "seychelles"
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
    "status": {
+    "LBY": "sin_mcd",
+    "TUN": "sin_mcd",
+    "DZA": "sin_mcd",
+    "MRT": "sin_mcd",
+    "MLI": "sin_mcd",
+    "NER": "sin_mcd",
+    "TCD": "sin_mcd",
+    "SDN": "sin_mcd",
+    "SDS": "sin_mcd",
+    "ERI": "sin_mcd",
+    "DJI": "sin_mcd",
+    "ETH": "sin_mcd",
+    "SOM": "sin_mcd",
+    "NGA": "sin_mcd",
+    "BEN": "sin_mcd",
+    "TGO": "sin_mcd",
+    "GHA": "sin_mcd",
+    "CIV": "sin_mcd",
+    "LBR": "sin_mcd",
+    "SLE": "sin_mcd",
+    "GIN": "sin_mcd",
+    "GNB": "sin_mcd",
+    "SEN": "sin_mcd",
+    "GMB": "sin_mcd",
+    "CPV": "sin_mcd",
+    "BFA": "sin_mcd",
     "KEN": "sin_mcd",
     "UGA": "sin_mcd",
     "RWA": "sin_mcd",
@@ -2073,10 +2472,10 @@
   }
  ],
  "cat": [
-  11,
-  12,
-  26,
-  12
+  17,
+  23,
+  37,
+  14
  ],
- "nogroup": 136
+ "nogroup": 106
 }

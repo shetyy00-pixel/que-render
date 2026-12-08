@@ -7,9 +7,9 @@ def rd(p):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
     return np.frombuffer(raw, np.float32).copy()
 TEMPO = float(os.environ.get('TEMPO', '1.0')); MAXSIL = float(os.environ.get('MAXSIL', '9'))
-narr = rd(P + 'eleven/narr.wav')
+narr = rd(P + 'eleven/narr_all.wav')
 if TEMPO != 1.0:
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', P + 'eleven/narr.wav', '-af', f'atempo={TEMPO}', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', P + 'eleven/narr_all.wav', '-af', f'atempo={TEMPO}', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
     narr = np.frombuffer(raw, np.float32).copy()
 for l in A.values():
     l['t0'] /= TEMPO; l['t1'] /= TEMPO
@@ -41,6 +41,7 @@ for it in S['items']:
     if it['kind'] == 'c': regions['c_' + it['iso']] = it['region']
     if it['kind'] == 'g' and it['id'] == 'g_SP_CAM': pass
 out, lines, t, prev, prev_reg = [], [], 0.0, None, None
+T_AF = 0.0
 for lid in S['order']:
     L = S['lines'][lid]; kind = L['kind']
     if prev is not None:
@@ -52,7 +53,9 @@ for lid in S['order']:
         elif lid == 'e1': gap = 1.0
         elif kind == 'e': gap = 0.38
         else: gap = 1.2 if regions.get(lid) != prev_reg else 0.8
+        if prev == 'g_MCD_AF': gap = max(gap, T_AF + 4.8 - t)
         out.append(np.zeros(int(gap * SR), np.float32)); t += gap
+    if lid == 'g_MCD_AF': T_AF = t
     if kind == 'c':
         f = P + f"eleven/{L['who']}.mp3"
         if os.path.exists(f): a = trim(rd(f)); src = 'eleven'

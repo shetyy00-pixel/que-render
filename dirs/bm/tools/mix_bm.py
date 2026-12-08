@@ -21,13 +21,13 @@ env = np.convolve(np.abs(v), np.ones(4800) / 4800, 'same'); act = np.clip(env / 
 act = np.convolve(act, np.ones(9600) / 9600, 'same'); m *= 1 - 0.45 * act
 import render_bm as R
 ev = [c['pill'] for c in R.CT]
-for g in R.GR: ev += list(g['times'].values())
+for g in R.GR: ev += sorted(g['times'].values())[::5 if g['type'] == 'rafaga' else 1]
 for sp in R.SPS:
     if sp['type'] == 'india': ev += [R.find(sp['id'], 'jornada'), R.find(sp['id'], 'big')]
     if sp['type'] == 'rank': ev += [R.rank_t(sp['id'], k) for _, k in R.RANK]
     if sp['type'] == 'africa': ev += [R.find(sp['id'], k) for _, k in R.AFR4]
 ev += [R.T_SUEL, R.T_TRAB, R.T_MAS - 0.05, R.T_ANOS] + [R.T_PAIS3 + 0.45 + 0.18 * j for j in range(5)]
-ev += [R.find('e2', k, k=j) for k, j in [('once', 0), ('doce', 0), ('veintiseis', 0), ('doce', 1)]]
+ev += [R.find('e2', k, k=j) for k, j in [('diecisiete', 0), ('veintitres', 0), ('treinta', 0), ('catorce', 0)]]
 ev = sorted(set(round(e, 2) for e in ev if e is not None and e > 0))
 ev2 = []
 for e in ev:

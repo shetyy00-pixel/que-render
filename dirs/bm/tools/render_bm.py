@@ -22,14 +22,16 @@ OCEAN = (12, 47, 66)
 GREY = (128, 134, 146)
 NCO = 197
 CAT = [('-30 MIN', (46, 170, 90), 'Menos de media hora'), ('30-60 MIN', (40, 120, 225), 'De media hora a 1 hora'), ('1-3 H', (240, 140, 30), 'De 1 a 3 horas'), ('+3 H', (225, 60, 60), 'Más de 3 horas')]
-GCAT = ('SIN DATO', GREY)
+GCAT = ("SIN McDONALD'S", GREY)
 def cat_of(n): return 0 if n < 30 else 1 if n < 60 else 2 if n <= 180 else 3
 def tsplit(n):
-    if n >= 6000: return '+2', 'AÑOS'
+    if n >= 100000: return '+2', 'AÑOS'
+    if n >= 6000: return f'+{n // 60}', 'H'
     if n < 60: return str(n), 'MIN'
     return f'{n // 60}:{n % 60:02d}', 'H'
 def tshort(n):
-    if n >= 6000: return '2A'
+    if n >= 100000: return '2A'
+    if n >= 6000: return f"{n // 60}h"
     return f"{n}'" if n < 60 else f"{n // 60}h{n % 60:02d}"
 NAME_ES = {}
 sys.path.insert(0, '/home/claude/qt/tools')
@@ -86,7 +88,10 @@ for it in S['items']:
         BU.append(b); ITEMS.append(b)
     elif it['kind'] == 'g':
         g = dict(it, t0=L[it['id']]['t0'], kind_='g'); after = g['t0']; g['times'] = {}
-        for iso, key in zip(it['isos'], it['keys']):
+        if it['type'] == 'rafaga':
+            a0 = g['t0'] + 0.3; a1 = min(max(a0 + 2.5, L[it['id']]['t1']), a0 + 4.0); nI = len(it['isos'])
+            for j, iso in enumerate(it['isos']): g['times'][iso] = a0 + (a1 - a0) * j / max(1, nI - 1)
+        for iso, key in ([] if it['type'] == 'rafaga' else zip(it['isos'], it['keys'])):
             tn = find(it['id'], key, after=after) if key else max(after + 0.35, L[it['id']]['t1'] - 0.6)
             g['times'][iso] = tn; after = tn + 0.02
         GR.append(g); ITEMS.append(g)
@@ -534,7 +539,9 @@ def hud(t, base, cam):
             dd.rounded_rectangle((ox, oy + 5, ox + 84, oy + 101), 14, fill=(0, 0, 0, 80))
             dd.rounded_rectangle((ox, oy, ox + 84, oy + 96), 14, fill=CREAM + (255,), outline=col + (255,), width=4)
             txt(dd, (ox + 42, oy + 40), str(counts[i]), font(44), tuple(int(v * 0.85) for v in col), 'mm', 2, (40, 30, 20))
-            txt(dd, (ox + 42, oy + 79), lab, font(14 if len(lab) < 8 else 12), (70, 70, 80), 'mm')
+            fs = 14 if len(lab) < 8 else 12
+            while fs > 8 and font(fs).getlength(lab) > 76: fs -= 1
+            txt(dd, (ox + 42, oy + 79), lab, font(fs), (70, 70, 80), 'mm')
         scaled_layer(lay, box, (x0, y0, x0 + 84, y0 + 96), sc)
     # tarjeta del país
     cur = None
@@ -659,7 +666,7 @@ def group_hud(t, base):
     base.alpha_composite(lay)
 
 # ------------------------------------------------------------------ escenas especiales
-RANK = [('AUS', 'australia'), ('NZL', 'nueva'), ('LUX', 'luxemburgo'), ('TWN', 'taiwan'), ('NLD', 'paises'), ('GBR', 'reino'), ('IRL', 'irlanda'), ('DEU', 'alemania'), ('JPN', 'japon'), ('CAN', 'canada')]
+RANK = [('AUS', 'australia'), ('DNK', 'dinamarca'), ('CHE', 'suiza'), ('NZL', 'nueva'), ('NOR', 'noruega'), ('LUX', 'luxemburgo'), ('TWN', 'taiwan'), ('NLD', 'paises'), ('GBR', 'reino'), ('IRL', 'irlanda')]
 MINS = {c['iso']: c['n'] for c in CT}
 HVEN = MINS['VEN'] // 60
 def rank_t(lid, key): return find(lid, key, k=1 if key == 'paises' else 0)
@@ -831,7 +838,7 @@ def hook_hud(t, base, cam, faces):
         u2 = back((t - T_ANOS + 0.1) / 0.35)
         if u2 > 0:
             sh = 7 * np.sin((t - T_ANOS) * 40) * (1 - ease((t - T_ANOS) / 0.6))
-            tpill(lay, p1[0] + sh, p1[1] + 150, 9999, max(0.02, u2 * 1.25), a)
+            tpill(lay, p1[0] + sh, p1[1] + 150, 999999, max(0.02, u2 * 1.25), a)
         # tarjeta: sueldo mínimo -> horas de trabajo -> 1 Big Mac
         uc = back((t - T_SUEL + 0.05) / 0.4)
         if uc > 0:
@@ -879,7 +886,7 @@ def ending(t, base):
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     a = ease((t - T_E1 + 0.3) / 0.5)
     txt(d, (960, 200), 'RESULTADO FINAL', font(92), YEL, 'mm', 8, (14, 18, 26))
-    counts = S['cat']; keys = [('once', 0), ('doce', 0), ('veintiseis', 0), ('doce', 1)]
+    counts = S['cat']; keys = [('diecisiete', 0), ('veintitres', 0), ('treinta', 0), ('catorce', 0)]
     for j, (lab, col, ex) in enumerate(CAT):
         kk, k = keys[j]; tt = find('e2', kk, k=k) - 0.05
         ap = back((t - tt) / 0.4)
