@@ -1,0 +1,417 @@
+   0.0s GET https://en.wikipedia.org/w/api.php?action=query&titles=Bald+eagle&prop=pageimages&piprop=name&redirects=1&format=json
+   0.3s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Haliaeetus+leucocephalus+incategory%3AFeatured_pictures_on_Wikimedia_Commons
+   1.8s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Haliaeetus+leucocephalus+incategory%3AQuality_images&srnamespace=6&srlimit=6
+   3.3s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Haliaeetus+leucocephalus+filetype%3Abitmap&srnamespace=6&srlimit=6&format=js
+   4.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ABald_eagle_about_to_fly_in_Alaska_%282016%29.jpg&prop=imageinfo&iiprop=url%7Cextmet
+   5.1s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/500px-Bald_eagle_about_to_fly_in_Alaska_%282
+OK aguilacalva_0.jpg Bald_eagle_about_to_fly_in_Alaska_(2016).jpg CC BY 2.0
+   5.7s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AWeisskopf+Seeadler+haliaeetus+leucocephalus+8+amk.jpg&prop=imageinfo&iiprop=url%7Ce
+   5.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Weisskopf_Seeadler_haliaeetus_leucocephalus_8_amk.jpg/500px-Weisskopf_Seeadler_haliaeetus_leu
+OK aguilacalva_1.jpg Weisskopf Seeadler haliaeetus leucocephalus 8 amk.jpg CC BY-SA 3.0
+   6.4s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AHaliaeetus+leucocephalus+%28Linnaeus+1766%29.jpg&prop=imageinfo&iiprop=url%7Cextmet
+   6.6s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Haliaeetus_leucocephalus_%28Linnaeus_1766%29.jpg/500px-Haliaeetus_leucocephalus_%28Linnaeus_1
+OK aguilacalva_2.jpg Haliaeetus leucocephalus (Linnaeus 1766).jpg CC BY 3.0
+   7.3s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ABald+Eagle+-+%22Helga%22+-+Haliaeetus+leucocephalus2.jpg&prop=imageinfo&iiprop=url%
+   7.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Bald_Eagle_-_%22Helga%22_-_Haliaeetus_leucocephalus2.jpg/500px-Bald_Eagle_-_%22Helga%22_-_Hal
+OK aguilacalva_3.jpg Bald Eagle - "Helga" - Haliaeetus leucocephalus2.jpg CC BY 2.0
+   8.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ABald+Eagle+Head+sq.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=50
+   8.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bald_Eagle_Head_sq.jpg/500px-Bald_Eagle_Head_sq.jpg?utm_source=commons.wikimedia.org&utm_camp
+OK aguilacalva_4.jpg Bald Eagle Head sq.jpg CC BY-SA 3.0
+   9.0s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AJuvenile+Bald+Eagle+%28head%29.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&i
+   9.1s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Juvenile_Bald_Eagle_%28head%29.jpg/500px-Juvenile_Bald_Eagle_%28head%29.jpg?utm_source=common
+OK aguilacalva_5.jpg Juvenile Bald Eagle (head).jpg CC BY 3.0
+   9.8s GET https://en.wikipedia.org/w/api.php?action=query&titles=American+bison&prop=pageimages&piprop=name&redirects=1&format=json
+  HTTP 429 45
+  HTTP 429 40
+  HTTP 429 30
+ERR wiki bisonte HTTP Error 429: Too Many Requests
+  25.1s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Bison+bison+incategory%3AFeatured_pictures_on_Wikimedia_Commons&srnamespace=
+  HTTP 429 30
+  HTTP 429 25
+  HTTP 429 15
+ERR search bisonte HTTP Error 429: Too Many Requests
+  41.5s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Bison+bison+incategory%3AQuality_images&srnamespace=6&srlimit=6&format=json
+  HTTP 429 13
+  HTTP 429 8
+  58.2s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Bison+bison+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+  59.7s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AAmerican+bison+in+Yellowstone+National+Park.jpg&prop=imageinfo&iiprop=url%7Cextmeta
+  59.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/American_bison_in_Yellowstone_National_Park.jpg/500px-American_bison_in_Yellowstone_National_
+OK bisonte_0.jpg American bison in Yellowstone National Park.jpg CC BY-SA 4.0
+  60.5s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AEuropean+bison+%28Bison+bonasus%29+male+Bia%C5%82owieza.jpg&prop=imageinfo&iiprop=u
+  60.6s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/European_bison_%28Bison_bonasus%29_male_Bia%C5%82owieza.jpg/500px-European_bison_%28Bison_bon
+OK bisonte_1.jpg European bison (Bison bonasus) male Białowieza.jpg CC BY-SA 4.0
+  61.2s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ABison+bison+head+in+Hannover+Zoo.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize
+  61.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Bison_bison_head_in_Hannover_Zoo.jpg/500px-Bison_bison_head_in_Hannover_Zoo.jpg?utm_source=co
+OK bisonte_2.jpg Bison bison head in Hannover Zoo.jpg CC BY 3.0
+  62.2s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ABison+Theodore+Roosevelt+NP+ND1.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&
+  62.3s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bison_Theodore_Roosevelt_NP_ND1.jpg/500px-Bison_Theodore_Roosevelt_NP_ND1.jpg?utm_source=comm
+OK bisonte_3.jpg Bison Theodore Roosevelt NP ND1.jpg CC BY-SA 4.0
+  63.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ABison+bison+-+02.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&
+  63.3s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bison_bison_-_02.jpg/500px-Bison_bison_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign
+OK bisonte_4.jpg Bison bison - 02.jpg CC BY-SA 3.0
+  64.0s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AAmerican+bison+k5680-1.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidt
+  64.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/American_bison_k5680-1.jpg/500px-American_bison_k5680-1.jpg?utm_source=commons.wikimedia.org&
+OK bisonte_5.jpg American bison k5680-1.jpg Public domain
+  64.8s GET https://en.wikipedia.org/w/api.php?action=query&titles=Golden+eagle&prop=pageimages&piprop=name&redirects=1&format=json
+  65.0s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Aquila+chrysaetos+incategory%3AFeatured_pictures_on_Wikimedia_Commons&srname
+  66.4s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Aquila+chrysaetos+incategory%3AQuality_images&srnamespace=6&srlimit=6&format
+  HTTP 429 49
+  HTTP 429 43
+  HTTP 429 33
+ERR search aguilareal HTTP Error 429: Too Many Requests
+  82.8s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Aquila+chrysaetos+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+  HTTP 429 32
+  HTTP 429 27
+  HTTP 429 17
+ERR search aguilareal HTTP Error 429: Too Many Requests
+  99.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3A015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Lau
+  HTTP 429 16
+  HTTP 429 11
+  HTTP 429 1
+ERR aguilareal 015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg HTTP Error 429: Too Many Requests
+ 114.5s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3A015+Wild+Golden+Eagle+in+flight+at+Pfyn-Finges+%28Switzerland%29+Photo+by+Giles+Lau
+ 114.6s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/5
+OK aguilareal_0.jpg 015 Wild Golden Eagle in flight at Pfyn-Finges (Switzerland) Photo by Giles Laurent.jpg CC BY-SA 4.0
+ 115.2s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3A001+Wild+Golden+Eagle+and+Majinghorn+Pfyn-Finges+Photo+by+Giles+Laurent.jpg&prop=im
+ 115.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/001_Wild_Golden_Eagle_and_Majinghorn_Pfyn-Finges_Photo_by_Giles_Laurent.jpg/500px-001_Wild_Go
+OK aguilareal_1.jpg 001 Wild Golden Eagle and Majinghorn Pfyn-Finges Photo by Giles Laurent.jpg CC BY-SA 4.0
+ 116.0s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AChrysaetos+La+Ca%C3%B1ada+20120114+1.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7C
+ 116.1s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Chrysaetos_La_Ca%C3%B1ada_20120114_1.jpg/500px-Chrysaetos_La_Ca%C3%B1ada_20120114_1.jpg?utm_s
+OK aguilareal_2.jpg Chrysaetos La Cañada 20120114 1.jpg CC BY 3.0
+ 116.8s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AAquila+chrysaetos+%28Linnaeus+1758%29.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7
+ 117.0s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Aquila_chrysaetos_%28Linnaeus_1758%29.jpg/500px-Aquila_chrysaetos_%28Linnaeus_1758%29.jpg?utm
+OK aguilareal_3.jpg Aquila chrysaetos (Linnaeus 1758).jpg CC BY 3.0
+ 117.6s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ASteinadler+Aquila+chrysaetos+closeup2+Richard+Bartz.jpg&prop=imageinfo&iiprop=url%7
+ 117.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Steinadler_Aquila_chrysaetos_closeup2_Richard_Bartz.jpg/500px-Steinadler_Aquila_chrysaetos_cl
+OK aguilareal_4.jpg Steinadler Aquila chrysaetos closeup2 Richard Bartz.jpg CC BY-SA 2.5
+ 118.4s GET https://en.wikipedia.org/w/api.php?action=query&titles=Andean+condor&prop=pageimages&piprop=name&redirects=1&format=json
+ 118.6s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Vultur+gryphus+incategory%3AFeatured_pictures_on_Wikimedia_Commons&srnamespa
+ 120.0s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Vultur+gryphus+incategory%3AQuality_images&srnamespace=6&srlimit=6&format=js
+ 121.3s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Vultur+gryphus+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+ 122.7s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AAndeanCondorMale.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&
+ 122.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AndeanCondorMale.jpg/500px-AndeanCondorMale.jpg?utm_source=commons.wikimedia.org&utm_campaign
+OK condor_0.jpg AndeanCondorMale.jpg CC BY-SA 3.0
+ 123.4s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AVultur+gryphus+head+%28Linnaeus%2C+1758%29.jpg&prop=imageinfo&iiprop=url%7Cextmetad
+  HTTP 429 52
+  HTTP 429 46
+  HTTP 429 36
+ERR condor Vultur gryphus head (Linnaeus, 1758).jpg HTTP Error 429: Too Many Requests
+ 138.8s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AAndean+condor+%28Vultur+gryphus%29+male+Farellones.jpg&prop=imageinfo&iiprop=url%7C
+  HTTP 429 36
+  HTTP 429 31
+  HTTP 429 21
+ERR condor Andean condor (Vultur gryphus) male Farellones.jpg HTTP Error 429: Too Many Requests
+ 154.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AAndean+condors+%28Vultur+gryphus%29+on+carcass+Torres+del+Paine.jpg&prop=imageinfo&
+  HTTP 429 21
+  HTTP 429 16
+  HTTP 429 6
+ERR condor Andean condors (Vultur gryphus) on carcass Torres del Paine.jpg HTTP Error 429: Too Many Requests
+ 169.4s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AAndean+condor+%28Vultur+gryphus%29+at+Colca+Canyon.jpg&prop=imageinfo&iiprop=url%7C
+  HTTP 429 6
+ 174.7s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Andean_condor_%28Vultur_gryphus%29_at_Colca_Canyon.jpg/500px-Andean_condor_%28Vultur_gryphus%
+OK condor_1.jpg Andean condor (Vultur gryphus) at Colca Canyon.jpg CC BY-SA 4.0
+ 175.4s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3APeru+-+Colca+Canyon+-+Andean+condor+%28Vultur+gryphus%29+01.jpg&prop=imageinfo&iipr
+ 175.6s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Peru_-_Colca_Canyon_-_Andean_condor_%28Vultur_gryphus%29_01.jpg/500px-Peru_-_Colca_Canyon_-_A
+OK condor_2.jpg Peru - Colca Canyon - Andean condor (Vultur gryphus) 01.jpg CC BY-SA 4.0
+ 176.2s GET https://en.wikipedia.org/w/api.php?action=query&titles=Vicu%C3%B1a&prop=pageimages&piprop=name&redirects=1&format=json
+ 176.4s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Vicugna+vicugna+incategory%3AFeatured_pictures_on_Wikimedia_Commons&srnamesp
+ 177.9s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Vicugna+vicugna+incategory%3AQuality_images&srnamespace=6&srlimit=6&format=j
+ 179.4s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Vicugna+vicugna+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+ 180.8s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AVicuna_%2889163948%29_%28cropped%29.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Cs
+ 181.0s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vicuna_%2889163948%29_%28cropped%29.jpg/500px-Vicuna_%2889163948%29_%28cropped%29.jpg?utm_sou
+OK vicuna_0.jpg Vicuna_(89163948)_(cropped).jpg CC BY 2.0
+ 181.6s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AVicugna+vicugna+Salar+de+Chalviri.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csiz
+ 181.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Vicugna_vicugna_Salar_de_Chalviri.jpg/500px-Vicugna_vicugna_Salar_de_Chalviri.jpg?utm_source=
+OK vicuna_1.jpg Vicugna vicugna Salar de Chalviri.jpg CC BY-SA 4.0
+ 182.4s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AVicu%C3%B1a+-+Chimborazo%2C+Ecuador.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Cs
+ 182.6s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Vicu%C3%B1a_-_Chimborazo%2C_Ecuador.jpg/500px-Vicu%C3%B1a_-_Chimborazo%2C_Ecuador.jpg?utm_sou
+OK vicuna_2.jpg Vicuña - Chimborazo, Ecuador.jpg CC BY-SA 3.0
+ 183.2s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ARon-Zacapa-XO.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&for
+ 183.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ron-Zacapa-XO.jpg/500px-Ron-Zacapa-XO.jpg?utm_source=commons.wikimedia.org&utm_campaign=image
+OK vicuna_3.jpg Ron-Zacapa-XO.jpg CC BY-SA 3.0
+ 184.0s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AMono+Lake+Old+Marina+August+2013+012.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7C
+  HTTP 429 51
+  HTTP 429 46
+  HTTP 429 36
+ERR vicuna Mono Lake Old Marina August 2013 012.jpg HTTP Error 429: Too Many Requests
+ 199.3s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AHasht+Behesht%2C+Detail+of+the+dome+by+Pascal+Coste.jpg&prop=imageinfo&iiprop=url%7
+  HTTP 429 36
+  HTTP 429 31
+  HTTP 429 20
+ERR vicuna Hasht Behesht, Detail of the dome by Pascal Coste.jpg HTTP Error 429: Too Many Requests
+ 214.6s GET https://en.wikipedia.org/w/api.php?action=query&titles=South+Andean+deer&prop=pageimages&piprop=name&redirects=1&format=json
+  HTTP 429 20
+  HTTP 429 15
+  HTTP 429 5
+ERR wiki huemul HTTP Error 429: Too Many Requests
+ 230.0s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Hippocamelus+bisulcus+incategory%3AFeatured_pictures_on_Wikimedia_Commons&sr
+  HTTP 429 5
+ 236.5s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Hippocamelus+bisulcus+incategory%3AQuality_images&srnamespace=6&srlimit=6&fo
+ 237.8s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Hippocamelus+bisulcus+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+ 239.4s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AHuemul+verdadero.JPG&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&
+ 239.5s GET https://upload.wikimedia.org/wikipedia/commons/6/6b/Huemul_verdadero.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+OK huemul_0.jpg Huemul verdadero.JPG CC BY-SA 2.0
+ 240.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AHippocamelus+bisulcus+32268026.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&i
+ 240.3s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Hippocamelus_bisulcus_32268026.jpg/500px-Hippocamelus_bisulcus_32268026.jpg?utm_source=common
+OK huemul_1.jpg Hippocamelus bisulcus 32268026.jpg CC BY 4.0
+ 241.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AHippocamelus+bisulcus+27595081.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&i
+ 241.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Hippocamelus_bisulcus_27595081.jpg/500px-Hippocamelus_bisulcus_27595081.jpg?utm_source=common
+OK huemul_2.jpg Hippocamelus bisulcus 27595081.jpg CC BY 4.0
+ 241.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AHippocamelus+bisulcus+265573913.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&
+ 242.1s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hippocamelus_bisulcus_265573913.jpg/500px-Hippocamelus_bisulcus_265573913.jpg?utm_source=comm
+OK huemul_3.jpg Hippocamelus bisulcus 265573913.jpg CC BY 4.0
+ 242.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AHippocamelus+bisulcus+265578298.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&
+ 243.0s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hippocamelus_bisulcus_265578298.jpg/500px-Hippocamelus_bisulcus_265578298.jpg?utm_source=comm
+OK huemul_4.jpg Hippocamelus bisulcus 265578298.jpg CC BY 4.0
+ 243.8s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AHippocamelus+bisulcus%2C+Parque+Nacional+Torres+del+Paine%2C+Chile.jpg&prop=imagein
+ 243.9s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Hippocamelus_bisulcus%2C_Parque_Nacional_Torres_del_Paine%2C_Chile.jpg/500px-Hippocamelus_bis
+OK huemul_5.jpg Hippocamelus bisulcus, Parque Nacional Torres del Paine, Chile.jpg CC BY-SA 3.0
+ 244.7s GET https://en.wikipedia.org/w/api.php?action=query&titles=Rufous+hornero&prop=pageimages&piprop=name&redirects=1&format=json
+ 244.8s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Furnarius+rufus+incategory%3AFeatured_pictures_on_Wikimedia_Commons&srnamesp
+  HTTP 429 50
+  HTTP 429 45
+  HTTP 429 35
+ERR search hornero HTTP Error 429: Too Many Requests
+ 261.2s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Furnarius+rufus+incategory%3AQuality_images&srnamespace=6&srlimit=6&format=j
+  HTTP 429 34
+  HTTP 429 29
+  HTTP 429 19
+ERR search hornero HTTP Error 429: Too Many Requests
+ 277.5s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Furnarius+rufus+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+  HTTP 429 17
+  HTTP 429 12
+  HTTP 429 2
+ERR search hornero HTTP Error 429: Too Many Requests
+ 293.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ARufous_hornero_%28Furnarius_rufus%29_Colonia_%28cropped%29.jpg&prop=imageinfo&iipro
+  HTTP 429 1
+ 299.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Rufous_hornero_%28Furnarius_rufus%29_Colonia_%28cropped%29.jpg/500px-Rufous_hornero_%28Furnar
+OK hornero_0.jpg Rufous_hornero_(Furnarius_rufus)_Colonia_(cropped).jpg CC BY-SA 4.0
+ 299.9s GET https://en.wikipedia.org/w/api.php?action=query&titles=Jaguar&prop=pageimages&piprop=name&redirects=1&format=json
+ 300.1s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Panthera+onca+incategory%3AFeatured_pictures_on_Wikimedia_Commons&srnamespac
+ 301.4s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Panthera+onca+incategory%3AQuality_images&srnamespace=6&srlimit=6&format=jso
+ 302.8s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Panthera+onca+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+ 304.3s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AStanding_jaguar.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&f
+ 304.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Standing_jaguar.jpg/500px-Standing_jaguar.jpg?utm_source=commons.wikimedia.org&utm_campaign=i
+OK jaguar_0.jpg Standing_jaguar.jpg Public domain
+ 305.0s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AJaguar+%28Panthera+onca+palustris%29+male+Rio+Negro+2.JPG&prop=imageinfo&iiprop=url
+ 305.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Jaguar_%28Panthera_onca_palustris%29_male_Rio_Negro_2.JPG/500px-Jaguar_%28Panthera_onca_palus
+OK jaguar_1.jpg Jaguar (Panthera onca palustris) male Rio Negro 2.JPG CC BY-SA 4.0
+ 305.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AJaguar+%28Panthera+onca+palustris%29+male+Three+Brothers+River+2.jpg&prop=imageinfo
+ 306.0s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jaguar_%28Panthera_onca_palustris%29_male_Three_Brothers_River_2.jpg/500px-Jaguar_%28Panthera
+OK jaguar_2.jpg Jaguar (Panthera onca palustris) male Three Brothers River 2.jpg CC BY-SA 4.0
+ 306.7s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AJaguar+head+shot-edit2.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidt
+ 306.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Jaguar_head_shot-edit2.jpg/500px-Jaguar_head_shot-edit2.jpg?utm_source=commons.wikimedia.org&
+OK jaguar_3.jpg Jaguar head shot-edit2.jpg CC BY-SA 3.0
+ 307.5s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AChapultepec+Zoo+-+Jaguar+%2802%29.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csiz
+ 307.6s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Chapultepec_Zoo_-_Jaguar_%2802%29.jpg/500px-Chapultepec_Zoo_-_Jaguar_%2802%29.jpg?utm_source=
+OK jaguar_4.jpg Chapultepec Zoo - Jaguar (02).jpg CC BY-SA 4.0
+ 308.3s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AJaguar+%28Panthera+onca+palustris%29+female+Piquiri+River+2.JPG&prop=imageinfo&iipr
+  HTTP 429 47
+  HTTP 429 42
+  HTTP 429 31
+ERR jaguar Jaguar (Panthera onca palustris) female Piquiri River 2.JPG HTTP Error 429: Too Many Requests
+ 323.6s GET https://en.wikipedia.org/w/api.php?action=query&titles=Spanish+Fighting+Bull&prop=pageimages&piprop=name&redirects=1&format=json
+  HTTP 429 31
+  HTTP 429 26
+  HTTP 429 16
+ERR wiki toro HTTP Error 429: Too Many Requests
+ 339.0s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=toro+bravo+incategory%3AFeatured_pictures_on_Wikimedia_Commons&srnamespace=6
+  HTTP 429 16
+  HTTP 429 11
+  HTTP 429 1
+ERR search toro HTTP Error 429: Too Many Requests
+ 355.3s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=toro+bravo+incategory%3AQuality_images&srnamespace=6&srlimit=6&format=json
+ 357.0s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=toro+bravo+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+ 358.5s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3APlaza+de+Toros+de+Maracaibo+pano-1-7.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7C
+ 358.6s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Plaza_de_Toros_de_Maracaibo_pano-1-7.jpg/500px-Plaza_de_Toros_de_Maracaibo_pano-1-7.jpg?utm_s
+OK toro_0.jpg Plaza de Toros de Maracaibo pano-1-7.jpg CC0
+ 359.3s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AToro+Osborne+Cabezas+de+San+Juan.JPG&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize
+ 359.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Toro_Osborne_Cabezas_de_San_Juan.JPG/500px-Toro_Osborne_Cabezas_de_San_Juan.JPG?utm_source=co
+OK toro_1.jpg Toro Osborne Cabezas de San Juan.JPG CC BY-SA 3.0
+ 360.0s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AMatador+in+the+Plaza+de+toros+de+la+Real+Maestranza+de+Caballer%C3%ADa+in+Seville.j
+ 360.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Matador_in_the_Plaza_de_toros_de_la_Real_Maestranza_de_Caballer%C3%ADa_in_Seville.jpg/500px-M
+OK toro_2.jpg Matador in the Plaza de toros de la Real Maestranza de Caballería in Seville.jpg CC BY-SA 3.0
+ 360.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AEstatua+Toro+Sentado.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=
+ 361.1s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Estatua_Toro_Sentado.jpg/500px-Estatua_Toro_Sentado.jpg?utm_source=commons.wikimedia.org&utm_
+OK toro_3.jpg Estatua Toro Sentado.jpg CC BY-SA 4.0
+ 361.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AEscultura+Toro+Sentado+A74144820240211.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%
+ 362.1s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Escultura_Toro_Sentado_A74144820240211.jpg/500px-Escultura_Toro_Sentado_A74144820240211.jpg?u
+OK toro_4.jpg Escultura Toro Sentado A74144820240211.jpg CC BY 4.0
+ 362.8s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AEscultura+Toro+Sentado+A74153920240211.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%
+ 363.0s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Escultura_Toro_Sentado_A74153920240211.jpg/500px-Escultura_Toro_Sentado_A74153920240211.jpg?u
+OK toro_5.jpg Escultura Toro Sentado A74153920240211.jpg CC BY-SA 4.0
+ 363.7s GET https://en.wikipedia.org/w/api.php?action=query&titles=Lion&prop=pageimages&piprop=name&redirects=1&format=json
+ 363.8s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Panthera+leo+male+incategory%3AFeatured_pictures_on_Wikimedia_Commons&srname
+ 365.1s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Panthera+leo+male+incategory%3AQuality_images&srnamespace=6&srlimit=6&format
+  HTTP 429 50
+  HTTP 429 45
+  HTTP 429 35
+ERR search leon HTTP Error 429: Too Many Requests
+ 381.5s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Panthera+leo+male+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+  HTTP 429 33
+  HTTP 429 28
+  HTTP 429 18
+ERR search leon HTTP Error 429: Too Many Requests
+ 397.8s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3A020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg
+  HTTP 429 17
+  HTTP 429 12
+  HTTP 429 2
+ERR leon 020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg HTTP Error 429: Too Many Requests
+ 413.2s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ALion+%28Panthera+leo%29+male+6y.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&
+  HTTP 429 2
+ 418.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lion_%28Panthera_leo%29_male_6y.jpg/500px-Lion_%28Panthera_leo%29_male_6y.jpg?utm_source=comm
+OK leon_0.jpg Lion (Panthera leo) male 6y.jpg CC BY-SA 4.0
+ 419.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ALion+%28Panthera+leo%29+old+male+Chobe.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%
+ 419.3s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Lion_%28Panthera_leo%29_old_male_Chobe.jpg/500px-Lion_%28Panthera_leo%29_old_male_Chobe.jpg?u
+OK leon_1.jpg Lion (Panthera leo) old male Chobe.jpg CC BY-SA 4.0
+ 419.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3A002+The+lion+king+Snyggve+in+the+Serengeti+National+Park+Photo+by+Giles+Laurent.jpg
+ 420.0s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/002_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/500px-002
+OK leon_2.jpg 002 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg CC BY-SA 4.0
+ 420.7s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3APanthera+leo+yawn+%28Kgalagadi%2C+2012%29.jpg&prop=imageinfo&iiprop=url%7Cextmetada
+ 420.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Panthera_leo_yawn_%28Kgalagadi%2C_2012%29.jpg/500px-Panthera_leo_yawn_%28Kgalagadi%2C_2012%29
+OK leon_3.jpg Panthera leo yawn (Kgalagadi, 2012).jpg CC BY-SA 3.0
+ 421.6s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ALion+male.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&format=
+ 421.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Lion_male.jpg/500px-Lion_male.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm
+OK leon_4.jpg Lion male.jpg CC BY-SA 4.0
+ 422.4s GET https://en.wikipedia.org/w/api.php?action=query&titles=Rooster&prop=pageimages&piprop=name&redirects=1&format=json
+ 422.6s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Gallus+gallus+domesticus+rooster+incategory%3AFeatured_pictures_on_Wikimedia
+ 424.1s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Gallus+gallus+domesticus+rooster+incategory%3AQuality_images&srnamespace=6&s
+ 425.5s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Gallus+gallus+domesticus+rooster+filetype%3Abitmap&srnamespace=6&srlimit=6&f
+ 427.0s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AMale_and_female_chicken_sitting_together.jpg&prop=imageinfo&iiprop=url%7Cextmetadat
+ 427.1s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Male_and_female_chicken_sitting_together.jpg/500px-Male_and_female_chicken_sitting_together.j
+OK gallo_0.jpg Male_and_female_chicken_sitting_together.jpg CC BY-SA 2.0
+ 427.7s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ARooster04+adjusted.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=50
+  HTTP 429 47
+  HTTP 429 42
+  HTTP 429 32
+ERR gallo Rooster04 adjusted.jpg HTTP Error 429: Too Many Requests
+ 443.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AA+95+year+old+woman+with+her+pet+rooster%2C+Havana%2C+Cuba.jpg&prop=imageinfo&iipro
+  HTTP 429 32
+  HTTP 429 27
+  HTTP 429 17
+ERR gallo A 95 year old woman with her pet rooster, Havana, Cuba.jpg HTTP Error 429: Too Many Requests
+ 458.4s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ARooster+portrait%2C+France.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurl
+  HTTP 429 17
+  HTTP 429 11
+  HTTP 429 1
+ERR gallo Rooster portrait, France.jpg HTTP Error 429: Too Many Requests
+ 473.8s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ARooster+portrait2.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500
+  HTTP 429 1
+ 479.0s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rooster_portrait2.jpg/500px-Rooster_portrait2.jpg?utm_source=commons.wikimedia.org&utm_campai
+OK gallo_1.jpg Rooster portrait2.jpg GFDL
+ 479.7s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AJunglefowl+on+tree.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=50
+ 479.9s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Junglefowl_on_tree.jpg/500px-Junglefowl_on_tree.jpg?utm_source=commons.wikimedia.org&utm_camp
+OK gallo_2.jpg Junglefowl on tree.jpg CC BY-SA 4.0
+ 480.5s GET https://en.wikipedia.org/w/api.php?action=query&titles=Brown+bear&prop=pageimages&piprop=name&redirects=1&format=json
+ 480.7s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Ursus+arctos+incategory%3AFeatured_pictures_on_Wikimedia_Commons&srnamespace
+ 482.1s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Ursus+arctos+incategory%3AQuality_images&srnamespace=6&srlimit=6&format=json
+ 483.6s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Ursus+arctos+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+ 485.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3A2010-kodiak-bear-1.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=50
+ 485.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2010-kodiak-bear-1.jpg/500px-2010-kodiak-bear-1.jpg?utm_source=commons.wikimedia.org&utm_camp
+OK oso_0.jpg 2010-kodiak-bear-1.jpg CC BY-SA 3.0
+ 485.8s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AEurasian+brown+bear+%28Ursus+arctos+arctos%29+female+1.jpg&prop=imageinfo&iiprop=ur
+ 486.0s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Eurasian_brown_bear_%28Ursus_arctos_arctos%29_female_1.jpg/500px-Eurasian_brown_bear_%28Ursus
+OK oso_1.jpg Eurasian brown bear (Ursus arctos arctos) female 1.jpg CC BY-SA 4.0
+ 486.6s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ABrown+bear+%28Ursus+arctos+arctos%29+running.jpg&prop=imageinfo&iiprop=url%7Cextmet
+ 486.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Brown_bear_%28Ursus_arctos_arctos%29_running.jpg/500px-Brown_bear_%28Ursus_arctos_arctos%29_r
+OK oso_2.jpg Brown bear (Ursus arctos arctos) running.jpg CC BY 2.5
+ 487.4s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AKamchatka+Brown+Bear+near+Dvuhyurtochnoe+on+2015-07-23.jpg&prop=imageinfo&iiprop=ur
+ 487.5s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg/500px-Kamchatka_Brown_Bear_near_Dv
+OK oso_3.jpg Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg CC BY-SA 4.0
+ 488.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AGrizzly+Bear+%28Ursus+arctos+ssp.%29.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7C
+  HTTP 429 47
+  HTTP 429 42
+  HTTP 429 32
+ERR oso Grizzly Bear (Ursus arctos ssp.).jpg HTTP Error 429: Too Many Requests
+ 503.5s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AEurasian+brown+bear+%28Ursus+arctos+arctos%29+female+3.jpg&prop=imageinfo&iiprop=ur
+  HTTP 429 31
+  HTTP 429 26
+  HTTP 429 16
+ERR oso Eurasian brown bear (Ursus arctos arctos) female 3.jpg HTTP Error 429: Too Many Requests
+ 518.8s GET https://en.wikipedia.org/w/api.php?action=query&titles=Bengal+tiger&prop=pageimages&piprop=name&redirects=1&format=json
+  HTTP 429 16
+  HTTP 429 11
+  HTTP 429 1
+ERR wiki tigre HTTP Error 429: Too Many Requests
+ 534.2s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Panthera+tigris+tigris+incategory%3AFeatured_pictures_on_Wikimedia_Commons&s
+  HTTP 429 1
+ 540.7s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Panthera+tigris+tigris+incategory%3AQuality_images&srnamespace=6&srlimit=6&f
+ 542.2s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Panthera+tigris+tigris+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+ 543.7s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3APanthera+tigris+altaica+13+-+Buffalo+Zoo.jpg&prop=imageinfo&iiprop=url%7Cextmetadat
+ 543.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Panthera_tigris_altaica_13_-_Buffalo_Zoo.jpg/500px-Panthera_tigris_altaica_13_-_Buffalo_Zoo.j
+OK tigre_0.jpg Panthera tigris altaica 13 - Buffalo Zoo.jpg Public domain
+ 544.5s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ABengal+tiger+%28Panthera+tigris+tigris%29+female+3.jpg&prop=imageinfo&iiprop=url%7C
+ 544.6s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bengal_tiger_%28Panthera_tigris_tigris%29_female_3.jpg/500px-Bengal_tiger_%28Panthera_tigris_
+OK tigre_1.jpg Bengal tiger (Panthera tigris tigris) female 3.jpg CC BY-SA 4.0
+ 545.3s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AAmur+Tiger+Panthera+tigris+altaica+Eye+2112px+edit.jpg&prop=imageinfo&iiprop=url%7C
+ 545.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Amur_Tiger_Panthera_tigris_altaica_Eye_2112px_edit.jpg/500px-Amur_Tiger_Panthera_tigris_altai
+OK tigre_2.jpg Amur Tiger Panthera tigris altaica Eye 2112px edit.jpg Public domain
+ 546.2s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ABengal+tiger+in+Sanjay+Dubri+Tiger+Reserve+December+2024+by+Tisha+Mukherjee+15.jpg&
+ 546.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_15.jpg/500px-Beng
+OK tigre_3.jpg Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 15.jpg CC BY-SA 4.0
+ 547.0s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ABengal+tiger+in+Sanjay+Dubri+Tiger+Reserve+December+2024+by+Tisha+Mukherjee+11.jpg&
+ 547.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg/500px-Beng
+OK tigre_4.jpg Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 11.jpg CC BY-SA 4.0
+ 547.8s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ATiger-2.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&format=js
+ 548.0s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Tiger-2.jpg/500px-Tiger-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_con
+OK tigre_5.jpg Tiger-2.jpg CC BY-SA 3.0
+ 548.6s GET https://en.wikipedia.org/w/api.php?action=query&titles=Giant+panda&prop=pageimages&piprop=name&redirects=1&format=json
+ 548.7s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Ailuropoda+melanoleuca+incategory%3AFeatured_pictures_on_Wikimedia_Commons&s
+  HTTP 429 46
+  HTTP 429 41
+  HTTP 429 31
+ERR search panda HTTP Error 429: Too Many Requests
+ 565.1s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Ailuropoda+melanoleuca+incategory%3AQuality_images&srnamespace=6&srlimit=6&f
+  HTTP 429 30
+  HTTP 429 25
+  HTTP 429 15
+ERR search panda HTTP Error 429: Too Many Requests
+ 581.4s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Ailuropoda+melanoleuca+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+  HTTP 429 14
+  HTTP 429 8
+ 598.2s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AGrosser_Panda.JPG&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&for
+ 598.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/500px-Grosser_Panda.JPG?utm_source=commons.wikimedia.org&utm_campaign=image
+OK panda_0.jpg Grosser_Panda.JPG CC BY-SA 3.0
+ 599.0s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ALightmatter+panda.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500
+ 599.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Lightmatter_panda.jpg/500px-Lightmatter_panda.jpg?utm_source=commons.wikimedia.org&utm_campai
+OK panda_1.jpg Lightmatter panda.jpg CC BY 1.0
+ 599.8s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AAiluropoda+melanoleuca+%28Panda+g%C3%A9ant%29+-+445.jpg&prop=imageinfo&iiprop=url%7
+ 599.9s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Ailuropoda_melanoleuca_%28Panda_g%C3%A9ant%29_-_445.jpg/500px-Ailuropoda_melanoleuca_%28Panda
+OK panda_2.jpg Ailuropoda melanoleuca (Panda géant) - 445.jpg CC BY-SA 4.0
+ 600.6s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3APanda+g%C3%A9ant+%28Ailuropoda+melanoleuca%29+%281%29.jpg&prop=imageinfo&iiprop=url
+ 600.7s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Panda_g%C3%A9ant_%28Ailuropoda_melanoleuca%29_%281%29.jpg/500px-Panda_g%C3%A9ant_%28Ailuropod
+OK panda_3.jpg Panda géant (Ailuropoda melanoleuca) (1).jpg CC BY-SA 4.0
+ 601.5s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3APanda+g%C3%A9ant+-+t%C3%AAte+%28Ailuropoda+melanoleuca%29+%281%29.jpg&prop=imageinf
+ 601.6s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Panda_g%C3%A9ant_-_t%C3%AAte_%28Ailuropoda_melanoleuca%29_%281%29.jpg/500px-Panda_g%C3%A9ant_
+OK panda_4.jpg Panda géant - tête (Ailuropoda melanoleuca) (1).jpg CC BY-SA 4.0
+ 602.3s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3APanda+g%C3%A9ant+%28Ailuropoda+melanoleuca%29+%283%29.jpg&prop=imageinfo&iiprop=url
+ 602.5s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Panda_g%C3%A9ant_%28Ailuropoda_melanoleuca%29_%283%29.jpg/500px-Panda_g%C3%A9ant_%28Ailuropod
+OK panda_5.jpg Panda géant (Ailuropoda melanoleuca) (3).jpg CC BY-SA 4.0
+ 603.2s GET https://en.wikipedia.org/w/api.php?action=query&titles=Red+kangaroo&prop=pageimages&piprop=name&redirects=1&format=json
+ 603.4s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Osphranter+rufus+incategory%3AFeatured_pictures_on_Wikimedia_Commons&srnames
+ 604.7s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Osphranter+rufus+incategory%3AQuality_images&srnamespace=6&srlimit=6&format=
+ 606.1s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Osphranter+rufus+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+  HTTP 429 49
+  HTTP 429 44
+  HTTP 429 34
+ERR search canguro HTTP Error 429: Too Many Requests
+ 622.4s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ARed_kangaroo_-_melbourne_zoo.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiu
+  HTTP 429 33
+  HTTP 429 27
+  HTTP 429 17
+ERR canguro Red_kangaroo_-_melbourne_zoo.jpg HTTP Error 429: Too Many Requests
+ 637.7s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ARed+Kangaroos+at+Sturt+National+Park+NSW.jpg&prop=imageinfo&iiprop=url%7Cextmetadat
+  HTTP 429 17
+  HTTP 429 12
+  HTTP 429 2
+ERR canguro Red Kangaroos at Sturt National Park NSW.jpg HTTP Error 429: Too Many Requests
+ 653.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AOsphranter+rufus.002+-+Zoo+Aquarium+de+Madrid.jpg&prop=imageinfo&iiprop=url%7Cextme
+  HTTP 429 2
+ 658.3s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Osphranter_rufus.002_-_Zoo_Aquarium_de_Madrid.jpg/500px-Osphranter_rufus.002_-_Zoo_Aquarium_d
+OK canguro_0.jpg Osphranter rufus.002 - Zoo Aquarium de Madrid.jpg CC BY-SA 4.0
+ 659.0s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AOsphranter+rufus+-+Tierpark+Hagenbeck+01.jpg&prop=imageinfo&iiprop=url%7Cextmetadat
+ 659.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osphranter_rufus_-_Tierpark_Hagenbeck_01.jpg/500px-Osphranter_rufus_-_Tierpark_Hagenbeck_01.j
+OK canguro_1.jpg Osphranter rufus - Tierpark Hagenbeck 01.jpg CC BY-SA 3.0
+ 659.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AFauna+de+Australia30.JPG&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=
+ 660.0s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Fauna_de_Australia30.JPG/500px-Fauna_de_Australia30.JPG?utm_source=commons.wikimedia.org&utm_
+OK canguro_2.jpg Fauna de Australia30.JPG CC BY 3.0
