@@ -6,8 +6,8 @@ def get(url):
     for k in range(6):
         try: return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 503) or k == 5: raise
-            time.sleep(10 * (k + 1))
+            if e.code not in (429, 503) or k == 2: raise
+            time.sleep(5 * (k + 1))
 def api(host, **p):
     p.update(format='json'); return json.loads(get(f'https://{host}/w/api.php?' + urllib.parse.urlencode(p)))
 def info(fn, w):
@@ -37,11 +37,11 @@ if mode == 'cand':
         n = 0
         for fn in files[:9]:
             try:
-                ii, m = info(fn, 640)
+                ii, m = info(fn, 500)
                 ext = os.path.splitext(ii['thumburl'].split('?')[0])[1].lower() or '.jpg'
                 name = f'{key}_{n}{ext}'
                 open(f'{OUT}/{name}', 'wb').write(get(ii['thumburl'])); meta[name] = m; n += 1
-                print('OK', name, fn, m['license']); time.sleep(1.5)
+                print('OK', name, fn, m['license']); time.sleep(0.5)
             except Exception as e: print('ERR', key, fn, e)
 else:
     from rembg import remove, new_session
@@ -51,7 +51,7 @@ else:
     E = json.load(open('animales/elegidas.json'))
     for key, fn in E.items():
         try:
-            ii, m = info(fn, 1600)
+            ii, m = info(fn, 1280)
             src = Image.open(io.BytesIO(get(ii['thumburl']))).convert('RGB')
             src.save(f'{OUT}/{key}_orig.jpg', quality=95)
             cut = remove(src, session=sess)
