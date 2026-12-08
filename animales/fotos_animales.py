@@ -9,8 +9,8 @@ def get(url):
         try: return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
         except urllib.error.HTTPError as e:
             print('  HTTP', e.code, e.headers.get('retry-after'), flush=True)
-            if e.code not in (429, 503) or k == 2: raise
-            time.sleep(5 * (k + 1))
+            if e.code not in (429, 503) or k == 5: raise
+            time.sleep(int(e.headers.get('retry-after') or 10) + 2)
 def api(host, **p):
     p.update(format='json'); return json.loads(get(f'https://{host}/w/api.php?' + urllib.parse.urlencode(p)))
 def info(fn, w):
@@ -21,15 +21,16 @@ def info(fn, w):
 OUT = '/tmp/res'; os.makedirs(OUT, exist_ok=True)
 mode = sys.argv[1]
 meta = {}
-if mode == 'cand':
-    L = json.load(open('animales/lista.json'))
+if mode in ('cand', 'toro'):
+    L = json.load(open(os.environ.get('LISTA', 'animales/lista.json')))
     for key, (title, q) in L.items():
         files = []
         try:
             pg = list(api('en.wikipedia.org', action='query', titles=title, prop='pageimages', piprop='name', redirects=1)['query']['pages'].values())[0]
             if pg.get('pageimage'): files.append(pg['pageimage'])
         except Exception as e: print('ERR wiki', key, e)
-        for qq in (f'{q} incategory:Featured_pictures_on_Wikimedia_Commons', f'{q} incategory:Quality_images', f'{q} filetype:bitmap'):
+        qs = q if isinstance(q, list) else [f'{q} incategory:Featured_pictures_on_Wikimedia_Commons', f'{q} incategory:Quality_images', f'{q} filetype:bitmap']
+        for qq in qs:
             try:
                 r = api('commons.wikimedia.org', action='query', list='search', srsearch=qq, srnamespace=6, srlimit=6)
                 for s in r['query']['search']:
@@ -38,7 +39,7 @@ if mode == 'cand':
             except Exception as e: print('ERR search', key, e)
             time.sleep(1)
         n = 0
-        for fn in files[:6]:
+        for fn in files[:int(os.environ.get('MAXC', '6'))]:
             try:
                 ii, m = info(fn, 500)
                 ext = os.path.splitext(ii['thumburl'].split('?')[0])[1].lower() or '.jpg'

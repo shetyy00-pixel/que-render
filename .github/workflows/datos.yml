@@ -14,7 +14,7 @@ jobs:
         with: {python-version: '3.12'}
       - if: inputs.urls == 'cut'
         run: pip install -q "rembg[cpu]" pillow
-      - env: {MODE: '${{ inputs.urls }}'}
+      - env: {MODE: "${{ inputs.urls }}", LISTA: "${{ inputs.urls == 'toro' && 'animales/lista_toro.json' || 'animales/lista.json' }}", MAXC: "${{ inputs.urls == 'toro' && '14' || '6' }}"}
         run: timeout 1500 python3 -u animales/fotos_animales.py "$MODE" 2>&1 | tee /tmp/res_log.txt; mkdir -p /tmp/res; cp /tmp/res_log.txt /tmp/res/log.txt
       - env: {TAG: '${{ inputs.tag }}'}
         run: |
