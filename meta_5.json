@@ -1,0 +1,50 @@
+{
+ "cafe": {
+  "file": "Roasted coffee beans in white bowl.png",
+  "author": "Alorin",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans_in_white_bowl.png",
+  "w": 3167,
+  "h": 3167
+ },
+ "coche": {
+  "file": "White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg",
+  "author": "Daniel Lu (User:dllu)",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg",
+  "w": 11648,
+  "h": 6543
+ },
+ "platano": {
+  "file": "Bananavarieties.jpg",
+  "author": "TimothyPilgrim",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg",
+  "w": 387,
+  "h": 221
+ },
+ "playa": {
+  "file": "Beach on the Caribbean side of Isla Mujeres (4257546308).jpg",
+  "author": "Šarūnas Burdulis from USA",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Beach_on_the_Caribbean_side_of_Isla_Mujeres_(4257546308).jpg",
+  "w": 1024,
+  "h": 770
+ },
+ "celulosa": {
+  "file": "Pulp Bales (6051073169).jpg",
+  "author": "David Stanley from Nanaimo, Canada",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pulp_Bales_(6051073169).jpg",
+  "w": 1024,
+  "h": 768
+ },
+ "soja": {
+  "file": "Soybean.USDA.jpg",
+  "author": "",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Soybean.USDA.jpg",
+  "w": 640,
+  "h": 951
+ }
+}
