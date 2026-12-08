@@ -31,11 +31,19 @@ def wt(lid, pref, k=0, end=False):
     print('AVISO palabra no encontrada', lid, pref, file=sys.stderr); return L[lid]['t0']
 def words_of(lid): return L[lid]['words']
 
-with wave.open(P + 'out/voice.wav') as wf:
-    VSR = wf.getframerate(); VOX = np.frombuffer(wf.readframes(wf.getnframes()), '<i2').astype(np.float32) / 32768
+# envolvente de la voz precalculada (la voz no se sube al repo)
+_EP = P + 'out/vox_env.npy'
+if not os.path.exists(_EP):
+    with wave.open(P + 'out/voice.wav') as wf:
+        _sr = wf.getframerate(); _v = np.frombuffer(wf.readframes(wf.getnframes()), '<i2').astype(np.float32) / 32768
+    _c = np.concatenate([[0.0], np.cumsum(_v.astype(np.float64) ** 2)])
+    _t = np.arange(0, len(_v) / _sr, 0.001)
+    _i = (_t * _sr).astype(int); _a = np.clip(_i - 900, 0, len(_v)); _b = np.clip(_i + 900, 0, len(_v))
+    np.save(_EP, np.sqrt((_c[_b] - _c[_a]) / np.maximum(_b - _a, 1)).astype(np.float32))
+VENV = np.load(_EP)
 def vox_env(t):
-    i = int(t * VSR); a = VOX[max(0, i - 900): i + 900]
-    return float(np.sqrt(np.mean(a * a))) if len(a) else 0.0
+    i = int(t * 1000)
+    return float(VENV[i]) if 0 <= i < len(VENV) else 0.0
 
 # ------------------------------------------------------------------ fotos
 FOTO_META = json.load(open(P + 'fotos/meta.json')) if os.path.exists(P + 'fotos/meta.json') else {}
