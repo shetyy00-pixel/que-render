@@ -7,6 +7,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 pelis/pelis.py
+      - run: ls -la /tmp/pelis
       - run: |
           git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
           git checkout --orphan datos-pelis && git rm -rf . -q && cp /tmp/pelis/* . && git add -A && git commit -qm pelis && git push -q -f origin HEAD:datos-pelis

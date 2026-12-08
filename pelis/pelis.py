@@ -1,5 +1,5 @@
 # Baja el póster (imagen principal) de cada película desde Wikipedia.
-import json, urllib.request, urllib.error, urllib.parse, os, time
+import re, json, urllib.request, urllib.error, urllib.parse, os, time
 UA = {'User-Agent': 'que-render-pelis/1.0 (github actions)'}
 def get(url):
     for k in range(6):
@@ -12,9 +12,11 @@ os.makedirs('/tmp/pelis', exist_ok=True); meta = {}
 for key, (wiki, title) in lista.items():
     try:
         api = f'https://{wiki}.wikipedia.org/w/api.php?'
-        q = urllib.parse.urlencode({'action': 'query', 'format': 'json', 'titles': title, 'prop': 'pageimages', 'piprop': 'name', 'redirects': 1})
-        pg = list(json.loads(get(api + q))['query']['pages'].values())[0]
-        fn = pg.get('pageimage')
+        q = urllib.parse.urlencode({'action': 'parse', 'format': 'json', 'page': title, 'prop': 'wikitext', 'section': 0, 'redirects': 1})
+        wt = json.loads(get(api + q))['parse']['wikitext']['*']
+        m = re.search(r'\|\s*(?:image|immagine|imagem|Bild|poster)\s*=\s*(?:\[\[)?(?:File:|Image:|Archivo:|Ficheiro:)?([^|\]\n<]+)', wt)
+        fn = m.group(1).strip() if m else None
+        print('INFOBOX', key, fn)
         if not fn: print('SIN IMAGEN', key, title); continue
         q = urllib.parse.urlencode({'action': 'query', 'format': 'json', 'titles': 'File:' + fn, 'prop': 'imageinfo', 'iiprop': 'url|size', 'iiurlwidth': 900})
         ii = list(json.loads(get(api + q))['query']['pages'].values())[0]['imageinfo'][0]
