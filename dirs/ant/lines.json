@@ -1,0 +1,818 @@
+[
+ {
+  "n": 1,
+  "id": "h1",
+  "sp": "N",
+  "text": "¿De quién es la Antártida?",
+  "say": "¿De quién es la Antártida?",
+  "scene": "Mundo Equal Earth, empuje lento hacia el sur. Título: ¿DE QUIÉN ES / LA ANTÁRTIDA?"
+ },
+ {
+  "n": 2,
+  "id": "h2",
+  "sp": "N",
+  "text": "Siete países dicen que es suya... y tres de ellos se pelean por el mismo trozo.",
+  "say": "Siete países dicen que es suya... y tres de ellos se pelean por el mismo trozo.",
+  "scene": "La cámara cae al Polo Sur (vista polar). 7 banderas con cara alrededor; en 'tres' parpadean ARG, CHL y GBR sobre la Península."
+ },
+ {
+  "n": 3,
+  "id": "h3",
+  "sp": "N",
+  "text": "Así que hoy lo vamos a resolver a lo bestia: duelos uno contra uno, con hechos reales. Y el que gana... se come el trozo del que pierde.",
+  "say": "Así que hoy lo vamos a resolver a lo bestia: duelos uno contra uno, con hechos reales. Y el que gana... se come el trozo del que pierde.",
+  "scene": "Dos bolitas cara a cara con 'VS'; una abre la boca y se come una porción de pizza (ñam + pop)."
+ },
+ {
+  "n": 4,
+  "id": "h4",
+  "sp": "N",
+  "text": "Siete países, seis duelos, un solo continente. ¡Empezamos!",
+  "say": "Siete países, seis duelos, un solo continente. ¡Empezamos!",
+  "scene": "'6 DUELOS' amarillo grande en el centro. Se va 0,3 s antes de la presentación."
+ },
+ {
+  "n": 5,
+  "id": "p0",
+  "sp": "N",
+  "text": "Pero antes, los aspirantes. Cada uno pide su trozo... como si la Antártida fuera una pizza.",
+  "say": "Pero antes, los aspirantes. Cada uno pide su trozo... como si la Antártida fuera una pizza.",
+  "scene": "Vista polar entera. Las cuñas se dibujan desde el Polo como porciones de pizza."
+ },
+ {
+  "n": 6,
+  "id": "p_GBR",
+  "sp": "N",
+  "text": "Reino Unido: un millón setecientos mil kilómetros cuadrados.",
+  "say": "Reino Unido: un millón setecientos mil kilómetros cuadrados.",
+  "scene": "Cuña británica con su bandera. Píldora 1,7 M km²."
+ },
+ {
+  "n": 7,
+  "id": "c_GBR1",
+  "sp": "GBR",
+  "text": "Lo reclamé yo primero, darling. Que conste.",
+  "say": "Lo reclamé yo primero, darling. Que conste.",
+  "scene": ""
+ },
+ {
+  "n": 8,
+  "id": "p_ARG",
+  "sp": "N",
+  "text": "Argentina: casi un millón.",
+  "say": "Argentina: casi un millón.",
+  "scene": "Cuña argentina. Píldora 0,97 M km²."
+ },
+ {
+  "n": 9,
+  "id": "c_ARG1",
+  "sp": "ARG",
+  "text": "¡Che, que está acá al lado! ¡Es nuestra!",
+  "say": "¡Che, que está acá al lado! ¡Es nuestra!",
+  "scene": ""
+ },
+ {
+  "n": 10,
+  "id": "p_CHL",
+  "sp": "N",
+  "text": "Chile: un millón doscientos cincuenta mil.",
+  "say": "Chile: un millón doscientos cincuenta mil.",
+  "scene": "Cuña chilena. Píldora 1,25 M km²."
+ },
+ {
+  "n": 11,
+  "id": "c_CHL1",
+  "sp": "CHL",
+  "text": "Oye, ¿y por qué tu trozo se mete en el mío, po?",
+  "say": "Oye, ¿y por qué tu trozo se mete en el mío, po?",
+  "scene": ""
+ },
+ {
+  "n": 12,
+  "id": "p_over",
+  "sp": "N",
+  "text": "Y aquí está el lío: estos tres trozos se pisan. La Península Antártica la reclaman Argentina, Chile y Reino Unido... a la vez.",
+  "say": "Y aquí está el lío: estos tres trozos se pisan. La Península Antártica la reclaman Argentina, Chile y Reino Unido... a la vez.",
+  "scene": "Especial ¿DE QUIÉN ES?: zoom a la Península, tres cuñas superpuestas con rayado de las tres banderas, las tres bolitas empujándose."
+ },
+ {
+  "n": 13,
+  "id": "p_NOR",
+  "sp": "N",
+  "text": "Noruega: casi tres millones... y su trozo no tiene final, porque nunca dijo hasta dónde llega.",
+  "say": "Noruega: casi tres millones... y su trozo no tiene final, porque nunca dijo hasta dónde llega.",
+  "scene": "Cuña noruega con el borde sur en puntos suspensivos."
+ },
+ {
+  "n": 14,
+  "id": "c_NOR1",
+  "sp": "NOR",
+  "text": "Hasta donde haga falta.",
+  "say": "Hasta donde haga falta.",
+  "scene": ""
+ },
+ {
+  "n": 15,
+  "id": "p_AUS",
+  "sp": "N",
+  "text": "Australia: casi seis millones. El cuarenta y dos por ciento de toda la Antártida, para ella sola.",
+  "say": "Australia: casi seis millones. El cuarenta y dos por ciento de toda la Antártida, para ella sola.",
+  "scene": "Cuña australiana enorme. Chip RÉCORD: 42 %."
+ },
+ {
+  "n": 16,
+  "id": "c_AUS1",
+  "sp": "AUS",
+  "text": "¿Qué pasa, mate? Hay sitio de sobra.",
+  "say": "¿Qué pasa, mate? Hay sitio de sobra.",
+  "scene": ""
+ },
+ {
+  "n": 17,
+  "id": "p_NZL",
+  "sp": "N",
+  "text": "Nueva Zelanda: unos cuatrocientos cincuenta mil, alrededor del mar de Ross.",
+  "say": "Nueva Zelanda: unos cuatrocientos cincuenta mil, alrededor del mar de Ross.",
+  "scene": "Cuña neozelandesa."
+ },
+ {
+  "n": 18,
+  "id": "c_NZL1",
+  "sp": "NZL",
+  "text": "Yo con mi trocito estoy contento, bro.",
+  "say": "Yo con mi trocito estoy contento, bro.",
+  "scene": ""
+ },
+ {
+  "n": 19,
+  "id": "p_FRA",
+  "sp": "N",
+  "text": "Y Francia: el trozo más pequeño. La Tierra Adelia, una lonchita fina metida en medio de Australia.",
+  "say": "Y Francia: el trozo más pequeño. La Tierra Adelia, una lonchita fina metida en medio de Australia.",
+  "scene": "Cuña francesa estrechísima dentro de la australiana. Flecha amarilla."
+ },
+ {
+  "n": 20,
+  "id": "c_FRA1",
+  "sp": "FRA",
+  "text": "Pequeño... pero muy elegante.",
+  "say": "Pequeño... pero muy elegante.",
+  "scene": ""
+ },
+ {
+  "n": 21,
+  "id": "p_MBL",
+  "sp": "N",
+  "text": "¿Y este trozo de aquí? La Tierra de Marie Byrd. No lo ha pedido nadie. Es la tierra sin dueño más grande del planeta.",
+  "say": "¿Y este trozo de aquí? La Tierra de Marie Byrd. No lo ha pedido nadie. Es la tierra sin dueño más grande del planeta.",
+  "scene": "Cuña libre en gris con parpadeo. Píldora crema SIN DUEÑO."
+ },
+ {
+  "n": 22,
+  "id": "p_rules",
+  "sp": "N",
+  "text": "Las reglas: cada duelo, tres asaltos. El que gane dos, se come el trozo del otro... y se queda esperando al siguiente.",
+  "say": "Las reglas: cada duelo, tres asaltos. El que gane dos, se come el trozo del otro... y se queda esperando al siguiente.",
+  "scene": "Cuadro del torneo tipo 'rey de la pista' a la derecha: 7 banderas en escalera."
+ },
+ {
+  "n": 23,
+  "id": "d1",
+  "sp": "N",
+  "text": "Primer duelo: los dos pequeños. Francia contra Nueva Zelanda.",
+  "say": "Primer duelo: los dos pequeños. Francia contra Nueva Zelanda.",
+  "scene": "Insignia DUELO 1 · FRANCIA VS NUEVA ZELANDA. Pantalla partida: cada bolita en su cuña, rayo 'VS' en medio. MARCADOR de asaltos 0-0 arriba."
+ },
+ {
+  "n": 24,
+  "id": "c_FRA2",
+  "sp": "FRA",
+  "text": "Esto va a ser rápido, mon ami.",
+  "say": "Esto va a ser rápido, mon ami.",
+  "scene": ""
+ },
+ {
+  "n": 25,
+  "id": "c_NZL2",
+  "sp": "NZL",
+  "text": "Eso ya lo veremos, bro.",
+  "say": "Eso ya lo veremos, bro.",
+  "scene": ""
+ },
+ {
+  "n": 26,
+  "id": "d1a1",
+  "sp": "N",
+  "text": "Asalto uno: ¿quién llegó antes? Mil ochocientos cuarenta. El francés Dumón Durvíl llega a la costa y la llama Tierra Adelia, por su mujer, Adèle. Y a los pingüinos de allí, también: pingüinos Adelia.",
+  "say": "Asalto uno: ¿quién llegó antes? Mil ochocientos cuarenta. El francés Dumón Durvíl llega a la costa y la llama Tierra Adelia, por su mujer, Adèle. Y a los pingüinos de allí, también: pingüinos Adelia.",
+  "scene": "Zoom a Tierra Adelia. Foto real de Dumont d'Urville + pingüino Adelia PNG con corazón."
+ },
+ {
+  "n": 27,
+  "id": "d1a1b",
+  "sp": "N",
+  "text": "Hoy hay millones de pingüinos con el nombre de una francesa. Asalto para Francia.",
+  "say": "Hoy hay millones de pingüinos con el nombre de una francesa. Asalto para Francia.",
+  "scene": "Muchos pingüinos PNG por la costa. 1-0 FRA."
+ },
+ {
+  "n": 28,
+  "id": "c_FRA3",
+  "sp": "FRA",
+  "text": "L'amour, mon ami.",
+  "say": "L'amour, mon ami.",
+  "scene": ""
+ },
+ {
+  "n": 29,
+  "id": "d1a2",
+  "sp": "N",
+  "text": "Asalto dos: ¿quién la reclamó antes? Nueva Zelanda, en mil novecientos veintitrés. Francia, en mil novecientos veinticuatro. Por un solo año... asalto para Nueva Zelanda.",
+  "say": "Asalto dos: ¿quién la reclamó antes? Nueva Zelanda, en mil novecientos veintitrés. Francia, en mil novecientos veinticuatro. Por un solo año... asalto para Nueva Zelanda.",
+  "scene": "Línea del tiempo con dos banderas que caen; chip +1 AÑO. 1-1."
+ },
+ {
+  "n": 30,
+  "id": "d1a3",
+  "sp": "N",
+  "text": "Asalto tres: la mayor hazaña. Mil novecientos cincuenta y ocho. Edmund Jílari, el neozelandés que había subido al Everest, llega al Polo Sur... conduciendo tractores de granja.",
+  "say": "Asalto tres: la mayor hazaña. Mil novecientos cincuenta y ocho. Edmund Jílari, el neozelandés que había subido al Everest, llega al Polo Sur... conduciendo tractores de granja.",
+  "scene": "Foto real de Hillary con los tractores Ferguson. Tractor que avanza por el hielo hasta el Polo."
+ },
+ {
+  "n": 31,
+  "id": "c_NZL3",
+  "sp": "NZL",
+  "text": "Everest y Polo Sur. ¿Quién da más, bro?",
+  "say": "Everest y Polo Sur. ¿Quién da más, bro?",
+  "scene": ""
+ },
+ {
+  "n": 32,
+  "id": "d1r",
+  "sp": "N",
+  "text": "Dos a uno. Nueva Zelanda gana... y se come la Tierra Adelia.",
+  "say": "Dos a uno. Nueva Zelanda gana... y se come la Tierra Adelia.",
+  "scene": "La bolita NZL abre la boca y se come la cuña francesa (ñam). La cuña pasa a bandera NZL. FRA sale del cuadro con una lágrima."
+ },
+ {
+  "n": 33,
+  "id": "c_FRA4",
+  "sp": "FRA",
+  "text": "Esto es una injusticia.",
+  "say": "Esto es una injusticia.",
+  "scene": ""
+ },
+ {
+  "n": 34,
+  "id": "d2",
+  "sp": "N",
+  "text": "Segundo duelo: los vecinos. Nueva Zelanda contra Australia.",
+  "say": "Segundo duelo: los vecinos. Nueva Zelanda contra Australia.",
+  "scene": "Insignia DUELO 2. Pantalla partida."
+ },
+ {
+  "n": 35,
+  "id": "c_AUS2",
+  "sp": "AUS",
+  "text": "Hola, primito. Esto se acaba pronto.",
+  "say": "Hola, primito. Esto se acaba pronto.",
+  "scene": ""
+ },
+ {
+  "n": 36,
+  "id": "d2a1",
+  "sp": "N",
+  "text": "Asalto uno: ¿quién pide más? Aquí no hay color. Australia pide más de diez veces más que Nueva Zelanda. Asalto para Australia.",
+  "say": "Asalto uno: ¿quién pide más? Aquí no hay color. Australia pide más de diez veces más que Nueva Zelanda. Asalto para Australia.",
+  "scene": "Barras: AUS enorme, NZL pequeñita. 1-0 AUS."
+ },
+ {
+  "n": 37,
+  "id": "d2a2",
+  "sp": "N",
+  "text": "Asalto dos: ¿quién es la puerta de entrada? Desde Christchurch, en Nueva Zelanda, salen cada verano los aviones de Estados Unidos, Italia y Corea del Sur hacia la Antártida. Medio continente pasa por allí. Asalto para Nueva Zelanda.",
+  "say": "Asalto dos: ¿quién es la puerta de entrada? Desde Christchurch, en Nueva Zelanda, salen cada verano los aviones de Estados Unidos, Italia y Corea del Sur hacia la Antártida. Medio continente pasa por allí. Asalto para Nueva Zelanda.",
+  "scene": "Aviones PNG que despegan de Christchurch y vuelan al mar de Ross con sus banderitas. 1-1."
+ },
+ {
+  "n": 38,
+  "id": "c_NZL4",
+  "sp": "NZL",
+  "text": "Sin mí no llega nadie, bro.",
+  "say": "Sin mí no llega nadie, bro.",
+  "scene": ""
+ },
+ {
+  "n": 39,
+  "id": "d2a3",
+  "sp": "N",
+  "text": "Asalto tres: ¿quién sobrevivió a la historia más dura? Mil novecientos doce. El australiano Douglas Móson pierde a sus dos compañeros: uno cae a una grieta y el otro muere de agotamiento. Y camina solo más de ciento cincuenta kilómetros hasta su base.",
+  "say": "Asalto tres: ¿quién sobrevivió a la historia más dura? Mil novecientos doce. El australiano Douglas Móson pierde a sus dos compañeros: uno cae a una grieta y el otro muere de agotamiento. Y camina solo más de ciento cincuenta kilómetros hasta su base.",
+  "scene": "Foto real de Mawson. Ruta en solitario que avanza sobre el hielo; dos cruces en el camino."
+ },
+ {
+  "n": 40,
+  "id": "d2a3b",
+  "sp": "N",
+  "text": "Llega horas después de que zarpe su barco... y tiene que pasar otro invierno entero allí. Hoy, la base Mawson es la más antigua al sur del círculo polar. Asalto para Australia.",
+  "say": "Llega horas después de que zarpe su barco... y tiene que pasar otro invierno entero allí. Hoy, la base Mawson es la más antigua al sur del círculo polar. Asalto para Australia.",
+  "scene": "Barquito que se aleja en el horizonte. Base Mawson aparece en el mapa. 2-1 AUS."
+ },
+ {
+  "n": 41,
+  "id": "d2r",
+  "sp": "N",
+  "text": "Australia gana dos a uno... y se come a Nueva Zelanda. Con pingüinos franceses incluidos.",
+  "say": "Australia gana dos a uno... y se come a Nueva Zelanda. Con pingüinos franceses incluidos.",
+  "scene": "AUS se come la cuña NZL (que ya llevaba la francesa). Chip ~48 %."
+ },
+ {
+  "n": 42,
+  "id": "c_NZL5",
+  "sp": "NZL",
+  "text": "Bueno... yo me vuelvo al Everest.",
+  "say": "Bueno... yo me vuelvo al Everest.",
+  "scene": ""
+ },
+ {
+  "n": 43,
+  "id": "d3",
+  "sp": "N",
+  "text": "Tercer duelo: el gigante contra el vikingo. Australia contra Noruega.",
+  "say": "Tercer duelo: el gigante contra el vikingo. Australia contra Noruega.",
+  "scene": "Insignia DUELO 3. La bolita AUS ya es enorme."
+ },
+ {
+  "n": 44,
+  "id": "c_NOR2",
+  "sp": "NOR",
+  "text": "Grande no significa fuerte.",
+  "say": "Grande no significa fuerte.",
+  "scene": ""
+ },
+ {
+  "n": 45,
+  "id": "d3a1",
+  "sp": "N",
+  "text": "Asalto uno: ¿quién la reclamó antes? Australia, en mil novecientos treinta y tres. Noruega, en mil novecientos treinta y nueve... y por los pelos: cinco días antes de que llegara a ese mismo trozo una expedición de la Alemania nazi.",
+  "say": "Asalto uno: ¿quién la reclamó antes? Australia, en mil novecientos treinta y tres. Noruega, en mil novecientos treinta y nueve... y por los pelos: cinco días antes de que llegara a ese mismo trozo una expedición de la Alemania nazi.",
+  "scene": "Línea del tiempo. Barco alemán que llega a la cuña noruega; chip 5 DÍAS ANTES. 1-0 AUS."
+ },
+ {
+  "n": 46,
+  "id": "c_NOR3",
+  "sp": "NOR",
+  "text": "Por los pelos, pero mía.",
+  "say": "Por los pelos, pero mía.",
+  "scene": ""
+ },
+ {
+  "n": 47,
+  "id": "d3a1b",
+  "sp": "N",
+  "text": "Pero antes es antes. Asalto para Australia.",
+  "say": "Pero antes es antes. Asalto para Australia.",
+  "scene": ""
+ },
+ {
+  "n": 48,
+  "id": "d3a2",
+  "sp": "N",
+  "text": "Asalto dos: ¿quién la pisó primero? Durante setenta y cinco años nadie se atrevió a bajar del barco. Hasta mil ochocientos noventa y cinco: un ballenero noruego desembarca en el cabo Adare. El primer paso confirmado en el continente. Asalto para Noruega.",
+  "say": "Asalto dos: ¿quién la pisó primero? Durante setenta y cinco años nadie se atrevió a bajar del barco. Hasta mil ochocientos noventa y cinco: un ballenero noruego desembarca en el cabo Adare. El primer paso confirmado en el continente. Asalto para Noruega.",
+  "scene": "Zoom al cabo Adare. Huella de bota que se estampa en la nieve. 1-1."
+ },
+ {
+  "n": 49,
+  "id": "d3a3",
+  "sp": "N",
+  "text": "Asalto tres: ¿quién llegó primero al Polo Sur? La carrera más famosa de la historia. El catorce de diciembre de mil novecientos once, Roald Ámundsen planta la bandera noruega en el Polo.",
+  "say": "Asalto tres: ¿quién llegó primero al Polo Sur? La carrera más famosa de la historia. El catorce de diciembre de mil novecientos once, Roald Ámundsen planta la bandera noruega en el Polo.",
+  "scene": "Dos rutas animadas (noruega y británica). Foto real de Amundsen en el Polo. Bandera clavada + pop."
+ },
+ {
+  "n": 50,
+  "id": "d3a3b",
+  "sp": "N",
+  "text": "El británico Robert Scot llega treinta y cuatro días después... se encuentra la tienda noruega... y él y sus cuatro compañeros mueren en el viaje de vuelta.",
+  "say": "El británico Robert Scot llega treinta y cuatro días después... se encuentra la tienda noruega... y él y sus cuatro compañeros mueren en el viaje de vuelta.",
+  "scene": "Foto real del equipo de Scott en el Polo. Chip +34 DÍAS. La ruta británica se apaga."
+ },
+ {
+  "n": 51,
+  "id": "c_GBR2",
+  "sp": "GBR",
+  "text": "No quiero hablar de ello.",
+  "say": "No quiero hablar de ello.",
+  "scene": ""
+ },
+ {
+  "n": 52,
+  "id": "d3r",
+  "sp": "N",
+  "text": "Asalto para Noruega. Gana dos a uno... ¡y se come el cuarenta y dos por ciento de Australia de un bocado!",
+  "say": "Asalto para Noruega. Gana dos a uno... ¡y se come el cuarenta y dos por ciento de Australia de un bocado!",
+  "scene": "NOR se come la cuña gigante. Mapa: casi media Antártida noruega."
+ },
+ {
+  "n": 53,
+  "id": "c_AUS3",
+  "sp": "AUS",
+  "text": "¿Qué? ¡Si yo era la más grande!",
+  "say": "¿Qué? ¡Si yo era la más grande!",
+  "scene": ""
+ },
+ {
+  "n": 54,
+  "id": "d4",
+  "sp": "N",
+  "text": "Cuarto duelo. La revancha de mil novecientos once: Noruega contra Reino Unido.",
+  "say": "Cuarto duelo. La revancha de mil novecientos once: Noruega contra Reino Unido.",
+  "scene": "Insignia DUELO 4 · LA REVANCHA. Foto de Amundsen y Scott enfrentadas."
+ },
+ {
+  "n": 55,
+  "id": "c_GBR3",
+  "sp": "GBR",
+  "text": "Llevo más de cien años esperando esto.",
+  "say": "Llevo más de cien años esperando esto.",
+  "scene": ""
+ },
+ {
+  "n": 56,
+  "id": "d4a1",
+  "sp": "N",
+  "text": "Asalto uno: ¿quién la vio primero? Enero de mil ochocientos veinte. El británico Edward Bránsfild ve la costa de la Península desde su barco.",
+  "say": "Asalto uno: ¿quién la vio primero? Enero de mil ochocientos veinte. El británico Edward Bránsfild ve la costa de la Península desde su barco.",
+  "scene": "Foto real/grabado de Bransfield. Barquito que navega hasta la Península. Chip 30 ENE 1820."
+ },
+ {
+  "n": 57,
+  "id": "d4a1b",
+  "sp": "N",
+  "text": "Aunque tres días antes, un barco ruso ya la había visto.",
+  "say": "Aunque tres días antes, un barco ruso ya la había visto.",
+  "scene": "Entra bolita RUSA por un lado. Chip 27 ENE 1820."
+ },
+ {
+  "n": 58,
+  "id": "c_RUS1",
+  "sp": "RUS",
+  "text": "¡Yo la vi primero! Pero no reclamo nada... de momento.",
+  "say": "¡Yo la vi primero! Pero no reclamo nada... de momento.",
+  "scene": ""
+ },
+ {
+  "n": 59,
+  "id": "d4a1c",
+  "sp": "N",
+  "text": "Rusia no juega. Asalto para Reino Unido.",
+  "say": "Rusia no juega. Asalto para Reino Unido.",
+  "scene": "1-0 GBR."
+ },
+ {
+  "n": 60,
+  "id": "d4a2",
+  "sp": "N",
+  "text": "Asalto dos: ¿quién tiene más? Noruega, después de comerse a medio continente, ya tiene más de la mitad de la Antártida. Asalto para Noruega.",
+  "say": "Asalto dos: ¿quién tiene más? Noruega, después de comerse a medio continente, ya tiene más de la mitad de la Antártida. Asalto para Noruega.",
+  "scene": "Barras: NOR enorme. 1-1."
+ },
+ {
+  "n": 61,
+  "id": "c_NOR4",
+  "sp": "NOR",
+  "text": "Me gusta este juego.",
+  "say": "Me gusta este juego.",
+  "scene": ""
+ },
+ {
+  "n": 62,
+  "id": "d4a3",
+  "sp": "N",
+  "text": "Asalto tres: ¿quién la reclamó primero de todos? Reino Unido, en mil novecientos ocho. Es la reclamación más antigua de las siete. Asalto para Reino Unido.",
+  "say": "Asalto tres: ¿quién la reclamó primero de todos? Reino Unido, en mil novecientos ocho. Es la reclamación más antigua de las siete. Asalto para Reino Unido.",
+  "scene": "Línea del tiempo 1908-1943 con las 7 banderas; GBR la primera, brillando. 2-1 GBR."
+ },
+ {
+  "n": 63,
+  "id": "d4r",
+  "sp": "N",
+  "text": "Reino Unido gana dos a uno... y se lo come todo. Ahora, más de tres cuartas partes de la Antártida son británicas.",
+  "say": "Reino Unido gana dos a uno... y se lo come todo. Ahora, más de tres cuartas partes de la Antártida son británicas.",
+  "scene": "GBR se come la cuña noruega gigante. Chip ~80 %."
+ },
+ {
+  "n": 64,
+  "id": "c_GBR4",
+  "sp": "GBR",
+  "text": "Revancha servida. With milk, please.",
+  "say": "Revancha servida. With milk, please.",
+  "scene": ""
+ },
+ {
+  "n": 65,
+  "id": "d5",
+  "sp": "N",
+  "text": "Quinto duelo. El imperio contra el vecino de enfrente: Reino Unido contra Chile.",
+  "say": "Quinto duelo. El imperio contra el vecino de enfrente: Reino Unido contra Chile.",
+  "scene": "Insignia DUELO 5. Bolita GBR enorme contra CHL pequeña."
+ },
+ {
+  "n": 66,
+  "id": "c_CHL2",
+  "sp": "CHL",
+  "text": "Grande eres, pero estás lejísimos, po.",
+  "say": "Grande eres, pero estás lejísimos, po.",
+  "scene": ""
+ },
+ {
+  "n": 67,
+  "id": "d5a1",
+  "sp": "N",
+  "text": "Asalto uno: ¿quién está más cerca? Reino Unido está a más de trece mil kilómetros. Desde el cabo de Hornos, en Chile, hasta la Antártida hay unos ochocientos. Solo el paso de Drake de por medio. Asalto para Chile.",
+  "say": "Asalto uno: ¿quién está más cerca? Reino Unido está a más de trece mil kilómetros. Desde el cabo de Hornos, en Chile, hasta la Antártida hay unos ochocientos. Solo el paso de Drake de por medio. Asalto para Chile.",
+  "scene": "Línea larga Londres → Antártida (13.000 KM) y línea corta cabo de Hornos → Shetland del Sur (800 KM). 1-0 CHL."
+ },
+ {
+  "n": 68,
+  "id": "d5a2",
+  "sp": "N",
+  "text": "Asalto dos: ¿quién hizo el descubrimiento más importante? Mil novecientos ochenta y cinco. Científicos británicos de la base Halley descubren algo que asusta al mundo entero: el agujero de la capa de ozono.",
+  "say": "Asalto dos: ¿quién hizo el descubrimiento más importante? Mil novecientos ochenta y cinco. Científicos británicos de la base Halley descubren algo que asusta al mundo entero: el agujero de la capa de ozono.",
+  "scene": "Zoom a Halley. Mancha morada del agujero de ozono que crece."
+ },
+ {
+  "n": 69,
+  "id": "d5a2b",
+  "sp": "N",
+  "text": "Gracias a eso, el mundo prohibió los gases que lo causaban, y hoy el agujero se está cerrando. Asalto para Reino Unido.",
+  "say": "Gracias a eso, el mundo prohibió los gases que lo causaban, y hoy el agujero se está cerrando. Asalto para Reino Unido.",
+  "scene": "La mancha se encoge. 1-1."
+ },
+ {
+  "n": 70,
+  "id": "c_GBR5",
+  "sp": "GBR",
+  "text": "Ciencia británica. De nada.",
+  "say": "Ciencia británica. De nada.",
+  "scene": ""
+ },
+ {
+  "n": 71,
+  "id": "d5a3",
+  "sp": "N",
+  "text": "Asalto tres: ¿quién salvó a quién? Mil novecientos dieciséis. El barco del británico Érnest Sháckleton queda atrapado en el hielo y se hunde. Veintidós hombres se quedan en la isla Elefante, comiendo focas y pingüinos.",
+  "say": "Asalto tres: ¿quién salvó a quién? Mil novecientos dieciséis. El barco del británico Érnest Sháckleton queda atrapado en el hielo y se hunde. Veintidós hombres se quedan en la isla Elefante, comiendo focas y pingüinos.",
+  "scene": "Foto real del Endurance atrapado (Frank Hurley). Zoom a isla Elefante."
+ },
+ {
+  "n": 72,
+  "id": "d5a3b",
+  "sp": "N",
+  "text": "Los británicos intentan rescatarlos tres veces... y fallan las tres. Hasta que un pequeño barco chileno, el Yelcho, del piloto Luis Pardo, llega el treinta de agosto y los salva a los veintidós. Todos vivos.",
+  "say": "Los británicos intentan rescatarlos tres veces... y fallan las tres. Hasta que un pequeño barco chileno, el Yelcho, del piloto Luis Pardo, llega el treinta de agosto y los salva a los veintidós. Todos vivos.",
+  "scene": "Tres barquitos británicos que se dan la vuelta (X roja). Llega el chileno; foto real de Luis Pardo. Chip 22 DE 22 VIVOS. 2-1 CHL."
+ },
+ {
+  "n": 73,
+  "id": "c_GBR6",
+  "sp": "GBR",
+  "text": "Thank you, Chile... espera. ¿Qué?",
+  "say": "Thank you, Chile... espera. ¿Qué?",
+  "scene": ""
+ },
+ {
+  "n": 74,
+  "id": "d5r",
+  "sp": "N",
+  "text": "Asalto para Chile. ¡Dos a uno! Y Chile se come de golpe todo lo británico.",
+  "say": "Asalto para Chile. ¡Dos a uno! Y Chile se come de golpe todo lo británico.",
+  "scene": "CHL se come la cuña gigante (bocado enorme, sacudida de cámara). Toda la Antártida chilena menos el trozo argentino."
+ },
+ {
+  "n": 75,
+  "id": "c_CHL3",
+  "sp": "CHL",
+  "text": "¡Al tiro! ¡Toda la Antártida es mía!",
+  "say": "¡Al tiro! ¡Toda la Antártida es mía!",
+  "scene": ""
+ },
+ {
+  "n": 76,
+  "id": "c_ARG2",
+  "sp": "ARG",
+  "text": "Toda no, che. Falto yo.",
+  "say": "Toda no, che. Falto yo.",
+  "scene": ""
+ },
+ {
+  "n": 77,
+  "id": "d6",
+  "sp": "N",
+  "text": "Y llegamos a la gran final. Los hermanos enemigos: Chile contra Argentina. Y como es la final... cuatro asaltos.",
+  "say": "Y llegamos a la gran final. Los hermanos enemigos: Chile contra Argentina. Y como es la final... cuatro asaltos.",
+  "scene": "Insignia GRAN FINAL · CHILE VS ARGENTINA. Cordillera entre las dos bolitas, rayos, música más tensa."
+ },
+ {
+  "n": 78,
+  "id": "d6a1",
+  "sp": "N",
+  "text": "Asalto uno: ¿quién lleva más tiempo viviendo allí? Argentina. La base Orcadas está abierta sin parar desde el veintidós de febrero de mil novecientos cuatro. Más de ciento veinte años, todos los inviernos, con gente dentro.",
+  "say": "Asalto uno: ¿quién lleva más tiempo viviendo allí? Argentina. La base Orcadas está abierta sin parar desde el veintidós de febrero de mil novecientos cuatro. Más de ciento veinte años, todos los inviernos, con gente dentro.",
+  "scene": "Zoom a las Orcadas del Sur. Foto real de la base Orcadas. Contador de años 1904 → 2026."
+ },
+ {
+  "n": 79,
+  "id": "c_CHL4",
+  "sp": "CHL",
+  "text": "¡Esa casa la construyeron los escoceses!",
+  "say": "¡Esa casa la construyeron los escoceses!",
+  "scene": ""
+ },
+ {
+  "n": 80,
+  "id": "c_ARG3",
+  "sp": "ARG",
+  "text": "¡Y nos la dieron a nosotros, che!",
+  "say": "¡Y nos la dieron a nosotros, che!",
+  "scene": ""
+ },
+ {
+  "n": 81,
+  "id": "d6a1b",
+  "sp": "N",
+  "text": "Es verdad, la levantó una expedición escocesa. Pero quien lleva ciento veinte años sin irse... es Argentina. Asalto argentino.",
+  "say": "Es verdad, la levantó una expedición escocesa. Pero quien lleva ciento veinte años sin irse... es Argentina. Asalto argentino.",
+  "scene": "1-0 ARG."
+ },
+ {
+  "n": 82,
+  "id": "d6a2",
+  "sp": "N",
+  "text": "Asalto dos: ¿quién la reclamó antes? Chile, en mil novecientos cuarenta. Argentina, tres años después. Asalto para Chile.",
+  "say": "Asalto dos: ¿quién la reclamó antes? Chile, en mil novecientos cuarenta. Argentina, tres años después. Asalto para Chile.",
+  "scene": "Línea del tiempo 1940 / 1943. 1-1."
+ },
+ {
+  "n": 83,
+  "id": "d6a3",
+  "sp": "N",
+  "text": "Asalto tres: ¿quién ha nacido allí? En toda la historia, solo han nacido once personas en la Antártida. Y el primero fue argentino: Emilio Palma, en la base Esperanza, en mil novecientos setenta y ocho.",
+  "say": "Asalto tres: ¿quién ha nacido allí? En toda la historia, solo han nacido once personas en la Antártida. Y el primero fue argentino: Emilio Palma, en la base Esperanza, en mil novecientos setenta y ocho.",
+  "scene": "Zoom a base Esperanza. Bebé PNG. Chip 7 ENE 1978."
+ },
+ {
+  "n": 84,
+  "id": "d6a3b",
+  "sp": "N",
+  "text": "Argentina llevó a propósito a una embarazada a dar a luz allí. Hoy, ocho de esos once bebés son argentinos. Los otros tres, chilenos. Asalto para Argentina.",
+  "say": "Argentina llevó a propósito a una embarazada a dar a luz allí. Hoy, ocho de esos once bebés son argentinos. Los otros tres, chilenos. Asalto para Argentina.",
+  "scene": "Fila de 11 bebés: 8 con bandera ARG, 3 con bandera CHL. 2-1 ARG."
+ },
+ {
+  "n": 85,
+  "id": "c_CHL5",
+  "sp": "CHL",
+  "text": "¡Oye, que los nuestros también cuentan!",
+  "say": "¡Oye, que los nuestros también cuentan!",
+  "scene": ""
+ },
+ {
+  "n": 86,
+  "id": "d6a4",
+  "sp": "N",
+  "text": "Asalto cuatro: ¿quién llevó antes a su presidente? Febrero de mil novecientos cuarenta y ocho. Gabriel González Videla, presidente de Chile, pisa la Antártida. Es el primer jefe de Estado del mundo en hacerlo.",
+  "say": "Asalto cuatro: ¿quién llevó antes a su presidente? Febrero de mil novecientos cuarenta y ocho. Gabriel González Videla, presidente de Chile, pisa la Antártida. Es el primer jefe de Estado del mundo en hacerlo.",
+  "scene": "Foto real de González Videla en la Antártida (1948). Chip PRIMER PRESIDENTE DEL MUNDO. 2-2."
+ },
+ {
+  "n": 87,
+  "id": "c_CHL6",
+  "sp": "CHL",
+  "text": "¡Empate, po!",
+  "say": "¡Empate, po!",
+  "scene": ""
+ },
+ {
+  "n": 88,
+  "id": "f1",
+  "sp": "N",
+  "text": "¡Dos a dos! Empate en la final. Y solo queda un bocado para quedarse con toda la Antártida...",
+  "say": "¡Dos a dos! Empate en la final. Y solo queda un bocado para quedarse con toda la Antártida...",
+  "scene": "Las dos bolitas suben al centro cara a cara; marcador 2-2 parpadeando. Cámara que se acerca despacio."
+ },
+ {
+  "n": 89,
+  "id": "c_ARG4",
+  "sp": "ARG",
+  "text": "¡Es mía, che! ¡Dame ese trozo!",
+  "say": "¡Es mía, che! ¡Dame ese trozo!",
+  "scene": ""
+ },
+ {
+  "n": 90,
+  "id": "c_CHL7",
+  "sp": "CHL",
+  "text": "¡Ni lo sueñes!",
+  "say": "¡Ni lo sueñes!",
+  "scene": ""
+ },
+ {
+  "n": 91,
+  "id": "f2",
+  "sp": "N",
+  "text": "Y justo cuando los dos abren la boca para el último mordisco... aparece alguien.",
+  "say": "Y justo cuando los dos abren la boca para el último mordisco... aparece alguien.",
+  "scene": "Las dos bolitas con la boca abierta lanzándose. Sombra enorme que lo tapa todo."
+ },
+ {
+  "n": 92,
+  "id": "c_TRA",
+  "sp": "TRA",
+  "text": "Quietos. Todos.",
+  "say": "Quietos. Todos.",
+  "scene": "Pergamino gigante del Tratado Antártico con cara cae en el centro. Destello blanco. Todo se para."
+ },
+ {
+  "n": 93,
+  "id": "f3",
+  "sp": "N",
+  "text": "El Tratado Antártico. Firmado en Washington el uno de diciembre de mil novecientos cincuenta y nueve, en plena Guerra Fría, por doce países. Entre ellos, los siete.",
+  "say": "El Tratado Antártico. Firmado en Washington el uno de diciembre de mil novecientos cincuenta y nueve, en plena Guerra Fría, por doce países. Entre ellos, los siete.",
+  "scene": "Insignia TRATADO ANTÁRTICO · 1959. Fila de 12 banderas; las 7 aspirantes brillan. Los trozos comidos vuelven a su sitio de golpe."
+ },
+ {
+  "n": 94,
+  "id": "f4",
+  "sp": "N",
+  "text": "Su artículo cuatro lo congela todo: nadie puede reclamar nada nuevo ni ampliar lo que ya pidió. Las reclamaciones siguen ahí... pero congeladas.",
+  "say": "Su artículo cuatro lo congela todo: nadie puede reclamar nada nuevo ni ampliar lo que ya pidió. Las reclamaciones siguen ahí... pero congeladas.",
+  "scene": "Las cuñas de pizza se cubren de escarcha. Chip ARTÍCULO 4."
+ },
+ {
+  "n": 95,
+  "id": "f5",
+  "sp": "N",
+  "text": "Nada de ejércitos. Nada de bombas nucleares. Y desde mil novecientos noventa y uno, nada de minas: el subsuelo no se toca.",
+  "say": "Nada de ejércitos. Nada de bombas nucleares. Y desde mil novecientos noventa y uno, nada de minas: el subsuelo no se toca.",
+  "scene": "Iconos tachados con cada 'nada': tanque, bomba, pico."
+ },
+ {
+  "n": 96,
+  "id": "c_USA1",
+  "sp": "USA",
+  "text": "Nosotros no reclamamos nada... pero tampoco reconocemos lo de nadie.",
+  "say": "Nosotros no reclamamos nada... pero tampoco reconocemos lo de nadie.",
+  "scene": ""
+ },
+ {
+  "n": 97,
+  "id": "c_RUS2",
+  "sp": "RUS",
+  "text": "Lo mismo digo.",
+  "say": "Lo mismo digo.",
+  "scene": ""
+ },
+ {
+  "n": 98,
+  "id": "f6",
+  "sp": "N",
+  "text": "Hoy lo han firmado cincuenta y ocho países. Y la Antártida no es de nadie: es de la ciencia.",
+  "say": "Hoy lo han firmado cincuenta y ocho países. Y la Antártida no es de nadie: es de la ciencia.",
+  "scene": "Contador 12 → 58 con banderitas llenando la pantalla."
+ },
+ {
+  "n": 99,
+  "id": "f7",
+  "sp": "N",
+  "text": "Y así se quedan los siete: congelados, con la boca abierta. Al menos... de momento. Porque a partir de dos mil cuarenta y ocho, la prohibición de las minas se podrá revisar.",
+  "say": "Y así se quedan los siete: congelados, con la boca abierta. Al menos... de momento. Porque a partir de dos mil cuarenta y ocho, la prohibición de las minas se podrá revisar.",
+  "scene": "Las 7 bolitas atrapadas en bloques de hielo en mitad del bocado; parpadeo de ojos dentro del hielo. Chip 2048 · ¿?"
+ },
+ {
+  "n": 100,
+  "id": "e1",
+  "sp": "N",
+  "text": "Y este es el resultado final.",
+  "say": "Y este es el resultado final.",
+  "scene": "Velo oscuro. RESULTADO FINAL."
+ },
+ {
+  "n": 101,
+  "id": "e2",
+  "sp": "N",
+  "text": "Seis duelos. Una final empatada. Y el ganador... nadie. Gana el hielo.",
+  "say": "Seis duelos. Una final empatada. Y el ganador... nadie. Gana el hielo.",
+  "scene": "Cuadro del torneo completo; al final caja azul hielo GANA EL HIELO."
+ },
+ {
+  "n": 102,
+  "id": "e3",
+  "sp": "N",
+  "text": "¿Y tú? ¿A quién le darías la Antártida? Te leo en los comentarios.",
+  "say": "¿Y tú? ¿A quién le darías la Antártida? Te leo en los comentarios.",
+  "scene": "CTA: ¿A QUIÉN LE DARÍAS LA ANTÁRTIDA? · Te leo en los comentarios"
+ }
+]
