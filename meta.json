@@ -1,0 +1,56 @@
+{
+ "ordenador_1": {
+  "file": "File:Broadway tower edit.jpg",
+  "author": "The author is Newton2 (cropped by Yummifruitbat)",
+  "license": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Broadway_tower_edit.jpg"
+ },
+ "ordenador_2": {
+  "file": "File:Eiffel Tower and Pont Alexandre III at night.jpg",
+  "author": "Getfunky Paris",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg"
+ },
+ "ordenador_3": {
+  "file": "File:NHHC-2001-91-18 Desktop Computer Tower (29463057591).jpg",
+  "author": "Naval History &amp; Heritage Command from Washington, DC, USA",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:NHHC-2001-91-18_Desktop_Computer_Tower_(29463057591).jpg"
+ },
+ "ordenador2_1": {
+  "file": "File:Toshiba Satellite Pro (white background).jpg",
+  "author": "Smial (talk)",
+  "license": "FAL",
+  "url": "https://commons.wikimedia.org/wiki/File:Toshiba_Satellite_Pro_(white_background).jpg"
+ },
+ "ordenador2_2": {
+  "file": "File:Unisys PowerPort laptop computer from 1990s, probably Pentium (or II) processor, in Lanzarote Aeronautical Museum in 2022 (cropped and removed BG).jpg",
+  "author": "Photograph by Mike Peel (www.mikepeel.net).",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Unisys_PowerPort_laptop_computer_from_1990s,_probably_Pentium_(or_II)_processor,_in_Lanzarote_Aeronautical_Museum_in_2022_(cropped_and_removed_BG).jpg"
+ },
+ "ordenador2_3": {
+  "file": "File:HP Pavilion dv2000 laptop.jpg",
+  "author": "Aaron Patterson from Redding CA",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:HP_Pavilion_dv2000_laptop.jpg"
+ },
+ "barco_1": {
+  "file": "File:MSC HARMONY III (container ship, 2006) in Port Koper (SIKOP, 2024).jpg",
+  "author": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:MSC_HARMONY_III_(container_ship,_2006)_in_Port_Koper_(SIKOP,_2024).jpg"
+ },
+ "barco_2": {
+  "file": "File:The Sea Land Container ship SS \"Raphael Semmes\" arrives at Newport.jpg",
+  "author": "SP5 Stanley D. Lasby",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Sea_Land_Container_ship_SS_%22Raphael_Semmes%22_arrives_at_Newport.jpg"
+ },
+ "barco_3": {
+  "file": "File:Container ship Reecon Whale on Black Sea near Constanța Romania.jpg",
+  "author": "HopsonRoad",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Container_ship_Reecon_Whale_on_Black_Sea_near_Constan%C8%9Ba_Romania.jpg"
+ }
+}
