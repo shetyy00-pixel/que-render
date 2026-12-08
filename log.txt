@@ -1,0 +1,48 @@
+   0.0s GET https://en.wikipedia.org/w/api.php?action=query&titles=Toro+de+lidia&prop=pageimages&piprop=name&redirects=1&format=json
+   0.1s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Toro+de+lidia+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+   1.9s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=toro+bravo+dehesa+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+   3.1s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Spanish+fighting+bull+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+   4.6s GET https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Lidia+cattle+filetype%3Abitmap&srnamespace=6&srlimit=6&format=json
+   6.4s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AToro+De+Lidia+En+Colombia.JPG&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlw
+   6.5s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Toro_De_Lidia_En_Colombia.JPG/500px-Toro_De_Lidia_En_Colombia.JPG?utm_source=commons.wikimedi
+OK toro_0.jpg Toro De Lidia En Colombia.JPG CC BY-SA 3.0
+   7.0s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AToro+de+lidia+cornivuelto.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlw
+   7.1s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Toro_de_lidia_cornivuelto.jpg/500px-Toro_de_lidia_cornivuelto.jpg?utm_source=commons.wikimedi
+OK toro_1.jpg Toro de lidia cornivuelto.jpg CC BY-SA 4.0
+   7.7s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AToro+Enmaromado+Benavente+Zamora.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize
+   7.7s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Toro_Enmaromado_Benavente_Zamora.jpg/500px-Toro_Enmaromado_Benavente_Zamora.jpg?utm_source=co
+OK toro_2.jpg Toro Enmaromado Benavente Zamora.jpg CC BY-SA 4.0
+   8.3s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AToro+de+lidia.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&for
+   8.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Toro_de_lidia.jpg/500px-Toro_de_lidia.jpg?utm_source=commons.wikimedia.org&utm_campaign=image
+OK toro_3.jpg Toro de lidia.jpg CC BY-SA 4.0
+   8.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ATORO+BRAVO.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&format
+   9.0s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/TORO_BRAVO.jpg/500px-TORO_BRAVO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&u
+OK toro_4.jpg TORO BRAVO.jpg CC BY-SA 4.0
+   9.6s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3APr%C3%A4parierter+toro+de+lidia.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&
+  HTTP 429 40
+  51.7s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pr%C3%A4parierter_toro_de_lidia.jpg/500px-Pr%C3%A4parierter_toro_de_lidia.jpg?utm_source=comm
+OK toro_5.jpg Präparierter toro de lidia.jpg CC BY 3.0
+  52.3s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ASpanish+Fighting+Bull+II+by+Alexander+Fiske-Harrison.jpg&prop=imageinfo&iiprop=url%
+  52.3s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Spanish_Fighting_Bull_II_by_Alexander_Fiske-Harrison.jpg/500px-Spanish_Fighting_Bull_II_by_Al
+OK toro_6.jpg Spanish Fighting Bull II by Alexander Fiske-Harrison.jpg Public domain
+  52.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AToro-elPuerto.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&for
+  52.9s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Toro-elPuerto.jpg/500px-Toro-elPuerto.jpg?utm_source=commons.wikimedia.org&utm_campaign=image
+OK toro_7.jpg Toro-elPuerto.jpg CC BY-SA 3.0
+  53.5s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AToro+de+lidia.+%2849133572608%29.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize
+  53.5s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Toro_de_lidia._%2849133572608%29.jpg/500px-Toro_de_lidia._%2849133572608%29.jpg?utm_source=co
+OK toro_8.jpg Toro de lidia. (49133572608).jpg CC BY 2.0
+  54.1s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AToro+de+Lidia+Imperial+Marakame+Alebrije+Escultura+Gran+Formato+1.jpg&prop=imageinf
+  54.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Toro_de_Lidia_Imperial_Marakame_Alebrije_Escultura_Gran_Formato_1.jpg/500px-Toro_de_Lidia_Imp
+OK toro_9.jpg Toro de Lidia Imperial Marakame Alebrije Escultura Gran Formato 1.jpg CC BY-SA 4.0
+  54.7s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3A051127+1209+Salamanca+Dehesa+Toros+de+lidia+T91.JPG&prop=imageinfo&iiprop=url%7Cext
+  54.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/051127_1209_Salamanca_Dehesa_Toros_de_lidia_T91.JPG/500px-051127_1209_Salamanca_Dehesa_Toros_
+OK toro_10.jpg 051127 1209 Salamanca Dehesa Toros de lidia T91.JPG CC BY-SA 3.0
+  55.3s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ALedesma+02.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&format
+  55.4s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ledesma_02.jpg/500px-Ledesma_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&u
+OK toro_11.jpg Ledesma 02.jpg CC BY-SA 4.0
+  55.9s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AToro+en+San+Marcos.JPG&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=50
+  56.2s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Toro_en_San_Marcos.JPG/500px-Toro_en_San_Marcos.JPG?utm_source=commons.wikimedia.org&utm_camp
+OK toro_12.jpg Toro en San Marcos.JPG CC BY-SA 4.0
+  56.8s GET https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AToros+de+Baltasar+Iban+pour+la+corrida+d%27Al%C3%A8s.jpg&prop=imageinfo&iiprop=url%
+  56.8s GET https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Toros_de_Baltasar_Iban_pour_la_corrida_d%27Al%C3%A8s.jpg/500px-Toros_de_Baltasar_Iban_pour_la
+OK toro_13.jpg Toros de Baltasar Iban pour la corrida d'Alès.jpg CC BY-SA 4.0
