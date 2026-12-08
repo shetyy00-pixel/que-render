@@ -1,5 +1,6 @@
 import json, sys, re, difflib, unicodedata, numpy as np, soundfile as sf, subprocess
-import sherpa_onnx
+import sherpa_onnx, sys
+sys.path.insert(0,'tools'); from cuts import silences, best_cut
 d='/home/user/models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8/'
 r=sherpa_onnx.OfflineRecognizer.from_transducer(encoder=d+'encoder.int8.onnx',decoder=d+'decoder.int8.onnx',joiner=d+'joiner.int8.onnx',tokens=d+'tokens.txt',model_type='nemo_transducer',num_threads=4)
 L=json.load(open('lines.json'))
@@ -33,12 +34,12 @@ for sp in ['ARG','AUS','CHL','FRA','GBR','NOR','NZL','RUS','TRA','USA']:
                 if a+k in idx and t is None: t=TW[b+k][0]-0.04*(idx.index(a+k))
         starts.append(t)
     print(sp, res.text, [None if t is None else round(t,2) for t in starts])
-    hop=SR//100; E=np.sqrt(np.convolve(A**2,np.ones(hop)/hop,'same')[::hop]+1e-12)
+    runs=silences(A,SR)
     cuts=[0.0]
     for i in range(1,len(ls)):
-        b=starts[i]-0.03; a=max((starts[i-1] or 0)+0.3, b-0.6)
-        ia,ib=int(a*100),int(b*100)
-        cuts.append((ia+int(np.argmin(E[ia:ib])))/100 if ib>ia else b)
+        tg=starts[i]; lo=(starts[i-1] or 0)+0.3; rr=best_cut(runs,lo,tg+0.12,tg)
+        cuts.append((rr[0]+min(rr[1],tg+0.12))/2 if rr else tg-0.05)
+        if not rr: print('   SIN SILENCIO', ls[i]['id'])
     cuts.append(len(A)/SR)
     for i,l in enumerate(ls):
         seg=A[int(cuts[i]*SR):int(cuts[i+1]*SR)]

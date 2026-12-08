@@ -355,86 +355,115 @@ def ant_flag():
     return im
 
 _ballc = {}
-def ball_tex(iso, R):
-    k = (iso, R)
+SSB = 3  # supersampling de las bolitas
+def _rq(R):
+    """radio de trabajo cuantizado (para cachear la textura)"""
+    return max(16, int(math.ceil(R * SSB / 12.0) * 12))
+
+def ball_tex(iso, Rw):
+    k = (iso, Rw)
     if k in _ballc: return _ballc[k]
-    sz = 2 * R
+    sz = 2 * Rw
     fl = flag_img(iso).resize((int(sz * 1.34), sz), Image.LANCZOS)
     ox = (fl.width - sz) // 2
     if iso == 'GBR' or iso == 'NZL' or iso == 'AUS': ox = int(fl.width * 0.08)
     fl = fl.crop((ox, 0, ox + sz, sz))
     a = np.asarray(fl).astype(np.float32)
     yy, xx = np.mgrid[0:sz, 0:sz]
-    shade = 1.1 - 0.35 * np.clip(np.hypot(xx - sz * 0.35, yy - sz * 0.3) / sz, 0, 1)
-    spec = np.clip(1 - np.hypot(xx - sz * 0.3, yy - sz * 0.25) / (sz * 0.22), 0, 1) ** 2 * 60
-    tex = Image.fromarray(np.clip(a * shade[..., None] + spec[..., None], 0, 255).astype(np.uint8))
-    m = Image.new('L', (sz * 4, sz * 4), 0); ImageDraw.Draw(m).ellipse((0, 0, sz * 4 - 1, sz * 4 - 1), fill=255)
-    m = m.resize((sz, sz), Image.LANCZOS)
+    rr = np.hypot(xx - sz / 2, yy - sz / 2) / (sz / 2)
+    # volumen: luz arriba-izquierda, borde oscurecido, luz de rebote abajo
+    shade = 1.12 - 0.32 * np.clip(np.hypot(xx - sz * 0.36, yy - sz * 0.3) / sz, 0, 1) - 0.22 * np.clip(rr - 0.72, 0, 1) / 0.28
+    rim = np.clip((rr - 0.8) / 0.2, 0, 1) * np.clip((yy - sz * 0.55) / (sz * 0.45), 0, 1) * 55
+    tex = np.clip(a * shade[..., None] + rim[..., None], 0, 255)
+    # brillo especular (óvalo suave)
+    g = np.clip(1 - np.hypot((xx - sz * 0.31) / (sz * 0.16), (yy - sz * 0.22) / (sz * 0.09)), 0, 1) ** 1.5
+    tex = tex * (1 - 0.75 * g[..., None]) + 255 * 0.75 * g[..., None]
+    tex = Image.fromarray(tex.astype(np.uint8))
+    m = Image.new('L', (sz, sz), 0); ImageDraw.Draw(m).ellipse((0, 0, sz - 1, sz - 1), fill=255)
     _ballc[k] = (tex, m)
-    if len(_ballc) > 400: _ballc.clear()
+    if len(_ballc) > 300: _ballc.clear()
     return _ballc[k]
 
-def draw_ball(img, x, y, R, iso, t, look=(0, 0), talk=0.0, mood='happy', iced=0.0, blink_off=0.0):
-    R = int(R)
+_shadow = {}
+def _shadow_img(w, h):
+    k = (w, h)
+    if k not in _shadow:
+        s = Image.new('L', (w + 40, h + 40), 0); ImageDraw.Draw(s).ellipse((20, 20, 20 + w, 20 + h), fill=110)
+        _shadow[k] = s.filter(ImageFilter.GaussianBlur(8))
+        if len(_shadow) > 200: _shadow.clear()
+    return _shadow[k]
+
+def draw_ball(img, x, y, R, iso, t, look=(0, 0), talk=0.0, mood='happy', iced=0.0, blink_off=0.0, sx=1.0, sy=1.0, rot=0.0, shadow=True):
     if R < 6: return
-    tex, m = ball_tex(iso, R)
-    lay = Image.new('RGBA', (2 * R + 40, 2 * R + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    o = 20
-    d.ellipse((o + R * 0.12, o + R * 0.16, o + 2 * R + R * 0.12, o + 2 * R + R * 0.16), fill=(0, 0, 0, 90))
+    Rw = _rq(R); S = Rw / R   # escala de trabajo
+    tex, m = ball_tex(iso, Rw)
+    o = int(Rw * 0.35)
+    lay = Image.new('RGBA', (2 * Rw + 2 * o, 2 * Rw + 2 * o), (0, 0, 0, 0))
     lay.paste(tex, (o, o), m)
     d = ImageDraw.Draw(lay)
-    lw = max(2, int(R * 0.09))
-    d.ellipse((o, o, o + 2 * R, o + 2 * R), outline=INK + (255,), width=lw)
-    d.ellipse((o + lw, o + lw, o + 2 * R - lw, o + 2 * R - lw), outline=(255, 255, 255, 160), width=max(1, lw // 2))
-    cx, cy = o + R, o + R
-    er = R * 0.25
+    lw = max(3, int(Rw * 0.075))
+    d.ellipse((o, o, o + 2 * Rw, o + 2 * Rw), outline=INK + (255,), width=lw)
+    R2 = Rw
+    cx, cy = o + R2, o + R2
+    er = R2 * 0.25
+    W2 = lambda f: max(2, int(R2 * f))
     blink = ((t + blink_off) % 3.7) < 0.12 and mood not in ('shock', 'chomp_frozen')
-    for sx in (-1, 1):
-        ex, ey = cx + sx * R * 0.36, cy - R * 0.1
+    for sxx in (-1, 1):
+        ex, ey = cx + sxx * R2 * 0.36, cy - R2 * 0.1
         if blink:
-            d.line((ex - er, ey, ex + er, ey), fill=(0, 0, 0, 255), width=max(2, int(R * 0.06)))
+            d.line((ex - er, ey, ex + er, ey), fill=(0, 0, 0, 255), width=W2(0.06))
         else:
             ey_r = er * (1.3 if mood == 'shock' else 1.12)
-            d.ellipse((ex - er, ey - ey_r, ex + er, ey + ey_r), fill=WHITE + (255,), outline=(0, 0, 0, 255), width=max(2, int(R * 0.05)))
+            d.ellipse((ex - er, ey - ey_r, ex + er, ey + ey_r), fill=WHITE + (255,), outline=(0, 0, 0, 255), width=W2(0.045))
             pr = er * (0.38 if mood == 'shock' else 0.56)
             px, py = ex + look[0] * er * 0.42, ey + look[1] * er * 0.42
             d.ellipse((px - pr, py - pr, px + pr, py + pr), fill=(0, 0, 0, 255))
             hr = pr * 0.38
             d.ellipse((px - pr * 0.45 - hr, py - pr * 0.45 - hr, px - pr * 0.45 + hr, py - pr * 0.45 + hr), fill=WHITE + (255,))
-        bw = max(2, int(R * 0.07))
+            hr2 = pr * 0.16
+            d.ellipse((px + pr * 0.4 - hr2, py + pr * 0.35 - hr2, px + pr * 0.4 + hr2, py + pr * 0.35 + hr2), fill=WHITE + (220,))
+        bw = W2(0.07)
         if mood == 'angry':
-            d.line((ex - sx * er * 1.0, ey - er * 1.15, ex + sx * er * 0.9, ey - er * 1.7), fill=(0, 0, 0, 255), width=bw)
+            d.line((ex - sxx * er * 1.0, ey - er * 1.15, ex + sxx * er * 0.9, ey - er * 1.7), fill=(0, 0, 0, 255), width=bw)
         elif mood == 'sad':
-            d.line((ex - sx * er * 1.1, ey - er * 1.75, ex + sx * er * 0.9, ey - er * 1.05), fill=(0, 0, 0, 255), width=bw)
-        # coloretes
-        d.ellipse((ex - er * 0.9 + sx * R * 0.04, ey + er * 1.45, ex + er * 0.9 + sx * R * 0.04, ey + er * 2.05), fill=(255, 110, 130, 100))
-    my = cy + R * 0.42; mw = R * 0.3
+            d.line((ex - sxx * er * 1.1, ey - er * 1.75, ex + sxx * er * 0.9, ey - er * 1.05), fill=(0, 0, 0, 255), width=bw)
+        d.ellipse((ex - er * 0.9 + sxx * R2 * 0.04, ey + er * 1.45, ex + er * 0.9 + sxx * R2 * 0.04, ey + er * 2.05), fill=(255, 110, 130, 110))
+    my = cy + R2 * 0.42; mw = R2 * 0.3
     if talk > 0.05:
         op = mw * (0.25 + 0.9 * clamp(talk))
-        d.ellipse((cx - mw * 0.75, my - op * 0.45, cx + mw * 0.75, my + op * 0.75), fill=(90, 20, 30, 255), outline=(0, 0, 0, 255), width=max(2, int(R * 0.05)))
+        d.ellipse((cx - mw * 0.75, my - op * 0.45, cx + mw * 0.75, my + op * 0.75), fill=(90, 20, 30, 255), outline=(0, 0, 0, 255), width=W2(0.045))
+        d.ellipse((cx - mw * 0.4, my + op * 0.25, cx + mw * 0.4, my + op * 0.7), fill=(220, 90, 100, 255))
     elif mood == 'shock':
-        d.ellipse((cx - mw * 0.4, my - mw * 0.35, cx + mw * 0.4, my + mw * 0.55), fill=(90, 20, 30, 255), outline=(0, 0, 0, 255), width=max(2, int(R * 0.05)))
+        d.ellipse((cx - mw * 0.4, my - mw * 0.35, cx + mw * 0.4, my + mw * 0.55), fill=(90, 20, 30, 255), outline=(0, 0, 0, 255), width=W2(0.045))
     elif mood == 'sad':
-        d.arc((cx - mw, my, cx + mw, my + mw * 1.4), 200, 340, fill=(0, 0, 0, 255), width=max(2, int(R * 0.06)))
+        d.arc((cx - mw, my, cx + mw, my + mw * 1.4), 200, 340, fill=(0, 0, 0, 255), width=W2(0.06))
     elif mood == 'angry':
-        d.line((cx - mw * 0.7, my + mw * 0.2, cx + mw * 0.7, my + mw * 0.1), fill=(0, 0, 0, 255), width=max(2, int(R * 0.06)))
+        d.line((cx - mw * 0.7, my + mw * 0.2, cx + mw * 0.7, my + mw * 0.1), fill=(0, 0, 0, 255), width=W2(0.06))
     elif mood in ('chomp', 'chomp_frozen'):
         op = mw * (1.5 if mood == 'chomp_frozen' else (0.3 + 1.3 * abs(math.sin(t * 9))))
-        d.ellipse((cx - mw * 1.1, my - op * 0.5, cx + mw * 1.1, my + op * 0.8), fill=(90, 20, 30, 255), outline=(0, 0, 0, 255), width=max(2, int(R * 0.05)))
+        d.ellipse((cx - mw * 1.1, my - op * 0.5, cx + mw * 1.1, my + op * 0.8), fill=(90, 20, 30, 255), outline=(0, 0, 0, 255), width=W2(0.045))
         d.rectangle((cx - mw * 0.5, my - op * 0.5, cx + mw * 0.5, my - op * 0.5 + max(2, op * 0.18)), fill=WHITE + (255,))
     else:
-        d.arc((cx - mw, my - mw, cx + mw, my + mw * 0.6), 20, 160, fill=(0, 0, 0, 255), width=max(2, int(R * 0.06)))
+        d.chord((cx - mw, my - mw * 0.9, cx + mw, my + mw * 0.7), 15, 165, fill=(90, 20, 30, 255), outline=(0, 0, 0, 255), width=W2(0.05))
     if iced > 0:
         ice = Image.new('RGBA', lay.size, (0, 0, 0, 0)); idd = ImageDraw.Draw(ice)
         a = int(255 * clamp(iced))
-        pad = R * 0.28
-        idd.rounded_rectangle((o - pad, o - pad, o + 2 * R + pad, o + 2 * R + pad), int(R * 0.35), fill=(190, 230, 255, int(a * 0.55)), outline=(255, 255, 255, a), width=max(2, int(R * 0.06)))
-        idd.line((o - pad * 0.3, o + R * 0.2, o + R * 0.5, o - pad * 0.3), fill=(255, 255, 255, int(a * 0.8)), width=max(2, int(R * 0.08)))
-        idd.line((o + R * 0.1, o + R * 0.75, o + R * 0.9, o - pad * 0.1), fill=(255, 255, 255, int(a * 0.5)), width=max(2, int(R * 0.05)))
-        big = Image.new('RGBA', (lay.width + int(2 * pad) + 4, lay.height + int(2 * pad) + 4), (0, 0, 0, 0))
-        big.paste(lay, (int(pad) + 2, int(pad) + 2), lay); ice2 = Image.new('RGBA', big.size, (0, 0, 0, 0)); ice2.paste(ice, (int(pad) + 2, int(pad) + 2), ice)
-        lay = Image.alpha_composite(big, ice2)
-    img.paste(lay, (int(x - lay.width / 2), int(y - lay.height / 2)), lay)
+        pad = R2 * 0.26
+        idd.rounded_rectangle((o - pad, o - pad, o + 2 * R2 + pad, o + 2 * R2 + pad), int(R2 * 0.35), fill=(190, 230, 255, int(a * 0.55)), outline=(255, 255, 255, a), width=W2(0.06))
+        idd.line((o - pad * 0.3, o + R2 * 0.2, o + R2 * 0.5, o - pad * 0.3), fill=(255, 255, 255, int(a * 0.8)), width=W2(0.08))
+        idd.line((o + R2 * 0.1, o + R2 * 0.75, o + R2 * 0.9, o - pad * 0.1), fill=(255, 255, 255, int(a * 0.5)), width=W2(0.05))
+        lay = Image.alpha_composite(lay, ice)
+    if abs(rot) > 0.3:
+        lay = lay.rotate(rot, resample=Image.BICUBIC)
+    fw, fh = max(2, int(lay.width / S * sx)), max(2, int(lay.height / S * sy))
+    lay = lay.resize((fw, fh), Image.LANCZOS)
+    # sombra suave en el suelo
+    if shadow and R > 20:
+        sw, sh = int(2 * R * 0.9 * sx), int(R * 0.32)
+        sm = _shadow_img(sw, sh)
+        gy = y + R * sy * 0.98
+        img.paste((0, 0, 0), (int(x - sm.width / 2), int(gy - sm.height / 2)), sm)
+    img.paste(lay, (int(x - fw / 2), int(y - fh / 2 + (sy - 1) * -R * 0.0)), lay)
 
 # ---------------------------------------------------------------- personajes y escenas
 # disposición: lista de (t, {iso: (modo, a, b, R)})  modo 'm' = lon/lat en el mapa, 's' = pantalla
@@ -525,6 +554,14 @@ def build():
 
     # --- PRESENTACIÓN
     camkey(T('p0') - 1.0, CAM_FULL, 1.4)
+    ring7 = {}
+    for i, iso in enumerate(SEVEN):
+        a = -150 + i * 300 / 6
+        ring7[iso] = ('s', 960 + 560 * math.cos(math.radians(a)), 560 + 380 * math.sin(math.radians(a)), 70)
+    layout(T('p0') - 0.2, ring7)
+    for iso in SEVEN: mood(T('p0') - 0.2, iso, 'happy')
+    for i, iso in enumerate(SEVEN): IMP_PRE.append(dict(t=T('p0') + 0.1 + i * 0.12, kind='hop', s=0, iso=iso))
+    for i, iso in enumerate(SEVEN): IMP_PRE.append(dict(t=KW('p0', 'pizza') + i * 0.08, kind='hop', s=0, iso=iso))
     el('badge', T('p0') - 0.6, T('p_rules') - 0.5, text='LOS 7 ASPIRANTES')
     el('pill', KW('p0', 'pizza') - 0.1, T('p_GBR') - 0.1, text='🍕' if False else 'CADA UNO PIDE SU PORCIÓN')
     intro = [('GBR', 'p_GBR', 'reino', '1,7 MILLONES DE KM² · DESDE 1908', 'c_GBR1'),
@@ -626,6 +663,7 @@ def build():
     final(out)
 
 HIDE_AGAIN = []
+DUELAB = []
 DUELS = []       # periodos en modo duelo: (t_in, t_out)
 BENCH = []       # (t, iso) entra a la grada
 SHOUT = []
@@ -643,7 +681,7 @@ def duel(dd, out):
     first = 'd%d' % dd['n']
     tin = T(first) - 0.35
     tout = KW(dd['end'], 'come') - 0.05
-    DUELS.append((tin, tout))
+    DUELS.append((tin, tout)); DUELAB.append((tin, tout, a, b))
     L = {}
     L[a] = ('s', 380, 600, 140); L[b] = ('s', 1540, 600, 140)
     layout(tin, dict(L))
@@ -659,7 +697,7 @@ def duel(dd, out):
         el('badge', t0, t1, text=f'ASALTO {i + 1}: {q}', small=True)
         if w == a: sa += 1
         else: sb += 1
-        tv = KW(vid, vw) if vw else E(vid) - 0.4
+        tv = (KW(vid, vw, -1) if vw == 'asalto' else KW(vid, vw)) if vw else E(vid) - 0.4
         if vid == dd['end']: tv = KW(vid, 'gana') if 'gana' in LN[vid]['say'].lower() else T(vid)
         pts.append((tv, sa, sb))
         mood(tv, w, 'happy'); mood(tv, b if w == a else a, 'sad')
@@ -709,7 +747,7 @@ def add_stats(st, a, tend):
 def final(out):
     a, b = 'CHL', 'ARG'
     tin = T('d6') - 0.35; tout = T('c_TRA') - 0.1
-    DUELS.append((tin, tout))
+    DUELS.append((tin, tout)); DUELAB.append((tin, tout, a, b))
     L = {a: ('s', 380, 600, 140), b: ('s', 1540, 600, 140)}
     layout(tin, dict(L))
     for i in (a, b): mood(tin, i, 'angry')
@@ -725,7 +763,7 @@ def final(out):
     for i, (lid, q, vid, vw, sa, sb) in enumerate(A):
         t1 = T(A[i + 1][0]) - 0.1 if i + 1 < len(A) else T('f1') - 0.1
         el('badge', T(lid), t1, text=f'ASALTO {i + 1}: {q}', small=True)
-        tv = KW(vid, vw) if vw else T(vid)
+        tv = (KW(vid, vw, -1) if vw == 'asalto' else KW(vid, vw)) if vw else T(vid)
         pts.append((tv, sa, sb))
     el('badge', T('f1'), tout, text='¡EMPATE EN LA FINAL!')
     el('score', T('d6a1'), tout, pts=pts, a=a, b=b)
@@ -801,8 +839,9 @@ def frame(t):
     img = render_map(t, cam)
     d = ImageDraw.Draw(img)
     dk = in_duel(t)
-    if dk > 0:
-        ov = Image.new('RGBA', (W, H), (8, 12, 20, int(165 * dk))); img.paste(ov, (0, 0), ov)
+    dq = duel_now(t)
+    if dk > 0 and dq:
+        duel_bg(img, t, dk, dq[0], dq[1], dq[2])
     snow(img, t)
     # elementos de fondo
     for e in EL:
@@ -814,16 +853,14 @@ def frame(t):
     for e in EL:
         if e['kind'] == 'race' and e['t0'] <= t <= e['t1'] + 0.3:
             race(img, t, e, cam)
-        if e['kind'] == 'ladder' and t >= e['t0']:
-            ladder(img, t, 1 - dk)
+        pass
         if e['kind'] == 'wheel' and e['t0'] <= t <= e['t1'] + 0.4:
             wheel(img, t, e)
         if e['kind'] == 'vs' and e['t0'] <= t <= e['t1'] + 0.3:
             k = pop_k(t, e['t0'], e['t1'])
             fn, w, h = text_box('VS', 90, YEL, INK, pad=(30, 6), r=30)
             scaled(img, 960, e.get('y', 430), k, fn, w, h)
-        if e['kind'] == 'score' and e['t0'] <= t <= e['t1'] + 0.3:
-            score(img, t, e)
+        pass
         if e['kind'] == 'argflag' and t >= e['t0']:
             argflag(img, t, e, cam)
     # bolitas
@@ -833,6 +870,7 @@ def frame(t):
     bench = bench_list(t)
     bset = {iso for _, iso in bench}
     shout_iso = [s for s in SHOUT if s[0] <= t <= s[1]]
+    mpos = {}
     for iso, (x, y, R) in sorted(pos.items(), key=lambda kv: kv[1][2]):
         if iso in bset or R < 4: continue
         if dk > 0.5 and R < 60:  # en el duelo solo se ven los duelistas
@@ -844,10 +882,19 @@ def frame(t):
             look = (0.2 * math.sin(t * 1.3), 0.15)
         talk = env_at(t) if iso == talker else 0
         iced = ease((t - FREEZE_T[0]) / 0.5) if (t >= FREEZE_T[0] and iso not in ('ANT', 'TRA', 'USA', 'RUS')) else 0
-        draw_ball(img, x, y, R, iso, t, look=look, talk=talk, mood=mood_at(iso, t), iced=iced, blink_off=hash(iso) % 37 / 10)
+        mdx, mdy, msx, msy, mrot = ball_motion(iso, t, R, talk) if iced <= 0 else (0, 0, 1, 1, 0)
+        mpos[iso] = (x + mdx, y + mdy, R)
+        draw_ball(img, x + mdx, y + mdy, R, iso, t, look=look, talk=talk, mood=mood_at(iso, t), iced=iced, blink_off=hash(iso) % 37 / 10, sx=msx, sy=msy, rot=mrot)
+    bursts(img, t, mpos)
+    img = apply_cam(img, t)
     # grada
     if bench:
         draw_bench(img, t, bench, talker)
+    for e in EL:
+        if e['kind'] == 'ladder' and t >= e['t0']:
+            ladder(img, t, 1 - dk)
+        if e['kind'] == 'score' and e['t0'] <= t <= e['t1'] + 0.3:
+            score(img, t, e)
     # elementos de primer plano
     for e in EL:
         k = e['kind']
@@ -886,6 +933,8 @@ def frame(t):
             for s0, s1, iso in shout_iso:
                 if iso == talker: bx, by, bR = bench_pos(t, talker, bench)
             if bR > 8: bubble(img, t, line, bx, by, bR)
+    wipe(img, t)
+    flash(img, t)
     return img
 
 def snow(img, t):
@@ -1133,26 +1182,34 @@ def photo_img(key):
     return _photo[key]
 
 def photo(img, t, e):
-    k = pop_k(t, e['t0'], e['t1'], 0.4, 0.3)
+    if t < e['t0'] or t > e['t1'] + 0.35: return
     im = photo_img(e['key'])
-    if im is None or k <= 0: return
+    if im is None: return
     mw, mh = 560, 400
     s = min(mw / im.width, mh / im.height)
     pw, ph = int(im.width * s), int(im.height * s)
-    pim = im.resize((pw, ph), Image.LANCZOS)
+    # Ken Burns: acercamiento lento dentro del marco
+    z = 1 + 0.12 * ease((t - e['t0']) / max(2.0, e['t1'] - e['t0'] + 0.3))
+    cw, ch = im.width / z, im.height / z
+    ofx = (im.width - cw) * (0.5 + 0.3 * math.sin(hash(e['key']) % 5)); ofy = (im.height - ch) * 0.4
+    pim = im.resize((pw, ph), Image.BILINEAR, box=(ofx, ofy, ofx + cw, ofy + ch))
     W2, H2 = pw + 40, ph + 100
-    def fn(lay):
-        shadow_rr(lay, (10, 10, 10 + W2, 10 + H2), WHITE, r=14, border=INK, bw=4)
-        lay.paste(pim, (30, 30))
-        dd = ImageDraw.Draw(lay)
-        f = font(28)
-        while f.getlength(e['cap']) > W2 - 30 and f.size > 16: f = font(f.size - 1)
-        dd.text((10 + W2 / 2, 30 + ph + 36), e['cap'], font=f, fill=INK, anchor='mm')
-    tilt = math.sin(hash(e['key']) % 7) * 2.5
-    lay = Image.new('RGBA', (W2 + 40, H2 + 40), (0, 0, 0, 0)); fn(lay)
+    lay = Image.new('RGBA', (W2 + 40, H2 + 40), (0, 0, 0, 0))
+    shadow_rr(lay, (10, 10, 10 + W2, 10 + H2), WHITE, r=14, border=INK, bw=4)
+    lay.paste(pim, (30, 30))
+    dd = ImageDraw.Draw(lay)
+    f = font(28)
+    while f.getlength(e['cap']) > W2 - 30 and f.size > 16: f = font(f.size - 1)
+    dd.text((10 + W2 / 2, 30 + ph + 36), e['cap'], font=f, fill=INK, anchor='mm')
+    # entrada: sube girando desde abajo; salida: cae
+    ki = eout((t - e['t0']) / 0.45); bi = back((t - e['t0']) / 0.45)
+    ko = ease((t - e['t1']) / 0.35) if t > e['t1'] else 0
+    tilt = math.sin(hash(e['key']) % 7) * 3 + (1 - ki) * 14 - ko * 10 + 1.2 * math.sin(t * 1.1)
+    sc = (0.6 + 0.4 * bi) * (1 - 0.3 * ko)
     lay = lay.rotate(tilt, expand=True, resample=Image.BICUBIC)
-    if abs(k - 1) > 0.01: lay = lay.resize((max(1, int(lay.width * k)), max(1, int(lay.height * k))), Image.BILINEAR)
-    img.paste(lay, (int(960 - lay.width / 2), int(560 - lay.height / 2)), lay)
+    lay = lay.resize((max(1, int(lay.width * sc)), max(1, int(lay.height * sc))), Image.BILINEAR)
+    cy = 560 + (1 - ki) * 600 + ko * 700
+    img.paste(lay, (int(960 - lay.width / 2), int(cy - lay.height / 2)), lay)
 
 def endcard(img, t, e):
     k = clamp((t - e['t0']) / 0.4)
@@ -1293,11 +1350,235 @@ def bubble(img, t, line, x, y, R):
         lay = lay.resize((max(1, int(lay.width * k)), max(1, int(lay.height * k))), Image.BILINEAR)
     img.paste(lay, (int(bx - ox + (bw + 30) * (1 - k) / 2), int(by - oy + (bh + 70) * (1 - k) / 2)), lay)
 
+# ---------------------------------------------------------------- efectos (dinamismo)
+DCOL = dict(COL); DCOL['NZL'] = (52, 52, 64)
+IMP_PRE = []
+IMP = []   # impactos: dict(t, kind, s, iso, other, x, y)
+WIPES = [] # (t_mid, colA, colB)
+
+def build_fx():
+    for tin, tout, a, b in DUELAB:
+        WIPES.append((tin + 0.15, DCOL[a], DCOL[b]))
+        WIPES.append((tout - 0.1, DCOL[a], DCOL[b]))
+    for e in EL:
+        k = e['kind']
+        if k == 'score':
+            pa = pb = 0
+            for tv, sa, sb in e['pts']:
+                if (sa, sb) == (pa, pb): continue
+                w, l = (e['a'], e['b']) if sa > pa else (e['b'], e['a'])
+                IMP.append(dict(t=tv, kind='point', s=1.0, iso=w, other=l)); pa, pb = sa, sb
+        elif k == 'banner': IMP.append(dict(t=e['t0'], kind='win', s=1.3, iso=e['text']))
+        elif k == 'vs': IMP.append(dict(t=e['t0'], kind='vs', s=0.8))
+        elif k == 'photo': IMP.append(dict(t=e['t0'], kind='photo', s=0.35))
+        elif k == 'badge' and e.get('small'): IMP.append(dict(t=e['t0'], kind='clash', s=0.6))
+        elif k in ('card', 'pill', 'rules'): IMP.append(dict(t=e['t0'], kind='soft', s=0.3))
+        elif k == 'stat': IMP.append(dict(t=e['t0'], kind='hop', s=0, iso=e['iso'])); IMP.append(dict(t=e['t0'], kind='soft', s=0.2))
+        elif k == 'treaty': IMP.extend(dict(t=r[0], kind='soft', s=0.35) for r in e['rows'])
+        elif k == 'title': IMP.extend([dict(t=e['t_l1'], kind='soft', s=0.5), dict(t=e['t_l2'], kind='vs', s=0.9)])
+    for t0, dur, s, o in CONQ: IMP.append(dict(t=t0, kind='conq', s=0.5, iso=o))
+    # saltito cuando el narrador nombra a un país
+    KEYS = {'FRA': ('franc',), 'NZL': ('zeland', 'neozel'), 'AUS': ('australia',), 'NOR': ('norueg', 'amundsen'),
+            'GBR': ('reino', 'britanic', 'scot'), 'CHL': ('chile', 'pardo'), 'ARG': ('argentin',), 'RUS': ('rusia', 'ruso'), 'USA': ('estados',)}
+    lasth = {}
+    for l in TL['lines']:
+        if l['sp'] != 'N': continue
+        for w in l['words']:
+            for iso, ks in KEYS.items():
+                if any(w['n'].startswith(k) for k in ks) and w['s'] - lasth.get(iso, -9) > 1.2:
+                    IMP.append(dict(t=w['s'], kind='hop', s=0, iso=iso)); lasth[iso] = w['s']
+    IMP.append(dict(t=T('c_TRA') - 0.15, kind='slam', s=2.0))
+    IMP.append(dict(t=FREEZE_T[0], kind='freeze', s=1.4))
+    for f0, f1 in FROST: IMP.append(dict(t=f0, kind='freeze', s=0.9))
+    for p in POPS: IMP.append(dict(t=p, kind='soft', s=0.25))
+    IMP.extend(IMP_PRE)
+    IMP.sort(key=lambda d: d['t'])
+
+def duel_now(t):
+    for tin, tout, a, b in DUELAB:
+        if tin - 0.01 <= t <= tout + 0.5: return a, b, tin, tout
+    return None
+
+def cam_fx(t):
+    """zoom y desplazamiento global de la 'cámara de mano'"""
+    z = 1.0 + 0.022 * (0.5 - 0.5 * math.cos(t * 0.42))
+    dq = duel_now(t)
+    if dq:   # empuje lento dentro de cada asalto
+        last = dq[2]
+        for e in IMP:
+            if e['kind'] == 'clash' and dq[2] <= e['t'] <= t: last = e['t']
+        z += 0.035 * ease((t - last) / 9.0)
+    ox = 6 * math.sin(t * 0.31) ; oy = 4 * math.sin(t * 0.23 + 1)
+    for e in IMP:
+        dt = t - e['t']
+        if dt < 0: break
+        if dt > 0.9: continue
+        s = e['s']
+        z += 0.045 * s * math.sin(math.pi * clamp(dt / 0.35)) * (1 if dt < 0.35 else 0)
+        if e['kind'] in ('point', 'win', 'vs', 'slam', 'freeze', 'conq', 'clash'):
+            a = 16 * s * math.exp(-dt / 0.13)
+            ox += a * math.sin(dt * 71 + e['t']); oy += a * math.cos(dt * 57 + e['t'] * 2)
+    return min(z, 1.12), ox, oy
+
+def apply_cam(img, t):
+    z, ox, oy = cam_fx(t)
+    if abs(z - 1) < 0.002 and abs(ox) < 0.5 and abs(oy) < 0.5: return img
+    # margen para el desplazamiento
+    z = max(z, 1 + (max(abs(ox), abs(oy)) * 2 + 2) / H)
+    a = 1 / z
+    return img.transform((W, H), Image.AFFINE, (a, 0, W / 2 - W / 2 * a - ox * a, 0, a, H / 2 - H / 2 * a - oy * a), resample=Image.BILINEAR)
+
+# fondo animado de duelo: mitad con el color de cada país, rayos que giran y líneas de velocidad
+_DG = None
+def _dgrid():
+    global _DG
+    if _DG is None:
+        w, h = 480, 270
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+        ang = np.arctan2(yy - h * 0.55, xx - w / 2)
+        rad = np.hypot(xx - w / 2, yy - h * 0.55) / (w / 2)
+        side = (xx - w / 2) + (yy - h / 2) * 0.18   # divisoria inclinada
+        _DG = (xx, yy, ang, rad, side)
+    return _DG
+
+def duel_bg(img, t, dk, a, b, tin):
+    xx, yy, ang, rad, side = _dgrid()
+    ca = np.array(DCOL[a], np.float32); cb = np.array(DCOL[b], np.float32)
+    dark = np.array((10, 14, 22), np.float32)
+    left = np.clip(0.5 - side / 3.0, 0, 1)[..., None]
+    base = (ca * 0.5 + dark * 0.5) * left + (cb * 0.5 + dark * 0.5) * (1 - left)
+    rays = (np.sin(ang * 14 + t * 0.5) > 0.35).astype(np.float32) * np.clip(rad * 1.2, 0, 1)
+    stripes = ((xx * 0.7 + yy * 0.7 - t * 160) % 46 < 5).astype(np.float32) * 0.5
+    lift = (rays * 0.22 + stripes * 0.08)[..., None]
+    arr = base * (1 - lift) + (base * 1.9 + 25) * lift
+    vign = np.clip(1.05 - 0.45 * rad, 0.4, 1)[..., None]
+    arr = arr * vign
+    # filo blanco de la divisoria
+    edge = np.exp(-(side ** 2) / 6.0)[..., None] * clamp((t - tin) / 0.5)
+    arr = arr * (1 - edge) + 255 * edge
+    bg = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)
+    if dk >= 0.999: img.paste(bg)
+    else: img.paste(Image.blend(img, bg, dk))
+
+def wipe(img, t):
+    for tm, ca, cb in WIPES:
+        dt = t - tm
+        if abs(dt) > 0.3: continue
+        k0 = ease((dt + 0.3) / 0.3); k1 = ease(dt / 0.3) if dt > 0 else 0
+        sl = 380
+        x_front = lerp(-sl, W + sl, k0); x_back = lerp(-sl, W + sl, k1)
+        d = ImageDraw.Draw(img)
+        for f0, f1, col in ((0, 0.42, ca), (0.42, 0.5, WHITE), (0.5, 0.58, YEL), (0.58, 1, cb)):
+            xa = lerp(x_back, x_front, f0); xb = lerp(x_back, x_front, f1)
+            d.polygon([(xa + sl / 2, 0), (xb + sl / 2, 0), (xb - sl / 2, H), (xa - sl / 2, H)], fill=col)
+
+def flash(img, t):
+    a = 0.0; col = WHITE
+    for e in IMP:
+        dt = t - e['t']
+        if dt < 0: break
+        if dt > 0.35: continue
+        if e['kind'] in ('point', 'win', 'slam', 'freeze', 'vs'):
+            s = {'point': 0.28, 'win': 0.4, 'slam': 0.75, 'freeze': 0.55, 'vs': 0.25}[e['kind']] * min(1, e['s'])
+            v = s * (1 - eout(dt / 0.3))
+            if v > a: a = v; col = (210, 240, 255) if e['kind'] == 'freeze' else WHITE
+    if a > 0.01:
+        img.paste(Image.blend(img, Image.new('RGB', (W, H), col), a))
+
+def _star(cx, cy, r, rot):
+    pts = []
+    for i in range(10):
+        rr = r if i % 2 == 0 else r * 0.45
+        a = rot + i * math.pi / 5
+        pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+    return pts
+
+def bursts(img, t, pos):
+    d = ImageDraw.Draw(img)
+    for e in IMP:
+        dt = t - e['t']
+        if dt < 0: break
+        if dt > 1.3 or e['kind'] not in ('point', 'win', 'clash', 'slam'): continue
+        rnd = random.Random(int(e['t'] * 1000))
+        if e['kind'] == 'clash':
+            cx, cy = 960, 600; n = 14; cols = [YEL, WHITE, (255, 150, 40)]
+        elif e['kind'] == 'slam':
+            cx, cy = 1560, 520; n = 30; cols = [WHITE, (200, 230, 255), YEL]
+        else:
+            iso = e.get('iso')
+            if e['kind'] == 'win':
+                iso = next((k for k, v in NAME.items() if v in e['iso']), None)
+            if iso not in pos: continue
+            cx, cy = pos[iso][0], pos[iso][1]
+            n = 22 if e['kind'] == 'point' else 46
+            fl = DCOL.get(iso, YEL)
+            cols = [YEL, WHITE, tuple(min(255, int(c * 1.3) + 30) for c in fl)]
+        for i in range(n):
+            ang = rnd.uniform(0, 2 * math.pi); sp = rnd.uniform(450, 1150) * (1.3 if e['kind'] == 'win' else 1)
+            life = rnd.uniform(0.7, 1.25)
+            if dt > life: continue
+            x = cx + math.cos(ang) * sp * dt * (1 - dt / (2 * life)); y = cy + math.sin(ang) * sp * dt * (1 - dt / (2 * life)) + 700 * dt * dt
+            r = rnd.uniform(9, 20) * (1 - dt / life)
+            col = cols[i % len(cols)]
+            if i % 3 == 0:
+                d.polygon(_star(x, y, r * 1.4, dt * 6 + i), fill=col, outline=INK)
+            elif i % 3 == 1:
+                a2 = dt * 9 + i; c, s_ = math.cos(a2) * r, math.sin(a2) * r * 0.5
+                d.polygon([(x - c, y - s_), (x + s_, y - c * 0.5), (x + c, y + s_), (x - s_, y + c * 0.5)], fill=col)
+            else:
+                d.ellipse((x - r * 0.6, y - r * 0.6, x + r * 0.6, y + r * 0.6), fill=col)
+        if e['kind'] == 'clash' and dt < 0.4:   # destello de choque
+            k = dt / 0.4; rr = 40 + 200 * eout(k)
+            for j in range(16):
+                a = j * math.pi / 8 + 0.2
+                r0, r1 = rr * 0.55, rr * (1.0 + 0.35 * (j % 2))
+                d.line((cx + r0 * math.cos(a), cy + r0 * math.sin(a), cx + r1 * math.cos(a), cy + r1 * math.sin(a)), fill=YEL if j % 2 else WHITE, width=max(1, int(12 * (1 - k))))
+            cr = 70 * (1 - k)
+            if cr > 2: d.ellipse((cx - cr, cy - cr, cx + cr, cy + cr), fill=WHITE)
+
+def ball_motion(iso, t, R, talk):
+    """(dx, dy, sx, sy, rot) para dar vida a cada bolita"""
+    ph = (hash(iso) % 97) / 15.0
+    bob = math.sin(t * 2.6 + ph)
+    dx = 0.0; dy = -abs(bob) * R * 0.05; sx = 1 + 0.025 * bob; sy = 1 - 0.025 * bob; rot = 4 * math.sin(t * 1.3 + ph)
+    if talk > 0:
+        sy += 0.08 * talk; sx -= 0.05 * talk; dy -= R * 0.07 * talk
+    dq = duel_now(t)
+    for e in IMP:
+        dt = t - e['t']
+        if dt < -0.1: break
+        if dt > 1.2: continue
+        k = e['kind']
+        if k == 'point' and e['iso'] == iso and dt < 0.75:
+            q = dt / 0.75; h = math.sin(math.pi * min(1, q / 0.8)) if q < 0.8 else 0
+            dy -= R * 0.75 * h
+            if q < 0.8: sy *= 1 + 0.12 * h; sx *= 1 - 0.08 * h
+            else: s_ = math.sin(math.pi * (q - 0.8) / 0.2); sy *= 1 - 0.18 * s_; sx *= 1 + 0.16 * s_
+            rot += 360 * ease(q / 0.8) if q < 0.8 else 0
+        elif k == 'point' and e.get('other') == iso and dt < 0.7:
+            q = dt / 0.7; dx += math.sin(dt * 55) * R * 0.12 * (1 - q); rot += 10 * math.sin(dt * 40) * (1 - q)
+            sy *= 1 - 0.1 * math.sin(math.pi * q)
+        elif k == 'clash' and dq and iso in dq[:2] and -0.1 <= dt < 0.45:
+            q = clamp((dt + 0.1) / 0.55); side = 1 if iso == dq[0] else -1
+            dx += side * 230 * math.sin(math.pi * q) ** 2
+            rot += side * 14 * math.sin(math.pi * q)
+        elif k == 'vs' and dq and iso in dq[:2] and 0 <= dt < 0.6:
+            q = dt / 0.6; s_ = math.sin(math.pi * q); sy *= 1 - 0.15 * s_; sx *= 1 + 0.15 * s_
+        elif k == 'win' and NAME.get(iso, '#') in e['iso'] and dt < 1.0:
+            q = dt / 1.0; dy -= R * 0.9 * math.sin(math.pi * q); rot += 720 * ease(q); sx *= 1 + 0.15 * math.sin(math.pi * q); sy = sx
+        elif k == 'hop' and e['iso'] == iso and dt < 0.42:
+            q = dt / 0.42; h = math.sin(math.pi * q)
+            dy -= R * 0.28 * h; sy *= 1 + 0.07 * h; sx *= 1 - 0.05 * h
+        elif k == 'conq' and e.get('iso') == iso and dt < 0.4:
+            s_ = math.sin(math.pi * dt / 0.4); sx *= 1 + 0.15 * s_; sy *= 1 - 0.12 * s_
+    return dx, dy, sx, sy, rot
+
 # ---------------------------------------------------------------- ajustes tras construir
 build()
 # ocultar porciones de la península entre el gancho y la tarta
 def _fix_show():
     pass
+build_fx()
 LAY.sort(key=lambda x: x[0]); MOOD.sort(key=lambda x: x[0]); CAMK.sort(key=lambda x: x[0]); LADDER.sort(key=lambda x: x[0])
 _orig_ds = draw_sectors
 def draw_sectors(arr, land_a, cam, t):
@@ -1352,7 +1633,7 @@ def main():
             p.stdin.write(frame(fi / FPS).convert('RGB').tobytes())
         p.stdin.close(); p.wait()
     elif mode == 'events':
-        json.dump(dict(pops=all_pops(), ticks=wheel_ticks(), freeze=FREEZE_T[0], total=TOTAL), open(sys.argv[2], 'w'))
+        json.dump(dict(wipes=[w[0] for w in WIPES], hits=[[e['t'], e['kind']] for e in IMP if e['kind'] in ('point', 'win', 'slam', 'clash', 'vs')], pops=all_pops(), ticks=wheel_ticks(), freeze=FREEZE_T[0], total=TOTAL), open(sys.argv[2], 'w'))
         print('ok')
 
 if __name__ == '__main__':
