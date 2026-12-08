@@ -1,12 +1,23 @@
 name: fotos
-on: {workflow_dispatch: {}}
+on:
+  workflow_dispatch:
+    inputs:
+      modo: {description: 'cand o cut', default: 'cand'}
 permissions: {contents: write}
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - run: python3 fotos/fotos.py
+      - if: inputs.modo == 'cut'
+        run: pip install -q "rembg[cpu]" pillow
+      - if: hashFiles('productos/fotos_productos.py') != ''
+        env: {MAXC: '4'}
+        run: python3 productos/fotos_productos.py ${{ inputs.modo }}
+      - if: hashFiles('productos/fotos_productos.py') == ''
+        run: python3 fotos/fotos.py
       - run: |
           git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
-          git checkout --orphan datos-fotos && git rm -rf . -q && cp /tmp/fotos/* . && git add -A && git commit -qm fotos && git push -q -f origin HEAD:datos-fotos
+          B=datos-fotos; [ -f productos/fotos_productos.py ] && B=datos-prod-${{ inputs.modo }}
+          git checkout --orphan $B && git rm -rf . -q && cp -r /tmp/res/* /tmp/fotos/* . 2>/dev/null; git add -A && git commit -qm fotos && git push -q -f origin HEAD:$B
