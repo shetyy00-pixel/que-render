@@ -2,10 +2,13 @@
 # cut:  recorta el fondo de las elegidas (elegidas.json: clave -> nombre de archivo de Commons) con rembg.
 import json, sys, urllib.request, urllib.error, urllib.parse, os, re, time
 UA = {'User-Agent': 'que-render-fotos/1.0 (github actions)'}
+T0 = time.time()
 def get(url):
+    print(f'{time.time()-T0:6.1f}s GET', url[:150], flush=True)
     for k in range(6):
         try: return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
         except urllib.error.HTTPError as e:
+            print('  HTTP', e.code, e.headers.get('retry-after'), flush=True)
             if e.code not in (429, 503) or k == 2: raise
             time.sleep(5 * (k + 1))
 def api(host, **p):
@@ -35,7 +38,7 @@ if mode == 'cand':
             except Exception as e: print('ERR search', key, e)
             time.sleep(1)
         n = 0
-        for fn in files[:9]:
+        for fn in files[:6]:
             try:
                 ii, m = info(fn, 500)
                 ext = os.path.splitext(ii['thumburl'].split('?')[0])[1].lower() or '.jpg'

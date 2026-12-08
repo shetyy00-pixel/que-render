@@ -15,7 +15,7 @@ jobs:
       - if: inputs.urls == 'cut'
         run: pip install -q "rembg[cpu]" pillow
       - env: {MODE: '${{ inputs.urls }}'}
-        run: python3 animales/fotos_animales.py "$MODE" 2>&1 | tee /tmp/res_log.txt; mkdir -p /tmp/res; cp /tmp/res_log.txt /tmp/res/log.txt
+        run: timeout 1500 python3 -u animales/fotos_animales.py "$MODE" 2>&1 | tee /tmp/res_log.txt; mkdir -p /tmp/res; cp /tmp/res_log.txt /tmp/res/log.txt
       - env: {TAG: '${{ inputs.tag }}'}
         run: |
           git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
