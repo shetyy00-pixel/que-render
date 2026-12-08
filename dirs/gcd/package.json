@@ -1,0 +1,38 @@
+{
+  "name": "geo-cinematic-documentary",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "5.2.8",
+    "@fontsource/barlow-condensed": "5.2.8",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/montserrat": "5.2.8",
+    "@react-three/fiber": "9.4.0",
+    "@remotion/cli": "4.0.547",
+    "@remotion/media-utils": "4.0.547",
+    "@remotion/three": "4.0.547",
+    "@remotion/transitions": "4.0.547",
+    "@turf/turf": "7.2.0",
+    "d3-geo": "3.1.1",
+    "flag-icons": "7.5.0",
+    "lucide-static": "1.83.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.547",
+    "three": "0.181.0",
+    "topojson-client": "3.1.0"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "3.1.0",
+    "@types/react": "19.2.2",
+    "@types/three": "0.181.0",
+    "@types/topojson-client": "3.1.5",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  }
+}

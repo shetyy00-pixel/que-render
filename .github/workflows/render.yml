@@ -43,7 +43,7 @@ jobs:
         run: |
           if [ -f dirs/qt/tools/ee.py ] && grep -q '^FLAT' dirs/qt/tools/ee.py; then
             echo "key=qtmap-$(cat dirs/qt/tools/ee.py dirs/qt/tools/build_map.py | sha1sum | cut -c1-12)" >> "$GITHUB_OUTPUT"
-          else echo "key=qtmap-v1" >> "$GITHUB_OUTPUT"; fi
+          else echo "key=qtmap-flat-v2" >> "$GITHUB_OUTPUT"; fi
       - id: c
         uses: actions/cache/restore@v4
         with: {path: qtmap, key: '${{ steps.k.outputs.key }}', lookup-only: true}

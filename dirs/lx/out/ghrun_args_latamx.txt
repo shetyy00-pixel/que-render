@@ -1,0 +1,1 @@
+48174631019 27073 out/audio.wav out/latam_final.mp4 20 latamx-1208-2204 /home/claude/lx 60 lx,qt,gcd tools/render_lx.py 2
