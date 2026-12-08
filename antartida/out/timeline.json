@@ -1,0 +1,9747 @@
+{
+"total": 520.444,
+"lines": [
+{
+"n": 1,
+"sp": "N",
+"text": "Hay un continente más grande que Europa… y no es de nadie.",
+"say": "Hay un continente más grande que Europa… y no es de nadie.",
+"s": 0.0,
+"e": 2.746,
+"words": [
+{
+"w": "Hay",
+"n": "hay",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "un",
+"n": "un",
+"s": 0.16,
+"e": 0.22
+},
+{
+"w": "continente",
+"n": "continente",
+"s": 0.22,
+"e": 0.76
+},
+{
+"w": "más",
+"n": "mas",
+"s": 0.76,
+"e": 1.04
+},
+{
+"w": "grande",
+"n": "grande",
+"s": 1.04,
+"e": 1.38
+},
+{
+"w": "que",
+"n": "que",
+"s": 1.38,
+"e": 1.56
+},
+{
+"w": "Europa",
+"n": "europa",
+"s": 1.56,
+"e": 1.86
+},
+{
+"w": "y",
+"n": "y",
+"s": 1.86,
+"e": 2.18
+},
+{
+"w": "no",
+"n": "no",
+"s": 2.18,
+"e": 2.34
+},
+{
+"w": "es",
+"n": "es",
+"s": 2.34,
+"e": 2.44
+},
+{
+"w": "de",
+"n": "de",
+"s": 2.44,
+"e": 2.52
+},
+{
+"w": "nadie.",
+"n": "nadie",
+"s": 2.52,
+"e": 2.72
+}
+]
+},
+{
+"n": 2,
+"sp": "N",
+"text": "Siete países dicen que es suyo. Y tres de ellos reclaman exactamente el mismo trozo.",
+"say": "Siete países dicen que es suyo. Y tres de ellos reclaman exactamente el mismo trozo.",
+"s": 3.026,
+"e": 7.847,
+"words": [
+{
+"w": "Siete",
+"n": "siete",
+"s": 3.026,
+"e": 3.286
+},
+{
+"w": "países",
+"n": "paises",
+"s": 3.286,
+"e": 3.666
+},
+{
+"w": "dicen",
+"n": "dicen",
+"s": 3.666,
+"e": 4.086
+},
+{
+"w": "que",
+"n": "que",
+"s": 4.086,
+"e": 4.366
+},
+{
+"w": "es",
+"n": "es",
+"s": 4.366,
+"e": 4.466
+},
+{
+"w": "suyo.",
+"n": "suyo",
+"s": 4.466,
+"e": 4.846
+},
+{
+"w": "Y",
+"n": "y",
+"s": 5.206,
+"e": 5.246
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 5.246,
+"e": 5.426
+},
+{
+"w": "de",
+"n": "de",
+"s": 5.426,
+"e": 5.586
+},
+{
+"w": "ellos",
+"n": "ellos",
+"s": 5.586,
+"e": 5.866
+},
+{
+"w": "reclaman",
+"n": "reclaman",
+"s": 5.866,
+"e": 6.446
+},
+{
+"w": "exactamente",
+"n": "exactamente",
+"s": 6.446,
+"e": 6.906
+},
+{
+"w": "el",
+"n": "el",
+"s": 6.906,
+"e": 7.266
+},
+{
+"w": "mismo",
+"n": "mismo",
+"s": 7.266,
+"e": 7.546
+},
+{
+"w": "trozo.",
+"n": "trozo",
+"s": 7.546,
+"e": 7.826
+}
+]
+},
+{
+"n": 3,
+"sp": "N",
+"text": "Y ojo, porque hay una fecha marcada en rojo en el calendario: 2048.",
+"say": "Y ojo, porque hay una fecha marcada en rojo en el calendario: dos mil cuarenta y ocho.",
+"s": 8.127,
+"e": 12.653,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 8.127,
+"e": 8.287
+},
+{
+"w": "ojo,",
+"n": "ojo",
+"s": 8.287,
+"e": 8.567
+},
+{
+"w": "porque",
+"n": "porque",
+"s": 8.767,
+"e": 8.787
+},
+{
+"w": "hay",
+"n": "hay",
+"s": 8.787,
+"e": 8.967
+},
+{
+"w": "una",
+"n": "una",
+"s": 8.967,
+"e": 9.107
+},
+{
+"w": "fecha",
+"n": "fecha",
+"s": 9.107,
+"e": 9.427
+},
+{
+"w": "marcada",
+"n": "marcada",
+"s": 9.427,
+"e": 9.847
+},
+{
+"w": "en",
+"n": "en",
+"s": 9.847,
+"e": 10.007
+},
+{
+"w": "rojo",
+"n": "rojo",
+"s": 10.007,
+"e": 10.267
+},
+{
+"w": "en",
+"n": "en",
+"s": 10.267,
+"e": 10.407
+},
+{
+"w": "el",
+"n": "el",
+"s": 10.407,
+"e": 10.467
+},
+{
+"w": "calendario,",
+"n": "calendario",
+"s": 10.467,
+"e": 11.127
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 11.427,
+"e": 11.587
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 11.587,
+"e": 11.807
+},
+{
+"w": "cuarenta",
+"n": "cuarenta",
+"s": 11.807,
+"e": 12.327
+},
+{
+"w": "y",
+"n": "y",
+"s": 12.327,
+"e": 12.447
+},
+{
+"w": "ocho.",
+"n": "ocho",
+"s": 12.447,
+"e": 12.627
+}
+]
+},
+{
+"n": 4,
+"sp": "N",
+"text": "Hoy vamos a encerrar a los siete a discutir… y solo uno se llevará la Antártida entera. ¡Empezamos!",
+"say": "Hoy vamos a encerrar a los siete a discutir… y solo uno se llevará la Antártida entera. ¡Empezamos!",
+"s": 12.933,
+"e": 18.031,
+"words": [
+{
+"w": "Hoy",
+"n": "hoy",
+"s": 12.933,
+"e": 13.133
+},
+{
+"w": "vamos",
+"n": "vamos",
+"s": 13.133,
+"e": 13.413
+},
+{
+"w": "a",
+"n": "a",
+"s": 13.413,
+"e": 13.573
+},
+{
+"w": "encerrar",
+"n": "encerrar",
+"s": 13.573,
+"e": 13.933
+},
+{
+"w": "a",
+"n": "a",
+"s": 13.933,
+"e": 14.113
+},
+{
+"w": "los",
+"n": "los",
+"s": 14.113,
+"e": 14.153
+},
+{
+"w": "siete",
+"n": "siete",
+"s": 14.153,
+"e": 14.333
+},
+{
+"w": "a",
+"n": "a",
+"s": 14.333,
+"e": 14.573
+},
+{
+"w": "discutir",
+"n": "discutir",
+"s": 14.573,
+"e": 15.073
+},
+{
+"w": "y",
+"n": "y",
+"s": 15.073,
+"e": 15.293
+},
+{
+"w": "solo",
+"n": "solo",
+"s": 15.293,
+"e": 15.473
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 15.473,
+"e": 15.793
+},
+{
+"w": "se",
+"n": "se",
+"s": 15.793,
+"e": 15.933
+},
+{
+"w": "llevará",
+"n": "llevara",
+"s": 15.933,
+"e": 16.273
+},
+{
+"w": "la",
+"n": "la",
+"s": 16.273,
+"e": 16.393
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 16.393,
+"e": 16.813
+},
+{
+"w": "entera.",
+"n": "entera",
+"s": 16.813,
+"e": 17.353
+},
+{
+"w": "¡Empezamos!",
+"n": "empezamos",
+"s": 17.553,
+"e": 17.993
+}
+]
+},
+{
+"n": 5,
+"sp": "N",
+"text": "La Antártida mide unos catorce millones de kilómetros cuadrados, casi una vez y media Europa. Y el noventa y ocho por ciento… es hielo.",
+"say": "La Antártida mide unos catorce millones de kilómetros cuadrados, casi una vez y media Europa. Y el noventa y ocho por ciento… es hielo.",
+"s": 18.781,
+"e": 26.207,
+"words": [
+{
+"w": "La",
+"n": "la",
+"s": 18.781,
+"e": 18.941
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 18.941,
+"e": 19.341
+},
+{
+"w": "mide",
+"n": "mide",
+"s": 19.341,
+"e": 19.621
+},
+{
+"w": "unos",
+"n": "unos",
+"s": 19.621,
+"e": 19.921
+},
+{
+"w": "catorce",
+"n": "catorce",
+"s": 19.921,
+"e": 20.401
+},
+{
+"w": "millones",
+"n": "millones",
+"s": 20.401,
+"e": 20.741
+},
+{
+"w": "de",
+"n": "de",
+"s": 20.741,
+"e": 20.941
+},
+{
+"w": "kilómetros",
+"n": "kilometros",
+"s": 20.941,
+"e": 21.401
+},
+{
+"w": "cuadrados,",
+"n": "cuadrados",
+"s": 21.401,
+"e": 22.081
+},
+{
+"w": "casi",
+"n": "casi",
+"s": 22.241,
+"e": 22.461
+},
+{
+"w": "una",
+"n": "una",
+"s": 22.461,
+"e": 22.681
+},
+{
+"w": "vez",
+"n": "vez",
+"s": 22.681,
+"e": 22.881
+},
+{
+"w": "y",
+"n": "y",
+"s": 22.881,
+"e": 23.061
+},
+{
+"w": "media",
+"n": "media",
+"s": 23.061,
+"e": 23.301
+},
+{
+"w": "Europa.",
+"n": "europa",
+"s": 23.301,
+"e": 23.801
+},
+{
+"w": "Y",
+"n": "y",
+"s": 24.221,
+"e": 24.321
+},
+{
+"w": "el",
+"n": "el",
+"s": 24.321,
+"e": 24.361
+},
+{
+"w": "noventa",
+"n": "noventa",
+"s": 24.361,
+"e": 24.841
+},
+{
+"w": "y",
+"n": "y",
+"s": 24.841,
+"e": 24.961
+},
+{
+"w": "ocho",
+"n": "ocho",
+"s": 24.961,
+"e": 25.261
+},
+{
+"w": "por",
+"n": "por",
+"s": 25.261,
+"e": 25.461
+},
+{
+"w": "ciento",
+"n": "ciento",
+"s": 25.461,
+"e": 25.781
+},
+{
+"w": "es",
+"n": "es",
+"s": 25.781,
+"e": 26.001
+},
+{
+"w": "hielo.",
+"n": "hielo",
+"s": 26.001,
+"e": 26.181
+}
+]
+},
+{
+"n": 6,
+"sp": "N",
+"text": "Nadie la vio hasta 1820. Ese año la avistan, casi a la vez, un ruso, un británico y un estadounidense.",
+"say": "Nadie la vio hasta mil ochocientos veinte. Ese año la avistan, casi a la vez, un ruso, un británico y un estadounidense.",
+"s": 26.627,
+"e": 33.006,
+"words": [
+{
+"w": "Nadie",
+"n": "nadie",
+"s": 26.627,
+"e": 26.907
+},
+{
+"w": "la",
+"n": "la",
+"s": 26.907,
+"e": 27.027
+},
+{
+"w": "vio",
+"n": "vio",
+"s": 27.027,
+"e": 27.207
+},
+{
+"w": "hasta",
+"n": "hasta",
+"s": 27.207,
+"e": 27.507
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 27.507,
+"e": 27.587
+},
+{
+"w": "ochocientos",
+"n": "ochocientos",
+"s": 27.587,
+"e": 28.187
+},
+{
+"w": "veinte.",
+"n": "veinte",
+"s": 28.187,
+"e": 28.667
+},
+{
+"w": "Ese",
+"n": "ese",
+"s": 29.107,
+"e": 29.207
+},
+{
+"w": "año",
+"n": "ano",
+"s": 29.207,
+"e": 29.387
+},
+{
+"w": "la",
+"n": "la",
+"s": 29.387,
+"e": 29.547
+},
+{
+"w": "avistan,",
+"n": "avistan",
+"s": 29.547,
+"e": 29.887
+},
+{
+"w": "casi",
+"n": "casi",
+"s": 30.147,
+"e": 30.227
+},
+{
+"w": "a",
+"n": "a",
+"s": 30.227,
+"e": 30.367
+},
+{
+"w": "la",
+"n": "la",
+"s": 30.367,
+"e": 30.447
+},
+{
+"w": "vez,",
+"n": "vez",
+"s": 30.447,
+"e": 30.767
+},
+{
+"w": "un",
+"n": "un",
+"s": 30.967,
+"e": 30.987
+},
+{
+"w": "ruso,",
+"n": "ruso",
+"s": 30.987,
+"e": 31.287
+},
+{
+"w": "un",
+"n": "un",
+"s": 31.367,
+"e": 31.527
+},
+{
+"w": "británico",
+"n": "britanico",
+"s": 31.527,
+"e": 32.067
+},
+{
+"w": "y",
+"n": "y",
+"s": 32.067,
+"e": 32.207
+},
+{
+"w": "un",
+"n": "un",
+"s": 32.207,
+"e": 32.347
+},
+{
+"w": "estadounidense.",
+"n": "estadounidense",
+"s": 32.347,
+"e": 32.967
+}
+]
+},
+{
+"n": 7,
+"sp": "N",
+"text": "Noventa años después empieza la carrera. En 1911, el noruego Roald Amundsen planta su bandera en el Polo Sur… treinta y cuatro días antes que el británico Scott.",
+"say": "Noventa años después empieza la carrera. En mil novecientos once, el noruego Roald Amundsen planta su bandera en el Polo Sur… treinta y cuatro días antes que el británico Scott.",
+"s": 33.426,
+"e": 43.348,
+"words": [
+{
+"w": "Noventa",
+"n": "noventa",
+"s": 33.426,
+"e": 33.866
+},
+{
+"w": "años",
+"n": "anos",
+"s": 33.866,
+"e": 34.106
+},
+{
+"w": "después",
+"n": "despues",
+"s": 34.106,
+"e": 34.486
+},
+{
+"w": "empieza",
+"n": "empieza",
+"s": 34.486,
+"e": 34.926
+},
+{
+"w": "la",
+"n": "la",
+"s": 34.926,
+"e": 35.166
+},
+{
+"w": "carrera.",
+"n": "carrera",
+"s": 35.166,
+"e": 35.566
+},
+{
+"w": "En",
+"n": "en",
+"s": 36.026,
+"e": 36.206
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 36.206,
+"e": 36.286
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 36.286,
+"e": 36.826
+},
+{
+"w": "11,",
+"n": "11",
+"s": 36.826,
+"e": 37.246
+},
+{
+"w": "el",
+"n": "el",
+"s": 37.606,
+"e": 37.626
+},
+{
+"w": "noruego",
+"n": "noruego",
+"s": 37.626,
+"e": 37.946
+},
+{
+"w": "Roald",
+"n": "roald",
+"s": 37.946,
+"e": 38.326
+},
+{
+"w": "Amundsen",
+"n": "amundsen",
+"s": 38.326,
+"e": 38.946
+},
+{
+"w": "planta",
+"n": "planta",
+"s": 38.946,
+"e": 39.326
+},
+{
+"w": "su",
+"n": "su",
+"s": 39.326,
+"e": 39.446
+},
+{
+"w": "bandera",
+"n": "bandera",
+"s": 39.446,
+"e": 39.766
+},
+{
+"w": "en",
+"n": "en",
+"s": 39.766,
+"e": 40.026
+},
+{
+"w": "el",
+"n": "el",
+"s": 40.026,
+"e": 40.086
+},
+{
+"w": "Polo",
+"n": "polo",
+"s": 40.086,
+"e": 40.346
+},
+{
+"w": "Sur,",
+"n": "sur",
+"s": 40.346,
+"e": 40.586
+},
+{
+"w": "y",
+"n": "y",
+"s": 40.786,
+"e": 40.906
+},
+{
+"w": "treinta",
+"n": "treinta",
+"s": 40.906,
+"e": 41.166
+},
+{
+"w": "y",
+"n": "y",
+"s": 41.166,
+"e": 41.406
+},
+{
+"w": "cuatro",
+"n": "cuatro",
+"s": 41.406,
+"e": 41.646
+},
+{
+"w": "días",
+"n": "dias",
+"s": 41.646,
+"e": 41.986
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 41.986,
+"e": 42.326
+},
+{
+"w": "que",
+"n": "que",
+"s": 42.326,
+"e": 42.546
+},
+{
+"w": "el",
+"n": "el",
+"s": 42.546,
+"e": 42.586
+},
+{
+"w": "británico",
+"n": "britanico",
+"s": 42.586,
+"e": 43.146
+},
+{
+"w": "Scott.",
+"n": "scott",
+"s": 43.146,
+"e": 43.326
+}
+]
+},
+{
+"n": 8,
+"sp": "N",
+"text": "Y entonces los países empiezan a repartirse la tarta.",
+"say": "Y entonces los países empiezan a repartirse la tarta.",
+"s": 43.768,
+"e": 46.99,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 43.768,
+"e": 43.948
+},
+{
+"w": "entonces",
+"n": "entonces",
+"s": 43.948,
+"e": 44.308
+},
+{
+"w": "los",
+"n": "los",
+"s": 44.308,
+"e": 44.628
+},
+{
+"w": "países",
+"n": "paises",
+"s": 44.628,
+"e": 45.088
+},
+{
+"w": "empiezan",
+"n": "empiezan",
+"s": 45.088,
+"e": 45.848
+},
+{
+"w": "a",
+"n": "a",
+"s": 45.848,
+"e": 46.008
+},
+{
+"w": "repartirse",
+"n": "repartirse",
+"s": 46.008,
+"e": 46.508
+},
+{
+"w": "la",
+"n": "la",
+"s": 46.508,
+"e": 46.708
+},
+{
+"w": "tarta.",
+"n": "tarta",
+"s": 46.708,
+"e": 46.968
+}
+]
+},
+{
+"n": 9,
+"sp": "N",
+"text": "Primero Reino Unido, en 1908. Después Nueva Zelanda, Francia, Australia y Noruega. Y en los años cuarenta, Chile y Argentina.",
+"say": "Primero Reino Unido, en mil novecientos ocho. Después Nueva Zelanda, Francia, Australia y Noruega. Y en los años cuarenta, Chile y Argentina.",
+"s": 47.41,
+"e": 55.096,
+"words": [
+{
+"w": "Primero",
+"n": "primero",
+"s": 47.41,
+"e": 47.73
+},
+{
+"w": "Reino",
+"n": "reino",
+"s": 47.73,
+"e": 47.99
+},
+{
+"w": "Unido,",
+"n": "unido",
+"s": 47.99,
+"e": 48.35
+},
+{
+"w": "en",
+"n": "en",
+"s": 48.63,
+"e": 48.63
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 48.63,
+"e": 48.73
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 48.73,
+"e": 49.25
+},
+{
+"w": "ocho.",
+"n": "ocho",
+"s": 49.25,
+"e": 49.87
+},
+{
+"w": "Después",
+"n": "despues",
+"s": 50.05,
+"e": 50.21
+},
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 50.21,
+"e": 50.59
+},
+{
+"w": "Zelanda,",
+"n": "zelanda",
+"s": 50.59,
+"e": 50.99
+},
+{
+"w": "Francia,",
+"n": "francia",
+"s": 51.17,
+"e": 51.61
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 51.89,
+"e": 52.09
+},
+{
+"w": "y",
+"n": "y",
+"s": 52.09,
+"e": 52.29
+},
+{
+"w": "Noruega.",
+"n": "noruega",
+"s": 52.29,
+"e": 52.73
+},
+{
+"w": "Y",
+"n": "y",
+"s": 53.09,
+"e": 53.19
+},
+{
+"w": "en",
+"n": "en",
+"s": 53.19,
+"e": 53.21
+},
+{
+"w": "los",
+"n": "los",
+"s": 53.21,
+"e": 53.33
+},
+{
+"w": "años",
+"n": "anos",
+"s": 53.33,
+"e": 53.63
+},
+{
+"w": "cuarenta,",
+"n": "cuarenta",
+"s": 53.63,
+"e": 54.27
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 54.39,
+"e": 54.49
+},
+{
+"w": "y",
+"n": "y",
+"s": 54.49,
+"e": 54.65
+},
+{
+"w": "Argentina.",
+"n": "argentina",
+"s": 54.65,
+"e": 54.95
+}
+]
+},
+{
+"n": 10,
+"sp": "N",
+"text": "Pero fíjate en este trozo de aquí: la península Antártica. Argentina, Chile y Reino Unido… la reclaman los tres a la vez.",
+"say": "Pero fíjate en este trozo de aquí: la península Antártica. Argentina, Chile y Reino Unido… la reclaman los tres a la vez.",
+"s": 55.516,
+"e": 62.291,
+"words": [
+{
+"w": "Pero",
+"n": "pero",
+"s": 55.516,
+"e": 55.716
+},
+{
+"w": "fíjate",
+"n": "fijate",
+"s": 55.716,
+"e": 56.136
+},
+{
+"w": "en",
+"n": "en",
+"s": 56.136,
+"e": 56.276
+},
+{
+"w": "este",
+"n": "este",
+"s": 56.276,
+"e": 56.396
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 56.396,
+"e": 56.756
+},
+{
+"w": "de",
+"n": "de",
+"s": 56.756,
+"e": 56.936
+},
+{
+"w": "aquí,",
+"n": "aqui",
+"s": 56.936,
+"e": 57.316
+},
+{
+"w": "la",
+"n": "la",
+"s": 57.476,
+"e": 57.516
+},
+{
+"w": "península",
+"n": "peninsula",
+"s": 57.516,
+"e": 58.016
+},
+{
+"w": "Antártica.",
+"n": "antartica",
+"s": 58.016,
+"e": 58.716
+},
+{
+"w": "Argentina,",
+"n": "argentina",
+"s": 59.136,
+"e": 59.516
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 59.876,
+"e": 60.016
+},
+{
+"w": "y",
+"n": "y",
+"s": 60.016,
+"e": 60.216
+},
+{
+"w": "Reino",
+"n": "reino",
+"s": 60.216,
+"e": 60.456
+},
+{
+"w": "Unido,",
+"n": "unido",
+"s": 60.456,
+"e": 60.816
+},
+{
+"w": "la",
+"n": "la",
+"s": 60.876,
+"e": 61.036
+},
+{
+"w": "reclaman",
+"n": "reclaman",
+"s": 61.036,
+"e": 61.476
+},
+{
+"w": "los",
+"n": "los",
+"s": 61.476,
+"e": 61.676
+},
+{
+"w": "trees",
+"n": "trees",
+"s": 61.676,
+"e": 61.976
+},
+{
+"w": "a",
+"n": "a",
+"s": 61.976,
+"e": 62.056
+},
+{
+"w": "la",
+"n": "la",
+"s": 62.056,
+"e": 62.116
+},
+{
+"w": "vez.",
+"n": "vez",
+"s": 62.116,
+"e": 62.256
+}
+]
+},
+{
+"n": 11,
+"sp": "N",
+"text": "Y después de la Segunda Guerra Mundial llegan Estados Unidos y la Unión Soviética, con bases, aviones y muchas ganas de quedarse.",
+"say": "Y después de la Segunda Guerra Mundial llegan Estados Unidos y la Unión Soviética, con bases, aviones y muchas ganas de quedarse.",
+"s": 62.711,
+"e": 69.689,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 62.711,
+"e": 62.871
+},
+{
+"w": "después",
+"n": "despues",
+"s": 62.871,
+"e": 63.151
+},
+{
+"w": "de",
+"n": "de",
+"s": 63.151,
+"e": 63.291
+},
+{
+"w": "la",
+"n": "la",
+"s": 63.291,
+"e": 63.331
+},
+{
+"w": "Segunda",
+"n": "segunda",
+"s": 63.331,
+"e": 63.651
+},
+{
+"w": "Guerra",
+"n": "guerra",
+"s": 63.651,
+"e": 63.951
+},
+{
+"w": "Mundial",
+"n": "mundial",
+"s": 63.951,
+"e": 64.491
+},
+{
+"w": "llegan",
+"n": "llegan",
+"s": 64.491,
+"e": 64.891
+},
+{
+"w": "Estados",
+"n": "estados",
+"s": 64.891,
+"e": 65.171
+},
+{
+"w": "Unidos",
+"n": "unidos",
+"s": 65.171,
+"e": 65.571
+},
+{
+"w": "y",
+"n": "y",
+"s": 65.571,
+"e": 65.831
+},
+{
+"w": "la",
+"n": "la",
+"s": 65.831,
+"e": 65.911
+},
+{
+"w": "Unión",
+"n": "union",
+"s": 65.911,
+"e": 66.191
+},
+{
+"w": "Soviética,",
+"n": "sovietica",
+"s": 66.191,
+"e": 66.811
+},
+{
+"w": "con",
+"n": "con",
+"s": 67.271,
+"e": 67.311
+},
+{
+"w": "bases,",
+"n": "bases",
+"s": 67.311,
+"e": 67.651
+},
+{
+"w": "aviones",
+"n": "aviones",
+"s": 67.971,
+"e": 68.291
+},
+{
+"w": "y",
+"n": "y",
+"s": 68.291,
+"e": 68.531
+},
+{
+"w": "muchas",
+"n": "muchas",
+"s": 68.531,
+"e": 68.831
+},
+{
+"w": "ganas",
+"n": "ganas",
+"s": 68.831,
+"e": 69.211
+},
+{
+"w": "de",
+"n": "de",
+"s": 69.211,
+"e": 69.311
+},
+{
+"w": "quedarse.",
+"n": "quedarse",
+"s": 69.311,
+"e": 69.651
+}
+]
+},
+{
+"n": 12,
+"sp": "N",
+"text": "Aquello olía a pelea. Así que en 1959 doce países se sentaron en Washington y firmaron el Tratado Antártico.",
+"say": "Aquello olía a pelea. Así que en mil novecientos cincuenta y nueve doce países se sentaron en Washington y firmaron el Tratado Antártico.",
+"s": 70.109,
+"e": 77.724,
+"words": [
+{
+"w": "Aquello",
+"n": "aquello",
+"s": 70.109,
+"e": 70.469
+},
+{
+"w": "olía",
+"n": "olia",
+"s": 70.469,
+"e": 70.889
+},
+{
+"w": "a",
+"n": "a",
+"s": 70.889,
+"e": 71.089
+},
+{
+"w": "pelea.",
+"n": "pelea",
+"s": 71.089,
+"e": 71.569
+},
+{
+"w": "Así",
+"n": "asi",
+"s": 71.989,
+"e": 72.029
+},
+{
+"w": "que",
+"n": "que",
+"s": 72.029,
+"e": 72.349
+},
+{
+"w": "en",
+"n": "en",
+"s": 72.349,
+"e": 72.349
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 72.349,
+"e": 72.349
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 72.349,
+"e": 72.889
+},
+{
+"w": "cincuenta",
+"n": "cincuenta",
+"s": 72.889,
+"e": 73.429
+},
+{
+"w": "y",
+"n": "y",
+"s": 73.429,
+"e": 73.569
+},
+{
+"w": "nueve",
+"n": "nueve",
+"s": 73.569,
+"e": 73.809
+},
+{
+"w": "doce",
+"n": "doce",
+"s": 73.809,
+"e": 74.089
+},
+{
+"w": "países",
+"n": "paises",
+"s": 74.089,
+"e": 74.589
+},
+{
+"w": "se",
+"n": "se",
+"s": 74.589,
+"e": 74.909
+},
+{
+"w": "sentaron",
+"n": "sentaron",
+"s": 74.909,
+"e": 75.349
+},
+{
+"w": "en",
+"n": "en",
+"s": 75.349,
+"e": 75.489
+},
+{
+"w": "Washington",
+"n": "washington",
+"s": 75.489,
+"e": 75.949
+},
+{
+"w": "y",
+"n": "y",
+"s": 75.949,
+"e": 76.209
+},
+{
+"w": "firmaron",
+"n": "firmaron",
+"s": 76.209,
+"e": 76.629
+},
+{
+"w": "el",
+"n": "el",
+"s": 76.629,
+"e": 76.829
+},
+{
+"w": "Tratado",
+"n": "tratado",
+"s": 76.829,
+"e": 77.189
+},
+{
+"w": "Antártico.",
+"n": "antartico",
+"s": 77.189,
+"e": 77.689
+}
+]
+},
+{
+"n": 13,
+"sp": "N",
+"text": "El tratado dice tres cosas. Uno: la Antártida es solo para la paz y la ciencia. Nada de maniobras militares ni de armas nucleares.",
+"say": "El tratado dice tres cosas. Uno: la Antártida es solo para la paz y la ciencia. Nada de maniobras militares ni de armas nucleares.",
+"s": 78.144,
+"e": 85.517,
+"words": [
+{
+"w": "El",
+"n": "el",
+"s": 78.144,
+"e": 78.284
+},
+{
+"w": "tratado",
+"n": "tratado",
+"s": 78.284,
+"e": 78.684
+},
+{
+"w": "dice",
+"n": "dice",
+"s": 78.684,
+"e": 79.004
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 79.004,
+"e": 79.304
+},
+{
+"w": "cosas.",
+"n": "cosas",
+"s": 79.304,
+"e": 79.724
+},
+{
+"w": "Uno,",
+"n": "uno",
+"s": 80.064,
+"e": 80.264
+},
+{
+"w": "la",
+"n": "la",
+"s": 80.544,
+"e": 80.564
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 80.564,
+"e": 80.984
+},
+{
+"w": "es",
+"n": "es",
+"s": 80.984,
+"e": 81.244
+},
+{
+"w": "solo",
+"n": "solo",
+"s": 81.244,
+"e": 81.424
+},
+{
+"w": "para",
+"n": "para",
+"s": 81.424,
+"e": 81.604
+},
+{
+"w": "la",
+"n": "la",
+"s": 81.604,
+"e": 81.764
+},
+{
+"w": "paz",
+"n": "paz",
+"s": 81.764,
+"e": 81.964
+},
+{
+"w": "y",
+"n": "y",
+"s": 81.964,
+"e": 82.064
+},
+{
+"w": "la",
+"n": "la",
+"s": 82.064,
+"e": 82.184
+},
+{
+"w": "ciencia.",
+"n": "ciencia",
+"s": 82.184,
+"e": 82.684
+},
+{
+"w": "Nada",
+"n": "nada",
+"s": 83.084,
+"e": 83.224
+},
+{
+"w": "de",
+"n": "de",
+"s": 83.224,
+"e": 83.384
+},
+{
+"w": "maniobras",
+"n": "maniobras",
+"s": 83.384,
+"e": 83.824
+},
+{
+"w": "militares",
+"n": "militares",
+"s": 83.824,
+"e": 84.444
+},
+{
+"w": "ni",
+"n": "ni",
+"s": 84.444,
+"e": 84.624
+},
+{
+"w": "de",
+"n": "de",
+"s": 84.624,
+"e": 84.784
+},
+{
+"w": "armas",
+"n": "armas",
+"s": 84.784,
+"e": 84.964
+},
+{
+"w": "nucleares.",
+"n": "nucleares",
+"s": 84.964,
+"e": 85.484
+}
+]
+},
+{
+"n": 14,
+"sp": "N",
+"text": "Dos: cualquier país puede investigar donde quiera.",
+"say": "Dos: cualquier país puede investigar donde quiera.",
+"s": 85.937,
+"e": 88.238,
+"words": [
+{
+"w": "Dos,",
+"n": "dos",
+"s": 85.937,
+"e": 86.297
+},
+{
+"w": "cualquier",
+"n": "cualquier",
+"s": 86.317,
+"e": 86.537
+},
+{
+"w": "país",
+"n": "pais",
+"s": 86.537,
+"e": 86.937
+},
+{
+"w": "puede",
+"n": "puede",
+"s": 86.937,
+"e": 87.157
+},
+{
+"w": "investigar",
+"n": "investigar",
+"s": 87.157,
+"e": 87.677
+},
+{
+"w": "donde",
+"n": "donde",
+"s": 87.677,
+"e": 87.937
+},
+{
+"w": "quiera.",
+"n": "quiera",
+"s": 87.937,
+"e": 88.217
+}
+]
+},
+{
+"n": 15,
+"sp": "N",
+"text": "Y tres, el más importante: todas las reclamaciones se quedan… congeladas. Nadie renuncia a la suya, pero nadie puede ampliarla ni pedir una nueva.",
+"say": "Y tres, el más importante: todas las reclamaciones se quedan… congeladas. Nadie renuncia a la suya, pero nadie puede ampliarla ni pedir una nueva.",
+"s": 88.658,
+"e": 96.778,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 88.658,
+"e": 88.798
+},
+{
+"w": "tres,",
+"n": "tres",
+"s": 88.798,
+"e": 89.058
+},
+{
+"w": "el",
+"n": "el",
+"s": 89.158,
+"e": 89.278
+},
+{
+"w": "más",
+"n": "mas",
+"s": 89.278,
+"e": 89.478
+},
+{
+"w": "importante,",
+"n": "importante",
+"s": 89.478,
+"e": 89.938
+},
+{
+"w": "todas",
+"n": "todas",
+"s": 90.398,
+"e": 90.598
+},
+{
+"w": "las",
+"n": "las",
+"s": 90.598,
+"e": 90.898
+},
+{
+"w": "reclamaciones",
+"n": "reclamaciones",
+"s": 90.898,
+"e": 91.518
+},
+{
+"w": "se",
+"n": "se",
+"s": 91.518,
+"e": 91.758
+},
+{
+"w": "quedan",
+"n": "quedan",
+"s": 91.758,
+"e": 92.038
+},
+{
+"w": "congeladas.",
+"n": "congeladas",
+"s": 92.038,
+"e": 92.758
+},
+{
+"w": "Nadie",
+"n": "nadie",
+"s": 93.178,
+"e": 93.438
+},
+{
+"w": "renuncia",
+"n": "renuncia",
+"s": 93.438,
+"e": 93.918
+},
+{
+"w": "a",
+"n": "a",
+"s": 93.918,
+"e": 94.058
+},
+{
+"w": "la",
+"n": "la",
+"s": 94.058,
+"e": 94.158
+},
+{
+"w": "suya,",
+"n": "suya",
+"s": 94.158,
+"e": 94.498
+},
+{
+"w": "pero",
+"n": "pero",
+"s": 94.738,
+"e": 94.838
+},
+{
+"w": "nadie",
+"n": "nadie",
+"s": 94.838,
+"e": 95.118
+},
+{
+"w": "puede",
+"n": "puede",
+"s": 95.118,
+"e": 95.378
+},
+{
+"w": "ampliarla",
+"n": "ampliarla",
+"s": 95.378,
+"e": 95.938
+},
+{
+"w": "ni",
+"n": "ni",
+"s": 95.938,
+"e": 96.078
+},
+{
+"w": "pedir",
+"n": "pedir",
+"s": 96.078,
+"e": 96.318
+},
+{
+"w": "una",
+"n": "una",
+"s": 96.318,
+"e": 96.538
+},
+{
+"w": "nueva.",
+"n": "nueva",
+"s": 96.538,
+"e": 96.758
+}
+]
+},
+{
+"n": 16,
+"sp": "N",
+"text": "Hoy ya lo han firmado cincuenta y ocho países. Y en 1991 se añadió otra norma: prohibido sacar petróleo o minerales.",
+"say": "Hoy ya lo han firmado cincuenta y ocho países. Y en mil novecientos noventa y uno se añadió otra norma: prohibido sacar petróleo o minerales.",
+"s": 97.198,
+"e": 104.897,
+"words": [
+{
+"w": "Hoy",
+"n": "hoy",
+"s": 97.198,
+"e": 97.398
+},
+{
+"w": "ya",
+"n": "ya",
+"s": 97.398,
+"e": 97.558
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 97.558,
+"e": 97.678
+},
+{
+"w": "han",
+"n": "han",
+"s": 97.678,
+"e": 97.758
+},
+{
+"w": "firmado",
+"n": "firmado",
+"s": 97.758,
+"e": 98.178
+},
+{
+"w": "cincuenta",
+"n": "cincuenta",
+"s": 98.178,
+"e": 98.778
+},
+{
+"w": "y",
+"n": "y",
+"s": 98.778,
+"e": 98.978
+},
+{
+"w": "ocho",
+"n": "ocho",
+"s": 98.978,
+"e": 99.238
+},
+{
+"w": "países.",
+"n": "paises",
+"s": 99.238,
+"e": 99.618
+},
+{
+"w": "Y",
+"n": "y",
+"s": 100.098,
+"e": 100.198
+},
+{
+"w": "en",
+"n": "en",
+"s": 100.198,
+"e": 100.318
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 100.318,
+"e": 100.318
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 100.318,
+"e": 100.818
+},
+{
+"w": "noventa",
+"n": "noventa",
+"s": 100.818,
+"e": 101.338
+},
+{
+"w": "y",
+"n": "y",
+"s": 101.338,
+"e": 101.518
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 101.518,
+"e": 101.718
+},
+{
+"w": "se",
+"n": "se",
+"s": 101.718,
+"e": 101.838
+},
+{
+"w": "añadió",
+"n": "anadio",
+"s": 101.838,
+"e": 102.178
+},
+{
+"w": "otra",
+"n": "otra",
+"s": 102.178,
+"e": 102.338
+},
+{
+"w": "norma,",
+"n": "norma",
+"s": 102.338,
+"e": 102.898
+},
+{
+"w": "prohibido",
+"n": "prohibido",
+"s": 103.118,
+"e": 103.398
+},
+{
+"w": "sacar",
+"n": "sacar",
+"s": 103.398,
+"e": 103.678
+},
+{
+"w": "petróleo",
+"n": "petroleo",
+"s": 103.678,
+"e": 104.278
+},
+{
+"w": "o",
+"n": "o",
+"s": 104.278,
+"e": 104.418
+},
+{
+"w": "minerales.",
+"n": "minerales",
+"s": 104.418,
+"e": 104.858
+}
+]
+},
+{
+"n": 17,
+"sp": "N",
+"text": "¿Y lo de 2048? Mucha gente cree que ese año caduca el tratado. Pero no caduca nunca. Lo que pasa en 2048 es que, por primera vez, se podrá pedir que se revise la prohibición de la minería. Y ahí… hay muchos países mirando.",
+"say": "¿Y lo de dos mil cuarenta y ocho? Mucha gente cree que ese año caduca el tratado. Pero no caduca nunca. Lo que pasa en dos mil cuarenta y ocho es que, por primera vez, se podrá pedir que se revise la prohibición de la minería. Y ahí… hay muchos países mirando.",
+"s": 105.317,
+"e": 118.972,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 105.317,
+"e": 105.397
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 105.397,
+"e": 105.497
+},
+{
+"w": "de",
+"n": "de",
+"s": 105.497,
+"e": 105.597
+},
+{
+"w": "2",
+"n": "2",
+"s": 105.597,
+"e": 105.797
+},
+{
+"w": ".48,",
+"n": "48",
+"s": 105.797,
+"e": 106.377
+},
+{
+"w": "mucha",
+"n": "mucha",
+"s": 107.137,
+"e": 107.397
+},
+{
+"w": "gente",
+"n": "gente",
+"s": 107.397,
+"e": 107.737
+},
+{
+"w": "cree",
+"n": "cree",
+"s": 107.737,
+"e": 108.017
+},
+{
+"w": "que",
+"n": "que",
+"s": 108.017,
+"e": 108.217
+},
+{
+"w": "ese",
+"n": "ese",
+"s": 108.217,
+"e": 108.397
+},
+{
+"w": "año",
+"n": "ano",
+"s": 108.397,
+"e": 108.617
+},
+{
+"w": "caduca",
+"n": "caduca",
+"s": 108.617,
+"e": 108.937
+},
+{
+"w": "el",
+"n": "el",
+"s": 108.937,
+"e": 109.137
+},
+{
+"w": "tratado,",
+"n": "tratado",
+"s": 109.137,
+"e": 109.577
+},
+{
+"w": "pero",
+"n": "pero",
+"s": 109.817,
+"e": 109.917
+},
+{
+"w": "no",
+"n": "no",
+"s": 109.917,
+"e": 110.077
+},
+{
+"w": "caduca",
+"n": "caduca",
+"s": 110.077,
+"e": 110.437
+},
+{
+"w": "nunca.",
+"n": "nunca",
+"s": 110.437,
+"e": 110.797
+},
+{
+"w": "Lo",
+"n": "lo",
+"s": 111.117,
+"e": 111.217
+},
+{
+"w": "que",
+"n": "que",
+"s": 111.217,
+"e": 111.357
+},
+{
+"w": "pasa",
+"n": "pasa",
+"s": 111.357,
+"e": 111.537
+},
+{
+"w": "en",
+"n": "en",
+"s": 111.537,
+"e": 111.837
+},
+{
+"w": "2",
+"n": "2",
+"s": 111.837,
+"e": 111.857
+},
+{
+"w": ".48",
+"n": "48",
+"s": 111.857,
+"e": 112.557
+},
+{
+"w": "es",
+"n": "es",
+"s": 112.557,
+"e": 113.077
+},
+{
+"w": "que,",
+"n": "que",
+"s": 113.077,
+"e": 113.277
+},
+{
+"w": "por",
+"n": "por",
+"s": 113.277,
+"e": 113.397
+},
+{
+"w": "primera",
+"n": "primera",
+"s": 113.397,
+"e": 113.677
+},
+{
+"w": "vez,",
+"n": "vez",
+"s": 113.677,
+"e": 113.997
+},
+{
+"w": "se",
+"n": "se",
+"s": 114.237,
+"e": 114.257
+},
+{
+"w": "podrá",
+"n": "podra",
+"s": 114.257,
+"e": 114.517
+},
+{
+"w": "pedir",
+"n": "pedir",
+"s": 114.517,
+"e": 114.757
+},
+{
+"w": "que",
+"n": "que",
+"s": 114.757,
+"e": 114.977
+},
+{
+"w": "se",
+"n": "se",
+"s": 114.977,
+"e": 115.117
+},
+{
+"w": "revice",
+"n": "revice",
+"s": 115.117,
+"e": 115.417
+},
+{
+"w": "la",
+"n": "la",
+"s": 115.417,
+"e": 115.617
+},
+{
+"w": "prohibición",
+"n": "prohibicion",
+"s": 115.617,
+"e": 116.117
+},
+{
+"w": "de",
+"n": "de",
+"s": 116.117,
+"e": 116.257
+},
+{
+"w": "la",
+"n": "la",
+"s": 116.257,
+"e": 116.317
+},
+{
+"w": "minería.",
+"n": "mineria",
+"s": 116.317,
+"e": 116.837
+},
+{
+"w": "Y",
+"n": "y",
+"s": 117.257,
+"e": 117.337
+},
+{
+"w": "ahí",
+"n": "ahi",
+"s": 117.337,
+"e": 117.517
+},
+{
+"w": "hay",
+"n": "hay",
+"s": 117.517,
+"e": 117.837
+},
+{
+"w": "muchos",
+"n": "muchos",
+"s": 117.837,
+"e": 118.137
+},
+{
+"w": "países",
+"n": "paises",
+"s": 118.137,
+"e": 118.517
+},
+{
+"w": "mirando.",
+"n": "mirando",
+"s": 118.517,
+"e": 118.937
+}
+]
+},
+{
+"n": 18,
+"sp": "N",
+"text": "¿Y sabes lo más curioso? Hay un trozo enorme, la Tierra de Marie Byrd, que no lo reclama absolutamente nadie. Es el territorio sin dueño más grande del planeta.",
+"say": "¿Y sabes lo más curioso? Hay un trozo enorme, la Tierra de Marie Byrd, que no lo reclama absolutamente nadie. Es el territorio sin dueño más grande del planeta.",
+"s": 119.392,
+"e": 128.034,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 119.392,
+"e": 119.532
+},
+{
+"w": "sabes",
+"n": "sabes",
+"s": 119.532,
+"e": 119.712
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 119.712,
+"e": 119.912
+},
+{
+"w": "más",
+"n": "mas",
+"s": 119.912,
+"e": 120.132
+},
+{
+"w": "curioso,",
+"n": "curioso",
+"s": 120.132,
+"e": 120.832
+},
+{
+"w": "hay",
+"n": "hay",
+"s": 120.912,
+"e": 121.092
+},
+{
+"w": "un",
+"n": "un",
+"s": 121.092,
+"e": 121.212
+},
+{
+"w": "troso",
+"n": "troso",
+"s": 121.212,
+"e": 121.472
+},
+{
+"w": "enorme,",
+"n": "enorme",
+"s": 121.472,
+"e": 121.892
+},
+{
+"w": "la",
+"n": "la",
+"s": 122.072,
+"e": 122.152
+},
+{
+"w": "Tierra",
+"n": "tierra",
+"s": 122.152,
+"e": 122.372
+},
+{
+"w": "de",
+"n": "de",
+"s": 122.372,
+"e": 122.512
+},
+{
+"w": "Marie",
+"n": "marie",
+"s": 122.512,
+"e": 122.732
+},
+{
+"w": "Byrd,",
+"n": "byrd",
+"s": 122.732,
+"e": 123.132
+},
+{
+"w": "que",
+"n": "que",
+"s": 123.372,
+"e": 123.392
+},
+{
+"w": "no",
+"n": "no",
+"s": 123.392,
+"e": 123.512
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 123.512,
+"e": 123.692
+},
+{
+"w": "reclama",
+"n": "reclama",
+"s": 123.692,
+"e": 123.972
+},
+{
+"w": "absolutamente",
+"n": "absolutamente",
+"s": 123.972,
+"e": 124.572
+},
+{
+"w": "nadie.",
+"n": "nadie",
+"s": 124.572,
+"e": 125.232
+},
+{
+"w": "Es",
+"n": "es",
+"s": 125.652,
+"e": 125.812
+},
+{
+"w": "el",
+"n": "el",
+"s": 125.812,
+"e": 125.912
+},
+{
+"w": "territorio",
+"n": "territorio",
+"s": 125.912,
+"e": 126.492
+},
+{
+"w": "sin",
+"n": "sin",
+"s": 126.492,
+"e": 126.652
+},
+{
+"w": "dueño",
+"n": "dueno",
+"s": 126.652,
+"e": 126.892
+},
+{
+"w": "más",
+"n": "mas",
+"s": 126.892,
+"e": 127.192
+},
+{
+"w": "grande",
+"n": "grande",
+"s": 127.192,
+"e": 127.432
+},
+{
+"w": "del",
+"n": "del",
+"s": 127.432,
+"e": 127.652
+},
+{
+"w": "planeta.",
+"n": "planeta",
+"s": 127.652,
+"e": 127.932
+}
+]
+},
+{
+"n": 19,
+"sp": "N",
+"text": "Así que, oficialmente, la Antártida no es de nadie. Pero… ¿y si lo fuera? ¿Y si los siete aspirantes tuvieran que decidirlo de una vez por todas?",
+"say": "Así que, oficialmente, la Antártida no es de nadie. Pero… ¿y si lo fuera? ¿Y si los siete aspirantes tuvieran que decidirlo de una vez por todas?",
+"s": 128.454,
+"e": 136.077,
+"words": [
+{
+"w": "Así",
+"n": "asi",
+"s": 128.454,
+"e": 128.714
+},
+{
+"w": "que,",
+"n": "que",
+"s": 128.714,
+"e": 128.914
+},
+{
+"w": "oficialmente,",
+"n": "oficialmente",
+"s": 128.914,
+"e": 129.654
+},
+{
+"w": "la",
+"n": "la",
+"s": 129.894,
+"e": 129.914
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 129.914,
+"e": 130.374
+},
+{
+"w": "no",
+"n": "no",
+"s": 130.374,
+"e": 130.594
+},
+{
+"w": "es",
+"n": "es",
+"s": 130.594,
+"e": 130.694
+},
+{
+"w": "de",
+"n": "de",
+"s": 130.694,
+"e": 130.774
+},
+{
+"w": "nadie.",
+"n": "nadie",
+"s": 130.774,
+"e": 131.114
+},
+{
+"w": "Pero,",
+"n": "pero",
+"s": 131.454,
+"e": 131.714
+},
+{
+"w": "y",
+"n": "y",
+"s": 131.714,
+"e": 131.954
+},
+{
+"w": "si",
+"n": "si",
+"s": 131.954,
+"e": 131.994
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 131.994,
+"e": 132.154
+},
+{
+"w": "fuera,",
+"n": "fuera",
+"s": 132.154,
+"e": 132.454
+},
+{
+"w": "y",
+"n": "y",
+"s": 132.814,
+"e": 132.934
+},
+{
+"w": "si",
+"n": "si",
+"s": 132.934,
+"e": 133.014
+},
+{
+"w": "los",
+"n": "los",
+"s": 133.014,
+"e": 133.194
+},
+{
+"w": "siete",
+"n": "siete",
+"s": 133.194,
+"e": 133.414
+},
+{
+"w": "aspirantes",
+"n": "aspirantes",
+"s": 133.414,
+"e": 134.054
+},
+{
+"w": "tuvieran",
+"n": "tuvieran",
+"s": 134.054,
+"e": 134.434
+},
+{
+"w": "que",
+"n": "que",
+"s": 134.434,
+"e": 134.674
+},
+{
+"w": "decidirlo",
+"n": "decidirlo",
+"s": 134.674,
+"e": 135.134
+},
+{
+"w": "de",
+"n": "de",
+"s": 135.134,
+"e": 135.234
+},
+{
+"w": "una",
+"n": "una",
+"s": 135.234,
+"e": 135.354
+},
+{
+"w": "vez",
+"n": "vez",
+"s": 135.354,
+"e": 135.554
+},
+{
+"w": "por",
+"n": "por",
+"s": 135.554,
+"e": 135.794
+},
+{
+"w": "Todas.",
+"n": "todas",
+"s": 135.794,
+"e": 136.054
+}
+]
+},
+{
+"n": 20,
+"sp": "N",
+"text": "Te presento a los aspirantes. Reino Unido: el primero en pedir su trozo, en 1908.",
+"say": "Te presento a los aspirantes. Reino Unido: el primero en pedir su trozo, en mil novecientos ocho.",
+"s": 137.327,
+"e": 142.617,
+"words": [
+{
+"w": "Reino",
+"n": "reino",
+"s": 138.847,
+"e": 139.407
+},
+{
+"w": "Unido,",
+"n": "unido",
+"s": 139.407,
+"e": 139.907
+},
+{
+"w": "el",
+"n": "el",
+"s": 140.187,
+"e": 140.187
+},
+{
+"w": "primero",
+"n": "primero",
+"s": 140.187,
+"e": 140.447
+},
+{
+"w": "en",
+"n": "en",
+"s": 140.447,
+"e": 140.627
+},
+{
+"w": "pedir",
+"n": "pedir",
+"s": 140.627,
+"e": 140.887
+},
+{
+"w": "su",
+"n": "su",
+"s": 140.887,
+"e": 141.107
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 141.107,
+"e": 141.467
+},
+{
+"w": "en",
+"n": "en",
+"s": 141.467,
+"e": 141.747
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 141.747,
+"e": 141.747
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 141.747,
+"e": 142.327
+},
+{
+"w": "ocho.",
+"n": "ocho",
+"s": 142.327,
+"e": 142.587
+}
+]
+},
+{
+"n": 21,
+"sp": "GBR",
+"text": "Llegué el primero. Como siempre. ¿Un té?",
+"say": "Llegué el primero. Como siempre. ¿Un té?",
+"s": 142.837,
+"e": 145.684,
+"words": [
+{
+"w": "¿Gé",
+"n": "ge",
+"s": 142.837,
+"e": 143.157
+},
+{
+"w": "el",
+"n": "el",
+"s": 143.157,
+"e": 143.337
+},
+{
+"w": "primero?",
+"n": "primero",
+"s": 143.337,
+"e": 143.817
+},
+{
+"w": "¿Cómo",
+"n": "como",
+"s": 144.097,
+"e": 144.317
+},
+{
+"w": "siempre?",
+"n": "siempre",
+"s": 144.317,
+"e": 144.777
+},
+{
+"w": "¿Un",
+"n": "un",
+"s": 145.197,
+"e": 145.417
+},
+{
+"w": "té?",
+"n": "te",
+"s": 145.417,
+"e": 145.657
+}
+]
+},
+{
+"n": 22,
+"sp": "N",
+"text": "Nueva Zelanda, con la Dependencia de Ross.",
+"say": "Nueva Zelanda, con la Dependencia de Ross.",
+"s": 146.104,
+"e": 148.376,
+"words": [
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 146.104,
+"e": 146.424
+},
+{
+"w": "Zelanda,",
+"n": "zelanda",
+"s": 146.424,
+"e": 146.944
+},
+{
+"w": "con",
+"n": "con",
+"s": 147.124,
+"e": 147.184
+},
+{
+"w": "la",
+"n": "la",
+"s": 147.184,
+"e": 147.304
+},
+{
+"w": "Dependencia",
+"n": "dependencia",
+"s": 147.304,
+"e": 147.944
+},
+{
+"w": "de",
+"n": "de",
+"s": 147.944,
+"e": 148.104
+},
+{
+"w": "Ross.",
+"n": "ross",
+"s": 148.104,
+"e": 148.344
+}
+]
+},
+{
+"n": 23,
+"sp": "NZL",
+"text": "Desde mi Christchurch salen los aviones de medio mundo hacia aquí, primo.",
+"say": "Desde mi Cráistchurch salen los aviones de medio mundo hacia aquí, primo.",
+"s": 148.596,
+"e": 153.419,
+"words": [
+{
+"w": "Desde",
+"n": "desde",
+"s": 148.596,
+"e": 148.896
+},
+{
+"w": "mi",
+"n": "mi",
+"s": 148.896,
+"e": 149.136
+},
+{
+"w": "Cráistchurch",
+"n": "craistchurch",
+"s": 149.136,
+"e": 149.996
+},
+{
+"w": "salen",
+"n": "salen",
+"s": 149.996,
+"e": 150.516
+},
+{
+"w": "los",
+"n": "los",
+"s": 150.516,
+"e": 150.716
+},
+{
+"w": "aviones",
+"n": "aviones",
+"s": 150.716,
+"e": 151.056
+},
+{
+"w": "de",
+"n": "de",
+"s": 151.056,
+"e": 151.296
+},
+{
+"w": "medio",
+"n": "medio",
+"s": 151.296,
+"e": 151.496
+},
+{
+"w": "mundo",
+"n": "mundo",
+"s": 151.496,
+"e": 151.936
+},
+{
+"w": "hacia",
+"n": "hacia",
+"s": 151.936,
+"e": 152.356
+},
+{
+"w": "aquí,",
+"n": "aqui",
+"s": 152.356,
+"e": 152.916
+},
+{
+"w": "primo.",
+"n": "primo",
+"s": 153.176,
+"e": 153.296
+}
+]
+},
+{
+"n": 24,
+"sp": "N",
+"text": "Francia, con la Tierra Adelia. Un trozo pequeñito…",
+"say": "Francia, con la Tierra Adelia. Un trozo pequeñito…",
+"s": 153.839,
+"e": 156.617,
+"words": [
+{
+"w": "Francia,",
+"n": "francia",
+"s": 153.839,
+"e": 154.339
+},
+{
+"w": "con",
+"n": "con",
+"s": 154.519,
+"e": 154.519
+},
+{
+"w": "la",
+"n": "la",
+"s": 154.519,
+"e": 154.679
+},
+{
+"w": "Tierra",
+"n": "tierra",
+"s": 154.679,
+"e": 154.999
+},
+{
+"w": "Adelia,",
+"n": "adelia",
+"s": 154.999,
+"e": 155.479
+},
+{
+"w": "un",
+"n": "un",
+"s": 155.779,
+"e": 155.799
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 155.799,
+"e": 156.139
+},
+{
+"w": "pequeñito.",
+"n": "pequenito",
+"s": 156.139,
+"e": 156.579
+}
+]
+},
+{
+"n": 25,
+"sp": "FRA",
+"text": "Pequeño, pero con estilo. Oh là là.",
+"say": "Pequeño, pero con estilo. Oh, la, la.",
+"s": 156.837,
+"e": 158.875,
+"words": [
+{
+"w": "Pequeño,",
+"n": "pequeno",
+"s": 156.837,
+"e": 157.277
+},
+{
+"w": "pero",
+"n": "pero",
+"s": 157.417,
+"e": 157.497
+},
+{
+"w": "con",
+"n": "con",
+"s": 157.497,
+"e": 157.637
+},
+{
+"w": "estilo.",
+"n": "estilo",
+"s": 157.637,
+"e": 158.057
+},
+{
+"w": "Oh,",
+"n": "oh",
+"s": 158.437,
+"e": 158.517
+},
+{
+"w": "la,",
+"n": "la",
+"s": 158.597,
+"e": 158.617
+},
+{
+"w": "la.",
+"n": "la",
+"s": 158.737,
+"e": 158.837
+}
+]
+},
+{
+"n": 26,
+"sp": "N",
+"text": "Australia: el trozo más grande de todos, el cuarenta y dos por ciento del continente.",
+"say": "Australia: el trozo más grande de todos, el cuarenta y dos por ciento del continente.",
+"s": 159.295,
+"e": 163.874,
+"words": [
+{
+"w": "Australia,",
+"n": "australia",
+"s": 159.295,
+"e": 159.815
+},
+{
+"w": "el",
+"n": "el",
+"s": 160.115,
+"e": 160.155
+},
+{
+"w": "troso",
+"n": "troso",
+"s": 160.155,
+"e": 160.435
+},
+{
+"w": "más",
+"n": "mas",
+"s": 160.435,
+"e": 160.655
+},
+{
+"w": "grande",
+"n": "grande",
+"s": 160.655,
+"e": 160.935
+},
+{
+"w": "de",
+"n": "de",
+"s": 160.935,
+"e": 161.195
+},
+{
+"w": "todos,",
+"n": "todos",
+"s": 161.195,
+"e": 161.535
+},
+{
+"w": "el",
+"n": "el",
+"s": 161.795,
+"e": 161.835
+},
+{
+"w": "cuarenta",
+"n": "cuarenta",
+"s": 161.835,
+"e": 162.335
+},
+{
+"w": "y",
+"n": "y",
+"s": 162.335,
+"e": 162.455
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 162.455,
+"e": 162.695
+},
+{
+"w": "por",
+"n": "por",
+"s": 162.695,
+"e": 162.895
+},
+{
+"w": "ciento",
+"n": "ciento",
+"s": 162.895,
+"e": 163.155
+},
+{
+"w": "del",
+"n": "del",
+"s": 163.155,
+"e": 163.355
+},
+{
+"w": "continente.",
+"n": "continente",
+"s": 163.355,
+"e": 163.835
+}
+]
+},
+{
+"n": 27,
+"sp": "AUS",
+"text": "¿Cuarenta y dos por ciento? Me sabe a poco, colega.",
+"say": "¿Cuarenta y dos por ciento? Me sabe a poco, colega.",
+"s": 164.094,
+"e": 166.826,
+"words": [
+{
+"w": "¿Cuarenta",
+"n": "cuarenta",
+"s": 164.094,
+"e": 164.574
+},
+{
+"w": "y",
+"n": "y",
+"s": 164.574,
+"e": 164.574
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 164.574,
+"e": 164.794
+},
+{
+"w": "por",
+"n": "por",
+"s": 164.794,
+"e": 164.994
+},
+{
+"w": "ciento?",
+"n": "ciento",
+"s": 164.994,
+"e": 165.414
+},
+{
+"w": "Me",
+"n": "me",
+"s": 165.634,
+"e": 165.734
+},
+{
+"w": "sabe",
+"n": "sabe",
+"s": 165.734,
+"e": 165.994
+},
+{
+"w": "a",
+"n": "a",
+"s": 165.994,
+"e": 166.174
+},
+{
+"w": "poco,",
+"n": "poco",
+"s": 166.174,
+"e": 166.374
+},
+{
+"w": "colega.",
+"n": "colega",
+"s": 166.394,
+"e": 166.794
+}
+]
+},
+{
+"n": 28,
+"sp": "N",
+"text": "Noruega, con la Tierra de la Reina Maud. Y además una islita en la otra punta.",
+"say": "Noruega, con la Tierra de la Reina Maud. Y además una islita en la otra punta.",
+"s": 167.246,
+"e": 171.265,
+"words": [
+{
+"w": "Noruega,",
+"n": "noruega",
+"s": 167.246,
+"e": 167.686
+},
+{
+"w": "con",
+"n": "con",
+"s": 167.826,
+"e": 167.946
+},
+{
+"w": "la",
+"n": "la",
+"s": 167.946,
+"e": 168.046
+},
+{
+"w": "Tierra",
+"n": "tierra",
+"s": 168.046,
+"e": 168.326
+},
+{
+"w": "de",
+"n": "de",
+"s": 168.326,
+"e": 168.486
+},
+{
+"w": "la",
+"n": "la",
+"s": 168.486,
+"e": 168.606
+},
+{
+"w": "Reina",
+"n": "reina",
+"s": 168.606,
+"e": 168.866
+},
+{
+"w": "Maud.",
+"n": "maud",
+"s": 168.866,
+"e": 169.346
+},
+{
+"w": "Y",
+"n": "y",
+"s": 169.586,
+"e": 169.646
+},
+{
+"w": "además",
+"n": "ademas",
+"s": 169.646,
+"e": 169.886
+},
+{
+"w": "una",
+"n": "una",
+"s": 169.886,
+"e": 170.126
+},
+{
+"w": "islita",
+"n": "islita",
+"s": 170.126,
+"e": 170.466
+},
+{
+"w": "en",
+"n": "en",
+"s": 170.466,
+"e": 170.646
+},
+{
+"w": "la",
+"n": "la",
+"s": 170.646,
+"e": 170.726
+},
+{
+"w": "otra",
+"n": "otra",
+"s": 170.726,
+"e": 170.946
+},
+{
+"w": "punta.",
+"n": "punta",
+"s": 170.946,
+"e": 171.226
+}
+]
+},
+{
+"n": 29,
+"sp": "NOR",
+"text": "Yo llegué al Polo antes que nadie. Ya lo sabéis.",
+"say": "Yo llegué al Polo antes que nadie. Ya lo sabéis.",
+"s": 171.485,
+"e": 174.195,
+"words": [
+{
+"w": "Yo",
+"n": "yo",
+"s": 171.485,
+"e": 171.685
+},
+{
+"w": "llegué",
+"n": "llegue",
+"s": 171.685,
+"e": 172.005
+},
+{
+"w": "al",
+"n": "al",
+"s": 172.005,
+"e": 172.145
+},
+{
+"w": "Polo",
+"n": "polo",
+"s": 172.145,
+"e": 172.465
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 172.465,
+"e": 172.705
+},
+{
+"w": "que",
+"n": "que",
+"s": 172.705,
+"e": 172.925
+},
+{
+"w": "nadie.",
+"n": "nadie",
+"s": 172.925,
+"e": 173.285
+},
+{
+"w": "Ya",
+"n": "ya",
+"s": 173.525,
+"e": 173.605
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 173.605,
+"e": 173.745
+},
+{
+"w": "sabéis.",
+"n": "sabeis",
+"s": 173.745,
+"e": 174.165
+}
+]
+},
+{
+"n": 30,
+"sp": "N",
+"text": "Chile, con el Territorio Chileno Antártico.",
+"say": "Chile, con el Territorio Chileno Antártico.",
+"s": 174.615,
+"e": 176.944,
+"words": [
+{
+"w": "Chile,",
+"n": "chile",
+"s": 174.615,
+"e": 174.935
+},
+{
+"w": "con",
+"n": "con",
+"s": 175.175,
+"e": 175.275
+},
+{
+"w": "el",
+"n": "el",
+"s": 175.275,
+"e": 175.355
+},
+{
+"w": "Territorio",
+"n": "territorio",
+"s": 175.355,
+"e": 175.955
+},
+{
+"w": "Chileno",
+"n": "chileno",
+"s": 175.955,
+"e": 176.335
+},
+{
+"w": "Antártico.",
+"n": "antartico",
+"s": 176.335,
+"e": 176.915
+}
+]
+},
+{
+"n": 31,
+"sp": "CHL",
+"text": "Soy el que está más cerquita, po. Desde el Cabo de Hornos casi se ve.",
+"say": "Soy el que está más cerquita, po. Desde el Cabo de Hornos casi se ve.",
+"s": 177.164,
+"e": 180.369,
+"words": [
+{
+"w": "Soy",
+"n": "soy",
+"s": 177.164,
+"e": 177.324
+},
+{
+"w": "el",
+"n": "el",
+"s": 177.324,
+"e": 177.404
+},
+{
+"w": "que",
+"n": "que",
+"s": 177.404,
+"e": 177.564
+},
+{
+"w": "está",
+"n": "esta",
+"s": 177.564,
+"e": 177.744
+},
+{
+"w": "más",
+"n": "mas",
+"s": 177.744,
+"e": 177.964
+},
+{
+"w": "cerquita,",
+"n": "cerquita",
+"s": 177.964,
+"e": 178.484
+},
+{
+"w": "po.",
+"n": "po",
+"s": 178.784,
+"e": 178.844
+},
+{
+"w": "Desde",
+"n": "desde",
+"s": 178.904,
+"e": 179.084
+},
+{
+"w": "el",
+"n": "el",
+"s": 179.084,
+"e": 179.164
+},
+{
+"w": "Cabo",
+"n": "cabo",
+"s": 179.164,
+"e": 179.404
+},
+{
+"w": "de",
+"n": "de",
+"s": 179.404,
+"e": 179.504
+},
+{
+"w": "Hornos",
+"n": "hornos",
+"s": 179.504,
+"e": 179.844
+},
+{
+"w": "casi",
+"n": "casi",
+"s": 179.844,
+"e": 180.064
+},
+{
+"w": "se",
+"n": "se",
+"s": 180.064,
+"e": 180.264
+},
+{
+"w": "ve.",
+"n": "ve",
+"s": 180.264,
+"e": 180.344
+}
+]
+},
+{
+"n": 32,
+"sp": "N",
+"text": "Y Argentina, con la Antártida Argentina.",
+"say": "Y Argentina, con la Antártida Argentina.",
+"s": 180.789,
+"e": 182.949,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 180.789,
+"e": 180.909
+},
+{
+"w": "Argentina,",
+"n": "argentina",
+"s": 180.909,
+"e": 181.389
+},
+{
+"w": "con",
+"n": "con",
+"s": 181.689,
+"e": 181.729
+},
+{
+"w": "la",
+"n": "la",
+"s": 181.729,
+"e": 181.909
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 181.909,
+"e": 182.369
+},
+{
+"w": "Argentina.",
+"n": "argentina",
+"s": 182.369,
+"e": 182.789
+}
+]
+},
+{
+"n": 33,
+"sp": "ARG",
+"text": "Che, ¡si hasta mi provincia se llama Antártida!",
+"say": "Che, ¡si hasta mi provincia se llama Antártida!",
+"s": 183.169,
+"e": 185.469,
+"words": [
+{
+"w": "Che,",
+"n": "che",
+"s": 183.169,
+"e": 183.369
+},
+{
+"w": "si",
+"n": "si",
+"s": 183.489,
+"e": 183.589
+},
+{
+"w": "hasta",
+"n": "hasta",
+"s": 183.589,
+"e": 183.769
+},
+{
+"w": "mi",
+"n": "mi",
+"s": 183.769,
+"e": 183.949
+},
+{
+"w": "provincia",
+"n": "provincia",
+"s": 183.949,
+"e": 184.469
+},
+{
+"w": "se",
+"n": "se",
+"s": 184.469,
+"e": 184.649
+},
+{
+"w": "llama",
+"n": "llama",
+"s": 184.649,
+"e": 184.949
+},
+{
+"w": "Antártida!",
+"n": "antartida",
+"s": 184.949,
+"e": 185.449
+}
+]
+},
+{
+"n": 34,
+"sp": "N",
+"text": "Y fuera de la mesa, mirando con muchas ganas… Estados Unidos y Rusia. No reclaman nada, pero se guardan el derecho a hacerlo.",
+"say": "Y fuera de la mesa, mirando con muchas ganas… Estados Unidos y Rusia. No reclaman nada, pero se guardan el derecho a hacerlo.",
+"s": 185.889,
+"e": 192.843,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 185.889,
+"e": 186.049
+},
+{
+"w": "fuera",
+"n": "fuera",
+"s": 186.049,
+"e": 186.209
+},
+{
+"w": "de",
+"n": "de",
+"s": 186.209,
+"e": 186.329
+},
+{
+"w": "la",
+"n": "la",
+"s": 186.329,
+"e": 186.409
+},
+{
+"w": "mesa,",
+"n": "mesa",
+"s": 186.409,
+"e": 186.789
+},
+{
+"w": "mirando",
+"n": "mirando",
+"s": 186.969,
+"e": 187.269
+},
+{
+"w": "con",
+"n": "con",
+"s": 187.269,
+"e": 187.489
+},
+{
+"w": "muchas",
+"n": "muchas",
+"s": 187.489,
+"e": 187.789
+},
+{
+"w": "ganas,",
+"n": "ganas",
+"s": 187.789,
+"e": 188.269
+},
+{
+"w": "Estados",
+"n": "estados",
+"s": 188.469,
+"e": 188.649
+},
+{
+"w": "Unidos",
+"n": "unidos",
+"s": 188.649,
+"e": 189.069
+},
+{
+"w": "y",
+"n": "y",
+"s": 189.069,
+"e": 189.349
+},
+{
+"w": "Rusia.",
+"n": "rusia",
+"s": 189.349,
+"e": 189.789
+},
+{
+"w": "No",
+"n": "no",
+"s": 190.269,
+"e": 190.349
+},
+{
+"w": "reclaman",
+"n": "reclaman",
+"s": 190.349,
+"e": 190.809
+},
+{
+"w": "nada,",
+"n": "nada",
+"s": 190.809,
+"e": 191.149
+},
+{
+"w": "pero",
+"n": "pero",
+"s": 191.329,
+"e": 191.409
+},
+{
+"w": "se",
+"n": "se",
+"s": 191.409,
+"e": 191.549
+},
+{
+"w": "guardan",
+"n": "guardan",
+"s": 191.549,
+"e": 191.889
+},
+{
+"w": "el",
+"n": "el",
+"s": 191.889,
+"e": 192.049
+},
+{
+"w": "derecho",
+"n": "derecho",
+"s": 192.049,
+"e": 192.329
+},
+{
+"w": "a",
+"n": "a",
+"s": 192.329,
+"e": 192.609
+},
+{
+"w": "hacerlo.",
+"n": "hacerlo",
+"s": 192.609,
+"e": 192.809
+}
+]
+},
+{
+"n": 35,
+"sp": "USA",
+"text": "Por ahora.",
+"say": "Por ahora.",
+"s": 193.063,
+"e": 193.701,
+"words": [
+{
+"w": "Por",
+"n": "por",
+"s": 193.063,
+"e": 193.263
+},
+{
+"w": "ahora.",
+"n": "ahora",
+"s": 193.263,
+"e": 193.403
+}
+]
+},
+{
+"n": 36,
+"sp": "RUS",
+"text": "Da. Por ahora.",
+"say": "Da. Por ahora.",
+"s": 193.921,
+"e": 194.789,
+"words": [
+{
+"w": "Da",
+"n": "da",
+"s": 193.921,
+"e": 194.241
+},
+{
+"w": "por",
+"n": "por",
+"s": 194.241,
+"e": 194.361
+},
+{
+"w": "ahora.",
+"n": "ahora",
+"s": 194.361,
+"e": 194.581
+}
+]
+},
+{
+"n": 37,
+"sp": "N",
+"text": "Y como era de esperar, en cuanto los juntas… empieza la bronca. Sobre todo aquí, en la península.",
+"say": "Y como era de esperar, en cuanto los juntas… empieza la bronca. Sobre todo aquí, en la península.",
+"s": 196.039,
+"e": 201.012,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 196.039,
+"e": 196.199
+},
+{
+"w": "como",
+"n": "como",
+"s": 196.199,
+"e": 196.299
+},
+{
+"w": "era",
+"n": "era",
+"s": 196.299,
+"e": 196.479
+},
+{
+"w": "de",
+"n": "de",
+"s": 196.479,
+"e": 196.679
+},
+{
+"w": "esperar,",
+"n": "esperar",
+"s": 196.679,
+"e": 196.999
+},
+{
+"w": "en",
+"n": "en",
+"s": 197.199,
+"e": 197.219
+},
+{
+"w": "cuanto",
+"n": "cuanto",
+"s": 197.219,
+"e": 197.419
+},
+{
+"w": "los",
+"n": "los",
+"s": 197.419,
+"e": 197.639
+},
+{
+"w": "juntas",
+"n": "juntas",
+"s": 197.639,
+"e": 198.12
+},
+{
+"w": "empieza",
+"n": "empieza",
+"s": 198.12,
+"e": 198.459
+},
+{
+"w": "la",
+"n": "la",
+"s": 198.459,
+"e": 198.659
+},
+{
+"w": "bronca.",
+"n": "bronca",
+"s": 198.659,
+"e": 199.279
+},
+{
+"w": "Sobre",
+"n": "sobre",
+"s": 199.419,
+"e": 199.719
+},
+{
+"w": "todo",
+"n": "todo",
+"s": 199.719,
+"e": 199.939
+},
+{
+"w": "aquí,",
+"n": "aqui",
+"s": 199.939,
+"e": 200.279
+},
+{
+"w": "en",
+"n": "en",
+"s": 200.4,
+"e": 200.439
+},
+{
+"w": "la",
+"n": "la",
+"s": 200.439,
+"e": 200.499
+},
+{
+"w": "península.",
+"n": "peninsula",
+"s": 200.499,
+"e": 200.979
+}
+]
+},
+{
+"n": 38,
+"sp": "GBR",
+"text": "Esta península es británica desde 1908.",
+"say": "Esta península es británica desde mil novecientos ocho.",
+"s": 201.232,
+"e": 205.604,
+"words": [
+{
+"w": "Esta",
+"n": "esta",
+"s": 201.232,
+"e": 201.552
+},
+{
+"w": "península",
+"n": "peninsula",
+"s": 201.552,
+"e": 202.312
+},
+{
+"w": "es",
+"n": "es",
+"s": 202.312,
+"e": 202.812
+},
+{
+"w": "británica",
+"n": "britanica",
+"s": 202.812,
+"e": 203.692
+},
+{
+"w": "desde",
+"n": "desde",
+"s": 203.692,
+"e": 204.032
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 204.032,
+"e": 204.312
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 204.312,
+"e": 205.112
+},
+{
+"w": "ocho.",
+"n": "ocho",
+"s": 205.112,
+"e": 205.572
+}
+]
+},
+{
+"n": 39,
+"sp": "ARG",
+"text": "¿Británica? ¡Si estás a más de trece mil kilómetros, che!",
+"say": "¿Británica? ¡Si estás a más de trece mil kilómetros, che!",
+"s": 205.824,
+"e": 208.672,
+"words": [
+{
+"w": "¡Británica?",
+"n": "britanica",
+"s": 205.824,
+"e": 206.444
+},
+{
+"w": "Si",
+"n": "si",
+"s": 206.544,
+"e": 206.684
+},
+{
+"w": "estás",
+"n": "estas",
+"s": 206.684,
+"e": 206.924
+},
+{
+"w": "a",
+"n": "a",
+"s": 206.924,
+"e": 207.084
+},
+{
+"w": "más",
+"n": "mas",
+"s": 207.084,
+"e": 207.224
+},
+{
+"w": "de",
+"n": "de",
+"s": 207.224,
+"e": 207.364
+},
+{
+"w": "3",
+"n": "3",
+"s": 207.364,
+"e": 207.604
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 207.604,
+"e": 207.924
+},
+{
+"w": "kilómetros,",
+"n": "kilometros",
+"s": 207.924,
+"e": 208.364
+},
+{
+"w": "che.",
+"n": "che",
+"s": 208.564,
+"e": 208.644
+}
+]
+},
+{
+"n": 40,
+"sp": "CHL",
+"text": "Los dos estáis más lejos que yo, po. Esta península es la continuación de los Andes.",
+"say": "Los dos estáis más lejos que yo, po. Esta península es la continuación de los Andes.",
+"s": 208.892,
+"e": 213.296,
+"words": [
+{
+"w": "Los",
+"n": "los",
+"s": 208.892,
+"e": 209.052
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 209.052,
+"e": 209.252
+},
+{
+"w": "estáis",
+"n": "estais",
+"s": 209.252,
+"e": 209.652
+},
+{
+"w": "más",
+"n": "mas",
+"s": 209.652,
+"e": 209.872
+},
+{
+"w": "lejos",
+"n": "lejos",
+"s": 209.872,
+"e": 210.192
+},
+{
+"w": "que",
+"n": "que",
+"s": 210.192,
+"e": 210.392
+},
+{
+"w": "yo,",
+"n": "yo",
+"s": 210.392,
+"e": 210.732
+},
+{
+"w": "po.",
+"n": "po",
+"s": 210.892,
+"e": 210.892
+},
+{
+"w": "Esta",
+"n": "esta",
+"s": 211.192,
+"e": 211.352
+},
+{
+"w": "península",
+"n": "peninsula",
+"s": 211.352,
+"e": 211.852
+},
+{
+"w": "es",
+"n": "es",
+"s": 211.852,
+"e": 212.032
+},
+{
+"w": "la",
+"n": "la",
+"s": 212.032,
+"e": 212.192
+},
+{
+"w": "continuación",
+"n": "continuacion",
+"s": 212.192,
+"e": 212.712
+},
+{
+"w": "de",
+"n": "de",
+"s": 212.712,
+"e": 212.852
+},
+{
+"w": "los",
+"n": "los",
+"s": 212.852,
+"e": 212.992
+},
+{
+"w": "Andes.",
+"n": "andes",
+"s": 212.992,
+"e": 213.272
+}
+]
+},
+{
+"n": 41,
+"sp": "ARG",
+"text": "¡Los Andes también son míos, eh!",
+"say": "¡Los Andes también son míos, eh!",
+"s": 213.516,
+"e": 215.343,
+"words": [
+{
+"w": "¡Los",
+"n": "los",
+"s": 213.516,
+"e": 213.696
+},
+{
+"w": "Andes",
+"n": "andes",
+"s": 213.696,
+"e": 214.056
+},
+{
+"w": "también",
+"n": "tambien",
+"s": 214.056,
+"e": 214.476
+},
+{
+"w": "son",
+"n": "son",
+"s": 214.476,
+"e": 214.756
+},
+{
+"w": "míos,",
+"n": "mios",
+"s": 214.756,
+"e": 215.156
+},
+{
+"w": "eh!",
+"n": "eh",
+"s": 215.256,
+"e": 215.316
+}
+]
+},
+{
+"n": 42,
+"sp": "GBR",
+"text": "Caballeros, por favor. Un poco de educación.",
+"say": "Caballeros, por favor. Un poco de educación.",
+"s": 215.563,
+"e": 218.834,
+"words": [
+{
+"w": "Caballeros,",
+"n": "caballeros",
+"s": 215.563,
+"e": 216.303
+},
+{
+"w": "por",
+"n": "por",
+"s": 216.503,
+"e": 216.663
+},
+{
+"w": "favor,",
+"n": "favor",
+"s": 216.663,
+"e": 217.103
+},
+{
+"w": "un",
+"n": "un",
+"s": 217.663,
+"e": 217.683
+},
+{
+"w": "poco",
+"n": "poco",
+"s": 217.683,
+"e": 217.963
+},
+{
+"w": "de",
+"n": "de",
+"s": 217.963,
+"e": 218.143
+},
+{
+"w": "educación.",
+"n": "educacion",
+"s": 218.143,
+"e": 218.503
+}
+]
+},
+{
+"n": 43,
+"sp": "N",
+"text": "Mientras tanto, en el otro lado del continente…",
+"say": "Mientras tanto, en el otro lado del continente…",
+"s": 219.254,
+"e": 221.873,
+"words": [
+{
+"w": "Mientras",
+"n": "mientras",
+"s": 219.254,
+"e": 219.594
+},
+{
+"w": "anto,",
+"n": "anto",
+"s": 219.594,
+"e": 220.114
+},
+{
+"w": "en",
+"n": "en",
+"s": 220.234,
+"e": 220.314
+},
+{
+"w": "el",
+"n": "el",
+"s": 220.314,
+"e": 220.494
+},
+{
+"w": "otro",
+"n": "otro",
+"s": 220.494,
+"e": 220.674
+},
+{
+"w": "lado",
+"n": "lado",
+"s": 220.674,
+"e": 220.954
+},
+{
+"w": "del",
+"n": "del",
+"s": 220.954,
+"e": 221.214
+},
+{
+"w": "continente…",
+"n": "continente",
+"s": 221.214,
+"e": 221.834
+}
+]
+},
+{
+"n": 44,
+"sp": "FRA",
+"text": "Australia, querido, ¿por qué tu trozo rodea al mío por los dos lados?",
+"say": "Australia, querido, ¿por qué tu trozo rodea al mío por los dos lados?",
+"s": 222.093,
+"e": 226.235,
+"words": [
+{
+"w": "Australia",
+"n": "australia",
+"s": 222.093,
+"e": 222.673
+},
+{
+"w": "querido,",
+"n": "querido",
+"s": 222.673,
+"e": 223.333
+},
+{
+"w": "porque",
+"n": "porque",
+"s": 223.653,
+"e": 223.893
+},
+{
+"w": "tu",
+"n": "tu",
+"s": 223.893,
+"e": 224.113
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 224.113,
+"e": 224.453
+},
+{
+"w": "rodea",
+"n": "rodea",
+"s": 224.453,
+"e": 224.933
+},
+{
+"w": "al",
+"n": "al",
+"s": 224.933,
+"e": 225.033
+},
+{
+"w": "mío",
+"n": "mio",
+"s": 225.033,
+"e": 225.333
+},
+{
+"w": "por",
+"n": "por",
+"s": 225.333,
+"e": 225.413
+},
+{
+"w": "los",
+"n": "los",
+"s": 225.413,
+"e": 225.573
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 225.573,
+"e": 225.773
+},
+{
+"w": "lados.",
+"n": "lados",
+"s": 225.773,
+"e": 226.073
+}
+]
+},
+{
+"n": 45,
+"sp": "AUS",
+"text": "Porque eres un bocadillo, colega. Y yo soy el pan.",
+"say": "Porque eres un bocadillo, colega. Y yo soy el pan.",
+"s": 226.455,
+"e": 229.18,
+"words": [
+{
+"w": "Porque",
+"n": "porque",
+"s": 226.455,
+"e": 226.735
+},
+{
+"w": "eres",
+"n": "eres",
+"s": 226.735,
+"e": 226.935
+},
+{
+"w": "un",
+"n": "un",
+"s": 226.935,
+"e": 227.035
+},
+{
+"w": "bocadillo,",
+"n": "bocadillo",
+"s": 227.035,
+"e": 227.535
+},
+{
+"w": "colega.",
+"n": "colega",
+"s": 227.775,
+"e": 228.255
+},
+{
+"w": "Y",
+"n": "y",
+"s": 228.335,
+"e": 228.475
+},
+{
+"w": "yo",
+"n": "yo",
+"s": 228.475,
+"e": 228.575
+},
+{
+"w": "soy",
+"n": "soy",
+"s": 228.575,
+"e": 228.755
+},
+{
+"w": "el",
+"n": "el",
+"s": 228.755,
+"e": 228.935
+},
+{
+"w": "pan.",
+"n": "pan",
+"s": 228.935,
+"e": 229.155
+}
+]
+},
+{
+"n": 46,
+"sp": "NZL",
+"text": "Yo solo quiero que nadie me toque la Ross. Que estoy tranquilo.",
+"say": "Yo solo quiero que nadie me toque la Ross. Que estoy tranquilo.",
+"s": 229.4,
+"e": 233.514,
+"words": [
+{
+"w": "Yo",
+"n": "yo",
+"s": 229.4,
+"e": 229.64
+},
+{
+"w": "solo",
+"n": "solo",
+"s": 229.64,
+"e": 229.96
+},
+{
+"w": "quiero",
+"n": "quiero",
+"s": 229.96,
+"e": 230.3
+},
+{
+"w": "que",
+"n": "que",
+"s": 230.3,
+"e": 230.64
+},
+{
+"w": "nadie",
+"n": "nadie",
+"s": 230.64,
+"e": 230.94
+},
+{
+"w": "me",
+"n": "me",
+"s": 230.94,
+"e": 231.16
+},
+{
+"w": "toque",
+"n": "toque",
+"s": 231.16,
+"e": 231.48
+},
+{
+"w": "la",
+"n": "la",
+"s": 231.48,
+"e": 231.66
+},
+{
+"w": "Ross.",
+"n": "ross",
+"s": 231.66,
+"e": 231.98
+},
+{
+"w": "Que",
+"n": "que",
+"s": 232.44,
+"e": 232.64
+},
+{
+"w": "estoy",
+"n": "estoy",
+"s": 232.64,
+"e": 232.94
+},
+{
+"w": "tranquilo.",
+"n": "tranquilo",
+"s": 232.94,
+"e": 233.48
+}
+]
+},
+{
+"n": 47,
+"sp": "N",
+"text": "Y Estados Unidos, que tiene una base justo en el Polo Sur, donde se juntan todos los trozos…",
+"say": "Y Estados Unidos, que tiene una base justo en el Polo Sur, donde se juntan todos los trozos…",
+"s": 233.934,
+"e": 238.806,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 233.934,
+"e": 234.114
+},
+{
+"w": "Estados",
+"n": "estados",
+"s": 234.114,
+"e": 234.294
+},
+{
+"w": "Unidos,",
+"n": "unidos",
+"s": 234.294,
+"e": 234.734
+},
+{
+"w": "que",
+"n": "que",
+"s": 234.974,
+"e": 235.154
+},
+{
+"w": "tiene",
+"n": "tiene",
+"s": 235.154,
+"e": 235.354
+},
+{
+"w": "una",
+"n": "una",
+"s": 235.354,
+"e": 235.554
+},
+{
+"w": "base",
+"n": "base",
+"s": 235.554,
+"e": 235.814
+},
+{
+"w": "justo",
+"n": "justo",
+"s": 235.814,
+"e": 236.114
+},
+{
+"w": "en",
+"n": "en",
+"s": 236.114,
+"e": 236.314
+},
+{
+"w": "el",
+"n": "el",
+"s": 236.314,
+"e": 236.394
+},
+{
+"w": "Polo",
+"n": "polo",
+"s": 236.394,
+"e": 236.654
+},
+{
+"w": "Sur,",
+"n": "sur",
+"s": 236.654,
+"e": 236.994
+},
+{
+"w": "donde",
+"n": "donde",
+"s": 237.174,
+"e": 237.334
+},
+{
+"w": "se",
+"n": "se",
+"s": 237.334,
+"e": 237.574
+},
+{
+"w": "juntan",
+"n": "juntan",
+"s": 237.574,
+"e": 237.994
+},
+{
+"w": "todos",
+"n": "todos",
+"s": 237.994,
+"e": 238.234
+},
+{
+"w": "los",
+"n": "los",
+"s": 238.234,
+"e": 238.454
+},
+{
+"w": "trozos.",
+"n": "trozos",
+"s": 238.454,
+"e": 238.774
+}
+]
+},
+{
+"n": 48,
+"sp": "USA",
+"text": "Técnicamente estoy en el trozo de todos. ¿O en el de nadie?",
+"say": "Técnicamente estoy en el trozo de todos. ¿O en el de nadie?",
+"s": 239.026,
+"e": 242.632,
+"words": [
+{
+"w": "Técnicamente",
+"n": "tecnicamente",
+"s": 239.506,
+"e": 239.846
+},
+{
+"w": "estoy",
+"n": "estoy",
+"s": 239.846,
+"e": 240.186
+},
+{
+"w": "en",
+"n": "en",
+"s": 240.186,
+"e": 240.346
+},
+{
+"w": "el",
+"n": "el",
+"s": 240.346,
+"e": 240.466
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 240.466,
+"e": 240.766
+},
+{
+"w": "de",
+"n": "de",
+"s": 240.766,
+"e": 240.946
+},
+{
+"w": "todos.",
+"n": "todos",
+"s": 240.946,
+"e": 241.426
+},
+{
+"w": "¿O",
+"n": "o",
+"s": 241.846,
+"e": 241.946
+},
+{
+"w": "en",
+"n": "en",
+"s": 241.946,
+"e": 242.046
+},
+{
+"w": "el",
+"n": "el",
+"s": 242.046,
+"e": 242.146
+},
+{
+"w": "de",
+"n": "de",
+"s": 242.146,
+"e": 242.306
+},
+{
+"w": "nadie?",
+"n": "nadie",
+"s": 242.306,
+"e": 242.546
+}
+]
+},
+{
+"n": 49,
+"sp": "RUS",
+"text": "Yo la vi primero, en 1820. Que conste.",
+"say": "Yo la vi primero, en mil ochocientos veinte. Que conste.",
+"s": 242.852,
+"e": 246.022,
+"words": [
+{
+"w": "Yo",
+"n": "yo",
+"s": 242.852,
+"e": 243.032
+},
+{
+"w": "la",
+"n": "la",
+"s": 243.032,
+"e": 243.152
+},
+{
+"w": "vi",
+"n": "vi",
+"s": 243.152,
+"e": 243.312
+},
+{
+"w": "primero,",
+"n": "primero",
+"s": 243.312,
+"e": 243.692
+},
+{
+"w": "en",
+"n": "en",
+"s": 244.052,
+"e": 244.052
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 244.052,
+"e": 244.112
+},
+{
+"w": "ochocientos",
+"n": "ochocientos",
+"s": 244.112,
+"e": 244.792
+},
+{
+"w": "veinte.",
+"n": "veinte",
+"s": 244.792,
+"e": 245.332
+},
+{
+"w": "Que",
+"n": "que",
+"s": 245.432,
+"e": 245.612
+},
+{
+"w": "conste.",
+"n": "conste",
+"s": 245.612,
+"e": 245.992
+}
+]
+},
+{
+"n": 50,
+"sp": "GBR",
+"text": "¡Y yo también la vi en 1820!",
+"say": "¡Y yo también la vi en mil ochocientos veinte!",
+"s": 246.242,
+"e": 249.635,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 246.242,
+"e": 246.462
+},
+{
+"w": "yo",
+"n": "yo",
+"s": 246.462,
+"e": 246.762
+},
+{
+"w": "también",
+"n": "tambien",
+"s": 246.762,
+"e": 247.202
+},
+{
+"w": "la",
+"n": "la",
+"s": 247.202,
+"e": 247.382
+},
+{
+"w": "vi",
+"n": "vi",
+"s": 247.382,
+"e": 247.782
+},
+{
+"w": "en",
+"n": "en",
+"s": 247.782,
+"e": 248.162
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 248.162,
+"e": 248.282
+},
+{
+"w": "ochocientos",
+"n": "ochocientos",
+"s": 248.282,
+"e": 249.142
+},
+{
+"w": "veinte!",
+"n": "veinte",
+"s": 249.142,
+"e": 249.602
+}
+]
+},
+{
+"n": 51,
+"sp": "N",
+"text": "Vale. Esto no hay quien lo arregle hablando. Así que vamos a hacerlo… a lo grande.",
+"say": "Vale. Esto no hay quien lo arregle hablando. Así que vamos a hacerlo… a lo grande.",
+"s": 250.055,
+"e": 254.19,
+"words": [
+{
+"w": "Vale.",
+"n": "vale",
+"s": 250.055,
+"e": 250.355
+},
+{
+"w": "Esto",
+"n": "esto",
+"s": 250.575,
+"e": 250.615
+},
+{
+"w": "no",
+"n": "no",
+"s": 250.615,
+"e": 250.795
+},
+{
+"w": "hay",
+"n": "hay",
+"s": 250.795,
+"e": 250.955
+},
+{
+"w": "quien",
+"n": "quien",
+"s": 250.955,
+"e": 251.135
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 251.135,
+"e": 251.375
+},
+{
+"w": "arregle",
+"n": "arregle",
+"s": 251.375,
+"e": 251.575
+},
+{
+"w": "hablando.",
+"n": "hablando",
+"s": 251.575,
+"e": 251.995
+},
+{
+"w": "Así",
+"n": "asi",
+"s": 252.495,
+"e": 252.615
+},
+{
+"w": "que",
+"n": "que",
+"s": 252.615,
+"e": 252.815
+},
+{
+"w": "vamos",
+"n": "vamos",
+"s": 252.815,
+"e": 253.075
+},
+{
+"w": "a",
+"n": "a",
+"s": 253.075,
+"e": 253.355
+},
+{
+"w": "hacerlo",
+"n": "hacerlo",
+"s": 253.355,
+"e": 253.655
+},
+{
+"w": "a",
+"n": "a",
+"s": 253.655,
+"e": 253.815
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 253.815,
+"e": 253.895
+},
+{
+"w": "grande.",
+"n": "grande",
+"s": 253.895,
+"e": 254.155
+}
+]
+},
+{
+"n": 52,
+"sp": "N",
+"text": "Bienvenidos al Gran Torneo de la Antártida. Las reglas son sencillas.",
+"say": "Bienvenidos al Gran Torneo de la Antártida. Las reglas son sencillas.",
+"s": 255.44,
+"e": 259.262,
+"words": [
+{
+"w": "Bienvenidos",
+"n": "bienvenidos",
+"s": 255.44,
+"e": 255.98
+},
+{
+"w": "al",
+"n": "al",
+"s": 255.98,
+"e": 256.24
+},
+{
+"w": "Gran",
+"n": "gran",
+"s": 256.24,
+"e": 256.5
+},
+{
+"w": "Torneo",
+"n": "torneo",
+"s": 256.5,
+"e": 256.88
+},
+{
+"w": "de",
+"n": "de",
+"s": 256.88,
+"e": 257.02
+},
+{
+"w": "la",
+"n": "la",
+"s": 257.02,
+"e": 257.14
+},
+{
+"w": "Antártida.",
+"n": "antartida",
+"s": 257.14,
+"e": 257.74
+},
+{
+"w": "Las",
+"n": "las",
+"s": 257.96,
+"e": 258.1
+},
+{
+"w": "reglas",
+"n": "reglas",
+"s": 258.1,
+"e": 258.44
+},
+{
+"w": "son",
+"n": "son",
+"s": 258.44,
+"e": 258.66
+},
+{
+"w": "sencillas.",
+"n": "sencillas",
+"s": 258.66,
+"e": 259.24
+}
+]
+},
+{
+"n": 53,
+"sp": "N",
+"text": "Duelos uno contra uno. En cada duelo, la ruleta elige un argumento de verdad. Gana quien tenga el mejor dato… y el que pierde, entrega su trozo.",
+"say": "Duelos uno contra uno. En cada duelo, la ruleta elige un argumento de verdad. Gana quien tenga el mejor dato… y el que pierde, entrega su trozo.",
+"s": 259.682,
+"e": 267.409,
+"words": [
+{
+"w": "Duelos",
+"n": "duelos",
+"s": 259.682,
+"e": 259.982
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 259.982,
+"e": 260.222
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 260.222,
+"e": 260.522
+},
+{
+"w": "uno.",
+"n": "uno",
+"s": 260.522,
+"e": 260.822
+},
+{
+"w": "En",
+"n": "en",
+"s": 261.162,
+"e": 261.242
+},
+{
+"w": "cada",
+"n": "cada",
+"s": 261.242,
+"e": 261.382
+},
+{
+"w": "duelo,",
+"n": "duelo",
+"s": 261.382,
+"e": 261.802
+},
+{
+"w": "la",
+"n": "la",
+"s": 261.962,
+"e": 262.002
+},
+{
+"w": "ruleta",
+"n": "ruleta",
+"s": 262.002,
+"e": 262.302
+},
+{
+"w": "elige",
+"n": "elige",
+"s": 262.302,
+"e": 262.622
+},
+{
+"w": "un",
+"n": "un",
+"s": 262.622,
+"e": 262.762
+},
+{
+"w": "argumento",
+"n": "argumento",
+"s": 262.762,
+"e": 263.222
+},
+{
+"w": "de",
+"n": "de",
+"s": 263.222,
+"e": 263.322
+},
+{
+"w": "verdad.",
+"n": "verdad",
+"s": 263.322,
+"e": 263.762
+},
+{
+"w": "Gana",
+"n": "gana",
+"s": 264.142,
+"e": 264.322
+},
+{
+"w": "quien",
+"n": "quien",
+"s": 264.322,
+"e": 264.562
+},
+{
+"w": "tenga",
+"n": "tenga",
+"s": 264.562,
+"e": 264.802
+},
+{
+"w": "el",
+"n": "el",
+"s": 264.802,
+"e": 264.982
+},
+{
+"w": "mejor",
+"n": "mejor",
+"s": 264.982,
+"e": 265.242
+},
+{
+"w": "dato",
+"n": "dato",
+"s": 265.242,
+"e": 265.602
+},
+{
+"w": "y",
+"n": "y",
+"s": 265.602,
+"e": 265.842
+},
+{
+"w": "el",
+"n": "el",
+"s": 265.842,
+"e": 265.942
+},
+{
+"w": "que",
+"n": "que",
+"s": 265.942,
+"e": 266.122
+},
+{
+"w": "pierde,",
+"n": "pierde",
+"s": 266.122,
+"e": 266.582
+},
+{
+"w": "entrega",
+"n": "entrega",
+"s": 266.662,
+"e": 267.002
+},
+{
+"w": "su",
+"n": "su",
+"s": 267.002,
+"e": 267.142
+},
+{
+"w": "troso.",
+"n": "troso",
+"s": 267.142,
+"e": 267.382
+}
+]
+},
+{
+"n": 54,
+"sp": "N",
+"text": "Pero hay un problema: sois siete, y en un torneo hacen falta ocho. Queda una plaza libre… la de la Tierra de Marie Byrd.",
+"say": "Pero hay un problema: sois siete, y en un torneo hacen falta ocho. Queda una plaza libre… la de la Tierra de Marie Byrd.",
+"s": 268.209,
+"e": 274.464,
+"words": [
+{
+"w": "Pero",
+"n": "pero",
+"s": 268.209,
+"e": 268.369
+},
+{
+"w": "hay",
+"n": "hay",
+"s": 268.369,
+"e": 268.569
+},
+{
+"w": "un",
+"n": "un",
+"s": 268.569,
+"e": 268.649
+},
+{
+"w": "problema,",
+"n": "problema",
+"s": 268.649,
+"e": 269.169
+},
+{
+"w": "sois",
+"n": "sois",
+"s": 269.329,
+"e": 269.569
+},
+{
+"w": "siete,",
+"n": "siete",
+"s": 269.569,
+"e": 269.889
+},
+{
+"w": "y",
+"n": "y",
+"s": 270.049,
+"e": 270.169
+},
+{
+"w": "en",
+"n": "en",
+"s": 270.169,
+"e": 270.249
+},
+{
+"w": "un",
+"n": "un",
+"s": 270.249,
+"e": 270.249
+},
+{
+"w": "torneo",
+"n": "torneo",
+"s": 270.249,
+"e": 270.629
+},
+{
+"w": "hacen",
+"n": "hacen",
+"s": 270.629,
+"e": 270.949
+},
+{
+"w": "falta",
+"n": "falta",
+"s": 270.949,
+"e": 271.289
+},
+{
+"w": "ocho.",
+"n": "ocho",
+"s": 271.289,
+"e": 271.869
+},
+{
+"w": "Queda",
+"n": "queda",
+"s": 272.109,
+"e": 272.249
+},
+{
+"w": "una",
+"n": "una",
+"s": 272.249,
+"e": 272.529
+},
+{
+"w": "plaza",
+"n": "plaza",
+"s": 272.529,
+"e": 272.769
+},
+{
+"w": "libre",
+"n": "libre",
+"s": 272.769,
+"e": 273.109
+},
+{
+"w": "en",
+"n": "en",
+"s": 273.109,
+"e": 273.349
+},
+{
+"w": "la",
+"n": "la",
+"s": 273.349,
+"e": 273.449
+},
+{
+"w": "de",
+"n": "de",
+"s": 273.449,
+"e": 273.549
+},
+{
+"w": "la",
+"n": "la",
+"s": 273.549,
+"e": 273.589
+},
+{
+"w": "Tierra",
+"n": "tierra",
+"s": 273.589,
+"e": 273.849
+},
+{
+"w": "de",
+"n": "de",
+"s": 273.849,
+"e": 274.009
+},
+{
+"w": "Marie",
+"n": "marie",
+"s": 274.009,
+"e": 274.209
+},
+{
+"w": "Byrd.",
+"n": "byrd",
+"s": 274.209,
+"e": 274.429
+}
+]
+},
+{
+"n": 55,
+"sp": "USA",
+"text": "¡Para mí!",
+"say": "¡Para mí!",
+"s": 274.684,
+"e": 275.246,
+"words": [
+{
+"w": "¡Para",
+"n": "para",
+"s": 274.684,
+"e": 274.964
+},
+{
+"w": "mí!",
+"n": "mi",
+"s": 274.964,
+"e": 275.224
+}
+]
+},
+{
+"n": 56,
+"sp": "RUS",
+"text": "¡No, para mí!",
+"say": "¡No, para mí!",
+"s": 275.466,
+"e": 276.239,
+"words": [
+{
+"w": "¡No,",
+"n": "no",
+"s": 275.466,
+"e": 275.746
+},
+{
+"w": "para",
+"n": "para",
+"s": 275.886,
+"e": 275.986
+},
+{
+"w": "mí!",
+"n": "mi",
+"s": 275.986,
+"e": 276.206
+}
+]
+},
+{
+"n": 57,
+"sp": "N",
+"text": "Lo siento, pero no. El tratado no deja hacer reclamaciones nuevas. Fuera los dos.",
+"say": "Lo siento, pero no. El tratado no deja hacer reclamaciones nuevas. Fuera los dos.",
+"s": 276.659,
+"e": 281.006,
+"words": [
+{
+"w": "Lo",
+"n": "lo",
+"s": 276.659,
+"e": 276.799
+},
+{
+"w": "siento,",
+"n": "siento",
+"s": 276.799,
+"e": 277.119
+},
+{
+"w": "pero",
+"n": "pero",
+"s": 277.299,
+"e": 277.459
+},
+{
+"w": "no.",
+"n": "no",
+"s": 277.459,
+"e": 277.919
+},
+{
+"w": "El",
+"n": "el",
+"s": 277.979,
+"e": 278.079
+},
+{
+"w": "tratado",
+"n": "tratado",
+"s": 278.079,
+"e": 278.459
+},
+{
+"w": "no",
+"n": "no",
+"s": 278.459,
+"e": 278.639
+},
+{
+"w": "deja",
+"n": "deja",
+"s": 278.639,
+"e": 278.879
+},
+{
+"w": "hacer",
+"n": "hacer",
+"s": 278.879,
+"e": 279.179
+},
+{
+"w": "reclamaciones",
+"n": "reclamaciones",
+"s": 279.179,
+"e": 279.779
+},
+{
+"w": "nuevas.",
+"n": "nuevas",
+"s": 279.779,
+"e": 280.199
+},
+{
+"w": "Fuera",
+"n": "fuera",
+"s": 280.439,
+"e": 280.619
+},
+{
+"w": "los",
+"n": "los",
+"s": 280.619,
+"e": 280.779
+},
+{
+"w": "dos.",
+"n": "dos",
+"s": 280.779,
+"e": 280.979
+}
+]
+},
+{
+"n": 58,
+"sp": "USA",
+"text": "¿En serio?",
+"say": "¿En serio?",
+"s": 281.226,
+"e": 281.979,
+"words": [
+{
+"w": "En",
+"n": "en",
+"s": 281.226,
+"e": 281.586
+},
+{
+"w": "serio.",
+"n": "serio",
+"s": 281.586,
+"e": 281.806
+}
+]
+},
+{
+"n": 59,
+"sp": "N",
+"text": "Así que la plaza libre es para quien tiene el trozo más grande. Australia pasa directa a semifinales.",
+"say": "Así que la plaza libre es para quien tiene el trozo más grande. Australia pasa directa a semifinales.",
+"s": 282.399,
+"e": 287.998,
+"words": [
+{
+"w": "Así",
+"n": "asi",
+"s": 282.399,
+"e": 282.639
+},
+{
+"w": "que",
+"n": "que",
+"s": 282.639,
+"e": 282.839
+},
+{
+"w": "la",
+"n": "la",
+"s": 282.839,
+"e": 282.919
+},
+{
+"w": "plaza",
+"n": "plaza",
+"s": 282.919,
+"e": 283.159
+},
+{
+"w": "libre",
+"n": "libre",
+"s": 283.159,
+"e": 283.539
+},
+{
+"w": "es",
+"n": "es",
+"s": 283.539,
+"e": 283.919
+},
+{
+"w": "para",
+"n": "para",
+"s": 283.919,
+"e": 284.079
+},
+{
+"w": "quien",
+"n": "quien",
+"s": 284.079,
+"e": 284.339
+},
+{
+"w": "tiene",
+"n": "tiene",
+"s": 284.339,
+"e": 284.559
+},
+{
+"w": "el",
+"n": "el",
+"s": 284.559,
+"e": 284.739
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 284.739,
+"e": 285.019
+},
+{
+"w": "más",
+"n": "mas",
+"s": 285.019,
+"e": 285.279
+},
+{
+"w": "grande.",
+"n": "grande",
+"s": 285.279,
+"e": 285.759
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 286.179,
+"e": 286.399
+},
+{
+"w": "pasa",
+"n": "pasa",
+"s": 286.399,
+"e": 286.839
+},
+{
+"w": "directa",
+"n": "directa",
+"s": 286.839,
+"e": 287.379
+},
+{
+"w": "a",
+"n": "a",
+"s": 287.379,
+"e": 287.439
+},
+{
+"w": "semifinales.",
+"n": "semifinales",
+"s": 287.439,
+"e": 287.959
+}
+]
+},
+{
+"n": 60,
+"sp": "AUS",
+"text": "Ni he sudado, colega.",
+"say": "Ni he sudado, colega.",
+"s": 288.218,
+"e": 289.263,
+"words": [
+{
+"w": "Ni",
+"n": "ni",
+"s": 288.218,
+"e": 288.418
+},
+{
+"w": "es",
+"n": "es",
+"s": 288.418,
+"e": 288.498
+},
+{
+"w": "sudado,",
+"n": "sudado",
+"s": 288.498,
+"e": 288.798
+},
+{
+"w": "colega.",
+"n": "colega",
+"s": 288.838,
+"e": 289.238
+}
+]
+},
+{
+"n": 61,
+"sp": "N",
+"text": "Primer duelo, y viene caliente: Argentina contra Reino Unido. Gira la ruleta…",
+"say": "Primer duelo, y viene caliente: Argentina contra Reino Unido. Gira la ruleta…",
+"s": 291.663,
+"e": 295.81,
+"words": [
+{
+"w": "Primer",
+"n": "primer",
+"s": 291.663,
+"e": 292.003
+},
+{
+"w": "duelo,",
+"n": "duelo",
+"s": 292.003,
+"e": 292.303
+},
+{
+"w": "y",
+"n": "y",
+"s": 292.483,
+"e": 292.483
+},
+{
+"w": "viene",
+"n": "viene",
+"s": 292.483,
+"e": 292.683
+},
+{
+"w": "caliente,",
+"n": "caliente",
+"s": 292.683,
+"e": 293.203
+},
+{
+"w": "Argentina",
+"n": "argentina",
+"s": 293.403,
+"e": 293.743
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 293.743,
+"e": 294.203
+},
+{
+"w": "Reino",
+"n": "reino",
+"s": 294.203,
+"e": 294.483
+},
+{
+"w": "Unido.",
+"n": "unido",
+"s": 294.483,
+"e": 295.003
+},
+{
+"w": "Gira",
+"n": "gira",
+"s": 295.083,
+"e": 295.303
+},
+{
+"w": "la",
+"n": "la",
+"s": 295.303,
+"e": 295.443
+},
+{
+"w": "ruleta.",
+"n": "ruleta",
+"s": 295.443,
+"e": 295.783
+}
+]
+},
+{
+"n": 62,
+"sp": "N",
+"text": "¿Quién vive allí desde hace más tiempo?",
+"say": "¿Quién vive allí desde hace más tiempo?",
+"s": 298.01,
+"e": 300.028,
+"words": [
+{
+"w": "¿Quién",
+"n": "quien",
+"s": 298.01,
+"e": 298.29
+},
+{
+"w": "vive",
+"n": "vive",
+"s": 298.29,
+"e": 298.59
+},
+{
+"w": "allí",
+"n": "alli",
+"s": 298.59,
+"e": 298.85
+},
+{
+"w": "desde",
+"n": "desde",
+"s": 298.85,
+"e": 299.13
+},
+{
+"w": "hace",
+"n": "hace",
+"s": 299.13,
+"e": 299.43
+},
+{
+"w": "más",
+"n": "mas",
+"s": 299.43,
+"e": 299.69
+},
+{
+"w": "tiempo?",
+"n": "tiempo",
+"s": 299.69,
+"e": 299.99
+}
+]
+},
+{
+"n": 63,
+"sp": "GBR",
+"text": "Fácil. Mi reclamación es de 1908.",
+"say": "Fácil. Mi reclamación es de mil novecientos ocho.",
+"s": 300.248,
+"e": 303.99,
+"words": [
+{
+"w": "Fácil.",
+"n": "facil",
+"s": 300.248,
+"e": 300.828
+},
+{
+"w": "Mi",
+"n": "mi",
+"s": 301.088,
+"e": 301.228
+},
+{
+"w": "reclamación",
+"n": "reclamacion",
+"s": 301.228,
+"e": 302.008
+},
+{
+"w": "es",
+"n": "es",
+"s": 302.008,
+"e": 302.428
+},
+{
+"w": "de",
+"n": "de",
+"s": 302.428,
+"e": 302.648
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 302.648,
+"e": 302.748
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 302.748,
+"e": 303.568
+},
+{
+"w": "ocho.",
+"n": "ocho",
+"s": 303.568,
+"e": 303.968
+}
+]
+},
+{
+"n": 64,
+"sp": "ARG",
+"text": "La mía es de antes. Base Orcadas, 1904. Lleva más de ciento veinte años abierta sin cerrar nunca. Es la base más antigua de toda la Antártida.",
+"say": "La mía es de antes. Base Orcadas, mil novecientos cuatro. Lleva más de ciento veinte años abierta sin cerrar nunca. Es la base más antigua de toda la Antártida.",
+"s": 304.21,
+"e": 312.902,
+"words": [
+{
+"w": "La",
+"n": "la",
+"s": 304.21,
+"e": 304.33
+},
+{
+"w": "mía",
+"n": "mia",
+"s": 304.33,
+"e": 304.47
+},
+{
+"w": "es",
+"n": "es",
+"s": 304.47,
+"e": 304.67
+},
+{
+"w": "de",
+"n": "de",
+"s": 304.67,
+"e": 304.73
+},
+{
+"w": "antes.",
+"n": "antes",
+"s": 304.73,
+"e": 305.15
+},
+{
+"w": "Base",
+"n": "base",
+"s": 305.35,
+"e": 305.57
+},
+{
+"w": "Orcadas,",
+"n": "orcadas",
+"s": 305.57,
+"e": 306.07
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 306.29,
+"e": 306.33
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 306.33,
+"e": 306.83
+},
+{
+"w": "cuatro.",
+"n": "cuatro",
+"s": 306.83,
+"e": 307.35
+},
+{
+"w": "Lleva",
+"n": "lleva",
+"s": 307.59,
+"e": 307.73
+},
+{
+"w": "más",
+"n": "mas",
+"s": 307.73,
+"e": 307.91
+},
+{
+"w": "de",
+"n": "de",
+"s": 307.91,
+"e": 308.05
+},
+{
+"w": "ciento",
+"n": "ciento",
+"s": 308.05,
+"e": 308.29
+},
+{
+"w": "veinte",
+"n": "veinte",
+"s": 308.29,
+"e": 308.65
+},
+{
+"w": "años",
+"n": "anos",
+"s": 308.65,
+"e": 308.93
+},
+{
+"w": "abierta",
+"n": "abierta",
+"s": 308.93,
+"e": 309.43
+},
+{
+"w": "sin",
+"n": "sin",
+"s": 309.43,
+"e": 309.67
+},
+{
+"w": "cerrar",
+"n": "cerrar",
+"s": 309.67,
+"e": 310.05
+},
+{
+"w": "nunca.",
+"n": "nunca",
+"s": 310.05,
+"e": 310.43
+},
+{
+"w": "Es",
+"n": "es",
+"s": 310.81,
+"e": 310.93
+},
+{
+"w": "la",
+"n": "la",
+"s": 310.93,
+"e": 311.01
+},
+{
+"w": "base",
+"n": "base",
+"s": 311.01,
+"e": 311.27
+},
+{
+"w": "más",
+"n": "mas",
+"s": 311.27,
+"e": 311.55
+},
+{
+"w": "antiguo",
+"n": "antiguo",
+"s": 311.55,
+"e": 311.95
+},
+{
+"w": "de",
+"n": "de",
+"s": 311.95,
+"e": 312.11
+},
+{
+"w": "toda",
+"n": "toda",
+"s": 312.11,
+"e": 312.31
+},
+{
+"w": "la",
+"n": "la",
+"s": 312.31,
+"e": 312.51
+},
+{
+"w": "Antártida.",
+"n": "antartida",
+"s": 312.51,
+"e": 312.85
+}
+]
+},
+{
+"n": 65,
+"sp": "GBR",
+"text": "¡Esa base la montó un escocés!",
+"say": "¡Esa base la montó un escocés!",
+"s": 313.122,
+"e": 315.646,
+"words": [
+{
+"w": "Esa",
+"n": "esa",
+"s": 313.122,
+"e": 313.502
+},
+{
+"w": "base",
+"n": "base",
+"s": 313.502,
+"e": 313.882
+},
+{
+"w": "la",
+"n": "la",
+"s": 313.882,
+"e": 314.302
+},
+{
+"w": "montó",
+"n": "monto",
+"s": 314.302,
+"e": 314.762
+},
+{
+"w": "un",
+"n": "un",
+"s": 314.762,
+"e": 314.982
+},
+{
+"w": "escocés.",
+"n": "escoces",
+"s": 314.982,
+"e": 315.622
+}
+]
+},
+{
+"n": 66,
+"sp": "ARG",
+"text": "Y me la vendió, che. Cinco mil pesos.",
+"say": "Y me la vendió, che. Cinco mil pesos.",
+"s": 315.866,
+"e": 317.668,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 315.866,
+"e": 315.986
+},
+{
+"w": "me",
+"n": "me",
+"s": 315.986,
+"e": 316.086
+},
+{
+"w": "la",
+"n": "la",
+"s": 316.086,
+"e": 316.166
+},
+{
+"w": "vendió,",
+"n": "vendio",
+"s": 316.166,
+"e": 316.606
+},
+{
+"w": "che.",
+"n": "che",
+"s": 316.686,
+"e": 316.806
+},
+{
+"w": "Cinco",
+"n": "cinco",
+"s": 316.926,
+"e": 317.166
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 317.166,
+"e": 317.346
+},
+{
+"w": "pesos.",
+"n": "pesos",
+"s": 317.346,
+"e": 317.586
+}
+]
+},
+{
+"n": 67,
+"sp": "N",
+"text": "Es verdad: la montó la expedición del escocés William Bruce, y en 1904 se la pasó a Argentina. ¡Gana Argentina!",
+"say": "Es verdad: la montó la expedición del escocés Wíliam Brus, y en mil novecientos cuatro se la pasó a Argentina. ¡Gana Argentina!",
+"s": 318.088,
+"e": 324.76,
+"words": [
+{
+"w": "Es",
+"n": "es",
+"s": 318.088,
+"e": 318.248
+},
+{
+"w": "verdad,",
+"n": "verdad",
+"s": 318.248,
+"e": 318.568
+},
+{
+"w": "la",
+"n": "la",
+"s": 318.768,
+"e": 318.788
+},
+{
+"w": "montó",
+"n": "monto",
+"s": 318.788,
+"e": 319.088
+},
+{
+"w": "la",
+"n": "la",
+"s": 319.088,
+"e": 319.228
+},
+{
+"w": "expedición",
+"n": "expedicion",
+"s": 319.228,
+"e": 319.688
+},
+{
+"w": "de",
+"n": "de",
+"s": 319.688,
+"e": 319.808
+},
+{
+"w": "las",
+"n": "las",
+"s": 319.808,
+"e": 319.948
+},
+{
+"w": "cosas",
+"n": "cosas",
+"s": 319.948,
+"e": 320.168
+},
+{
+"w": "William",
+"n": "william",
+"s": 320.168,
+"e": 320.528
+},
+{
+"w": "Bruce",
+"n": "bruce",
+"s": 320.528,
+"e": 320.948
+},
+{
+"w": "y",
+"n": "y",
+"s": 320.948,
+"e": 321.328
+},
+{
+"w": "en",
+"n": "en",
+"s": 321.328,
+"e": 322.148
+},
+{
+"w": "1994",
+"n": "1994",
+"s": 322.148,
+"e": 322.268
+},
+{
+"w": "se",
+"n": "se",
+"s": 322.268,
+"e": 322.568
+},
+{
+"w": "la",
+"n": "la",
+"s": 322.568,
+"e": 322.628
+},
+{
+"w": "pasó",
+"n": "paso",
+"s": 322.628,
+"e": 322.908
+},
+{
+"w": "Argentina,",
+"n": "argentina",
+"s": 322.908,
+"e": 323.508
+},
+{
+"w": "Gana",
+"n": "gana",
+"s": 324.068,
+"e": 324.168
+},
+{
+"w": "Argentina.",
+"n": "argentina",
+"s": 324.168,
+"e": 324.648
+}
+]
+},
+{
+"n": 68,
+"sp": "GBR",
+"text": "Esto es un escándalo.",
+"say": "Esto es un escándalo.",
+"s": 325.56,
+"e": 327.463,
+"words": [
+{
+"w": "Esto",
+"n": "esto",
+"s": 325.56,
+"e": 325.9
+},
+{
+"w": "es",
+"n": "es",
+"s": 325.9,
+"e": 326.44
+},
+{
+"w": "un",
+"n": "un",
+"s": 326.44,
+"e": 326.64
+},
+{
+"w": "escándalo.",
+"n": "escandalo",
+"s": 326.64,
+"e": 327.44
+}
+]
+},
+{
+"n": 69,
+"sp": "N",
+"text": "Segundo duelo: Chile contra Noruega. La ruleta dice…",
+"say": "Segundo duelo: Chile contra Noruega. La ruleta dice…",
+"s": 329.863,
+"e": 332.824,
+"words": [
+{
+"w": "Segundo",
+"n": "segundo",
+"s": 329.863,
+"e": 330.263
+},
+{
+"w": "duelo,",
+"n": "duelo",
+"s": 330.263,
+"e": 330.663
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 330.783,
+"e": 330.943
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 330.943,
+"e": 331.283
+},
+{
+"w": "Noruega.",
+"n": "noruega",
+"s": 331.283,
+"e": 331.923
+},
+{
+"w": "La",
+"n": "la",
+"s": 332.043,
+"e": 332.103
+},
+{
+"w": "ruleta",
+"n": "ruleta",
+"s": 332.103,
+"e": 332.503
+},
+{
+"w": "dice…",
+"n": "dice",
+"s": 332.503,
+"e": 332.803
+}
+]
+},
+{
+"n": 70,
+"sp": "N",
+"text": "¿Quién llegó primero al Polo Sur?",
+"say": "¿Quién llegó primero al Polo Sur?",
+"s": 335.024,
+"e": 336.772,
+"words": [
+{
+"w": "¿Quién",
+"n": "quien",
+"s": 335.024,
+"e": 335.324
+},
+{
+"w": "llegó",
+"n": "llego",
+"s": 335.324,
+"e": 335.644
+},
+{
+"w": "primero",
+"n": "primero",
+"s": 335.644,
+"e": 336.044
+},
+{
+"w": "al",
+"n": "al",
+"s": 336.044,
+"e": 336.324
+},
+{
+"w": "Polo",
+"n": "polo",
+"s": 336.324,
+"e": 336.584
+},
+{
+"w": "Sur?",
+"n": "sur",
+"s": 336.584,
+"e": 336.744
+}
+]
+},
+{
+"n": 71,
+"sp": "CHL",
+"text": "¡Nooo, esa no! Pregúntame quién está más cerca…",
+"say": "¡Nooo, esa no! Pregúntame quién está más cerca…",
+"s": 336.992,
+"e": 339.379,
+"words": [
+{
+"w": "¡No!",
+"n": "no",
+"s": 336.992,
+"e": 337.252
+},
+{
+"w": "¡Esa",
+"n": "esa",
+"s": 337.392,
+"e": 337.572
+},
+{
+"w": "no!",
+"n": "no",
+"s": 337.572,
+"e": 337.872
+},
+{
+"w": "Pregúntame",
+"n": "preguntame",
+"s": 337.972,
+"e": 338.452
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 338.452,
+"e": 338.632
+},
+{
+"w": "está",
+"n": "esta",
+"s": 338.632,
+"e": 338.832
+},
+{
+"w": "más",
+"n": "mas",
+"s": 338.832,
+"e": 339.072
+},
+{
+"w": "cerca.",
+"n": "cerca",
+"s": 339.072,
+"e": 339.352
+}
+]
+},
+{
+"n": 72,
+"sp": "NOR",
+"text": "Amundsen. Catorce de diciembre de 1911. Siguiente pregunta.",
+"say": "Amundsen. Catorce de diciembre de mil novecientos once. Siguiente pregunta.",
+"s": 339.599,
+"e": 343.832,
+"words": [
+{
+"w": "Amundsen,",
+"n": "amundsen",
+"s": 339.599,
+"e": 340.199
+},
+{
+"w": "Catorce",
+"n": "catorce",
+"s": 340.279,
+"e": 340.679
+},
+{
+"w": "de",
+"n": "de",
+"s": 340.679,
+"e": 340.859
+},
+{
+"w": "diciembre",
+"n": "diciembre",
+"s": 340.859,
+"e": 341.239
+},
+{
+"w": "de",
+"n": "de",
+"s": 341.239,
+"e": 341.559
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 341.559,
+"e": 341.559
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 341.559,
+"e": 342.179
+},
+{
+"w": "once.",
+"n": "once",
+"s": 342.179,
+"e": 342.619
+},
+{
+"w": "Siguiente",
+"n": "siguiente",
+"s": 342.879,
+"e": 343.259
+},
+{
+"w": "pregunta.",
+"n": "pregunta",
+"s": 343.259,
+"e": 343.739
+}
+]
+},
+{
+"n": 73,
+"sp": "N",
+"text": "¡Gana Noruega! Y Chile entrega su trozo… con mucho dolor.",
+"say": "¡Gana Noruega! Y Chile entrega su trozo… con mucho dolor.",
+"s": 344.252,
+"e": 347.14,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 344.252,
+"e": 344.812
+},
+{
+"w": "Ciel",
+"n": "ciel",
+"s": 344.812,
+"e": 345.412
+},
+{
+"w": "entrega",
+"n": "entrega",
+"s": 345.412,
+"e": 345.792
+},
+{
+"w": "su",
+"n": "su",
+"s": 345.792,
+"e": 345.952
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 345.952,
+"e": 346.332
+},
+{
+"w": "con",
+"n": "con",
+"s": 346.332,
+"e": 346.552
+},
+{
+"w": "mucho",
+"n": "mucho",
+"s": 346.552,
+"e": 346.852
+},
+{
+"w": "dolor.",
+"n": "dolor",
+"s": 346.852,
+"e": 347.112
+}
+]
+},
+{
+"n": 74,
+"sp": "CHL",
+"text": "Esto está arreglado, po.",
+"say": "Esto está arreglado, po.",
+"s": 347.94,
+"e": 349.219,
+"words": [
+{
+"w": "Esto",
+"n": "esto",
+"s": 347.94,
+"e": 348.14
+},
+{
+"w": "está",
+"n": "esta",
+"s": 348.14,
+"e": 348.5
+},
+{
+"w": "arreglado,",
+"n": "arreglado",
+"s": 348.5,
+"e": 348.96
+},
+{
+"w": "po.",
+"n": "po",
+"s": 349.12,
+"e": 349.18
+}
+]
+},
+{
+"n": 75,
+"sp": "N",
+"text": "Tercer duelo: Francia contra Nueva Zelanda. La ruleta dice…",
+"say": "Tercer duelo: Francia contra Nueva Zelanda. La ruleta dice…",
+"s": 351.619,
+"e": 355.039,
+"words": [
+{
+"w": "Tercer",
+"n": "tercer",
+"s": 351.619,
+"e": 352.019
+},
+{
+"w": "duelo,",
+"n": "duelo",
+"s": 352.019,
+"e": 352.399
+},
+{
+"w": "Francia",
+"n": "francia",
+"s": 352.559,
+"e": 352.859
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 352.859,
+"e": 353.139
+},
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 353.139,
+"e": 353.459
+},
+{
+"w": "Zelanda.",
+"n": "zelanda",
+"s": 353.459,
+"e": 353.939
+},
+{
+"w": "La",
+"n": "la",
+"s": 354.219,
+"e": 354.319
+},
+{
+"w": "ruleta",
+"n": "ruleta",
+"s": 354.319,
+"e": 354.699
+},
+{
+"w": "dice…",
+"n": "dice",
+"s": 354.699,
+"e": 354.999
+}
+]
+},
+{
+"n": 76,
+"sp": "N",
+"text": "¿Quién ha dejado más huella en la Antártida?",
+"say": "¿Quién ha dejado más huella en la Antártida?",
+"s": 357.239,
+"e": 359.445,
+"words": [
+{
+"w": "¿Quién",
+"n": "quien",
+"s": 357.239,
+"e": 357.499
+},
+{
+"w": "ha",
+"n": "ha",
+"s": 357.499,
+"e": 357.579
+},
+{
+"w": "dejado",
+"n": "dejado",
+"s": 357.579,
+"e": 358.039
+},
+{
+"w": "más",
+"n": "mas",
+"s": 358.039,
+"e": 358.419
+},
+{
+"w": "huella",
+"n": "huella",
+"s": 358.419,
+"e": 358.779
+},
+{
+"w": "en",
+"n": "en",
+"s": 358.779,
+"e": 358.899
+},
+{
+"w": "la",
+"n": "la",
+"s": 358.899,
+"e": 359.019
+},
+{
+"w": "Antártida?",
+"n": "antartida",
+"s": 359.019,
+"e": 359.419
+}
+]
+},
+{
+"n": 77,
+"sp": "NZL",
+"text": "Mi Edmund Hillary llegó al Polo Sur en tractor en 1958. ¡En tractor, primo!",
+"say": "Mi Edmund Hillary llegó al Polo Sur en tractor en mil novecientos cincuenta y ocho. ¡En tractor, primo!",
+"s": 359.665,
+"e": 367.015,
+"words": [
+{
+"w": "Mi",
+"n": "mi",
+"s": 359.665,
+"e": 359.845
+},
+{
+"w": "Edmund",
+"n": "edmund",
+"s": 359.845,
+"e": 360.285
+},
+{
+"w": "Hillary",
+"n": "hillary",
+"s": 360.285,
+"e": 360.805
+},
+{
+"w": "llegó",
+"n": "llego",
+"s": 360.805,
+"e": 361.425
+},
+{
+"w": "al",
+"n": "al",
+"s": 361.425,
+"e": 361.705
+},
+{
+"w": "Polo",
+"n": "polo",
+"s": 361.705,
+"e": 361.945
+},
+{
+"w": "Sur",
+"n": "sur",
+"s": 361.945,
+"e": 362.225
+},
+{
+"w": "en",
+"n": "en",
+"s": 362.225,
+"e": 362.465
+},
+{
+"w": "tractor",
+"n": "tractor",
+"s": 362.465,
+"e": 362.925
+},
+{
+"w": "en",
+"n": "en",
+"s": 362.925,
+"e": 363.185
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 363.185,
+"e": 363.265
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 363.265,
+"e": 363.925
+},
+{
+"w": "cincuenta",
+"n": "cincuenta",
+"s": 363.925,
+"e": 364.545
+},
+{
+"w": "y",
+"n": "y",
+"s": 364.545,
+"e": 364.765
+},
+{
+"w": "ocho.",
+"n": "ocho",
+"s": 364.765,
+"e": 365.545
+},
+{
+"w": "¡En",
+"n": "en",
+"s": 365.565,
+"e": 365.905
+},
+{
+"w": "tractor,",
+"n": "tractor",
+"s": 365.905,
+"e": 366.505
+},
+{
+"w": "primo!",
+"n": "primo",
+"s": 366.745,
+"e": 366.925
+}
+]
+},
+{
+"n": 78,
+"sp": "FRA",
+"text": "Mi explorador, Dumont d'Urville, le puso a esta tierra el nombre de su esposa, Adèle. Y por eso hoy uno de los pingüinos más famosos de la Antártida se llama… pingüino de Adelia.",
+"say": "Mi explorador, Dumón Durvíl, le puso a esta tierra el nombre de su esposa, Adél. Y por eso hoy uno de los pingüinos más famosos de la Antártida se llama… pingüino de Adelia.",
+"s": 367.235,
+"e": 378.021,
+"words": [
+{
+"w": "Mi",
+"n": "mi",
+"s": 367.235,
+"e": 367.495
+},
+{
+"w": "explorador,",
+"n": "explorador",
+"s": 367.495,
+"e": 368.255
+},
+{
+"w": "Dumón",
+"n": "dumon",
+"s": 368.615,
+"e": 368.915
+},
+{
+"w": "Durvíl,",
+"n": "durvil",
+"s": 368.915,
+"e": 369.535
+},
+{
+"w": "le",
+"n": "le",
+"s": 369.735,
+"e": 369.895
+},
+{
+"w": "puso",
+"n": "puso",
+"s": 369.895,
+"e": 370.195
+},
+{
+"w": "a",
+"n": "a",
+"s": 370.195,
+"e": 370.375
+},
+{
+"w": "esta",
+"n": "esta",
+"s": 370.375,
+"e": 370.575
+},
+{
+"w": "ierra",
+"n": "ierra",
+"s": 370.575,
+"e": 370.855
+},
+{
+"w": "el",
+"n": "el",
+"s": 370.855,
+"e": 371.035
+},
+{
+"w": "nombre",
+"n": "nombre",
+"s": 371.035,
+"e": 371.275
+},
+{
+"w": "de",
+"n": "de",
+"s": 371.275,
+"e": 371.515
+},
+{
+"w": "su",
+"n": "su",
+"s": 371.515,
+"e": 371.595
+},
+{
+"w": "esposa,",
+"n": "esposa",
+"s": 371.595,
+"e": 372.255
+},
+{
+"w": "Adél.",
+"n": "adel",
+"s": 372.475,
+"e": 372.815
+},
+{
+"w": "Y",
+"n": "y",
+"s": 373.135,
+"e": 373.355
+},
+{
+"w": "por",
+"n": "por",
+"s": 373.355,
+"e": 373.495
+},
+{
+"w": "eso",
+"n": "eso",
+"s": 373.495,
+"e": 373.755
+},
+{
+"w": "hoy",
+"n": "hoy",
+"s": 373.755,
+"e": 374.015
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 374.015,
+"e": 374.235
+},
+{
+"w": "de",
+"n": "de",
+"s": 374.235,
+"e": 374.355
+},
+{
+"w": "los",
+"n": "los",
+"s": 374.355,
+"e": 374.515
+},
+{
+"w": "pingüinos",
+"n": "pinguinos",
+"s": 374.515,
+"e": 375.035
+},
+{
+"w": "más",
+"n": "mas",
+"s": 375.035,
+"e": 375.335
+},
+{
+"w": "famosos",
+"n": "famosos",
+"s": 375.335,
+"e": 375.815
+},
+{
+"w": "de",
+"n": "de",
+"s": 375.815,
+"e": 375.995
+},
+{
+"w": "la",
+"n": "la",
+"s": 375.995,
+"e": 376.095
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 376.095,
+"e": 376.595
+},
+{
+"w": "se",
+"n": "se",
+"s": 376.595,
+"e": 376.775
+},
+{
+"w": "llama",
+"n": "llama",
+"s": 376.775,
+"e": 376.975
+},
+{
+"w": "pingüino",
+"n": "pinguino",
+"s": 376.975,
+"e": 377.575
+},
+{
+"w": "de",
+"n": "de",
+"s": 377.575,
+"e": 377.735
+},
+{
+"w": "Adelia.",
+"n": "adelia",
+"s": 377.735,
+"e": 377.995
+}
+]
+},
+{
+"n": 79,
+"sp": "FRA",
+"text": "Un pingüino entero, mon ami. ¿Y tú qué tienes? ¿Un tractor?",
+"say": "Un pingüino entero, mon amí. ¿Y tú qué tienes? ¿Un tractor?",
+"s": 378.321,
+"e": 381.729,
+"words": [
+{
+"w": "Un",
+"n": "un",
+"s": 378.321,
+"e": 378.541
+},
+{
+"w": "pingüino",
+"n": "pinguino",
+"s": 378.541,
+"e": 379.021
+},
+{
+"w": "entero,",
+"n": "entero",
+"s": 379.021,
+"e": 379.501
+},
+{
+"w": "mon",
+"n": "mon",
+"s": 379.661,
+"e": 379.721
+},
+{
+"w": "amí,",
+"n": "ami",
+"s": 379.721,
+"e": 380.261
+},
+{
+"w": "y",
+"n": "y",
+"s": 380.361,
+"e": 380.381
+},
+{
+"w": "tú",
+"n": "tu",
+"s": 380.381,
+"e": 380.501
+},
+{
+"w": "qué",
+"n": "que",
+"s": 380.501,
+"e": 380.681
+},
+{
+"w": "tiene",
+"n": "tiene",
+"s": 380.681,
+"e": 380.901
+},
+{
+"w": "su",
+"n": "su",
+"s": 380.901,
+"e": 381.221
+},
+{
+"w": "un",
+"n": "un",
+"s": 381.221,
+"e": 381.301
+},
+{
+"w": "tractor.",
+"n": "tractor",
+"s": 381.301,
+"e": 381.661
+}
+]
+},
+{
+"n": 80,
+"sp": "N",
+"text": "Duelo durísimo… pero al jurado se le derrite el corazón con el pingüino. ¡Gana Francia!",
+"say": "Duelo durísimo… pero al jurado se le derrite el corazón con el pingüino. ¡Gana Francia!",
+"s": 382.149,
+"e": 386.72,
+"words": [
+{
+"w": "Duelo",
+"n": "duelo",
+"s": 382.149,
+"e": 382.409
+},
+{
+"w": "durísimo,",
+"n": "durisimo",
+"s": 382.409,
+"e": 382.909
+},
+{
+"w": "pero",
+"n": "pero",
+"s": 383.149,
+"e": 383.229
+},
+{
+"w": "al",
+"n": "al",
+"s": 383.229,
+"e": 383.329
+},
+{
+"w": "jurado",
+"n": "jurado",
+"s": 383.329,
+"e": 383.689
+},
+{
+"w": "se",
+"n": "se",
+"s": 383.689,
+"e": 383.829
+},
+{
+"w": "le",
+"n": "le",
+"s": 383.829,
+"e": 383.929
+},
+{
+"w": "derrite",
+"n": "derrite",
+"s": 383.929,
+"e": 384.249
+},
+{
+"w": "el",
+"n": "el",
+"s": 384.249,
+"e": 384.469
+},
+{
+"w": "corazón",
+"n": "corazon",
+"s": 384.469,
+"e": 384.709
+},
+{
+"w": "con",
+"n": "con",
+"s": 384.709,
+"e": 385.029
+},
+{
+"w": "el",
+"n": "el",
+"s": 385.029,
+"e": 385.149
+},
+{
+"w": "pingüino.",
+"n": "pinguino",
+"s": 385.149,
+"e": 385.689
+},
+{
+"w": "¡Gana",
+"n": "gana",
+"s": 385.989,
+"e": 386.269
+},
+{
+"w": "Francia!",
+"n": "francia",
+"s": 386.269,
+"e": 386.689
+}
+]
+},
+{
+"n": 81,
+"sp": "NZL",
+"text": "Bueno… al menos el tractor era chulo.",
+"say": "Bueno… al menos el tractor era chulo.",
+"s": 387.52,
+"e": 390.148,
+"words": [
+{
+"w": "Bueno,",
+"n": "bueno",
+"s": 387.52,
+"e": 387.9
+},
+{
+"w": "al",
+"n": "al",
+"s": 388.2,
+"e": 388.28
+},
+{
+"w": "menos",
+"n": "menos",
+"s": 388.28,
+"e": 388.66
+},
+{
+"w": "el",
+"n": "el",
+"s": 388.66,
+"e": 389.08
+},
+{
+"w": "ertractor",
+"n": "ertractor",
+"s": 389.08,
+"e": 389.58
+},
+{
+"w": "era",
+"n": "era",
+"s": 389.58,
+"e": 389.84
+},
+{
+"w": "chulo.",
+"n": "chulo",
+"s": 389.84,
+"e": 390.12
+}
+]
+},
+{
+"n": 82,
+"sp": "N",
+"text": "Semifinales. Argentina, que ya se ha comido el trozo británico, contra Noruega. La ruleta dice…",
+"say": "Semifinales. Argentina, que ya se ha comido el trozo británico, contra Noruega. La ruleta dice…",
+"s": 392.548,
+"e": 397.8,
+"words": [
+{
+"w": "Semifinales,",
+"n": "semifinales",
+"s": 392.548,
+"e": 393.328
+},
+{
+"w": "Argentina,",
+"n": "argentina",
+"s": 393.368,
+"e": 393.768
+},
+{
+"w": "que",
+"n": "que",
+"s": 394.128,
+"e": 394.148
+},
+{
+"w": "ya",
+"n": "ya",
+"s": 394.148,
+"e": 394.328
+},
+{
+"w": "se",
+"n": "se",
+"s": 394.328,
+"e": 394.448
+},
+{
+"w": "ha",
+"n": "ha",
+"s": 394.448,
+"e": 394.528
+},
+{
+"w": "comido",
+"n": "comido",
+"s": 394.528,
+"e": 394.808
+},
+{
+"w": "el",
+"n": "el",
+"s": 394.808,
+"e": 394.968
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 394.968,
+"e": 395.208
+},
+{
+"w": "británico,",
+"n": "britanico",
+"s": 395.208,
+"e": 395.788
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 396.088,
+"e": 396.128
+},
+{
+"w": "Noruega.",
+"n": "noruega",
+"s": 396.128,
+"e": 396.608
+},
+{
+"w": "La",
+"n": "la",
+"s": 397.008,
+"e": 397.128
+},
+{
+"w": "ruleta",
+"n": "ruleta",
+"s": 397.128,
+"e": 397.488
+},
+{
+"w": "dice…",
+"n": "dice",
+"s": 397.488,
+"e": 397.768
+}
+]
+},
+{
+"n": 83,
+"sp": "N",
+"text": "¿Quién ha tenido bebés allí?",
+"say": "¿Quién ha tenido bebés allí?",
+"s": 400.0,
+"e": 401.511,
+"words": [
+{
+"w": "¿Quién",
+"n": "quien",
+"s": 400.0,
+"e": 400.28
+},
+{
+"w": "ha",
+"n": "ha",
+"s": 400.28,
+"e": 400.42
+},
+{
+"w": "tenido",
+"n": "tenido",
+"s": 400.42,
+"e": 400.84
+},
+{
+"w": "bebés",
+"n": "bebes",
+"s": 400.84,
+"e": 401.22
+},
+{
+"w": "allí?",
+"n": "alli",
+"s": 401.22,
+"e": 401.48
+}
+]
+},
+{
+"n": 84,
+"sp": "NOR",
+"text": "¿Bebés? ¿En la Antártida? Eso no se hace.",
+"say": "¿Bebés? ¿En la Antártida? Eso no se hace.",
+"s": 401.731,
+"e": 403.931,
+"words": [
+{
+"w": "¿Bebés",
+"n": "bebes",
+"s": 401.731,
+"e": 402.131
+},
+{
+"w": "en",
+"n": "en",
+"s": 402.131,
+"e": 402.271
+},
+{
+"w": "la",
+"n": "la",
+"s": 402.271,
+"e": 402.411
+},
+{
+"w": "Antártida?",
+"n": "antartida",
+"s": 402.411,
+"e": 402.971
+},
+{
+"w": "Eso",
+"n": "eso",
+"s": 403.131,
+"e": 403.311
+},
+{
+"w": "no",
+"n": "no",
+"s": 403.311,
+"e": 403.511
+},
+{
+"w": "se",
+"n": "se",
+"s": 403.511,
+"e": 403.691
+},
+{
+"w": "hace.",
+"n": "hace",
+"s": 403.691,
+"e": 403.891
+}
+]
+},
+{
+"n": 85,
+"sp": "ARG",
+"text": "Emilio Marcos Palma. Nacido el siete de enero de 1978 en la base Esperanza. El primer ser humano nacido en la Antártida. Y después vinieron siete más.",
+"say": "Emilio Marcos Palma. Nacido el siete de enero de mil novecientos setenta y ocho en la base Esperanza. El primer ser humano nacido en la Antártida. Y después vinieron siete más.",
+"s": 404.151,
+"e": 413.655,
+"words": [
+{
+"w": "milio",
+"n": "milio",
+"s": 404.151,
+"e": 404.571
+},
+{
+"w": "marcos",
+"n": "marcos",
+"s": 404.571,
+"e": 404.951
+},
+{
+"w": "palma,",
+"n": "palma",
+"s": 404.951,
+"e": 405.491
+},
+{
+"w": "nacido",
+"n": "nacido",
+"s": 405.771,
+"e": 405.871
+},
+{
+"w": "el",
+"n": "el",
+"s": 405.871,
+"e": 406.051
+},
+{
+"w": "7",
+"n": "7",
+"s": 406.051,
+"e": 406.231
+},
+{
+"w": "de",
+"n": "de",
+"s": 406.231,
+"e": 406.411
+},
+{
+"w": "enero",
+"n": "enero",
+"s": 406.411,
+"e": 406.631
+},
+{
+"w": "de",
+"n": "de",
+"s": 406.631,
+"e": 406.991
+},
+{
+"w": "1978",
+"n": "1978",
+"s": 406.991,
+"e": 407.551
+},
+{
+"w": "y",
+"n": "y",
+"s": 407.551,
+"e": 408.111
+},
+{
+"w": "ocho",
+"n": "ocho",
+"s": 408.111,
+"e": 408.451
+},
+{
+"w": "en",
+"n": "en",
+"s": 408.451,
+"e": 408.571
+},
+{
+"w": "la",
+"n": "la",
+"s": 408.571,
+"e": 408.591
+},
+{
+"w": "base",
+"n": "base",
+"s": 408.591,
+"e": 408.831
+},
+{
+"w": "esperanza,",
+"n": "esperanza",
+"s": 408.831,
+"e": 409.591
+},
+{
+"w": "el",
+"n": "el",
+"s": 409.851,
+"e": 409.891
+},
+{
+"w": "primer",
+"n": "primer",
+"s": 409.891,
+"e": 410.171
+},
+{
+"w": "ser",
+"n": "ser",
+"s": 410.171,
+"e": 410.411
+},
+{
+"w": "humano",
+"n": "humano",
+"s": 410.411,
+"e": 410.651
+},
+{
+"w": "nacido",
+"n": "nacido",
+"s": 410.651,
+"e": 411.151
+},
+{
+"w": "en",
+"n": "en",
+"s": 411.151,
+"e": 411.351
+},
+{
+"w": "la",
+"n": "la",
+"s": 411.351,
+"e": 411.451
+},
+{
+"w": "antartida",
+"n": "antartida",
+"s": 411.451,
+"e": 411.931
+},
+{
+"w": "y",
+"n": "y",
+"s": 411.931,
+"e": 412.331
+},
+{
+"w": "después",
+"n": "despues",
+"s": 412.331,
+"e": 412.671
+},
+{
+"w": "vinieron",
+"n": "vinieron",
+"s": 412.671,
+"e": 413.111
+},
+{
+"w": "siete",
+"n": "siete",
+"s": 413.111,
+"e": 413.351
+},
+{
+"w": "más.",
+"n": "mas",
+"s": 413.351,
+"e": 413.631
+}
+]
+},
+{
+"n": 86,
+"sp": "CHL",
+"text": "¡Yo también tengo tres!",
+"say": "¡Yo también tengo tres!",
+"s": 413.875,
+"e": 415.19,
+"words": [
+{
+"w": "¡Yo",
+"n": "yo",
+"s": 413.875,
+"e": 414.095
+},
+{
+"w": "también",
+"n": "tambien",
+"s": 414.095,
+"e": 414.535
+},
+{
+"w": "tengo",
+"n": "tengo",
+"s": 414.535,
+"e": 414.915
+},
+{
+"w": "tres!",
+"n": "tres",
+"s": 414.915,
+"e": 415.155
+}
+]
+},
+{
+"n": 87,
+"sp": "N",
+"text": "Chile, tú ya estás eliminado. ¡Gana Argentina!",
+"say": "Chile, tú ya estás eliminado. ¡Gana Argentina!",
+"s": 415.61,
+"e": 418.198,
+"words": [
+{
+"w": "Chile,",
+"n": "chile",
+"s": 415.61,
+"e": 415.99
+},
+{
+"w": "tú",
+"n": "tu",
+"s": 416.11,
+"e": 416.15
+},
+{
+"w": "ya",
+"n": "ya",
+"s": 416.15,
+"e": 416.35
+},
+{
+"w": "estás",
+"n": "estas",
+"s": 416.35,
+"e": 416.61
+},
+{
+"w": "eliminado.",
+"n": "eliminado",
+"s": 416.61,
+"e": 417.25
+},
+{
+"w": "¡Gana",
+"n": "gana",
+"s": 417.45,
+"e": 417.65
+},
+{
+"w": "Argentina!",
+"n": "argentina",
+"s": 417.65,
+"e": 417.99
+}
+]
+},
+{
+"n": 88,
+"sp": "N",
+"text": "Segunda semifinal: Australia contra Francia. La ruleta dice…",
+"say": "Segunda semifinal: Australia contra Francia. La ruleta dice…",
+"s": 420.598,
+"e": 424.203,
+"words": [
+{
+"w": "Segunda",
+"n": "segunda",
+"s": 420.598,
+"e": 420.978
+},
+{
+"w": "semifinal,",
+"n": "semifinal",
+"s": 420.978,
+"e": 421.698
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 421.798,
+"e": 422.138
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 422.138,
+"e": 422.618
+},
+{
+"w": "Francia.",
+"n": "francia",
+"s": 422.618,
+"e": 423.278
+},
+{
+"w": "La",
+"n": "la",
+"s": 423.438,
+"e": 423.498
+},
+{
+"w": "ruleta",
+"n": "ruleta",
+"s": 423.498,
+"e": 423.898
+},
+{
+"w": "dice…",
+"n": "dice",
+"s": 423.898,
+"e": 424.178
+}
+]
+},
+{
+"n": 89,
+"sp": "N",
+"text": "¿Quién tiene el trozo más grande?",
+"say": "¿Quién tiene el trozo más grande?",
+"s": 426.403,
+"e": 428.219,
+"words": [
+{
+"w": "¿Quién",
+"n": "quien",
+"s": 426.403,
+"e": 426.703
+},
+{
+"w": "tiene",
+"n": "tiene",
+"s": 426.703,
+"e": 426.963
+},
+{
+"w": "el",
+"n": "el",
+"s": 426.963,
+"e": 427.183
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 427.183,
+"e": 427.563
+},
+{
+"w": "más",
+"n": "mas",
+"s": 427.563,
+"e": 427.843
+},
+{
+"w": "grande?",
+"n": "grande",
+"s": 427.843,
+"e": 428.183
+}
+]
+},
+{
+"n": 90,
+"sp": "FRA",
+"text": "Oh, non…",
+"say": "Oh, non…",
+"s": 428.439,
+"e": 429.052,
+"words": [
+{
+"w": "¡Oh,",
+"n": "oh",
+"s": 428.439,
+"e": 428.599
+},
+{
+"w": "no,",
+"n": "no",
+"s": 428.759,
+"e": 428.819
+},
+{
+"w": "no!",
+"n": "no",
+"s": 428.939,
+"e": 429.019
+}
+]
+},
+{
+"n": 91,
+"sp": "AUS",
+"text": "Casi seis millones de kilómetros cuadrados, colega. El tuyo cabe casi diecisiete veces en el mío.",
+"say": "Casi seis millones de kilómetros cuadrados, colega. El tuyo cabe casi diecisiete veces en el mío.",
+"s": 429.272,
+"e": 435.229,
+"words": [
+{
+"w": "Casi",
+"n": "casi",
+"s": 429.272,
+"e": 429.572
+},
+{
+"w": "seis",
+"n": "seis",
+"s": 429.572,
+"e": 429.892
+},
+{
+"w": "millones",
+"n": "millones",
+"s": 429.892,
+"e": 430.252
+},
+{
+"w": "de",
+"n": "de",
+"s": 430.252,
+"e": 430.532
+},
+{
+"w": "kilómetros",
+"n": "kilometros",
+"s": 430.532,
+"e": 431.092
+},
+{
+"w": "cuadrados,",
+"n": "cuadrados",
+"s": 431.092,
+"e": 431.692
+},
+{
+"w": "colega.",
+"n": "colega",
+"s": 432.052,
+"e": 432.432
+},
+{
+"w": "El",
+"n": "el",
+"s": 432.632,
+"e": 432.692
+},
+{
+"w": "tuyo",
+"n": "tuyo",
+"s": 432.692,
+"e": 433.012
+},
+{
+"w": "cabe",
+"n": "cabe",
+"s": 433.012,
+"e": 433.252
+},
+{
+"w": "casi",
+"n": "casi",
+"s": 433.252,
+"e": 433.652
+},
+{
+"w": "diecisiete",
+"n": "diecisiete",
+"s": 433.652,
+"e": 434.252
+},
+{
+"w": "veces",
+"n": "veces",
+"s": 434.252,
+"e": 434.612
+},
+{
+"w": "en",
+"n": "en",
+"s": 434.612,
+"e": 434.892
+},
+{
+"w": "el",
+"n": "el",
+"s": 434.892,
+"e": 435.012
+},
+{
+"w": "mío.",
+"n": "mio",
+"s": 435.012,
+"e": 435.192
+}
+]
+},
+{
+"n": 92,
+"sp": "N",
+"text": "¡Gana Australia! Y el bocadillo… se lo come el pan.",
+"say": "¡Gana Australia! Y el bocadillo… se lo come el pan.",
+"s": 435.649,
+"e": 438.324,
+"words": [
+{
+"w": "¡Gana",
+"n": "gana",
+"s": 435.649,
+"e": 435.909
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 435.909,
+"e": 436.409
+},
+{
+"w": "y",
+"n": "y",
+"s": 436.409,
+"e": 436.849
+},
+{
+"w": "el",
+"n": "el",
+"s": 436.849,
+"e": 436.929
+},
+{
+"w": "bocadillo",
+"n": "bocadillo",
+"s": 436.929,
+"e": 437.429
+},
+{
+"w": "se",
+"n": "se",
+"s": 437.429,
+"e": 437.609
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 437.609,
+"e": 437.749
+},
+{
+"w": "come",
+"n": "come",
+"s": 437.749,
+"e": 437.969
+},
+{
+"w": "el",
+"n": "el",
+"s": 437.969,
+"e": 438.129
+},
+{
+"w": "pan!",
+"n": "pan",
+"s": 438.129,
+"e": 438.289
+}
+]
+},
+{
+"n": 93,
+"sp": "N",
+"text": "Y llegamos a la gran final: Argentina contra Australia. El que gane se queda la Antártida entera. Al mejor de tres.",
+"say": "Y llegamos a la gran final: Argentina contra Australia. El que gane se queda la Antártida entera. Al mejor de tres.",
+"s": 440.724,
+"e": 446.828,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 440.724,
+"e": 440.864
+},
+{
+"w": "llegamos",
+"n": "llegamos",
+"s": 440.864,
+"e": 441.204
+},
+{
+"w": "a",
+"n": "a",
+"s": 441.204,
+"e": 441.384
+},
+{
+"w": "la",
+"n": "la",
+"s": 441.384,
+"e": 441.484
+},
+{
+"w": "gran",
+"n": "gran",
+"s": 441.484,
+"e": 441.704
+},
+{
+"w": "final",
+"n": "final",
+"s": 441.704,
+"e": 442.104
+},
+{
+"w": "Argentina",
+"n": "argentina",
+"s": 442.104,
+"e": 442.664
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 442.664,
+"e": 443.124
+},
+{
+"w": "Australia.",
+"n": "australia",
+"s": 443.124,
+"e": 443.644
+},
+{
+"w": "El",
+"n": "el",
+"s": 444.044,
+"e": 444.044
+},
+{
+"w": "que",
+"n": "que",
+"s": 444.044,
+"e": 444.124
+},
+{
+"w": "gane",
+"n": "gane",
+"s": 444.124,
+"e": 444.364
+},
+{
+"w": "se",
+"n": "se",
+"s": 444.364,
+"e": 444.544
+},
+{
+"w": "queda",
+"n": "queda",
+"s": 444.544,
+"e": 444.724
+},
+{
+"w": "la",
+"n": "la",
+"s": 444.724,
+"e": 444.924
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 444.924,
+"e": 445.364
+},
+{
+"w": "entera.",
+"n": "entera",
+"s": 445.364,
+"e": 445.824
+},
+{
+"w": "Al",
+"n": "al",
+"s": 445.964,
+"e": 446.144
+},
+{
+"w": "mejor",
+"n": "mejor",
+"s": 446.144,
+"e": 446.384
+},
+{
+"w": "de",
+"n": "de",
+"s": 446.384,
+"e": 446.584
+},
+{
+"w": "tres.",
+"n": "tres",
+"s": 446.584,
+"e": 446.804
+}
+]
+},
+{
+"n": 94,
+"sp": "N",
+"text": "Primera ronda: ¿quién está más cerca?",
+"say": "Primera ronda: ¿quién está más cerca?",
+"s": 447.248,
+"e": 449.182,
+"words": [
+{
+"w": "Primera",
+"n": "primera",
+"s": 447.248,
+"e": 447.628
+},
+{
+"w": "ronda,",
+"n": "ronda",
+"s": 447.628,
+"e": 448.128
+},
+{
+"w": "¿quién",
+"n": "quien",
+"s": 448.248,
+"e": 448.408
+},
+{
+"w": "está",
+"n": "esta",
+"s": 448.408,
+"e": 448.608
+},
+{
+"w": "más",
+"n": "mas",
+"s": 448.608,
+"e": 448.868
+},
+{
+"w": "cerca?",
+"n": "cerca",
+"s": 448.868,
+"e": 449.148
+}
+]
+},
+{
+"n": 95,
+"sp": "ARG",
+"text": "Desde Ushuaia hasta la península hay unos mil kilómetros.",
+"say": "Desde Ushuaia hasta la península hay unos mil kilómetros.",
+"s": 449.402,
+"e": 452.497,
+"words": [
+{
+"w": "Desde",
+"n": "desde",
+"s": 449.402,
+"e": 449.642
+},
+{
+"w": "Ushuaia",
+"n": "ushuaia",
+"s": 449.642,
+"e": 450.222
+},
+{
+"w": "hasta",
+"n": "hasta",
+"s": 450.222,
+"e": 450.462
+},
+{
+"w": "la",
+"n": "la",
+"s": 450.462,
+"e": 450.602
+},
+{
+"w": "península",
+"n": "peninsula",
+"s": 450.602,
+"e": 451.182
+},
+{
+"w": "hay",
+"n": "hay",
+"s": 451.182,
+"e": 451.482
+},
+{
+"w": "unos",
+"n": "unos",
+"s": 451.482,
+"e": 451.722
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 451.722,
+"e": 451.962
+},
+{
+"w": "kilómetros.",
+"n": "kilometros",
+"s": 451.962,
+"e": 452.462
+}
+]
+},
+{
+"n": 96,
+"sp": "AUS",
+"text": "Desde Tasmania… unos dos mil quinientos. Bueno.",
+"say": "Desde Tasmania… unos dos mil quinientos. Bueno.",
+"s": 452.717,
+"e": 455.582,
+"words": [
+{
+"w": "Desde",
+"n": "desde",
+"s": 452.717,
+"e": 452.957
+},
+{
+"w": "Tasmania,",
+"n": "tasmania",
+"s": 452.957,
+"e": 453.437
+},
+{
+"w": "unos",
+"n": "unos",
+"s": 453.777,
+"e": 453.797
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 453.797,
+"e": 454.037
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 454.037,
+"e": 454.217
+},
+{
+"w": "quinientos.",
+"n": "quinientos",
+"s": 454.217,
+"e": 454.897
+},
+{
+"w": "Bueno.",
+"n": "bueno",
+"s": 455.297,
+"e": 455.437
+}
+]
+},
+{
+"n": 97,
+"sp": "N",
+"text": "¡Punto para Argentina!",
+"say": "¡Punto para Argentina!",
+"s": 456.002,
+"e": 457.233,
+"words": [
+{
+"w": "¡Punto",
+"n": "punto",
+"s": 456.002,
+"e": 456.382
+},
+{
+"w": "para",
+"n": "para",
+"s": 456.382,
+"e": 456.662
+},
+{
+"w": "Argentina!",
+"n": "argentina",
+"s": 456.662,
+"e": 457.022
+}
+]
+},
+{
+"n": 98,
+"sp": "CHL",
+"text": "¡El que está más cerca soy yo, po!",
+"say": "¡El que está más cerca soy yo, po!",
+"s": 458.033,
+"e": 459.834,
+"words": [
+{
+"w": "¡El",
+"n": "el",
+"s": 458.033,
+"e": 458.173
+},
+{
+"w": "que",
+"n": "que",
+"s": 458.173,
+"e": 458.333
+},
+{
+"w": "está",
+"n": "esta",
+"s": 458.333,
+"e": 458.513
+},
+{
+"w": "más",
+"n": "mas",
+"s": 458.513,
+"e": 458.753
+},
+{
+"w": "cerca",
+"n": "cerca",
+"s": 458.753,
+"e": 459.053
+},
+{
+"w": "soy",
+"n": "soy",
+"s": 459.053,
+"e": 459.373
+},
+{
+"w": "yo,",
+"n": "yo",
+"s": 459.373,
+"e": 459.673
+},
+{
+"w": "po!",
+"n": "po",
+"s": 459.713,
+"e": 459.813
+}
+]
+},
+{
+"n": 99,
+"sp": "N",
+"text": "Segunda ronda: ¿quién tiene más terreno? Y aquí Australia, con el trozo francés, arrasa. ¡Punto para Australia!",
+"say": "Segunda ronda: ¿quién tiene más terreno? Y aquí Australia, con el trozo francés, arrasa. ¡Punto para Australia!",
+"s": 460.254,
+"e": 466.145,
+"words": [
+{
+"w": "Segunda",
+"n": "segunda",
+"s": 460.254,
+"e": 460.594
+},
+{
+"w": "ronda,",
+"n": "ronda",
+"s": 460.594,
+"e": 461.034
+},
+{
+"w": "¿quién",
+"n": "quien",
+"s": 461.174,
+"e": 461.334
+},
+{
+"w": "tiene",
+"n": "tiene",
+"s": 461.334,
+"e": 461.534
+},
+{
+"w": "más",
+"n": "mas",
+"s": 461.534,
+"e": 461.794
+},
+{
+"w": "terreno?",
+"n": "terreno",
+"s": 461.794,
+"e": 462.154
+},
+{
+"w": "Y",
+"n": "y",
+"s": 462.434,
+"e": 462.554
+},
+{
+"w": "aquí",
+"n": "aqui",
+"s": 462.554,
+"e": 462.694
+},
+{
+"w": "Australia,",
+"n": "australia",
+"s": 462.694,
+"e": 463.094
+},
+{
+"w": "con",
+"n": "con",
+"s": 463.334,
+"e": 463.434
+},
+{
+"w": "el",
+"n": "el",
+"s": 463.434,
+"e": 463.574
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 463.574,
+"e": 463.874
+},
+{
+"w": "francés",
+"n": "frances",
+"s": 463.874,
+"e": 464.434
+},
+{
+"w": "arrasa.",
+"n": "arrasa",
+"s": 464.434,
+"e": 465.134
+},
+{
+"w": "¡Punto",
+"n": "punto",
+"s": 465.354,
+"e": 465.494
+},
+{
+"w": "para",
+"n": "para",
+"s": 465.494,
+"e": 465.674
+},
+{
+"w": "Australia!",
+"n": "australia",
+"s": 465.674,
+"e": 466.054
+}
+]
+},
+{
+"n": 100,
+"sp": "AUS",
+"text": "¡Vamos, colega!",
+"say": "¡Vamos, colega!",
+"s": 466.945,
+"e": 467.747,
+"words": [
+{
+"w": "¡Vamos,",
+"n": "vamos",
+"s": 466.945,
+"e": 467.245
+},
+{
+"w": "colega!",
+"n": "colega",
+"s": 467.345,
+"e": 467.725
+}
+]
+},
+{
+"n": 101,
+"sp": "N",
+"text": "Uno a uno. Todo se decide en la última ronda: ¿quién tiene más bases?",
+"say": "Uno a uno. Todo se decide en la última ronda: ¿quién tiene más bases?",
+"s": 468.167,
+"e": 471.84,
+"words": [
+{
+"w": "Uno",
+"n": "uno",
+"s": 468.167,
+"e": 468.407
+},
+{
+"w": "a",
+"n": "a",
+"s": 468.407,
+"e": 468.507
+},
+{
+"w": "uno,",
+"n": "uno",
+"s": 468.507,
+"e": 468.787
+},
+{
+"w": "todo",
+"n": "todo",
+"s": 468.887,
+"e": 469.087
+},
+{
+"w": "se",
+"n": "se",
+"s": 469.087,
+"e": 469.267
+},
+{
+"w": "decide",
+"n": "decide",
+"s": 469.267,
+"e": 469.507
+},
+{
+"w": "en",
+"n": "en",
+"s": 469.507,
+"e": 469.767
+},
+{
+"w": "la",
+"n": "la",
+"s": 469.767,
+"e": 469.787
+},
+{
+"w": "última",
+"n": "ultima",
+"s": 469.787,
+"e": 470.087
+},
+{
+"w": "ronda,",
+"n": "ronda",
+"s": 470.087,
+"e": 470.647
+},
+{
+"w": "¿quién",
+"n": "quien",
+"s": 470.787,
+"e": 471.007
+},
+{
+"w": "tiene",
+"n": "tiene",
+"s": 471.007,
+"e": 471.187
+},
+{
+"w": "más",
+"n": "mas",
+"s": 471.187,
+"e": 471.507
+},
+{
+"w": "bases?",
+"n": "bases",
+"s": 471.507,
+"e": 471.747
+}
+]
+},
+{
+"n": 102,
+"sp": "AUS",
+"text": "Tengo tres estaciones en el continente abiertas todo el año.",
+"say": "Tengo tres estaciones en el continente abiertas todo el año.",
+"s": 472.06,
+"e": 475.545,
+"words": [
+{
+"w": "Tengo",
+"n": "tengo",
+"s": 472.06,
+"e": 472.36
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 472.36,
+"e": 472.66
+},
+{
+"w": "estaciones",
+"n": "estaciones",
+"s": 472.66,
+"e": 473.32
+},
+{
+"w": "en",
+"n": "en",
+"s": 473.32,
+"e": 473.66
+},
+{
+"w": "el",
+"n": "el",
+"s": 473.66,
+"e": 473.76
+},
+{
+"w": "continente",
+"n": "continente",
+"s": 473.76,
+"e": 474.34
+},
+{
+"w": "abiertas",
+"n": "abiertas",
+"s": 474.34,
+"e": 474.96
+},
+{
+"w": "todo",
+"n": "todo",
+"s": 474.96,
+"e": 475.16
+},
+{
+"w": "el",
+"n": "el",
+"s": 475.16,
+"e": 475.36
+},
+{
+"w": "año.",
+"n": "ano",
+"s": 475.36,
+"e": 475.52
+}
+]
+},
+{
+"n": 103,
+"sp": "ARG",
+"text": "Yo tengo trece. Seis abiertas todo el año y siete de verano.",
+"say": "Yo tengo trece. Seis abiertas todo el año y siete de verano.",
+"s": 475.765,
+"e": 479.088,
+"words": [
+{
+"w": "Yo",
+"n": "yo",
+"s": 475.765,
+"e": 475.965
+},
+{
+"w": "tengo",
+"n": "tengo",
+"s": 475.965,
+"e": 476.225
+},
+{
+"w": "trece.",
+"n": "trece",
+"s": 476.225,
+"e": 476.805
+},
+{
+"w": "Seis",
+"n": "seis",
+"s": 476.925,
+"e": 477.125
+},
+{
+"w": "abiertas",
+"n": "abiertas",
+"s": 477.125,
+"e": 477.665
+},
+{
+"w": "todo",
+"n": "todo",
+"s": 477.665,
+"e": 477.885
+},
+{
+"w": "el",
+"n": "el",
+"s": 477.885,
+"e": 478.045
+},
+{
+"w": "año",
+"n": "ano",
+"s": 478.045,
+"e": 478.245
+},
+{
+"w": "y",
+"n": "y",
+"s": 478.245,
+"e": 478.445
+},
+{
+"w": "siete",
+"n": "siete",
+"s": 478.445,
+"e": 478.645
+},
+{
+"w": "de",
+"n": "de",
+"s": 478.645,
+"e": 478.805
+},
+{
+"w": "verano.",
+"n": "verano",
+"s": 478.805,
+"e": 479.065
+}
+]
+},
+{
+"n": 104,
+"sp": "N",
+"text": "¡Trece contra tres! ¡Argentina gana el Gran Torneo… y se queda con la Antártida entera!",
+"say": "¡Trece contra tres! ¡Argentina gana el Gran Torneo… y se queda con la Antártida entera!",
+"s": 479.508,
+"e": 484.177,
+"words": [
+{
+"w": "¡Tres!",
+"n": "tres",
+"s": 479.508,
+"e": 479.688
+},
+{
+"w": "¡Argentina",
+"n": "argentina",
+"s": 480.888,
+"e": 481.348
+},
+{
+"w": "gana",
+"n": "gana",
+"s": 481.348,
+"e": 481.588
+},
+{
+"w": "el",
+"n": "el",
+"s": 481.588,
+"e": 481.768
+},
+{
+"w": "Gran",
+"n": "gran",
+"s": 481.768,
+"e": 481.988
+},
+{
+"w": "Torneo…",
+"n": "torneo",
+"s": 481.988,
+"e": 482.648
+},
+{
+"w": "y",
+"n": "y",
+"s": 482.648,
+"e": 482.708
+},
+{
+"w": "se",
+"n": "se",
+"s": 482.708,
+"e": 482.828
+},
+{
+"w": "queda",
+"n": "queda",
+"s": 482.828,
+"e": 483.068
+},
+{
+"w": "con",
+"n": "con",
+"s": 483.068,
+"e": 483.288
+},
+{
+"w": "la",
+"n": "la",
+"s": 483.288,
+"e": 483.388
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 483.388,
+"e": 483.868
+},
+{
+"w": "entera!",
+"n": "entera",
+"s": 483.868,
+"e": 484.148
+}
+]
+},
+{
+"n": 105,
+"sp": "ARG",
+"text": "¡Vamos! ¡Toda, toda la Antártida! ¡No lo puedo creer, che!",
+"say": "¡Vamos! ¡Toda, toda la Antártida! ¡No lo puedo creer, che!",
+"s": 484.397,
+"e": 487.231,
+"words": [
+{
+"w": "¡Vamos,",
+"n": "vamos",
+"s": 484.397,
+"e": 484.677
+},
+{
+"w": "toda,",
+"n": "toda",
+"s": 484.937,
+"e": 485.117
+},
+{
+"w": "toda",
+"n": "toda",
+"s": 485.137,
+"e": 485.337
+},
+{
+"w": "la",
+"n": "la",
+"s": 485.337,
+"e": 485.517
+},
+{
+"w": "Antártida!",
+"n": "antartida",
+"s": 485.517,
+"e": 486.057
+},
+{
+"w": "¡No",
+"n": "no",
+"s": 486.217,
+"e": 486.277
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 486.277,
+"e": 486.437
+},
+{
+"w": "puedo",
+"n": "puedo",
+"s": 486.437,
+"e": 486.657
+},
+{
+"w": "creer,",
+"n": "creer",
+"s": 486.657,
+"e": 487.077
+},
+{
+"w": "che!",
+"n": "che",
+"s": 487.197,
+"e": 487.197
+}
+]
+},
+{
+"n": 106,
+"sp": "N",
+"text": "Pero justo cuando Argentina iba a clavar su bandera en el Polo…",
+"say": "Pero justo cuando Argentina iba a clavar su bandera en el Polo…",
+"s": 488.481,
+"e": 491.797,
+"words": [
+{
+"w": "Pero",
+"n": "pero",
+"s": 488.481,
+"e": 488.721
+},
+{
+"w": "justo",
+"n": "justo",
+"s": 488.721,
+"e": 489.041
+},
+{
+"w": "cuando",
+"n": "cuando",
+"s": 489.041,
+"e": 489.261
+},
+{
+"w": "Argentina",
+"n": "argentina",
+"s": 489.261,
+"e": 489.821
+},
+{
+"w": "iba",
+"n": "iba",
+"s": 489.821,
+"e": 490.301
+},
+{
+"w": "a",
+"n": "a",
+"s": 490.301,
+"e": 490.361
+},
+{
+"w": "clavar",
+"n": "clavar",
+"s": 490.361,
+"e": 490.761
+},
+{
+"w": "su",
+"n": "su",
+"s": 490.761,
+"e": 490.861
+},
+{
+"w": "bandera",
+"n": "bandera",
+"s": 490.861,
+"e": 491.301
+},
+{
+"w": "en",
+"n": "en",
+"s": 491.301,
+"e": 491.501
+},
+{
+"w": "el",
+"n": "el",
+"s": 491.501,
+"e": 491.581
+},
+{
+"w": "Polo.",
+"n": "polo",
+"s": 491.581,
+"e": 491.761
+}
+]
+},
+{
+"n": 107,
+"sp": "ANT",
+"text": "¿Y a mí nadie me pregunta?",
+"say": "¿Y a mí nadie me pregunta?",
+"s": 492.017,
+"e": 493.604,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 492.017,
+"e": 492.217
+},
+{
+"w": "a",
+"n": "a",
+"s": 492.217,
+"e": 492.317
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 492.317,
+"e": 492.457
+},
+{
+"w": "nadie",
+"n": "nadie",
+"s": 492.457,
+"e": 492.777
+},
+{
+"w": "me",
+"n": "me",
+"s": 492.777,
+"e": 493.037
+},
+{
+"w": "pregunta.",
+"n": "pregunta",
+"s": 493.037,
+"e": 493.417
+}
+]
+},
+{
+"n": 108,
+"sp": "N",
+"text": "Es la propia Antártida.",
+"say": "Es la propia Antártida.",
+"s": 494.024,
+"e": 495.346,
+"words": [
+{
+"w": "Es",
+"n": "es",
+"s": 494.024,
+"e": 494.244
+},
+{
+"w": "la",
+"n": "la",
+"s": 494.244,
+"e": 494.404
+},
+{
+"w": "propia",
+"n": "propia",
+"s": 494.404,
+"e": 494.744
+},
+{
+"w": "Antártida.",
+"n": "antartida",
+"s": 494.744,
+"e": 495.324
+}
+]
+},
+{
+"n": 109,
+"sp": "ANT",
+"text": "Artículo cuatro del Tratado Antártico: todas las reclamaciones… congeladas.",
+"say": "Artículo cuatro del Tratado Antártico: todas las reclamaciones… congeladas.",
+"s": 495.566,
+"e": 500.101,
+"words": [
+{
+"w": "Artículo",
+"n": "articulo",
+"s": 495.566,
+"e": 496.086
+},
+{
+"w": "cuatro",
+"n": "cuatro",
+"s": 496.086,
+"e": 496.446
+},
+{
+"w": "del",
+"n": "del",
+"s": 496.446,
+"e": 496.666
+},
+{
+"w": "Tratado",
+"n": "tratado",
+"s": 496.666,
+"e": 497.066
+},
+{
+"w": "Antártico,",
+"n": "antartico",
+"s": 497.066,
+"e": 497.786
+},
+{
+"w": "todas",
+"n": "todas",
+"s": 498.186,
+"e": 498.346
+},
+{
+"w": "las",
+"n": "las",
+"s": 498.346,
+"e": 498.686
+},
+{
+"w": "reclamaciones",
+"n": "reclamaciones",
+"s": 498.686,
+"e": 499.306
+},
+{
+"w": "congeladas.",
+"n": "congeladas",
+"s": 499.306,
+"e": 500.066
+}
+]
+},
+{
+"n": 110,
+"sp": "ANT",
+"text": "Aquí no manda nadie. Aquí se viene a hacer ciencia… y a dejar tranquilos a los pingüinos.",
+"say": "Aquí no manda nadie. Aquí se viene a hacer ciencia… y a dejar tranquilos a los pingüinos.",
+"s": 500.401,
+"e": 505.619,
+"words": [
+{
+"w": "Aquí",
+"n": "aqui",
+"s": 500.401,
+"e": 500.721
+},
+{
+"w": "no",
+"n": "no",
+"s": 500.721,
+"e": 500.901
+},
+{
+"w": "manda",
+"n": "manda",
+"s": 500.901,
+"e": 501.241
+},
+{
+"w": "nadie.",
+"n": "nadie",
+"s": 501.241,
+"e": 501.681
+},
+{
+"w": "Aquí",
+"n": "aqui",
+"s": 502.241,
+"e": 502.401
+},
+{
+"w": "se",
+"n": "se",
+"s": 502.401,
+"e": 502.581
+},
+{
+"w": "viene",
+"n": "viene",
+"s": 502.581,
+"e": 502.801
+},
+{
+"w": "a",
+"n": "a",
+"s": 502.801,
+"e": 502.981
+},
+{
+"w": "hacer",
+"n": "hacer",
+"s": 502.981,
+"e": 503.201
+},
+{
+"w": "ciencia",
+"n": "ciencia",
+"s": 503.201,
+"e": 503.681
+},
+{
+"w": "y",
+"n": "y",
+"s": 503.681,
+"e": 503.921
+},
+{
+"w": "a",
+"n": "a",
+"s": 503.921,
+"e": 503.981
+},
+{
+"w": "dejar",
+"n": "dejar",
+"s": 503.981,
+"e": 504.201
+},
+{
+"w": "tranquilos",
+"n": "tranquilos",
+"s": 504.201,
+"e": 504.741
+},
+{
+"w": "a",
+"n": "a",
+"s": 504.741,
+"e": 504.901
+},
+{
+"w": "los",
+"n": "los",
+"s": 504.901,
+"e": 505.041
+},
+{
+"w": "pinguinos.",
+"n": "pinguinos",
+"s": 505.041,
+"e": 505.581
+}
+]
+},
+{
+"n": 111,
+"sp": "N",
+"text": "Y así sigue la Antártida desde 1959: sin dueño, sin ejércitos y con siete países esperando a que algún día se descongele la discusión.",
+"say": "Y así sigue la Antártida desde mil novecientos cincuenta y nueve: sin dueño, sin ejércitos y con siete países esperando a que algún día se descongele la discusión.",
+"s": 506.039,
+"e": 515.046,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 506.039,
+"e": 506.199
+},
+{
+"w": "así",
+"n": "asi",
+"s": 506.199,
+"e": 506.419
+},
+{
+"w": "sigue",
+"n": "sigue",
+"s": 506.419,
+"e": 506.639
+},
+{
+"w": "la",
+"n": "la",
+"s": 506.639,
+"e": 506.819
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 506.819,
+"e": 507.279
+},
+{
+"w": "desde",
+"n": "desde",
+"s": 507.279,
+"e": 507.699
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 507.699,
+"e": 507.699
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 507.699,
+"e": 508.259
+},
+{
+"w": "cincuenta",
+"n": "cincuenta",
+"s": 508.259,
+"e": 508.799
+},
+{
+"w": "y",
+"n": "y",
+"s": 508.799,
+"e": 508.959
+},
+{
+"w": "nueve,",
+"n": "nueve",
+"s": 508.959,
+"e": 509.499
+},
+{
+"w": "sin",
+"n": "sin",
+"s": 509.759,
+"e": 509.899
+},
+{
+"w": "dueño,",
+"n": "dueno",
+"s": 509.899,
+"e": 510.379
+},
+{
+"w": "sin",
+"n": "sin",
+"s": 510.699,
+"e": 510.699
+},
+{
+"w": "ejércitos",
+"n": "ejercitos",
+"s": 510.699,
+"e": 511.339
+},
+{
+"w": "y",
+"n": "y",
+"s": 511.339,
+"e": 511.619
+},
+{
+"w": "con",
+"n": "con",
+"s": 511.619,
+"e": 511.759
+},
+{
+"w": "siete",
+"n": "siete",
+"s": 511.759,
+"e": 511.999
+},
+{
+"w": "países",
+"n": "paises",
+"s": 511.999,
+"e": 512.339
+},
+{
+"w": "esperando",
+"n": "esperando",
+"s": 512.339,
+"e": 512.859
+},
+{
+"w": "a",
+"n": "a",
+"s": 512.859,
+"e": 513.099
+},
+{
+"w": "que",
+"n": "que",
+"s": 513.099,
+"e": 513.359
+},
+{
+"w": "algún",
+"n": "algun",
+"s": 513.359,
+"e": 513.419
+},
+{
+"w": "día",
+"n": "dia",
+"s": 513.419,
+"e": 513.719
+},
+{
+"w": "se",
+"n": "se",
+"s": 513.719,
+"e": 513.859
+},
+{
+"w": "desconele",
+"n": "desconele",
+"s": 513.859,
+"e": 514.439
+},
+{
+"w": "la",
+"n": "la",
+"s": 514.439,
+"e": 514.559
+},
+{
+"w": "discusión.",
+"n": "discusion",
+"s": 514.559,
+"e": 515.019
+}
+]
+},
+{
+"n": 112,
+"sp": "N",
+"text": "¿Y tú? ¿Quién crees que debería quedarse la Antártida? Te leo en los comentarios.",
+"say": "¿Y tú? ¿Quién crees que debería quedarse la Antártida? Te leo en los comentarios.",
+"s": 515.466,
+"e": 519.544,
+"words": [
+{
+"w": "¿Y",
+"n": "y",
+"s": 515.466,
+"e": 515.606
+},
+{
+"w": "tú?",
+"n": "tu",
+"s": 515.606,
+"e": 515.886
+},
+{
+"w": "¿Quién",
+"n": "quien",
+"s": 515.886,
+"e": 516.126
+},
+{
+"w": "crees",
+"n": "crees",
+"s": 516.126,
+"e": 516.486
+},
+{
+"w": "que",
+"n": "que",
+"s": 516.486,
+"e": 516.646
+},
+{
+"w": "debería",
+"n": "deberia",
+"s": 516.646,
+"e": 516.966
+},
+{
+"w": "quedarse",
+"n": "quedarse",
+"s": 516.966,
+"e": 517.386
+},
+{
+"w": "la",
+"n": "la",
+"s": 517.386,
+"e": 517.606
+},
+{
+"w": "Antártida?",
+"n": "antartida",
+"s": 517.606,
+"e": 518.226
+},
+{
+"w": "Te",
+"n": "te",
+"s": 518.306,
+"e": 518.466
+},
+{
+"w": "leo",
+"n": "leo",
+"s": 518.466,
+"e": 518.706
+},
+{
+"w": "en",
+"n": "en",
+"s": 518.706,
+"e": 518.766
+},
+{
+"w": "los",
+"n": "los",
+"s": 518.766,
+"e": 518.926
+},
+{
+"w": "comentarios.",
+"n": "comentarios",
+"s": 518.926,
+"e": 519.306
+}
+]
+}
+]
+}
