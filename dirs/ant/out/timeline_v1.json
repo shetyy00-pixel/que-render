@@ -1,0 +1,10733 @@
+{
+"total": 619.875,
+"lines": [
+{
+"n": 1,
+"id": "h1",
+"sp": "N",
+"text": "¿De quién es la Antártida?",
+"say": "¿De quién es la Antártida?",
+"s": 0.0,
+"e": 1.2,
+"words": [
+{
+"w": "De",
+"n": "de",
+"s": 0.0,
+"e": 0.138
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 0.138,
+"e": 0.378
+},
+{
+"w": "es",
+"n": "es",
+"s": 0.378,
+"e": 0.458
+},
+{
+"w": "la",
+"n": "la",
+"s": 0.458,
+"e": 0.618
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 0.618,
+"e": 1.2
+}
+],
+"ph": false
+},
+{
+"n": 2,
+"id": "h2",
+"sp": "N",
+"text": "Siete países dicen que es suya... y tres de ellos se pelean por el mismo trozo.",
+"say": "Siete países dicen que es suya... y tres de ellos se pelean por el mismo trozo.",
+"s": 1.48,
+"e": 6.067,
+"words": [
+{
+"w": "Siete",
+"n": "siete",
+"s": 1.48,
+"e": 1.81
+},
+{
+"w": "países",
+"n": "paises",
+"s": 1.81,
+"e": 2.29
+},
+{
+"w": "dicen",
+"n": "dicen",
+"s": 2.29,
+"e": 2.61
+},
+{
+"w": "que",
+"n": "que",
+"s": 2.61,
+"e": 2.77
+},
+{
+"w": "es",
+"n": "es",
+"s": 2.77,
+"e": 2.93
+},
+{
+"w": "suya",
+"n": "suya",
+"s": 2.93,
+"e": 3.41
+},
+{
+"w": "y",
+"n": "y",
+"s": 3.41,
+"e": 3.65
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 3.65,
+"e": 3.89
+},
+{
+"w": "de",
+"n": "de",
+"s": 3.89,
+"e": 3.97
+},
+{
+"w": "ellos",
+"n": "ellos",
+"s": 3.97,
+"e": 4.29
+},
+{
+"w": "se",
+"n": "se",
+"s": 4.29,
+"e": 4.45
+},
+{
+"w": "pelean",
+"n": "pelean",
+"s": 4.45,
+"e": 5.09
+},
+{
+"w": "por",
+"n": "por",
+"s": 5.09,
+"e": 5.25
+},
+{
+"w": "el",
+"n": "el",
+"s": 5.25,
+"e": 5.33
+},
+{
+"w": "mismo",
+"n": "mismo",
+"s": 5.33,
+"e": 5.65
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 5.65,
+"e": 6.067
+}
+],
+"ph": false
+},
+{
+"n": 3,
+"id": "h3",
+"sp": "N",
+"text": "Así que hoy lo vamos a resolver a lo bestia: duelos uno contra uno, con hechos reales. Y el que gana... se come el trozo del que pierde.",
+"say": "Así que hoy lo vamos a resolver a lo bestia: duelos uno contra uno, con hechos reales. Y el que gana... se come el trozo del que pierde.",
+"s": 6.347,
+"e": 14.516,
+"words": [
+{
+"w": "Así",
+"n": "asi",
+"s": 6.347,
+"e": 6.487
+},
+{
+"w": "que",
+"n": "que",
+"s": 6.487,
+"e": 6.647
+},
+{
+"w": "hoy",
+"n": "hoy",
+"s": 6.647,
+"e": 6.807
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 6.807,
+"e": 6.967
+},
+{
+"w": "vamos",
+"n": "vamos",
+"s": 6.967,
+"e": 7.207
+},
+{
+"w": "a",
+"n": "a",
+"s": 7.207,
+"e": 7.287
+},
+{
+"w": "resolver",
+"n": "resolver",
+"s": 7.287,
+"e": 7.687
+},
+{
+"w": "a",
+"n": "a",
+"s": 7.687,
+"e": 7.847
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 7.847,
+"e": 8.007
+},
+{
+"w": "bestia",
+"n": "bestia",
+"s": 8.007,
+"e": 8.727
+},
+{
+"w": "duelos",
+"n": "duelos",
+"s": 8.727,
+"e": 9.447
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 9.447,
+"e": 9.767
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 9.767,
+"e": 10.087
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 10.087,
+"e": 10.567
+},
+{
+"w": "con",
+"n": "con",
+"s": 10.567,
+"e": 10.727
+},
+{
+"w": "hechos",
+"n": "hechos",
+"s": 10.727,
+"e": 11.127
+},
+{
+"w": "reales",
+"n": "reales",
+"s": 11.127,
+"e": 11.767
+},
+{
+"w": "Y",
+"n": "y",
+"s": 11.767,
+"e": 11.927
+},
+{
+"w": "el",
+"n": "el",
+"s": 11.927,
+"e": 12.087
+},
+{
+"w": "que",
+"n": "que",
+"s": 12.087,
+"e": 12.247
+},
+{
+"w": "gana",
+"n": "gana",
+"s": 12.247,
+"e": 12.807
+},
+{
+"w": "se",
+"n": "se",
+"s": 12.807,
+"e": 12.967
+},
+{
+"w": "come",
+"n": "come",
+"s": 12.967,
+"e": 13.367
+},
+{
+"w": "el",
+"n": "el",
+"s": 13.367,
+"e": 13.447
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 13.447,
+"e": 13.767
+},
+{
+"w": "del",
+"n": "del",
+"s": 13.767,
+"e": 14.007
+},
+{
+"w": "que",
+"n": "que",
+"s": 14.007,
+"e": 14.167
+},
+{
+"w": "pierde",
+"n": "pierde",
+"s": 14.167,
+"e": 14.516
+}
+],
+"ph": false
+},
+{
+"n": 4,
+"id": "h4",
+"sp": "N",
+"text": "Siete países, seis duelos, un solo continente. ¡Empezamos!",
+"say": "Siete países, seis duelos, un solo continente. ¡Empezamos!",
+"s": 14.796,
+"e": 19.432,
+"words": [
+{
+"w": "Siete",
+"n": "siete",
+"s": 14.819,
+"e": 15.299
+},
+{
+"w": "países",
+"n": "paises",
+"s": 15.299,
+"e": 16.019
+},
+{
+"w": "seis",
+"n": "seis",
+"s": 16.019,
+"e": 16.419
+},
+{
+"w": "duelos",
+"n": "duelos",
+"s": 16.419,
+"e": 17.219
+},
+{
+"w": "un",
+"n": "un",
+"s": 17.219,
+"e": 17.459
+},
+{
+"w": "solo",
+"n": "solo",
+"s": 17.459,
+"e": 17.779
+},
+{
+"w": "continente",
+"n": "continente",
+"s": 17.779,
+"e": 18.579
+},
+{
+"w": "Empezamos",
+"n": "empezamos",
+"s": 18.579,
+"e": 19.432
+}
+],
+"ph": false
+},
+{
+"n": 5,
+"id": "p0",
+"sp": "N",
+"text": "Pero antes, los aspirantes. Cada uno pide su trozo... como si la Antártida fuera una pizza.",
+"say": "Pero antes, los aspirantes. Cada uno pide su trozo... como si la Antártida fuera una pizza.",
+"s": 20.232,
+"e": 25.33,
+"words": [
+{
+"w": "Pero",
+"n": "pero",
+"s": 20.232,
+"e": 20.42
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 20.42,
+"e": 20.9
+},
+{
+"w": "los",
+"n": "los",
+"s": 20.9,
+"e": 21.14
+},
+{
+"w": "aspirantes",
+"n": "aspirantes",
+"s": 21.14,
+"e": 22.02
+},
+{
+"w": "Cada",
+"n": "cada",
+"s": 22.02,
+"e": 22.26
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 22.26,
+"e": 22.5
+},
+{
+"w": "pide",
+"n": "pide",
+"s": 22.5,
+"e": 22.82
+},
+{
+"w": "su",
+"n": "su",
+"s": 22.82,
+"e": 22.98
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 22.98,
+"e": 23.46
+},
+{
+"w": "como",
+"n": "como",
+"s": 23.46,
+"e": 23.7
+},
+{
+"w": "si",
+"n": "si",
+"s": 23.7,
+"e": 23.86
+},
+{
+"w": "la",
+"n": "la",
+"s": 23.86,
+"e": 23.94
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 23.94,
+"e": 24.5
+},
+{
+"w": "fuera",
+"n": "fuera",
+"s": 24.5,
+"e": 24.74
+},
+{
+"w": "una",
+"n": "una",
+"s": 24.74,
+"e": 24.9
+},
+{
+"w": "pizza",
+"n": "pizza",
+"s": 24.9,
+"e": 25.33
+}
+],
+"ph": false
+},
+{
+"n": 6,
+"id": "p_GBR",
+"sp": "N",
+"text": "Reino Unido: un millón setecientos mil kilómetros cuadrados.",
+"say": "Reino Unido: un millón setecientos mil kilómetros cuadrados.",
+"s": 25.75,
+"e": 29.22,
+"words": [
+{
+"w": "Reino",
+"n": "reino",
+"s": 25.75,
+"e": 26.129
+},
+{
+"w": "Unido",
+"n": "unido",
+"s": 26.129,
+"e": 26.529
+},
+{
+"w": "un",
+"n": "un",
+"s": 26.529,
+"e": 26.929
+},
+{
+"w": "millón",
+"n": "millon",
+"s": 26.929,
+"e": 27.329
+},
+{
+"w": "setecientos",
+"n": "setecientos",
+"s": 27.329,
+"e": 27.729
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 27.729,
+"e": 28.129
+},
+{
+"w": "kilómetros",
+"n": "kilometros",
+"s": 28.129,
+"e": 28.609
+},
+{
+"w": "cuadrados",
+"n": "cuadrados",
+"s": 28.609,
+"e": 29.22
+}
+],
+"ph": false
+},
+{
+"n": 7,
+"id": "c_GBR1",
+"sp": "GBR",
+"text": "Lo reclamé yo primero, darling. Que conste.",
+"say": "Lo reclamé yo primero, darling. Que conste.",
+"s": 29.44,
+"e": 32.061,
+"words": [
+{
+"w": "Lo",
+"n": "lo",
+"s": 29.44,
+"e": 29.619
+},
+{
+"w": "reclamé",
+"n": "reclame",
+"s": 29.619,
+"e": 30.096
+},
+{
+"w": "yo",
+"n": "yo",
+"s": 30.096,
+"e": 30.274
+},
+{
+"w": "primero,",
+"n": "primero",
+"s": 30.274,
+"e": 30.81
+},
+{
+"w": "darling.",
+"n": "darling",
+"s": 30.81,
+"e": 31.346
+},
+{
+"w": "Que",
+"n": "que",
+"s": 31.346,
+"e": 31.584
+},
+{
+"w": "conste.",
+"n": "conste",
+"s": 31.584,
+"e": 32.061
+}
+],
+"ph": false
+},
+{
+"n": 8,
+"id": "p_ARG",
+"sp": "N",
+"text": "Argentina: casi un millón.",
+"say": "Argentina: casi un millón.",
+"s": 32.411,
+"e": 34.114,
+"words": [
+{
+"w": "Argentina",
+"n": "argentina",
+"s": 32.451,
+"e": 33.251
+},
+{
+"w": "casi",
+"n": "casi",
+"s": 33.251,
+"e": 33.624
+},
+{
+"w": "un",
+"n": "un",
+"s": 33.624,
+"e": 33.998
+},
+{
+"w": "millón",
+"n": "millon",
+"s": 33.998,
+"e": 34.114
+}
+],
+"ph": false
+},
+{
+"n": 9,
+"id": "c_ARG1",
+"sp": "ARG",
+"text": "¡Che, que está acá al lado! ¡Es nuestra!",
+"say": "¡Che, que está acá al lado! ¡Es nuestra!",
+"s": 34.334,
+"e": 36.552,
+"words": [
+{
+"w": "¡Che,",
+"n": "che",
+"s": 34.334,
+"e": 34.659
+},
+{
+"w": "que",
+"n": "que",
+"s": 34.659,
+"e": 34.875
+},
+{
+"w": "está",
+"n": "esta",
+"s": 34.875,
+"e": 35.145
+},
+{
+"w": "acá",
+"n": "aca",
+"s": 35.145,
+"e": 35.362
+},
+{
+"w": "al",
+"n": "al",
+"s": 35.362,
+"e": 35.524
+},
+{
+"w": "lado!",
+"n": "lado",
+"s": 35.524,
+"e": 35.849
+},
+{
+"w": "¡Es",
+"n": "es",
+"s": 35.849,
+"e": 36.065
+},
+{
+"w": "nuestra!",
+"n": "nuestra",
+"s": 36.065,
+"e": 36.552
+}
+],
+"ph": false
+},
+{
+"n": 10,
+"id": "p_CHL",
+"sp": "N",
+"text": "Chile: un millón doscientos cincuenta mil.",
+"say": "Chile: un millón doscientos cincuenta mil.",
+"s": 36.902,
+"e": 39.31,
+"words": [
+{
+"w": "Chile",
+"n": "chile",
+"s": 36.902,
+"e": 37.28
+},
+{
+"w": "un",
+"n": "un",
+"s": 37.28,
+"e": 37.72
+},
+{
+"w": "millón",
+"n": "millon",
+"s": 37.72,
+"e": 38.16
+},
+{
+"w": "doscientos",
+"n": "doscientos",
+"s": 38.16,
+"e": 38.6
+},
+{
+"w": "cincuenta",
+"n": "cincuenta",
+"s": 38.6,
+"e": 39.04
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 39.04,
+"e": 39.31
+}
+],
+"ph": false
+},
+{
+"n": 11,
+"id": "c_CHL1",
+"sp": "CHL",
+"text": "Oye, ¿y por qué tu trozo se mete en el mío, po?",
+"say": "Oye, ¿y por qué tu trozo se mete en el mío, po?",
+"s": 39.53,
+"e": 42.098,
+"words": [
+{
+"w": "Oye,",
+"n": "oye",
+"s": 39.53,
+"e": 39.797
+},
+{
+"w": "¿y",
+"n": "y",
+"s": 39.797,
+"e": 39.958
+},
+{
+"w": "por",
+"n": "por",
+"s": 39.958,
+"e": 40.172
+},
+{
+"w": "qué",
+"n": "que",
+"s": 40.172,
+"e": 40.386
+},
+{
+"w": "tu",
+"n": "tu",
+"s": 40.386,
+"e": 40.546
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 40.546,
+"e": 40.868
+},
+{
+"w": "se",
+"n": "se",
+"s": 40.868,
+"e": 41.028
+},
+{
+"w": "mete",
+"n": "mete",
+"s": 41.028,
+"e": 41.296
+},
+{
+"w": "en",
+"n": "en",
+"s": 41.296,
+"e": 41.456
+},
+{
+"w": "el",
+"n": "el",
+"s": 41.456,
+"e": 41.617
+},
+{
+"w": "mío,",
+"n": "mio",
+"s": 41.617,
+"e": 41.884
+},
+{
+"w": "po?",
+"n": "po",
+"s": 41.884,
+"e": 42.098
+}
+],
+"ph": false
+},
+{
+"n": 12,
+"id": "p_over",
+"sp": "N",
+"text": "Y aquí está el lío: estos tres trozos se pisan. La Península Antártica la reclaman Argentina, Chile y Reino Unido... a la vez.",
+"say": "Y aquí está el lío: estos tres trozos se pisan. La Península Antártica la reclaman Argentina, Chile y Reino Unido... a la vez.",
+"s": 42.448,
+"e": 50.101,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 42.448,
+"e": 42.448
+},
+{
+"w": "aquí",
+"n": "aqui",
+"s": 42.448,
+"e": 42.661
+},
+{
+"w": "está",
+"n": "esta",
+"s": 42.661,
+"e": 42.821
+},
+{
+"w": "el",
+"n": "el",
+"s": 42.821,
+"e": 42.981
+},
+{
+"w": "lío",
+"n": "lio",
+"s": 42.981,
+"e": 43.461
+},
+{
+"w": "estos",
+"n": "estos",
+"s": 43.461,
+"e": 43.781
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 43.781,
+"e": 44.021
+},
+{
+"w": "trozos",
+"n": "trozos",
+"s": 44.021,
+"e": 44.501
+},
+{
+"w": "se",
+"n": "se",
+"s": 44.501,
+"e": 44.661
+},
+{
+"w": "pisan",
+"n": "pisan",
+"s": 44.661,
+"e": 45.221
+},
+{
+"w": "La",
+"n": "la",
+"s": 45.221,
+"e": 45.381
+},
+{
+"w": "Península",
+"n": "peninsula",
+"s": 45.381,
+"e": 45.861
+},
+{
+"w": "Antártica",
+"n": "antartica",
+"s": 45.861,
+"e": 46.421
+},
+{
+"w": "la",
+"n": "la",
+"s": 46.421,
+"e": 46.581
+},
+{
+"w": "reclaman",
+"n": "reclaman",
+"s": 46.581,
+"e": 47.141
+},
+{
+"w": "Argentina",
+"n": "argentina",
+"s": 47.141,
+"e": 47.941
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 47.941,
+"e": 48.421
+},
+{
+"w": "y",
+"n": "y",
+"s": 48.421,
+"e": 48.581
+},
+{
+"w": "Reino",
+"n": "reino",
+"s": 48.581,
+"e": 48.981
+},
+{
+"w": "Unido",
+"n": "unido",
+"s": 48.981,
+"e": 49.461
+},
+{
+"w": "a",
+"n": "a",
+"s": 49.461,
+"e": 49.621
+},
+{
+"w": "la",
+"n": "la",
+"s": 49.621,
+"e": 49.781
+},
+{
+"w": "vez",
+"n": "vez",
+"s": 49.781,
+"e": 50.101
+}
+],
+"ph": false
+},
+{
+"n": 13,
+"id": "p_NOR",
+"sp": "N",
+"text": "Noruega: casi tres millones... y su trozo no tiene final, porque nunca dijo hasta dónde llega.",
+"say": "Noruega: casi tres millones... y su trozo no tiene final, porque nunca dijo hasta dónde llega.",
+"s": 50.521,
+"e": 55.735,
+"words": [
+{
+"w": "Noruega",
+"n": "noruega",
+"s": 50.521,
+"e": 51.234
+},
+{
+"w": "casi",
+"n": "casi",
+"s": 51.234,
+"e": 51.554
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 51.554,
+"e": 51.874
+},
+{
+"w": "millones",
+"n": "millones",
+"s": 51.874,
+"e": 52.514
+},
+{
+"w": "y",
+"n": "y",
+"s": 52.514,
+"e": 52.674
+},
+{
+"w": "su",
+"n": "su",
+"s": 52.674,
+"e": 52.834
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 52.834,
+"e": 53.234
+},
+{
+"w": "no",
+"n": "no",
+"s": 53.234,
+"e": 53.314
+},
+{
+"w": "tiene",
+"n": "tiene",
+"s": 53.314,
+"e": 53.554
+},
+{
+"w": "final",
+"n": "final",
+"s": 53.554,
+"e": 54.034
+},
+{
+"w": "porque",
+"n": "porque",
+"s": 54.034,
+"e": 54.274
+},
+{
+"w": "nunca",
+"n": "nunca",
+"s": 54.274,
+"e": 54.594
+},
+{
+"w": "dijo",
+"n": "dijo",
+"s": 54.594,
+"e": 54.914
+},
+{
+"w": "hasta",
+"n": "hasta",
+"s": 54.914,
+"e": 55.154
+},
+{
+"w": "dónde",
+"n": "donde",
+"s": 55.154,
+"e": 55.394
+},
+{
+"w": "llega",
+"n": "llega",
+"s": 55.394,
+"e": 55.735
+}
+],
+"ph": false
+},
+{
+"n": 14,
+"id": "c_NOR1",
+"sp": "NOR",
+"text": "Hasta donde haga falta.",
+"say": "Hasta donde haga falta.",
+"s": 55.955,
+"e": 57.193,
+"words": [
+{
+"w": "Hasta",
+"n": "hasta",
+"s": 55.955,
+"e": 56.265
+},
+{
+"w": "donde",
+"n": "donde",
+"s": 56.265,
+"e": 56.574
+},
+{
+"w": "haga",
+"n": "haga",
+"s": 56.574,
+"e": 56.832
+},
+{
+"w": "falta.",
+"n": "falta",
+"s": 56.832,
+"e": 57.193
+}
+],
+"ph": false
+},
+{
+"n": 15,
+"id": "p_AUS",
+"sp": "N",
+"text": "Australia: casi seis millones. El cuarenta y dos por ciento de toda la Antártida, para ella sola.",
+"say": "Australia: casi seis millones. El cuarenta y dos por ciento de toda la Antártida, para ella sola.",
+"s": 57.543,
+"e": 63.22,
+"words": [
+{
+"w": "Australia",
+"n": "australia",
+"s": 57.567,
+"e": 58.367
+},
+{
+"w": "casi",
+"n": "casi",
+"s": 58.367,
+"e": 58.727
+},
+{
+"w": "seis",
+"n": "seis",
+"s": 58.727,
+"e": 59.087
+},
+{
+"w": "millones",
+"n": "millones",
+"s": 59.087,
+"e": 59.907
+},
+{
+"w": "El",
+"n": "el",
+"s": 59.907,
+"e": 60.107
+},
+{
+"w": "cuarenta",
+"n": "cuarenta",
+"s": 60.107,
+"e": 60.307
+},
+{
+"w": "y",
+"n": "y",
+"s": 60.307,
+"e": 60.507
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 60.507,
+"e": 60.707
+},
+{
+"w": "por",
+"n": "por",
+"s": 60.707,
+"e": 60.907
+},
+{
+"w": "ciento",
+"n": "ciento",
+"s": 60.907,
+"e": 61.107
+},
+{
+"w": "de",
+"n": "de",
+"s": 61.107,
+"e": 61.267
+},
+{
+"w": "toda",
+"n": "toda",
+"s": 61.267,
+"e": 61.507
+},
+{
+"w": "la",
+"n": "la",
+"s": 61.507,
+"e": 61.667
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 61.667,
+"e": 62.387
+},
+{
+"w": "para",
+"n": "para",
+"s": 62.387,
+"e": 62.547
+},
+{
+"w": "ella",
+"n": "ella",
+"s": 62.547,
+"e": 62.867
+},
+{
+"w": "sola",
+"n": "sola",
+"s": 62.867,
+"e": 63.22
+}
+],
+"ph": false
+},
+{
+"n": 16,
+"id": "c_AUS1",
+"sp": "AUS",
+"text": "¿Qué pasa, mate? Hay sitio de sobra.",
+"say": "¿Qué pasa, mate? Hay sitio de sobra.",
+"s": 63.44,
+"e": 65.459,
+"words": [
+{
+"w": "¿Qué",
+"n": "que",
+"s": 63.44,
+"e": 63.712
+},
+{
+"w": "pasa,",
+"n": "pasa",
+"s": 63.712,
+"e": 64.04
+},
+{
+"w": "mate?",
+"n": "mate",
+"s": 64.04,
+"e": 64.367
+},
+{
+"w": "Hay",
+"n": "hay",
+"s": 64.367,
+"e": 64.586
+},
+{
+"w": "sitio",
+"n": "sitio",
+"s": 64.586,
+"e": 64.913
+},
+{
+"w": "de",
+"n": "de",
+"s": 64.913,
+"e": 65.077
+},
+{
+"w": "sobra.",
+"n": "sobra",
+"s": 65.077,
+"e": 65.459
+}
+],
+"ph": false
+},
+{
+"n": 17,
+"id": "p_NZL",
+"sp": "N",
+"text": "Nueva Zelanda: unos cuatrocientos cincuenta mil, alrededor del mar de Ross.",
+"say": "Nueva Zelanda: unos cuatrocientos cincuenta mil, alrededor del mar de Ross.",
+"s": 65.809,
+"e": 69.852,
+"words": [
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 65.809,
+"e": 66.048
+},
+{
+"w": "Zelanda",
+"n": "zelanda",
+"s": 66.048,
+"e": 66.688
+},
+{
+"w": "unos",
+"n": "unos",
+"s": 66.688,
+"e": 67.108
+},
+{
+"w": "cuatrocientos",
+"n": "cuatrocientos",
+"s": 67.108,
+"e": 67.528
+},
+{
+"w": "cincuenta",
+"n": "cincuenta",
+"s": 67.528,
+"e": 67.948
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 67.948,
+"e": 68.368
+},
+{
+"w": "alrededor",
+"n": "alrededor",
+"s": 68.368,
+"e": 68.848
+},
+{
+"w": "del",
+"n": "del",
+"s": 68.848,
+"e": 69.008
+},
+{
+"w": "mar",
+"n": "mar",
+"s": 69.008,
+"e": 69.248
+},
+{
+"w": "de",
+"n": "de",
+"s": 69.248,
+"e": 69.488
+},
+{
+"w": "Ross",
+"n": "ross",
+"s": 69.488,
+"e": 69.852
+}
+],
+"ph": false
+},
+{
+"n": 18,
+"id": "c_NZL1",
+"sp": "NZL",
+"text": "Yo con mi trocito estoy contento, bro.",
+"say": "Yo con mi trocito estoy contento, bro.",
+"s": 70.072,
+"e": 72.253,
+"words": [
+{
+"w": "Yo",
+"n": "yo",
+"s": 70.072,
+"e": 70.24
+},
+{
+"w": "con",
+"n": "con",
+"s": 70.24,
+"e": 70.464
+},
+{
+"w": "mi",
+"n": "mi",
+"s": 70.464,
+"e": 70.631
+},
+{
+"w": "trocito",
+"n": "trocito",
+"s": 70.631,
+"e": 71.079
+},
+{
+"w": "estoy",
+"n": "estoy",
+"s": 71.079,
+"e": 71.414
+},
+{
+"w": "contento,",
+"n": "contento",
+"s": 71.414,
+"e": 71.973
+},
+{
+"w": "bro.",
+"n": "bro",
+"s": 71.973,
+"e": 72.253
+}
+],
+"ph": false
+},
+{
+"n": 19,
+"id": "p_FRA",
+"sp": "N",
+"text": "Y Francia: el trozo más pequeño. La Tierra Adelia, una lonchita fina metida en medio de Australia.",
+"say": "Y Francia: el trozo más pequeño. La Tierra Adelia, una lonchita fina metida en medio de Australia.",
+"s": 72.603,
+"e": 78.363,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 72.603,
+"e": 72.749
+},
+{
+"w": "Francia",
+"n": "francia",
+"s": 72.749,
+"e": 73.229
+},
+{
+"w": "el",
+"n": "el",
+"s": 73.229,
+"e": 73.389
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 73.389,
+"e": 73.789
+},
+{
+"w": "más",
+"n": "mas",
+"s": 73.789,
+"e": 73.949
+},
+{
+"w": "pequeño",
+"n": "pequeno",
+"s": 73.949,
+"e": 74.589
+},
+{
+"w": "La",
+"n": "la",
+"s": 74.589,
+"e": 74.749
+},
+{
+"w": "Tierra",
+"n": "tierra",
+"s": 74.749,
+"e": 75.069
+},
+{
+"w": "Adelia",
+"n": "adelia",
+"s": 75.069,
+"e": 75.869
+},
+{
+"w": "una",
+"n": "una",
+"s": 75.869,
+"e": 76.029
+},
+{
+"w": "lonchita",
+"n": "lonchita",
+"s": 76.029,
+"e": 76.669
+},
+{
+"w": "fina",
+"n": "fina",
+"s": 76.669,
+"e": 76.989
+},
+{
+"w": "metida",
+"n": "metida",
+"s": 76.989,
+"e": 77.389
+},
+{
+"w": "en",
+"n": "en",
+"s": 77.389,
+"e": 77.469
+},
+{
+"w": "medio",
+"n": "medio",
+"s": 77.469,
+"e": 77.709
+},
+{
+"w": "de",
+"n": "de",
+"s": 77.709,
+"e": 77.869
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 77.869,
+"e": 78.363
+}
+],
+"ph": false
+},
+{
+"n": 20,
+"id": "c_FRA1",
+"sp": "FRA",
+"text": "Pequeño... pero muy elegante.",
+"say": "Pequeño... pero muy elegante.",
+"s": 78.583,
+"e": 80.976,
+"words": [
+{
+"w": "Pequeño...",
+"n": "pequeno",
+"s": 78.583,
+"e": 79.46
+},
+{
+"w": "pero",
+"n": "pero",
+"s": 79.46,
+"e": 79.859
+},
+{
+"w": "muy",
+"n": "muy",
+"s": 79.859,
+"e": 80.178
+},
+{
+"w": "elegante.",
+"n": "elegante",
+"s": 80.178,
+"e": 80.976
+}
+],
+"ph": false
+},
+{
+"n": 21,
+"id": "p_MBL",
+"sp": "N",
+"text": "¿Y este trozo de aquí? La Tierra de Marie Byrd. No lo ha pedido nadie. Es la tierra sin dueño más grande del planeta.",
+"say": "¿Y este trozo de aquí? La Tierra de Marie Byrd. No lo ha pedido nadie. Es la tierra sin dueño más grande del planeta.",
+"s": 81.326,
+"e": 88.27,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 81.326,
+"e": 81.326
+},
+{
+"w": "este",
+"n": "este",
+"s": 81.326,
+"e": 81.555
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 81.555,
+"e": 81.955
+},
+{
+"w": "de",
+"n": "de",
+"s": 81.955,
+"e": 82.115
+},
+{
+"w": "aquí",
+"n": "aqui",
+"s": 82.115,
+"e": 82.595
+},
+{
+"w": "La",
+"n": "la",
+"s": 82.595,
+"e": 82.755
+},
+{
+"w": "Tierra",
+"n": "tierra",
+"s": 82.755,
+"e": 83.075
+},
+{
+"w": "de",
+"n": "de",
+"s": 83.075,
+"e": 83.235
+},
+{
+"w": "Marie",
+"n": "marie",
+"s": 83.235,
+"e": 83.795
+},
+{
+"w": "Byrd",
+"n": "byrd",
+"s": 83.795,
+"e": 84.355
+},
+{
+"w": "No",
+"n": "no",
+"s": 84.355,
+"e": 84.435
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 84.435,
+"e": 84.675
+},
+{
+"w": "ha",
+"n": "ha",
+"s": 84.675,
+"e": 84.755
+},
+{
+"w": "pedido",
+"n": "pedido",
+"s": 84.755,
+"e": 85.155
+},
+{
+"w": "nadie",
+"n": "nadie",
+"s": 85.155,
+"e": 85.635
+},
+{
+"w": "Es",
+"n": "es",
+"s": 85.635,
+"e": 85.795
+},
+{
+"w": "la",
+"n": "la",
+"s": 85.795,
+"e": 85.955
+},
+{
+"w": "tierra",
+"n": "tierra",
+"s": 85.955,
+"e": 86.275
+},
+{
+"w": "sin",
+"n": "sin",
+"s": 86.275,
+"e": 86.515
+},
+{
+"w": "dueño",
+"n": "dueno",
+"s": 86.515,
+"e": 87.075
+},
+{
+"w": "más",
+"n": "mas",
+"s": 87.075,
+"e": 87.315
+},
+{
+"w": "grande",
+"n": "grande",
+"s": 87.315,
+"e": 87.635
+},
+{
+"w": "del",
+"n": "del",
+"s": 87.635,
+"e": 87.795
+},
+{
+"w": "planeta",
+"n": "planeta",
+"s": 87.795,
+"e": 88.27
+}
+],
+"ph": false
+},
+{
+"n": 22,
+"id": "p_rules",
+"sp": "N",
+"text": "Las reglas: cada duelo, tres asaltos. El que gane dos, se come el trozo del otro... y se queda esperando al siguiente.",
+"say": "Las reglas: cada duelo, tres asaltos. El que gane dos, se come el trozo del otro... y se queda esperando al siguiente.",
+"s": 89.27,
+"e": 96.721,
+"words": [
+{
+"w": "Las",
+"n": "las",
+"s": 89.27,
+"e": 89.382
+},
+{
+"w": "reglas",
+"n": "reglas",
+"s": 89.382,
+"e": 90.102
+},
+{
+"w": "cada",
+"n": "cada",
+"s": 90.102,
+"e": 90.422
+},
+{
+"w": "duelo",
+"n": "duelo",
+"s": 90.422,
+"e": 91.062
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 91.062,
+"e": 91.302
+},
+{
+"w": "asaltos",
+"n": "asaltos",
+"s": 91.302,
+"e": 92.042
+},
+{
+"w": "El",
+"n": "el",
+"s": 92.042,
+"e": 92.282
+},
+{
+"w": "que",
+"n": "que",
+"s": 92.282,
+"e": 92.442
+},
+{
+"w": "gane",
+"n": "gane",
+"s": 92.442,
+"e": 92.762
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 92.762,
+"e": 93.242
+},
+{
+"w": "se",
+"n": "se",
+"s": 93.242,
+"e": 93.402
+},
+{
+"w": "come",
+"n": "come",
+"s": 93.402,
+"e": 93.802
+},
+{
+"w": "el",
+"n": "el",
+"s": 93.802,
+"e": 93.962
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 93.962,
+"e": 94.362
+},
+{
+"w": "del",
+"n": "del",
+"s": 94.362,
+"e": 94.522
+},
+{
+"w": "otro",
+"n": "otro",
+"s": 94.522,
+"e": 94.922
+},
+{
+"w": "y",
+"n": "y",
+"s": 94.922,
+"e": 95.082
+},
+{
+"w": "se",
+"n": "se",
+"s": 95.082,
+"e": 95.242
+},
+{
+"w": "queda",
+"n": "queda",
+"s": 95.242,
+"e": 95.562
+},
+{
+"w": "esperando",
+"n": "esperando",
+"s": 95.562,
+"e": 96.042
+},
+{
+"w": "al",
+"n": "al",
+"s": 96.042,
+"e": 96.202
+},
+{
+"w": "siguiente",
+"n": "siguiente",
+"s": 96.202,
+"e": 96.721
+}
+],
+"ph": false
+},
+{
+"n": 23,
+"id": "d1",
+"sp": "N",
+"text": "Primer duelo: los dos pequeños. Francia contra Nueva Zelanda.",
+"say": "Primer duelo: los dos pequeños. Francia contra Nueva Zelanda.",
+"s": 98.021,
+"e": 101.763,
+"words": [
+{
+"w": "Primer",
+"n": "primer",
+"s": 98.021,
+"e": 98.286
+},
+{
+"w": "duelo",
+"n": "duelo",
+"s": 98.286,
+"e": 98.926
+},
+{
+"w": "los",
+"n": "los",
+"s": 98.926,
+"e": 99.086
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 99.086,
+"e": 99.326
+},
+{
+"w": "pequeños",
+"n": "pequenos",
+"s": 99.326,
+"e": 100.046
+},
+{
+"w": "Francia",
+"n": "francia",
+"s": 100.046,
+"e": 100.606
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 100.606,
+"e": 100.926
+},
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 100.926,
+"e": 101.246
+},
+{
+"w": "Zelanda",
+"n": "zelanda",
+"s": 101.246,
+"e": 101.763
+}
+],
+"ph": false
+},
+{
+"n": 24,
+"id": "c_FRA2",
+"sp": "FRA",
+"text": "Esto va a ser rápido, mon ami.",
+"say": "Esto va a ser rápido, mon ami.",
+"s": 101.983,
+"e": 103.291,
+"words": [
+{
+"w": "Esto",
+"n": "esto",
+"s": 101.983,
+"e": 102.194
+},
+{
+"w": "va",
+"n": "va",
+"s": 102.194,
+"e": 102.321
+},
+{
+"w": "a",
+"n": "a",
+"s": 102.321,
+"e": 102.405
+},
+{
+"w": "ser",
+"n": "ser",
+"s": 102.405,
+"e": 102.574
+},
+{
+"w": "rápido,",
+"n": "rapido",
+"s": 102.574,
+"e": 102.911
+},
+{
+"w": "mon",
+"n": "mon",
+"s": 102.911,
+"e": 103.08
+},
+{
+"w": "ami.",
+"n": "ami",
+"s": 103.08,
+"e": 103.291
+}
+],
+"ph": false
+},
+{
+"n": 25,
+"id": "c_NZL2",
+"sp": "NZL",
+"text": "Eso ya lo veremos, bro.",
+"say": "Eso ya lo veremos, bro.",
+"s": 103.511,
+"e": 104.672,
+"words": [
+{
+"w": "Eso",
+"n": "eso",
+"s": 103.511,
+"e": 103.704
+},
+{
+"w": "ya",
+"n": "ya",
+"s": 103.704,
+"e": 103.849
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 103.849,
+"e": 103.995
+},
+{
+"w": "veremos,",
+"n": "veremos",
+"s": 103.995,
+"e": 104.43
+},
+{
+"w": "bro.",
+"n": "bro",
+"s": 104.43,
+"e": 104.672
+}
+],
+"ph": false
+},
+{
+"n": 26,
+"id": "d1a1",
+"sp": "N",
+"text": "Asalto uno: ¿quién llegó antes? Mil ochocientos cuarenta. El francés Dumón Durvíl llega a la costa y la llama Tierra Adelia, por su mujer, Adèle. Y a los pingüinos de allí, también: pingüinos Adelia.",
+"say": "Asalto uno: ¿quién llegó antes? Mil ochocientos cuarenta. El francés Dumón Durvíl llega a la costa y la llama Tierra Adelia, por su mujer, Adèle. Y a los pingüinos de allí, también: pingüinos Adelia.",
+"s": 105.022,
+"e": 117.996,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 105.022,
+"e": 105.496
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 105.496,
+"e": 105.976
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 105.976,
+"e": 106.296
+},
+{
+"w": "llegó",
+"n": "llego",
+"s": 106.296,
+"e": 106.776
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 106.776,
+"e": 107.316
+},
+{
+"w": "Mil",
+"n": "mil",
+"s": 107.316,
+"e": 107.856
+},
+{
+"w": "ochocientos",
+"n": "ochocientos",
+"s": 107.856,
+"e": 108.396
+},
+{
+"w": "cuarenta",
+"n": "cuarenta",
+"s": 108.396,
+"e": 108.936
+},
+{
+"w": "El",
+"n": "el",
+"s": 108.936,
+"e": 109.096
+},
+{
+"w": "francés",
+"n": "frances",
+"s": 109.096,
+"e": 109.603
+},
+{
+"w": "Dumón",
+"n": "dumon",
+"s": 109.603,
+"e": 110.109
+},
+{
+"w": "Durvíl",
+"n": "durvil",
+"s": 110.109,
+"e": 110.616
+},
+{
+"w": "llega",
+"n": "llega",
+"s": 110.616,
+"e": 110.856
+},
+{
+"w": "a",
+"n": "a",
+"s": 110.856,
+"e": 110.936
+},
+{
+"w": "la",
+"n": "la",
+"s": 110.936,
+"e": 111.096
+},
+{
+"w": "costa",
+"n": "costa",
+"s": 111.096,
+"e": 111.416
+},
+{
+"w": "y",
+"n": "y",
+"s": 111.416,
+"e": 111.576
+},
+{
+"w": "la",
+"n": "la",
+"s": 111.576,
+"e": 111.736
+},
+{
+"w": "llama",
+"n": "llama",
+"s": 111.736,
+"e": 112.136
+},
+{
+"w": "Tierra",
+"n": "tierra",
+"s": 112.136,
+"e": 112.616
+},
+{
+"w": "Adelia",
+"n": "adelia",
+"s": 112.616,
+"e": 113.336
+},
+{
+"w": "por",
+"n": "por",
+"s": 113.336,
+"e": 113.496
+},
+{
+"w": "su",
+"n": "su",
+"s": 113.496,
+"e": 113.656
+},
+{
+"w": "mujer",
+"n": "mujer",
+"s": 113.656,
+"e": 114.056
+},
+{
+"w": "Adèle",
+"n": "adele",
+"s": 114.056,
+"e": 114.776
+},
+{
+"w": "Y",
+"n": "y",
+"s": 114.776,
+"e": 114.936
+},
+{
+"w": "a",
+"n": "a",
+"s": 114.936,
+"e": 115.016
+},
+{
+"w": "los",
+"n": "los",
+"s": 115.016,
+"e": 115.096
+},
+{
+"w": "pingüinos",
+"n": "pinguinos",
+"s": 115.096,
+"e": 115.656
+},
+{
+"w": "de",
+"n": "de",
+"s": 115.656,
+"e": 115.736
+},
+{
+"w": "allí",
+"n": "alli",
+"s": 115.736,
+"e": 116.216
+},
+{
+"w": "también",
+"n": "tambien",
+"s": 116.216,
+"e": 116.696
+},
+{
+"w": "pingüinos",
+"n": "pinguinos",
+"s": 116.696,
+"e": 117.416
+},
+{
+"w": "Adelia",
+"n": "adelia",
+"s": 117.416,
+"e": 117.996
+}
+],
+"ph": false
+},
+{
+"n": 27,
+"id": "d1a1b",
+"sp": "N",
+"text": "Hoy hay millones de pingüinos con el nombre de una francesa. Asalto para Francia.",
+"say": "Hoy hay millones de pingüinos con el nombre de una francesa. Asalto para Francia.",
+"s": 118.416,
+"e": 123.144,
+"words": [
+{
+"w": "Hoy",
+"n": "hoy",
+"s": 118.416,
+"e": 118.67
+},
+{
+"w": "hay",
+"n": "hay",
+"s": 118.67,
+"e": 118.91
+},
+{
+"w": "millones",
+"n": "millones",
+"s": 118.91,
+"e": 119.39
+},
+{
+"w": "de",
+"n": "de",
+"s": 119.39,
+"e": 119.47
+},
+{
+"w": "pingüinos",
+"n": "pinguinos",
+"s": 119.47,
+"e": 120.19
+},
+{
+"w": "con",
+"n": "con",
+"s": 120.19,
+"e": 120.35
+},
+{
+"w": "el",
+"n": "el",
+"s": 120.35,
+"e": 120.43
+},
+{
+"w": "nombre",
+"n": "nombre",
+"s": 120.43,
+"e": 120.67
+},
+{
+"w": "de",
+"n": "de",
+"s": 120.67,
+"e": 120.83
+},
+{
+"w": "una",
+"n": "una",
+"s": 120.83,
+"e": 121.07
+},
+{
+"w": "francesa",
+"n": "francesa",
+"s": 121.07,
+"e": 121.87
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 121.87,
+"e": 122.43
+},
+{
+"w": "para",
+"n": "para",
+"s": 122.43,
+"e": 122.67
+},
+{
+"w": "Francia",
+"n": "francia",
+"s": 122.67,
+"e": 123.144
+}
+],
+"ph": false
+},
+{
+"n": 28,
+"id": "c_FRA3",
+"sp": "FRA",
+"text": "L'amour, mon ami.",
+"say": "L'amour, mon ami.",
+"s": 123.364,
+"e": 124.415,
+"words": [
+{
+"w": "L'amour,",
+"n": "lamour",
+"s": 123.364,
+"e": 123.89
+},
+{
+"w": "mon",
+"n": "mon",
+"s": 123.89,
+"e": 124.123
+},
+{
+"w": "ami.",
+"n": "ami",
+"s": 124.123,
+"e": 124.415
+}
+],
+"ph": false
+},
+{
+"n": 29,
+"id": "d1a2",
+"sp": "N",
+"text": "Asalto dos: ¿quién la reclamó antes? Nueva Zelanda, en mil novecientos veintitrés. Francia, en mil novecientos veinticuatro. Por un solo año... asalto para Nueva Zelanda.",
+"say": "Asalto dos: ¿quién la reclamó antes? Nueva Zelanda, en mil novecientos veintitrés. Francia, en mil novecientos veinticuatro. Por un solo año... asalto para Nueva Zelanda.",
+"s": 124.765,
+"e": 135.106,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 124.765,
+"e": 125.173
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 125.173,
+"e": 125.653
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 125.653,
+"e": 125.973
+},
+{
+"w": "la",
+"n": "la",
+"s": 125.973,
+"e": 126.133
+},
+{
+"w": "reclamó",
+"n": "reclamo",
+"s": 126.133,
+"e": 126.693
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 126.693,
+"e": 127.333
+},
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 127.333,
+"e": 127.733
+},
+{
+"w": "Zelanda",
+"n": "zelanda",
+"s": 127.733,
+"e": 128.293
+},
+{
+"w": "en",
+"n": "en",
+"s": 128.293,
+"e": 128.693
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 128.693,
+"e": 129.093
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 129.093,
+"e": 129.493
+},
+{
+"w": "veintitrés",
+"n": "veintitres",
+"s": 129.493,
+"e": 129.893
+},
+{
+"w": "Francia",
+"n": "francia",
+"s": 129.893,
+"e": 130.533
+},
+{
+"w": "en",
+"n": "en",
+"s": 130.533,
+"e": 130.973
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 130.973,
+"e": 131.413
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 131.413,
+"e": 131.853
+},
+{
+"w": "veinticuatro",
+"n": "veinticuatro",
+"s": 131.853,
+"e": 132.293
+},
+{
+"w": "Por",
+"n": "por",
+"s": 132.293,
+"e": 132.533
+},
+{
+"w": "un",
+"n": "un",
+"s": 132.533,
+"e": 132.693
+},
+{
+"w": "solo",
+"n": "solo",
+"s": 132.693,
+"e": 133.013
+},
+{
+"w": "año",
+"n": "ano",
+"s": 133.013,
+"e": 133.493
+},
+{
+"w": "asalto",
+"n": "asalto",
+"s": 133.493,
+"e": 134.053
+},
+{
+"w": "para",
+"n": "para",
+"s": 134.053,
+"e": 134.293
+},
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 134.293,
+"e": 134.613
+},
+{
+"w": "Zelanda",
+"n": "zelanda",
+"s": 134.613,
+"e": 135.106
+}
+],
+"ph": false
+},
+{
+"n": 30,
+"id": "d1a3",
+"sp": "N",
+"text": "Asalto tres: la mayor hazaña. Mil novecientos cincuenta y ocho. Edmund Jílari, el neozelandés que había subido al Everest, llega al Polo Sur... conduciendo tractores de granja.",
+"say": "Asalto tres: la mayor hazaña. Mil novecientos cincuenta y ocho. Edmund Jílari, el neozelandés que había subido al Everest, llega al Polo Sur... conduciendo tractores de granja.",
+"s": 135.706,
+"e": 146.474,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 135.706,
+"e": 136.114
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 136.114,
+"e": 136.634
+},
+{
+"w": "la",
+"n": "la",
+"s": 136.634,
+"e": 136.794
+},
+{
+"w": "mayor",
+"n": "mayor",
+"s": 136.794,
+"e": 137.114
+},
+{
+"w": "hazaña",
+"n": "hazana",
+"s": 137.114,
+"e": 137.527
+},
+{
+"w": "Mil",
+"n": "mil",
+"s": 137.527,
+"e": 137.941
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 137.941,
+"e": 138.354
+},
+{
+"w": "cincuenta",
+"n": "cincuenta",
+"s": 138.354,
+"e": 138.767
+},
+{
+"w": "y",
+"n": "y",
+"s": 138.767,
+"e": 139.181
+},
+{
+"w": "ocho",
+"n": "ocho",
+"s": 139.181,
+"e": 139.594
+},
+{
+"w": "Edmund",
+"n": "edmund",
+"s": 139.594,
+"e": 140.234
+},
+{
+"w": "Jílari",
+"n": "jilari",
+"s": 140.234,
+"e": 140.874
+},
+{
+"w": "el",
+"n": "el",
+"s": 140.874,
+"e": 141.034
+},
+{
+"w": "neozelandés",
+"n": "neozelandes",
+"s": 141.034,
+"e": 141.754
+},
+{
+"w": "que",
+"n": "que",
+"s": 141.754,
+"e": 141.834
+},
+{
+"w": "había",
+"n": "habia",
+"s": 141.834,
+"e": 142.074
+},
+{
+"w": "subido",
+"n": "subido",
+"s": 142.074,
+"e": 142.314
+},
+{
+"w": "al",
+"n": "al",
+"s": 142.314,
+"e": 142.474
+},
+{
+"w": "Everest",
+"n": "everest",
+"s": 142.474,
+"e": 143.274
+},
+{
+"w": "llega",
+"n": "llega",
+"s": 143.274,
+"e": 143.594
+},
+{
+"w": "al",
+"n": "al",
+"s": 143.594,
+"e": 143.754
+},
+{
+"w": "Polo",
+"n": "polo",
+"s": 143.754,
+"e": 144.074
+},
+{
+"w": "Sur",
+"n": "sur",
+"s": 144.074,
+"e": 144.434
+},
+{
+"w": "conduciendo",
+"n": "conduciendo",
+"s": 144.434,
+"e": 145.314
+},
+{
+"w": "tractores",
+"n": "tractores",
+"s": 145.314,
+"e": 145.874
+},
+{
+"w": "de",
+"n": "de",
+"s": 145.874,
+"e": 146.034
+},
+{
+"w": "granja",
+"n": "granja",
+"s": 146.034,
+"e": 146.474
+}
+],
+"ph": false
+},
+{
+"n": 31,
+"id": "c_NZL3",
+"sp": "NZL",
+"text": "Everest y Polo Sur. ¿Quién da más, bro?",
+"say": "Everest y Polo Sur. ¿Quién da más, bro?",
+"s": 146.694,
+"e": 149.132,
+"words": [
+{
+"w": "Everest",
+"n": "everest",
+"s": 146.694,
+"e": 147.182
+},
+{
+"w": "y",
+"n": "y",
+"s": 147.182,
+"e": 147.304
+},
+{
+"w": "Polo",
+"n": "polo",
+"s": 147.304,
+"e": 147.608
+},
+{
+"w": "Sur.",
+"n": "sur",
+"s": 147.608,
+"e": 147.913
+},
+{
+"w": "¿Quién",
+"n": "quien",
+"s": 147.913,
+"e": 148.339
+},
+{
+"w": "da",
+"n": "da",
+"s": 148.339,
+"e": 148.522
+},
+{
+"w": "más,",
+"n": "mas",
+"s": 148.522,
+"e": 148.827
+},
+{
+"w": "bro?",
+"n": "bro",
+"s": 148.827,
+"e": 149.132
+}
+],
+"ph": false
+},
+{
+"n": 32,
+"id": "d1r",
+"sp": "N",
+"text": "Dos a uno. Nueva Zelanda gana... y se come la Tierra Adelia.",
+"say": "Dos a uno. Nueva Zelanda gana... y se come la Tierra Adelia.",
+"s": 149.482,
+"e": 153.311,
+"words": [
+{
+"w": "Dos",
+"n": "dos",
+"s": 149.482,
+"e": 149.797
+},
+{
+"w": "a",
+"n": "a",
+"s": 149.797,
+"e": 150.077
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 150.077,
+"e": 150.357
+},
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 150.357,
+"e": 150.677
+},
+{
+"w": "Zelanda",
+"n": "zelanda",
+"s": 150.677,
+"e": 151.157
+},
+{
+"w": "gana",
+"n": "gana",
+"s": 151.157,
+"e": 151.637
+},
+{
+"w": "y",
+"n": "y",
+"s": 151.637,
+"e": 151.797
+},
+{
+"w": "se",
+"n": "se",
+"s": 151.797,
+"e": 151.957
+},
+{
+"w": "come",
+"n": "come",
+"s": 151.957,
+"e": 152.277
+},
+{
+"w": "la",
+"n": "la",
+"s": 152.277,
+"e": 152.357
+},
+{
+"w": "Tierra",
+"n": "tierra",
+"s": 152.357,
+"e": 152.677
+},
+{
+"w": "Adelia",
+"n": "adelia",
+"s": 152.677,
+"e": 153.311
+}
+],
+"ph": false
+},
+{
+"n": 33,
+"id": "c_FRA4",
+"sp": "FRA",
+"text": "Esto es una injusticia.",
+"say": "Esto es una injusticia.",
+"s": 155.611,
+"e": 157.133,
+"words": [
+{
+"w": "Esto",
+"n": "esto",
+"s": 155.611,
+"e": 155.928
+},
+{
+"w": "es",
+"n": "es",
+"s": 155.928,
+"e": 156.118
+},
+{
+"w": "una",
+"n": "una",
+"s": 156.118,
+"e": 156.372
+},
+{
+"w": "injusticia.",
+"n": "injusticia",
+"s": 156.372,
+"e": 157.133
+}
+],
+"ph": false
+},
+{
+"n": 34,
+"id": "d2",
+"sp": "N",
+"text": "Segundo duelo: los vecinos. Nueva Zelanda contra Australia.",
+"say": "Segundo duelo: los vecinos. Nueva Zelanda contra Australia.",
+"s": 158.433,
+"e": 162.103,
+"words": [
+{
+"w": "Segundo",
+"n": "segundo",
+"s": 158.433,
+"e": 158.881
+},
+{
+"w": "duelo",
+"n": "duelo",
+"s": 158.881,
+"e": 159.441
+},
+{
+"w": "los",
+"n": "los",
+"s": 159.441,
+"e": 159.601
+},
+{
+"w": "vecinos",
+"n": "vecinos",
+"s": 159.601,
+"e": 160.401
+},
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 160.401,
+"e": 160.801
+},
+{
+"w": "Zelanda",
+"n": "zelanda",
+"s": 160.801,
+"e": 161.281
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 161.281,
+"e": 161.521
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 161.521,
+"e": 162.103
+}
+],
+"ph": false
+},
+{
+"n": 35,
+"id": "c_AUS2",
+"sp": "AUS",
+"text": "Hola, primito. Esto se acaba pronto.",
+"say": "Hola, primito. Esto se acaba pronto.",
+"s": 162.323,
+"e": 164.505,
+"words": [
+{
+"w": "Hola,",
+"n": "hola",
+"s": 162.323,
+"e": 162.677
+},
+{
+"w": "primito.",
+"n": "primito",
+"s": 162.677,
+"e": 163.208
+},
+{
+"w": "Esto",
+"n": "esto",
+"s": 163.208,
+"e": 163.503
+},
+{
+"w": "se",
+"n": "se",
+"s": 163.503,
+"e": 163.68
+},
+{
+"w": "acaba",
+"n": "acaba",
+"s": 163.68,
+"e": 164.033
+},
+{
+"w": "pronto.",
+"n": "pronto",
+"s": 164.033,
+"e": 164.505
+}
+],
+"ph": false
+},
+{
+"n": 36,
+"id": "d2a1",
+"sp": "N",
+"text": "Asalto uno: ¿quién pide más? Aquí no hay color. Australia pide más de diez veces más que Nueva Zelanda. Asalto para Australia.",
+"say": "Asalto uno: ¿quién pide más? Aquí no hay color. Australia pide más de diez veces más que Nueva Zelanda. Asalto para Australia.",
+"s": 164.855,
+"e": 172.748,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 164.855,
+"e": 165.272
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 165.272,
+"e": 165.752
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 165.752,
+"e": 166.152
+},
+{
+"w": "pide",
+"n": "pide",
+"s": 166.152,
+"e": 166.552
+},
+{
+"w": "más",
+"n": "mas",
+"s": 166.552,
+"e": 166.952
+},
+{
+"w": "Aquí",
+"n": "aqui",
+"s": 166.952,
+"e": 167.192
+},
+{
+"w": "no",
+"n": "no",
+"s": 167.192,
+"e": 167.352
+},
+{
+"w": "hay",
+"n": "hay",
+"s": 167.352,
+"e": 167.512
+},
+{
+"w": "color",
+"n": "color",
+"s": 167.512,
+"e": 168.072
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 168.072,
+"e": 168.632
+},
+{
+"w": "pide",
+"n": "pide",
+"s": 168.632,
+"e": 169.032
+},
+{
+"w": "más",
+"n": "mas",
+"s": 169.032,
+"e": 169.192
+},
+{
+"w": "de",
+"n": "de",
+"s": 169.192,
+"e": 169.472
+},
+{
+"w": "diez",
+"n": "diez",
+"s": 169.472,
+"e": 169.752
+},
+{
+"w": "veces",
+"n": "veces",
+"s": 169.752,
+"e": 170.072
+},
+{
+"w": "más",
+"n": "mas",
+"s": 170.072,
+"e": 170.232
+},
+{
+"w": "que",
+"n": "que",
+"s": 170.232,
+"e": 170.472
+},
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 170.472,
+"e": 170.792
+},
+{
+"w": "Zelanda",
+"n": "zelanda",
+"s": 170.792,
+"e": 171.432
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 171.432,
+"e": 171.992
+},
+{
+"w": "para",
+"n": "para",
+"s": 171.992,
+"e": 172.232
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 172.232,
+"e": 172.748
+}
+],
+"ph": false
+},
+{
+"n": 37,
+"id": "d2a2",
+"sp": "N",
+"text": "Asalto dos: ¿quién es la puerta de entrada? Desde Christchurch, en Nueva Zelanda, salen cada verano los aviones de Estados Unidos, Italia y Corea del Sur hacia la Antártida. Medio continente pasa por allí. Asalto para Nueva Zelanda.",
+"say": "Asalto dos: ¿quién es la puerta de entrada? Desde Christchurch, en Nueva Zelanda, salen cada verano los aviones de Estados Unidos, Italia y Corea del Sur hacia la Antártida. Medio continente pasa por allí. Asalto para Nueva Zelanda.",
+"s": 173.348,
+"e": 187.355,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 173.348,
+"e": 173.761
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 173.761,
+"e": 174.281
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 174.281,
+"e": 174.601
+},
+{
+"w": "es",
+"n": "es",
+"s": 174.601,
+"e": 174.761
+},
+{
+"w": "la",
+"n": "la",
+"s": 174.761,
+"e": 174.921
+},
+{
+"w": "puerta",
+"n": "puerta",
+"s": 174.921,
+"e": 175.321
+},
+{
+"w": "de",
+"n": "de",
+"s": 175.321,
+"e": 175.401
+},
+{
+"w": "entrada",
+"n": "entrada",
+"s": 175.401,
+"e": 176.041
+},
+{
+"w": "Desde",
+"n": "desde",
+"s": 176.041,
+"e": 176.361
+},
+{
+"w": "Christchurch",
+"n": "christchurch",
+"s": 176.361,
+"e": 177.321
+},
+{
+"w": "en",
+"n": "en",
+"s": 177.321,
+"e": 177.401
+},
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 177.401,
+"e": 177.721
+},
+{
+"w": "Zelanda",
+"n": "zelanda",
+"s": 177.721,
+"e": 178.361
+},
+{
+"w": "salen",
+"n": "salen",
+"s": 178.361,
+"e": 178.761
+},
+{
+"w": "cada",
+"n": "cada",
+"s": 178.761,
+"e": 179.001
+},
+{
+"w": "verano",
+"n": "verano",
+"s": 179.001,
+"e": 179.321
+},
+{
+"w": "los",
+"n": "los",
+"s": 179.321,
+"e": 179.481
+},
+{
+"w": "aviones",
+"n": "aviones",
+"s": 179.481,
+"e": 179.961
+},
+{
+"w": "de",
+"n": "de",
+"s": 179.961,
+"e": 180.121
+},
+{
+"w": "Estados",
+"n": "estados",
+"s": 180.121,
+"e": 180.521
+},
+{
+"w": "Unidos",
+"n": "unidos",
+"s": 180.521,
+"e": 181.081
+},
+{
+"w": "Italia",
+"n": "italia",
+"s": 181.081,
+"e": 181.641
+},
+{
+"w": "y",
+"n": "y",
+"s": 181.641,
+"e": 181.801
+},
+{
+"w": "Corea",
+"n": "corea",
+"s": 181.801,
+"e": 182.201
+},
+{
+"w": "del",
+"n": "del",
+"s": 182.201,
+"e": 182.361
+},
+{
+"w": "Sur",
+"n": "sur",
+"s": 182.361,
+"e": 182.681
+},
+{
+"w": "hacia",
+"n": "hacia",
+"s": 182.681,
+"e": 183.001
+},
+{
+"w": "la",
+"n": "la",
+"s": 183.001,
+"e": 183.081
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 183.081,
+"e": 183.941
+},
+{
+"w": "Medio",
+"n": "medio",
+"s": 183.941,
+"e": 184.341
+},
+{
+"w": "continente",
+"n": "continente",
+"s": 184.341,
+"e": 184.901
+},
+{
+"w": "pasa",
+"n": "pasa",
+"s": 184.901,
+"e": 185.221
+},
+{
+"w": "por",
+"n": "por",
+"s": 185.221,
+"e": 185.381
+},
+{
+"w": "allí",
+"n": "alli",
+"s": 185.381,
+"e": 185.861
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 185.861,
+"e": 186.341
+},
+{
+"w": "para",
+"n": "para",
+"s": 186.341,
+"e": 186.581
+},
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 186.581,
+"e": 186.901
+},
+{
+"w": "Zelanda",
+"n": "zelanda",
+"s": 186.901,
+"e": 187.355
+}
+],
+"ph": false
+},
+{
+"n": 38,
+"id": "c_NZL4",
+"sp": "NZL",
+"text": "Sin mí no llega nadie, bro.",
+"say": "Sin mí no llega nadie, bro.",
+"s": 187.575,
+"e": 189.162,
+"words": [
+{
+"w": "Sin",
+"n": "sin",
+"s": 187.575,
+"e": 187.802
+},
+{
+"w": "mí",
+"n": "mi",
+"s": 187.802,
+"e": 187.972
+},
+{
+"w": "no",
+"n": "no",
+"s": 187.972,
+"e": 188.142
+},
+{
+"w": "llega",
+"n": "llega",
+"s": 188.142,
+"e": 188.482
+},
+{
+"w": "nadie,",
+"n": "nadie",
+"s": 188.482,
+"e": 188.878
+},
+{
+"w": "bro.",
+"n": "bro",
+"s": 188.878,
+"e": 189.162
+}
+],
+"ph": false
+},
+{
+"n": 39,
+"id": "d2a3",
+"sp": "N",
+"text": "Asalto tres: ¿quién sobrevivió a la historia más dura? Mil novecientos doce. El australiano Douglas Móson pierde a sus dos compañeros: uno cae a una grieta y el otro muere de agotamiento. Y camina solo más de ciento cincuenta kilómetros hasta su base.",
+"say": "Asalto tres: ¿quién sobrevivió a la historia más dura? Mil novecientos doce. El australiano Douglas Móson pierde a sus dos compañeros: uno cae a una grieta y el otro muere de agotamiento. Y camina solo más de ciento cincuenta kilómetros hasta su base.",
+"s": 189.512,
+"e": 204.637,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 189.512,
+"e": 190.063
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 190.063,
+"e": 190.663
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 190.663,
+"e": 191.063
+},
+{
+"w": "sobrevivió",
+"n": "sobrevivio",
+"s": 191.063,
+"e": 191.783
+},
+{
+"w": "a",
+"n": "a",
+"s": 191.783,
+"e": 191.863
+},
+{
+"w": "la",
+"n": "la",
+"s": 191.863,
+"e": 192.023
+},
+{
+"w": "historia",
+"n": "historia",
+"s": 192.023,
+"e": 192.423
+},
+{
+"w": "más",
+"n": "mas",
+"s": 192.423,
+"e": 192.583
+},
+{
+"w": "dura",
+"n": "dura",
+"s": 192.583,
+"e": 193.043
+},
+{
+"w": "Mil",
+"n": "mil",
+"s": 193.043,
+"e": 193.503
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 193.503,
+"e": 193.963
+},
+{
+"w": "doce",
+"n": "doce",
+"s": 193.963,
+"e": 194.423
+},
+{
+"w": "El",
+"n": "el",
+"s": 194.423,
+"e": 194.583
+},
+{
+"w": "australiano",
+"n": "australiano",
+"s": 194.583,
+"e": 195.143
+},
+{
+"w": "Douglas",
+"n": "douglas",
+"s": 195.143,
+"e": 195.703
+},
+{
+"w": "Móson",
+"n": "moson",
+"s": 195.703,
+"e": 196.263
+},
+{
+"w": "pierde",
+"n": "pierde",
+"s": 196.263,
+"e": 196.583
+},
+{
+"w": "a",
+"n": "a",
+"s": 196.583,
+"e": 196.663
+},
+{
+"w": "sus",
+"n": "sus",
+"s": 196.663,
+"e": 196.823
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 196.823,
+"e": 197.063
+},
+{
+"w": "compañeros",
+"n": "companeros",
+"s": 197.063,
+"e": 197.783
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 197.783,
+"e": 198.023
+},
+{
+"w": "cae",
+"n": "cae",
+"s": 198.023,
+"e": 198.343
+},
+{
+"w": "a",
+"n": "a",
+"s": 198.343,
+"e": 198.423
+},
+{
+"w": "una",
+"n": "una",
+"s": 198.423,
+"e": 198.663
+},
+{
+"w": "grieta",
+"n": "grieta",
+"s": 198.663,
+"e": 199.223
+},
+{
+"w": "y",
+"n": "y",
+"s": 199.223,
+"e": 199.383
+},
+{
+"w": "el",
+"n": "el",
+"s": 199.383,
+"e": 199.463
+},
+{
+"w": "otro",
+"n": "otro",
+"s": 199.463,
+"e": 199.703
+},
+{
+"w": "muere",
+"n": "muere",
+"s": 199.703,
+"e": 200.023
+},
+{
+"w": "de",
+"n": "de",
+"s": 200.023,
+"e": 200.183
+},
+{
+"w": "agotamiento",
+"n": "agotamiento",
+"s": 200.183,
+"e": 201.063
+},
+{
+"w": "Y",
+"n": "y",
+"s": 201.063,
+"e": 201.223
+},
+{
+"w": "camina",
+"n": "camina",
+"s": 201.223,
+"e": 201.703
+},
+{
+"w": "solo",
+"n": "solo",
+"s": 201.703,
+"e": 202.023
+},
+{
+"w": "más",
+"n": "mas",
+"s": 202.023,
+"e": 202.263
+},
+{
+"w": "de",
+"n": "de",
+"s": 202.263,
+"e": 202.61
+},
+{
+"w": "ciento",
+"n": "ciento",
+"s": 202.61,
+"e": 202.956
+},
+{
+"w": "cincuenta",
+"n": "cincuenta",
+"s": 202.956,
+"e": 203.303
+},
+{
+"w": "kilómetros",
+"n": "kilometros",
+"s": 203.303,
+"e": 203.863
+},
+{
+"w": "hasta",
+"n": "hasta",
+"s": 203.863,
+"e": 204.103
+},
+{
+"w": "su",
+"n": "su",
+"s": 204.103,
+"e": 204.263
+},
+{
+"w": "base",
+"n": "base",
+"s": 204.263,
+"e": 204.637
+}
+],
+"ph": false
+},
+{
+"n": 40,
+"id": "d2a3b",
+"sp": "N",
+"text": "Llega horas después de que zarpe su barco... y tiene que pasar otro invierno entero allí. Hoy, la base Mawson es la más antigua al sur del círculo polar. Asalto para Australia.",
+"say": "Llega horas después de que zarpe su barco... y tiene que pasar otro invierno entero allí. Hoy, la base Mawson es la más antigua al sur del círculo polar. Asalto para Australia.",
+"s": 205.057,
+"e": 215.175,
+"words": [
+{
+"w": "Llega",
+"n": "llega",
+"s": 205.057,
+"e": 205.393
+},
+{
+"w": "horas",
+"n": "horas",
+"s": 205.393,
+"e": 205.633
+},
+{
+"w": "después",
+"n": "despues",
+"s": 205.633,
+"e": 205.953
+},
+{
+"w": "de",
+"n": "de",
+"s": 205.953,
+"e": 206.033
+},
+{
+"w": "que",
+"n": "que",
+"s": 206.033,
+"e": 206.273
+},
+{
+"w": "zarpe",
+"n": "zarpe",
+"s": 206.273,
+"e": 206.753
+},
+{
+"w": "su",
+"n": "su",
+"s": 206.753,
+"e": 206.913
+},
+{
+"w": "barco",
+"n": "barco",
+"s": 206.913,
+"e": 207.393
+},
+{
+"w": "y",
+"n": "y",
+"s": 207.393,
+"e": 207.553
+},
+{
+"w": "tiene",
+"n": "tiene",
+"s": 207.553,
+"e": 207.793
+},
+{
+"w": "que",
+"n": "que",
+"s": 207.793,
+"e": 207.873
+},
+{
+"w": "pasar",
+"n": "pasar",
+"s": 207.873,
+"e": 208.193
+},
+{
+"w": "otro",
+"n": "otro",
+"s": 208.193,
+"e": 208.513
+},
+{
+"w": "invierno",
+"n": "invierno",
+"s": 208.513,
+"e": 208.993
+},
+{
+"w": "entero",
+"n": "entero",
+"s": 208.993,
+"e": 209.393
+},
+{
+"w": "allí",
+"n": "alli",
+"s": 209.393,
+"e": 209.813
+},
+{
+"w": "Hoy",
+"n": "hoy",
+"s": 209.813,
+"e": 210.293
+},
+{
+"w": "la",
+"n": "la",
+"s": 210.293,
+"e": 210.453
+},
+{
+"w": "base",
+"n": "base",
+"s": 210.453,
+"e": 210.853
+},
+{
+"w": "Mawson",
+"n": "mawson",
+"s": 210.853,
+"e": 211.493
+},
+{
+"w": "es",
+"n": "es",
+"s": 211.493,
+"e": 211.653
+},
+{
+"w": "la",
+"n": "la",
+"s": 211.653,
+"e": 211.733
+},
+{
+"w": "más",
+"n": "mas",
+"s": 211.733,
+"e": 211.893
+},
+{
+"w": "antigua",
+"n": "antigua",
+"s": 211.893,
+"e": 212.293
+},
+{
+"w": "al",
+"n": "al",
+"s": 212.293,
+"e": 212.453
+},
+{
+"w": "sur",
+"n": "sur",
+"s": 212.453,
+"e": 212.693
+},
+{
+"w": "del",
+"n": "del",
+"s": 212.693,
+"e": 212.853
+},
+{
+"w": "círculo",
+"n": "circulo",
+"s": 212.853,
+"e": 213.333
+},
+{
+"w": "polar",
+"n": "polar",
+"s": 213.333,
+"e": 213.893
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 213.893,
+"e": 214.453
+},
+{
+"w": "para",
+"n": "para",
+"s": 214.453,
+"e": 214.613
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 214.613,
+"e": 215.175
+}
+],
+"ph": false
+},
+{
+"n": 41,
+"id": "d2r",
+"sp": "N",
+"text": "Australia gana dos a uno... y se come a Nueva Zelanda. Con pingüinos franceses incluidos.",
+"say": "Australia gana dos a uno... y se come a Nueva Zelanda. Con pingüinos franceses incluidos.",
+"s": 215.595,
+"e": 220.769,
+"words": [
+{
+"w": "Australia",
+"n": "australia",
+"s": 215.595,
+"e": 216.045
+},
+{
+"w": "gana",
+"n": "gana",
+"s": 216.045,
+"e": 216.365
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 216.365,
+"e": 216.685
+},
+{
+"w": "a",
+"n": "a",
+"s": 216.685,
+"e": 216.925
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 216.925,
+"e": 217.165
+},
+{
+"w": "y",
+"n": "y",
+"s": 217.165,
+"e": 217.325
+},
+{
+"w": "se",
+"n": "se",
+"s": 217.325,
+"e": 217.485
+},
+{
+"w": "come",
+"n": "come",
+"s": 217.485,
+"e": 217.805
+},
+{
+"w": "a",
+"n": "a",
+"s": 217.805,
+"e": 217.885
+},
+{
+"w": "Nueva",
+"n": "nueva",
+"s": 217.885,
+"e": 218.205
+},
+{
+"w": "Zelanda",
+"n": "zelanda",
+"s": 218.205,
+"e": 218.845
+},
+{
+"w": "Con",
+"n": "con",
+"s": 218.845,
+"e": 219.245
+},
+{
+"w": "pingüinos",
+"n": "pinguinos",
+"s": 219.245,
+"e": 219.645
+},
+{
+"w": "franceses",
+"n": "franceses",
+"s": 219.645,
+"e": 220.125
+},
+{
+"w": "incluidos",
+"n": "incluidos",
+"s": 220.125,
+"e": 220.769
+}
+],
+"ph": false
+},
+{
+"n": 42,
+"id": "c_NZL5",
+"sp": "NZL",
+"text": "Bueno... yo me vuelvo al Everest.",
+"say": "Bueno... yo me vuelvo al Everest.",
+"s": 223.069,
+"e": 225.131,
+"words": [
+{
+"w": "Bueno...",
+"n": "bueno",
+"s": 223.069,
+"e": 223.615
+},
+{
+"w": "yo",
+"n": "yo",
+"s": 223.615,
+"e": 223.797
+},
+{
+"w": "me",
+"n": "me",
+"s": 223.797,
+"e": 223.979
+},
+{
+"w": "vuelvo",
+"n": "vuelvo",
+"s": 223.979,
+"e": 224.403
+},
+{
+"w": "al",
+"n": "al",
+"s": 224.403,
+"e": 224.585
+},
+{
+"w": "Everest.",
+"n": "everest",
+"s": 224.585,
+"e": 225.131
+}
+],
+"ph": false
+},
+{
+"n": 43,
+"id": "d3",
+"sp": "N",
+"text": "Tercer duelo: el gigante contra el vikingo. Australia contra Noruega.",
+"say": "Tercer duelo: el gigante contra el vikingo. Australia contra Noruega.",
+"s": 226.431,
+"e": 230.955,
+"words": [
+{
+"w": "Tercer",
+"n": "tercer",
+"s": 226.431,
+"e": 226.741
+},
+{
+"w": "duelo",
+"n": "duelo",
+"s": 226.741,
+"e": 227.381
+},
+{
+"w": "el",
+"n": "el",
+"s": 227.381,
+"e": 227.541
+},
+{
+"w": "gigante",
+"n": "gigante",
+"s": 227.541,
+"e": 228.101
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 228.101,
+"e": 228.341
+},
+{
+"w": "el",
+"n": "el",
+"s": 228.341,
+"e": 228.581
+},
+{
+"w": "vikingo",
+"n": "vikingo",
+"s": 228.581,
+"e": 229.381
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 229.381,
+"e": 230.101
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 230.101,
+"e": 230.341
+},
+{
+"w": "Noruega",
+"n": "noruega",
+"s": 230.341,
+"e": 230.955
+}
+],
+"ph": false
+},
+{
+"n": 44,
+"id": "c_NOR2",
+"sp": "NOR",
+"text": "Grande no significa fuerte.",
+"say": "Grande no significa fuerte.",
+"s": 231.175,
+"e": 232.996,
+"words": [
+{
+"w": "Grande",
+"n": "grande",
+"s": 231.175,
+"e": 231.63
+},
+{
+"w": "no",
+"n": "no",
+"s": 231.63,
+"e": 231.825
+},
+{
+"w": "significa",
+"n": "significa",
+"s": 231.825,
+"e": 232.476
+},
+{
+"w": "fuerte.",
+"n": "fuerte",
+"s": 232.476,
+"e": 232.996
+}
+],
+"ph": false
+},
+{
+"n": 45,
+"id": "d3a1",
+"sp": "N",
+"text": "Asalto uno: ¿quién la reclamó antes? Australia, en mil novecientos treinta y tres. Noruega, en mil novecientos treinta y nueve... y por los pelos: cinco días antes de que llegara a ese mismo trozo una expedición de la Alemania nazi.",
+"say": "Asalto uno: ¿quién la reclamó antes? Australia, en mil novecientos treinta y tres. Noruega, en mil novecientos treinta y nueve... y por los pelos: cinco días antes de que llegara a ese mismo trozo una expedición de la Alemania nazi.",
+"s": 233.346,
+"e": 247.253,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 233.346,
+"e": 233.754
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 233.754,
+"e": 234.274
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 234.274,
+"e": 234.594
+},
+{
+"w": "la",
+"n": "la",
+"s": 234.594,
+"e": 234.754
+},
+{
+"w": "reclamó",
+"n": "reclamo",
+"s": 234.754,
+"e": 235.394
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 235.394,
+"e": 235.954
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 235.954,
+"e": 236.754
+},
+{
+"w": "en",
+"n": "en",
+"s": 236.754,
+"e": 237.067
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 237.067,
+"e": 237.381
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 237.381,
+"e": 237.694
+},
+{
+"w": "treinta",
+"n": "treinta",
+"s": 237.694,
+"e": 238.007
+},
+{
+"w": "y",
+"n": "y",
+"s": 238.007,
+"e": 238.321
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 238.321,
+"e": 238.634
+},
+{
+"w": "Noruega",
+"n": "noruega",
+"s": 238.634,
+"e": 239.354
+},
+{
+"w": "en",
+"n": "en",
+"s": 239.354,
+"e": 239.647
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 239.647,
+"e": 239.941
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 239.941,
+"e": 240.234
+},
+{
+"w": "treinta",
+"n": "treinta",
+"s": 240.234,
+"e": 240.527
+},
+{
+"w": "y",
+"n": "y",
+"s": 240.527,
+"e": 240.821
+},
+{
+"w": "nueve",
+"n": "nueve",
+"s": 240.821,
+"e": 241.114
+},
+{
+"w": "y",
+"n": "y",
+"s": 241.114,
+"e": 241.354
+},
+{
+"w": "por",
+"n": "por",
+"s": 241.354,
+"e": 241.514
+},
+{
+"w": "los",
+"n": "los",
+"s": 241.514,
+"e": 241.754
+},
+{
+"w": "pelos",
+"n": "pelos",
+"s": 241.754,
+"e": 242.474
+},
+{
+"w": "cinco",
+"n": "cinco",
+"s": 242.474,
+"e": 242.794
+},
+{
+"w": "días",
+"n": "dias",
+"s": 242.794,
+"e": 243.114
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 243.114,
+"e": 243.354
+},
+{
+"w": "de",
+"n": "de",
+"s": 243.354,
+"e": 243.514
+},
+{
+"w": "que",
+"n": "que",
+"s": 243.514,
+"e": 243.674
+},
+{
+"w": "llegara",
+"n": "llegara",
+"s": 243.674,
+"e": 244.154
+},
+{
+"w": "a",
+"n": "a",
+"s": 244.154,
+"e": 244.314
+},
+{
+"w": "ese",
+"n": "ese",
+"s": 244.314,
+"e": 244.474
+},
+{
+"w": "mismo",
+"n": "mismo",
+"s": 244.474,
+"e": 244.794
+},
+{
+"w": "trozo",
+"n": "trozo",
+"s": 244.794,
+"e": 245.274
+},
+{
+"w": "una",
+"n": "una",
+"s": 245.274,
+"e": 245.514
+},
+{
+"w": "expedición",
+"n": "expedicion",
+"s": 245.514,
+"e": 245.994
+},
+{
+"w": "de",
+"n": "de",
+"s": 245.994,
+"e": 246.074
+},
+{
+"w": "la",
+"n": "la",
+"s": 246.074,
+"e": 246.234
+},
+{
+"w": "Alemania",
+"n": "alemania",
+"s": 246.234,
+"e": 246.794
+},
+{
+"w": "nazi",
+"n": "nazi",
+"s": 246.794,
+"e": 247.253
+}
+],
+"ph": false
+},
+{
+"n": 46,
+"id": "c_NOR3",
+"sp": "NOR",
+"text": "Por los pelos, pero mía.",
+"say": "Por los pelos, pero mía.",
+"s": 247.473,
+"e": 249.082,
+"words": [
+{
+"w": "Por",
+"n": "por",
+"s": 247.473,
+"e": 247.731
+},
+{
+"w": "los",
+"n": "los",
+"s": 247.731,
+"e": 247.988
+},
+{
+"w": "pelos,",
+"n": "pelos",
+"s": 247.988,
+"e": 248.439
+},
+{
+"w": "pero",
+"n": "pero",
+"s": 248.439,
+"e": 248.76
+},
+{
+"w": "mía.",
+"n": "mia",
+"s": 248.76,
+"e": 249.082
+}
+],
+"ph": false
+},
+{
+"n": 47,
+"id": "d3a1b",
+"sp": "N",
+"text": "Pero antes es antes. Asalto para Australia.",
+"say": "Pero antes es antes. Asalto para Australia.",
+"s": 249.432,
+"e": 252.365,
+"words": [
+{
+"w": "Pero",
+"n": "pero",
+"s": 249.432,
+"e": 249.699
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 249.699,
+"e": 250.179
+},
+{
+"w": "es",
+"n": "es",
+"s": 250.179,
+"e": 250.419
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 250.419,
+"e": 251.059
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 251.059,
+"e": 251.619
+},
+{
+"w": "para",
+"n": "para",
+"s": 251.619,
+"e": 251.859
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 251.859,
+"e": 252.365
+}
+],
+"ph": false
+},
+{
+"n": 48,
+"id": "d3a2",
+"sp": "N",
+"text": "Asalto dos: ¿quién la pisó primero? Durante setenta y cinco años nadie se atrevió a bajar del barco. Hasta mil ochocientos noventa y cinco: un ballenero noruego desembarca en el cabo Adare. El primer paso confirmado en el continente. Asalto para Noruega.",
+"say": "Asalto dos: ¿quién la pisó primero? Durante setenta y cinco años nadie se atrevió a bajar del barco. Hasta mil ochocientos noventa y cinco: un ballenero noruego desembarca en el cabo Adare. El primer paso confirmado en el continente. Asalto para Noruega.",
+"s": 252.965,
+"e": 268.89,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 252.965,
+"e": 253.456
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 253.456,
+"e": 253.976
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 253.976,
+"e": 254.296
+},
+{
+"w": "la",
+"n": "la",
+"s": 254.296,
+"e": 254.456
+},
+{
+"w": "pisó",
+"n": "piso",
+"s": 254.456,
+"e": 254.936
+},
+{
+"w": "primero",
+"n": "primero",
+"s": 254.936,
+"e": 255.576
+},
+{
+"w": "Durante",
+"n": "durante",
+"s": 255.576,
+"e": 255.896
+},
+{
+"w": "setenta",
+"n": "setenta",
+"s": 255.896,
+"e": 256.216
+},
+{
+"w": "y",
+"n": "y",
+"s": 256.216,
+"e": 256.536
+},
+{
+"w": "cinco",
+"n": "cinco",
+"s": 256.536,
+"e": 256.856
+},
+{
+"w": "años",
+"n": "anos",
+"s": 256.856,
+"e": 257.336
+},
+{
+"w": "nadie",
+"n": "nadie",
+"s": 257.336,
+"e": 257.656
+},
+{
+"w": "se",
+"n": "se",
+"s": 257.656,
+"e": 257.896
+},
+{
+"w": "atrevió",
+"n": "atrevio",
+"s": 257.896,
+"e": 258.456
+},
+{
+"w": "a",
+"n": "a",
+"s": 258.456,
+"e": 258.536
+},
+{
+"w": "bajar",
+"n": "bajar",
+"s": 258.536,
+"e": 258.856
+},
+{
+"w": "del",
+"n": "del",
+"s": 258.856,
+"e": 259.016
+},
+{
+"w": "barco",
+"n": "barco",
+"s": 259.016,
+"e": 259.656
+},
+{
+"w": "Hasta",
+"n": "hasta",
+"s": 259.656,
+"e": 259.976
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 259.976,
+"e": 260.296
+},
+{
+"w": "ochocientos",
+"n": "ochocientos",
+"s": 260.296,
+"e": 260.616
+},
+{
+"w": "noventa",
+"n": "noventa",
+"s": 260.616,
+"e": 260.936
+},
+{
+"w": "y",
+"n": "y",
+"s": 260.936,
+"e": 261.256
+},
+{
+"w": "cinco",
+"n": "cinco",
+"s": 261.256,
+"e": 261.576
+},
+{
+"w": "un",
+"n": "un",
+"s": 261.576,
+"e": 261.816
+},
+{
+"w": "ballenero",
+"n": "ballenero",
+"s": 261.816,
+"e": 262.456
+},
+{
+"w": "noruego",
+"n": "noruego",
+"s": 262.456,
+"e": 263.016
+},
+{
+"w": "desembarca",
+"n": "desembarca",
+"s": 263.016,
+"e": 263.576
+},
+{
+"w": "en",
+"n": "en",
+"s": 263.576,
+"e": 263.656
+},
+{
+"w": "el",
+"n": "el",
+"s": 263.656,
+"e": 263.816
+},
+{
+"w": "cabo",
+"n": "cabo",
+"s": 263.816,
+"e": 264.216
+},
+{
+"w": "Adare",
+"n": "adare",
+"s": 264.216,
+"e": 265.016
+},
+{
+"w": "El",
+"n": "el",
+"s": 265.016,
+"e": 265.176
+},
+{
+"w": "primer",
+"n": "primer",
+"s": 265.176,
+"e": 265.416
+},
+{
+"w": "paso",
+"n": "paso",
+"s": 265.416,
+"e": 265.816
+},
+{
+"w": "confirmado",
+"n": "confirmado",
+"s": 265.816,
+"e": 266.376
+},
+{
+"w": "en",
+"n": "en",
+"s": 266.376,
+"e": 266.456
+},
+{
+"w": "el",
+"n": "el",
+"s": 266.456,
+"e": 266.616
+},
+{
+"w": "continente",
+"n": "continente",
+"s": 266.616,
+"e": 267.516
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 267.516,
+"e": 268.076
+},
+{
+"w": "para",
+"n": "para",
+"s": 268.076,
+"e": 268.316
+},
+{
+"w": "Noruega",
+"n": "noruega",
+"s": 268.316,
+"e": 268.89
+}
+],
+"ph": false
+},
+{
+"n": 49,
+"id": "d3a3",
+"sp": "N",
+"text": "Asalto tres: ¿quién llegó primero al Polo Sur? La carrera más famosa de la historia. El catorce de diciembre de mil novecientos once, Roald Ámundsen planta la bandera noruega en el Polo.",
+"say": "Asalto tres: ¿quién llegó primero al Polo Sur? La carrera más famosa de la historia. El catorce de diciembre de mil novecientos once, Roald Ámundsen planta la bandera noruega en el Polo.",
+"s": 269.49,
+"e": 280.518,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 269.49,
+"e": 269.93
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 269.93,
+"e": 270.41
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 270.41,
+"e": 270.81
+},
+{
+"w": "llegó",
+"n": "llego",
+"s": 270.81,
+"e": 271.13
+},
+{
+"w": "primero",
+"n": "primero",
+"s": 271.13,
+"e": 271.45
+},
+{
+"w": "al",
+"n": "al",
+"s": 271.45,
+"e": 271.61
+},
+{
+"w": "Polo",
+"n": "polo",
+"s": 271.61,
+"e": 271.93
+},
+{
+"w": "Sur",
+"n": "sur",
+"s": 271.93,
+"e": 272.49
+},
+{
+"w": "La",
+"n": "la",
+"s": 272.49,
+"e": 272.65
+},
+{
+"w": "carrera",
+"n": "carrera",
+"s": 272.65,
+"e": 273.29
+},
+{
+"w": "más",
+"n": "mas",
+"s": 273.29,
+"e": 273.53
+},
+{
+"w": "famosa",
+"n": "famosa",
+"s": 273.53,
+"e": 274.09
+},
+{
+"w": "de",
+"n": "de",
+"s": 274.09,
+"e": 274.17
+},
+{
+"w": "la",
+"n": "la",
+"s": 274.17,
+"e": 274.33
+},
+{
+"w": "historia",
+"n": "historia",
+"s": 274.33,
+"e": 274.97
+},
+{
+"w": "El",
+"n": "el",
+"s": 274.97,
+"e": 275.29
+},
+{
+"w": "catorce",
+"n": "catorce",
+"s": 275.29,
+"e": 275.61
+},
+{
+"w": "de",
+"n": "de",
+"s": 275.61,
+"e": 275.77
+},
+{
+"w": "diciembre",
+"n": "diciembre",
+"s": 275.77,
+"e": 276.17
+},
+{
+"w": "de",
+"n": "de",
+"s": 276.17,
+"e": 276.49
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 276.49,
+"e": 276.81
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 276.81,
+"e": 277.13
+},
+{
+"w": "once",
+"n": "once",
+"s": 277.13,
+"e": 277.45
+},
+{
+"w": "Roald",
+"n": "roald",
+"s": 277.45,
+"e": 277.93
+},
+{
+"w": "Ámundsen",
+"n": "amundsen",
+"s": 277.93,
+"e": 278.73
+},
+{
+"w": "planta",
+"n": "planta",
+"s": 278.73,
+"e": 279.05
+},
+{
+"w": "la",
+"n": "la",
+"s": 279.05,
+"e": 279.13
+},
+{
+"w": "bandera",
+"n": "bandera",
+"s": 279.13,
+"e": 279.53
+},
+{
+"w": "noruega",
+"n": "noruega",
+"s": 279.53,
+"e": 279.93
+},
+{
+"w": "en",
+"n": "en",
+"s": 279.93,
+"e": 280.09
+},
+{
+"w": "el",
+"n": "el",
+"s": 280.09,
+"e": 280.17
+},
+{
+"w": "Polo",
+"n": "polo",
+"s": 280.17,
+"e": 280.518
+}
+],
+"ph": false
+},
+{
+"n": 50,
+"id": "d3a3b",
+"sp": "N",
+"text": "El británico Robert Scot llega treinta y cuatro días después... se encuentra la tienda noruega... y él y sus cuatro compañeros mueren en el viaje de vuelta.",
+"say": "El británico Robert Scot llega treinta y cuatro días después... se encuentra la tienda noruega... y él y sus cuatro compañeros mueren en el viaje de vuelta.",
+"s": 280.938,
+"e": 290.035,
+"words": [
+{
+"w": "El",
+"n": "el",
+"s": 280.938,
+"e": 280.941
+},
+{
+"w": "británico",
+"n": "britanico",
+"s": 280.941,
+"e": 281.501
+},
+{
+"w": "Robert",
+"n": "robert",
+"s": 281.501,
+"e": 281.941
+},
+{
+"w": "Scot",
+"n": "scot",
+"s": 281.941,
+"e": 282.381
+},
+{
+"w": "llega",
+"n": "llega",
+"s": 282.381,
+"e": 282.661
+},
+{
+"w": "treinta",
+"n": "treinta",
+"s": 282.661,
+"e": 282.941
+},
+{
+"w": "y",
+"n": "y",
+"s": 282.941,
+"e": 283.221
+},
+{
+"w": "cuatro",
+"n": "cuatro",
+"s": 283.221,
+"e": 283.501
+},
+{
+"w": "días",
+"n": "dias",
+"s": 283.501,
+"e": 283.821
+},
+{
+"w": "después",
+"n": "despues",
+"s": 283.821,
+"e": 284.461
+},
+{
+"w": "se",
+"n": "se",
+"s": 284.461,
+"e": 284.621
+},
+{
+"w": "encuentra",
+"n": "encuentra",
+"s": 284.621,
+"e": 285.101
+},
+{
+"w": "la",
+"n": "la",
+"s": 285.101,
+"e": 285.261
+},
+{
+"w": "tienda",
+"n": "tienda",
+"s": 285.261,
+"e": 285.661
+},
+{
+"w": "noruega",
+"n": "noruega",
+"s": 285.661,
+"e": 286.381
+},
+{
+"w": "y",
+"n": "y",
+"s": 286.381,
+"e": 286.621
+},
+{
+"w": "él",
+"n": "el",
+"s": 286.621,
+"e": 286.861
+},
+{
+"w": "y",
+"n": "y",
+"s": 286.861,
+"e": 287.021
+},
+{
+"w": "sus",
+"n": "sus",
+"s": 287.021,
+"e": 287.261
+},
+{
+"w": "cuatro",
+"n": "cuatro",
+"s": 287.261,
+"e": 287.581
+},
+{
+"w": "compañeros",
+"n": "companeros",
+"s": 287.581,
+"e": 288.301
+},
+{
+"w": "mueren",
+"n": "mueren",
+"s": 288.301,
+"e": 288.861
+},
+{
+"w": "en",
+"n": "en",
+"s": 288.861,
+"e": 288.941
+},
+{
+"w": "el",
+"n": "el",
+"s": 288.941,
+"e": 289.021
+},
+{
+"w": "viaje",
+"n": "viaje",
+"s": 289.021,
+"e": 289.421
+},
+{
+"w": "de",
+"n": "de",
+"s": 289.421,
+"e": 289.581
+},
+{
+"w": "vuelta",
+"n": "vuelta",
+"s": 289.581,
+"e": 290.035
+}
+],
+"ph": false
+},
+{
+"n": 51,
+"id": "c_GBR2",
+"sp": "GBR",
+"text": "No quiero hablar de ello.",
+"say": "No quiero hablar de ello.",
+"s": 290.255,
+"e": 291.546,
+"words": [
+{
+"w": "No",
+"n": "no",
+"s": 290.255,
+"e": 290.404
+},
+{
+"w": "quiero",
+"n": "quiero",
+"s": 290.404,
+"e": 290.752
+},
+{
+"w": "hablar",
+"n": "hablar",
+"s": 290.752,
+"e": 291.099
+},
+{
+"w": "de",
+"n": "de",
+"s": 291.099,
+"e": 291.248
+},
+{
+"w": "ello.",
+"n": "ello",
+"s": 291.248,
+"e": 291.546
+}
+],
+"ph": false
+},
+{
+"n": 52,
+"id": "d3r",
+"sp": "N",
+"text": "Asalto para Noruega. Gana dos a uno... ¡y se come el cuarenta y dos por ciento de Australia de un bocado!",
+"say": "Asalto para Noruega. Gana dos a uno... ¡y se come el cuarenta y dos por ciento de Australia de un bocado!",
+"s": 291.896,
+"e": 298.766,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 291.896,
+"e": 292.488
+},
+{
+"w": "para",
+"n": "para",
+"s": 292.488,
+"e": 292.728
+},
+{
+"w": "Noruega",
+"n": "noruega",
+"s": 292.728,
+"e": 293.528
+},
+{
+"w": "Gana",
+"n": "gana",
+"s": 293.528,
+"e": 293.848
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 293.848,
+"e": 294.168
+},
+{
+"w": "a",
+"n": "a",
+"s": 294.168,
+"e": 294.488
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 294.488,
+"e": 294.808
+},
+{
+"w": "y",
+"n": "y",
+"s": 294.808,
+"e": 294.968
+},
+{
+"w": "se",
+"n": "se",
+"s": 294.968,
+"e": 295.208
+},
+{
+"w": "come",
+"n": "come",
+"s": 295.208,
+"e": 295.528
+},
+{
+"w": "el",
+"n": "el",
+"s": 295.528,
+"e": 295.768
+},
+{
+"w": "cuarenta",
+"n": "cuarenta",
+"s": 295.768,
+"e": 296.008
+},
+{
+"w": "y",
+"n": "y",
+"s": 296.008,
+"e": 296.248
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 296.248,
+"e": 296.488
+},
+{
+"w": "por",
+"n": "por",
+"s": 296.488,
+"e": 296.728
+},
+{
+"w": "ciento",
+"n": "ciento",
+"s": 296.728,
+"e": 296.968
+},
+{
+"w": "de",
+"n": "de",
+"s": 296.968,
+"e": 297.208
+},
+{
+"w": "Australia",
+"n": "australia",
+"s": 297.208,
+"e": 297.768
+},
+{
+"w": "de",
+"n": "de",
+"s": 297.768,
+"e": 298.008
+},
+{
+"w": "un",
+"n": "un",
+"s": 298.008,
+"e": 298.168
+},
+{
+"w": "bocado",
+"n": "bocado",
+"s": 298.168,
+"e": 298.766
+}
+],
+"ph": false
+},
+{
+"n": 53,
+"id": "c_AUS3",
+"sp": "AUS",
+"text": "¿Qué? ¡Si yo era la más grande!",
+"say": "¿Qué? ¡Si yo era la más grande!",
+"s": 301.066,
+"e": 303.204,
+"words": [
+{
+"w": "¿Qué?",
+"n": "que",
+"s": 301.066,
+"e": 301.467
+},
+{
+"w": "¡Si",
+"n": "si",
+"s": 301.467,
+"e": 301.734
+},
+{
+"w": "yo",
+"n": "yo",
+"s": 301.734,
+"e": 301.934
+},
+{
+"w": "era",
+"n": "era",
+"s": 301.934,
+"e": 302.201
+},
+{
+"w": "la",
+"n": "la",
+"s": 302.201,
+"e": 302.402
+},
+{
+"w": "más",
+"n": "mas",
+"s": 302.402,
+"e": 302.669
+},
+{
+"w": "grande!",
+"n": "grande",
+"s": 302.669,
+"e": 303.204
+}
+],
+"ph": false
+},
+{
+"n": 54,
+"id": "d4",
+"sp": "N",
+"text": "Cuarto duelo. La revancha de mil novecientos once: Noruega contra Reino Unido.",
+"say": "Cuarto duelo. La revancha de mil novecientos once: Noruega contra Reino Unido.",
+"s": 304.504,
+"e": 309.626,
+"words": [
+{
+"w": "Cuarto",
+"n": "cuarto",
+"s": 304.504,
+"e": 305.0
+},
+{
+"w": "duelo",
+"n": "duelo",
+"s": 305.0,
+"e": 305.72
+},
+{
+"w": "La",
+"n": "la",
+"s": 305.72,
+"e": 305.88
+},
+{
+"w": "revancha",
+"n": "revancha",
+"s": 305.88,
+"e": 306.44
+},
+{
+"w": "de",
+"n": "de",
+"s": 306.44,
+"e": 306.8
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 306.8,
+"e": 307.16
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 307.16,
+"e": 307.52
+},
+{
+"w": "once",
+"n": "once",
+"s": 307.52,
+"e": 307.88
+},
+{
+"w": "Noruega",
+"n": "noruega",
+"s": 307.88,
+"e": 308.52
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 308.52,
+"e": 308.92
+},
+{
+"w": "Reino",
+"n": "reino",
+"s": 308.92,
+"e": 309.24
+},
+{
+"w": "Unido",
+"n": "unido",
+"s": 309.24,
+"e": 309.626
+}
+],
+"ph": false
+},
+{
+"n": 55,
+"id": "c_GBR3",
+"sp": "GBR",
+"text": "Llevo más de cien años esperando esto.",
+"say": "Llevo más de cien años esperando esto.",
+"s": 309.846,
+"e": 313.234,
+"words": [
+{
+"w": "Llevo",
+"n": "llevo",
+"s": 309.846,
+"e": 310.367
+},
+{
+"w": "más",
+"n": "mas",
+"s": 310.367,
+"e": 310.714
+},
+{
+"w": "de",
+"n": "de",
+"s": 310.714,
+"e": 310.975
+},
+{
+"w": "cien",
+"n": "cien",
+"s": 310.975,
+"e": 311.409
+},
+{
+"w": "años",
+"n": "anos",
+"s": 311.409,
+"e": 311.844
+},
+{
+"w": "esperando",
+"n": "esperando",
+"s": 311.844,
+"e": 312.713
+},
+{
+"w": "esto.",
+"n": "esto",
+"s": 312.713,
+"e": 313.234
+}
+],
+"ph": false
+},
+{
+"n": 56,
+"id": "d4a1",
+"sp": "N",
+"text": "Asalto uno: ¿quién la vio primero? Enero de mil ochocientos veinte. El británico Edward Bránsfild ve la costa de la Península desde su barco.",
+"say": "Asalto uno: ¿quién la vio primero? Enero de mil ochocientos veinte. El británico Edward Bránsfild ve la costa de la Península desde su barco.",
+"s": 313.584,
+"e": 321.63,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 313.584,
+"e": 314.006
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 314.006,
+"e": 314.526
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 314.526,
+"e": 314.846
+},
+{
+"w": "la",
+"n": "la",
+"s": 314.846,
+"e": 315.006
+},
+{
+"w": "vio",
+"n": "vio",
+"s": 315.006,
+"e": 315.326
+},
+{
+"w": "primero",
+"n": "primero",
+"s": 315.326,
+"e": 315.886
+},
+{
+"w": "Enero",
+"n": "enero",
+"s": 315.886,
+"e": 316.366
+},
+{
+"w": "de",
+"n": "de",
+"s": 316.366,
+"e": 316.686
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 316.686,
+"e": 317.006
+},
+{
+"w": "ochocientos",
+"n": "ochocientos",
+"s": 317.006,
+"e": 317.326
+},
+{
+"w": "veinte",
+"n": "veinte",
+"s": 317.326,
+"e": 317.646
+},
+{
+"w": "El",
+"n": "el",
+"s": 317.646,
+"e": 317.806
+},
+{
+"w": "británico",
+"n": "britanico",
+"s": 317.806,
+"e": 318.366
+},
+{
+"w": "Edward",
+"n": "edward",
+"s": 318.366,
+"e": 318.926
+},
+{
+"w": "Bránsfild",
+"n": "bransfild",
+"s": 318.926,
+"e": 319.486
+},
+{
+"w": "ve",
+"n": "ve",
+"s": 319.486,
+"e": 319.726
+},
+{
+"w": "la",
+"n": "la",
+"s": 319.726,
+"e": 319.806
+},
+{
+"w": "costa",
+"n": "costa",
+"s": 319.806,
+"e": 320.126
+},
+{
+"w": "de",
+"n": "de",
+"s": 320.126,
+"e": 320.206
+},
+{
+"w": "la",
+"n": "la",
+"s": 320.206,
+"e": 320.286
+},
+{
+"w": "Península",
+"n": "peninsula",
+"s": 320.286,
+"e": 320.846
+},
+{
+"w": "desde",
+"n": "desde",
+"s": 320.846,
+"e": 321.086
+},
+{
+"w": "su",
+"n": "su",
+"s": 321.086,
+"e": 321.246
+},
+{
+"w": "barco",
+"n": "barco",
+"s": 321.246,
+"e": 321.63
+}
+],
+"ph": false
+},
+{
+"n": 57,
+"id": "d4a1b",
+"sp": "N",
+"text": "Aunque tres días antes, un barco ruso ya la había visto.",
+"say": "Aunque tres días antes, un barco ruso ya la había visto.",
+"s": 322.05,
+"e": 325.441,
+"words": [
+{
+"w": "Aunque",
+"n": "aunque",
+"s": 322.05,
+"e": 322.318
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 322.318,
+"e": 322.558
+},
+{
+"w": "días",
+"n": "dias",
+"s": 322.558,
+"e": 322.878
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 322.878,
+"e": 323.358
+},
+{
+"w": "un",
+"n": "un",
+"s": 323.358,
+"e": 323.518
+},
+{
+"w": "barco",
+"n": "barco",
+"s": 323.518,
+"e": 323.838
+},
+{
+"w": "ruso",
+"n": "ruso",
+"s": 323.838,
+"e": 324.318
+},
+{
+"w": "ya",
+"n": "ya",
+"s": 324.318,
+"e": 324.478
+},
+{
+"w": "la",
+"n": "la",
+"s": 324.478,
+"e": 324.718
+},
+{
+"w": "había",
+"n": "habia",
+"s": 324.718,
+"e": 325.038
+},
+{
+"w": "visto",
+"n": "visto",
+"s": 325.038,
+"e": 325.441
+}
+],
+"ph": false
+},
+{
+"n": 58,
+"id": "c_RUS1",
+"sp": "RUS",
+"text": "¡Yo la vi primero! Pero no reclamo nada... de momento.",
+"say": "¡Yo la vi primero! Pero no reclamo nada... de momento.",
+"s": 325.661,
+"e": 329.543,
+"words": [
+{
+"w": "¡Yo",
+"n": "yo",
+"s": 325.661,
+"e": 325.944
+},
+{
+"w": "la",
+"n": "la",
+"s": 325.944,
+"e": 326.155
+},
+{
+"w": "vi",
+"n": "vi",
+"s": 326.155,
+"e": 326.367
+},
+{
+"w": "primero!",
+"n": "primero",
+"s": 326.367,
+"e": 327.002
+},
+{
+"w": "Pero",
+"n": "pero",
+"s": 327.002,
+"e": 327.355
+},
+{
+"w": "no",
+"n": "no",
+"s": 327.355,
+"e": 327.567
+},
+{
+"w": "reclamo",
+"n": "reclamo",
+"s": 327.567,
+"e": 328.132
+},
+{
+"w": "nada...",
+"n": "nada",
+"s": 328.132,
+"e": 328.696
+},
+{
+"w": "de",
+"n": "de",
+"s": 328.696,
+"e": 328.908
+},
+{
+"w": "momento.",
+"n": "momento",
+"s": 328.908,
+"e": 329.543
+}
+],
+"ph": false
+},
+{
+"n": 59,
+"id": "d4a1c",
+"sp": "N",
+"text": "Rusia no juega. Asalto para Reino Unido.",
+"say": "Rusia no juega. Asalto para Reino Unido.",
+"s": 329.893,
+"e": 332.986,
+"words": [
+{
+"w": "Rusia",
+"n": "rusia",
+"s": 329.893,
+"e": 330.498
+},
+{
+"w": "no",
+"n": "no",
+"s": 330.498,
+"e": 330.658
+},
+{
+"w": "juega",
+"n": "juega",
+"s": 330.658,
+"e": 331.438
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 331.438,
+"e": 331.998
+},
+{
+"w": "para",
+"n": "para",
+"s": 331.998,
+"e": 332.238
+},
+{
+"w": "Reino",
+"n": "reino",
+"s": 332.238,
+"e": 332.638
+},
+{
+"w": "Unido",
+"n": "unido",
+"s": 332.638,
+"e": 332.986
+}
+],
+"ph": false
+},
+{
+"n": 60,
+"id": "d4a2",
+"sp": "N",
+"text": "Asalto dos: ¿quién tiene más? Noruega, después de comerse a medio continente, ya tiene más de la mitad de la Antártida. Asalto para Noruega.",
+"say": "Asalto dos: ¿quién tiene más? Noruega, después de comerse a medio continente, ya tiene más de la mitad de la Antártida. Asalto para Noruega.",
+"s": 333.586,
+"e": 342.217,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 333.586,
+"e": 334.043
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 334.043,
+"e": 334.563
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 334.563,
+"e": 334.883
+},
+{
+"w": "tiene",
+"n": "tiene",
+"s": 334.883,
+"e": 335.203
+},
+{
+"w": "más",
+"n": "mas",
+"s": 335.203,
+"e": 335.763
+},
+{
+"w": "Noruega",
+"n": "noruega",
+"s": 335.763,
+"e": 336.483
+},
+{
+"w": "después",
+"n": "despues",
+"s": 336.483,
+"e": 336.723
+},
+{
+"w": "de",
+"n": "de",
+"s": 336.723,
+"e": 336.883
+},
+{
+"w": "comerse",
+"n": "comerse",
+"s": 336.883,
+"e": 337.363
+},
+{
+"w": "a",
+"n": "a",
+"s": 337.363,
+"e": 337.523
+},
+{
+"w": "medio",
+"n": "medio",
+"s": 337.523,
+"e": 337.843
+},
+{
+"w": "continente",
+"n": "continente",
+"s": 337.843,
+"e": 338.643
+},
+{
+"w": "ya",
+"n": "ya",
+"s": 338.643,
+"e": 338.803
+},
+{
+"w": "tiene",
+"n": "tiene",
+"s": 338.803,
+"e": 339.123
+},
+{
+"w": "más",
+"n": "mas",
+"s": 339.123,
+"e": 339.283
+},
+{
+"w": "de",
+"n": "de",
+"s": 339.283,
+"e": 339.443
+},
+{
+"w": "la",
+"n": "la",
+"s": 339.443,
+"e": 339.523
+},
+{
+"w": "mitad",
+"n": "mitad",
+"s": 339.523,
+"e": 339.843
+},
+{
+"w": "de",
+"n": "de",
+"s": 339.843,
+"e": 339.923
+},
+{
+"w": "la",
+"n": "la",
+"s": 339.923,
+"e": 340.083
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 340.083,
+"e": 340.963
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 340.963,
+"e": 341.523
+},
+{
+"w": "para",
+"n": "para",
+"s": 341.523,
+"e": 341.683
+},
+{
+"w": "Noruega",
+"n": "noruega",
+"s": 341.683,
+"e": 342.217
+}
+],
+"ph": false
+},
+{
+"n": 61,
+"id": "c_NOR4",
+"sp": "NOR",
+"text": "Me gusta este juego.",
+"say": "Me gusta este juego.",
+"s": 342.437,
+"e": 343.563,
+"words": [
+{
+"w": "Me",
+"n": "me",
+"s": 342.437,
+"e": 342.598
+},
+{
+"w": "gusta",
+"n": "gusta",
+"s": 342.598,
+"e": 342.92
+},
+{
+"w": "este",
+"n": "este",
+"s": 342.92,
+"e": 343.188
+},
+{
+"w": "juego.",
+"n": "juego",
+"s": 343.188,
+"e": 343.563
+}
+],
+"ph": false
+},
+{
+"n": 62,
+"id": "d4a3",
+"sp": "N",
+"text": "Asalto tres: ¿quién la reclamó primero de todos? Reino Unido, en mil novecientos ocho. Es la reclamación más antigua de las siete. Asalto para Reino Unido.",
+"say": "Asalto tres: ¿quién la reclamó primero de todos? Reino Unido, en mil novecientos ocho. Es la reclamación más antigua de las siete. Asalto para Reino Unido.",
+"s": 343.913,
+"e": 353.413,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 343.913,
+"e": 344.294
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 344.294,
+"e": 344.734
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 344.734,
+"e": 345.134
+},
+{
+"w": "la",
+"n": "la",
+"s": 345.134,
+"e": 345.294
+},
+{
+"w": "reclamó",
+"n": "reclamo",
+"s": 345.294,
+"e": 345.774
+},
+{
+"w": "primero",
+"n": "primero",
+"s": 345.774,
+"e": 346.094
+},
+{
+"w": "de",
+"n": "de",
+"s": 346.094,
+"e": 346.254
+},
+{
+"w": "todos",
+"n": "todos",
+"s": 346.254,
+"e": 346.894
+},
+{
+"w": "Reino",
+"n": "reino",
+"s": 346.894,
+"e": 347.374
+},
+{
+"w": "Unido",
+"n": "unido",
+"s": 347.374,
+"e": 347.934
+},
+{
+"w": "en",
+"n": "en",
+"s": 347.934,
+"e": 348.274
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 348.274,
+"e": 348.614
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 348.614,
+"e": 348.954
+},
+{
+"w": "ocho",
+"n": "ocho",
+"s": 348.954,
+"e": 349.294
+},
+{
+"w": "Es",
+"n": "es",
+"s": 349.294,
+"e": 349.454
+},
+{
+"w": "la",
+"n": "la",
+"s": 349.454,
+"e": 349.854
+},
+{
+"w": "reclamación",
+"n": "reclamacion",
+"s": 349.854,
+"e": 350.254
+},
+{
+"w": "más",
+"n": "mas",
+"s": 350.254,
+"e": 350.414
+},
+{
+"w": "antigua",
+"n": "antigua",
+"s": 350.414,
+"e": 350.974
+},
+{
+"w": "de",
+"n": "de",
+"s": 350.974,
+"e": 351.054
+},
+{
+"w": "las",
+"n": "las",
+"s": 351.054,
+"e": 351.214
+},
+{
+"w": "siete",
+"n": "siete",
+"s": 351.214,
+"e": 351.854
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 351.854,
+"e": 352.414
+},
+{
+"w": "para",
+"n": "para",
+"s": 352.414,
+"e": 352.654
+},
+{
+"w": "Reino",
+"n": "reino",
+"s": 352.654,
+"e": 353.054
+},
+{
+"w": "Unido",
+"n": "unido",
+"s": 353.054,
+"e": 353.413
+}
+],
+"ph": false
+},
+{
+"n": 63,
+"id": "d4r",
+"sp": "N",
+"text": "Reino Unido gana dos a uno... y se lo come todo. Ahora, más de tres cuartas partes de la Antártida son británicas.",
+"say": "Reino Unido gana dos a uno... y se lo come todo. Ahora, más de tres cuartas partes de la Antártida son británicas.",
+"s": 353.833,
+"e": 360.923,
+"words": [
+{
+"w": "Reino",
+"n": "reino",
+"s": 353.833,
+"e": 354.17
+},
+{
+"w": "Unido",
+"n": "unido",
+"s": 354.17,
+"e": 354.49
+},
+{
+"w": "gana",
+"n": "gana",
+"s": 354.49,
+"e": 354.81
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 354.81,
+"e": 355.13
+},
+{
+"w": "a",
+"n": "a",
+"s": 355.13,
+"e": 355.42
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 355.42,
+"e": 355.71
+},
+{
+"w": "y",
+"n": "y",
+"s": 355.71,
+"e": 355.95
+},
+{
+"w": "se",
+"n": "se",
+"s": 355.95,
+"e": 356.03
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 356.03,
+"e": 356.19
+},
+{
+"w": "come",
+"n": "come",
+"s": 356.19,
+"e": 356.51
+},
+{
+"w": "todo",
+"n": "todo",
+"s": 356.51,
+"e": 356.99
+},
+{
+"w": "Ahora",
+"n": "ahora",
+"s": 356.99,
+"e": 357.47
+},
+{
+"w": "más",
+"n": "mas",
+"s": 357.47,
+"e": 357.71
+},
+{
+"w": "de",
+"n": "de",
+"s": 357.71,
+"e": 357.87
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 357.87,
+"e": 358.27
+},
+{
+"w": "cuartas",
+"n": "cuartas",
+"s": 358.27,
+"e": 358.75
+},
+{
+"w": "partes",
+"n": "partes",
+"s": 358.75,
+"e": 358.99
+},
+{
+"w": "de",
+"n": "de",
+"s": 358.99,
+"e": 359.07
+},
+{
+"w": "la",
+"n": "la",
+"s": 359.07,
+"e": 359.23
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 359.23,
+"e": 359.95
+},
+{
+"w": "son",
+"n": "son",
+"s": 359.95,
+"e": 360.11
+},
+{
+"w": "británicas",
+"n": "britanicas",
+"s": 360.11,
+"e": 360.923
+}
+],
+"ph": false
+},
+{
+"n": 64,
+"id": "c_GBR4",
+"sp": "GBR",
+"text": "Revancha servida. With milk, please.",
+"say": "Revancha servida. With milk, please.",
+"s": 363.223,
+"e": 365.402,
+"words": [
+{
+"w": "Revancha",
+"n": "revancha",
+"s": 363.223,
+"e": 363.753
+},
+{
+"w": "servida.",
+"n": "servida",
+"s": 363.753,
+"e": 364.283
+},
+{
+"w": "With",
+"n": "with",
+"s": 364.283,
+"e": 364.578
+},
+{
+"w": "milk,",
+"n": "milk",
+"s": 364.578,
+"e": 364.931
+},
+{
+"w": "please.",
+"n": "please",
+"s": 364.931,
+"e": 365.402
+}
+],
+"ph": false
+},
+{
+"n": 65,
+"id": "d5",
+"sp": "N",
+"text": "Quinto duelo. El imperio contra el vecino de enfrente: Reino Unido contra Chile.",
+"say": "Quinto duelo. El imperio contra el vecino de enfrente: Reino Unido contra Chile.",
+"s": 366.702,
+"e": 371.637,
+"words": [
+{
+"w": "Quinto",
+"n": "quinto",
+"s": 366.702,
+"e": 367.065
+},
+{
+"w": "duelo",
+"n": "duelo",
+"s": 367.065,
+"e": 367.705
+},
+{
+"w": "El",
+"n": "el",
+"s": 367.705,
+"e": 367.945
+},
+{
+"w": "imperio",
+"n": "imperio",
+"s": 367.945,
+"e": 368.425
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 368.425,
+"e": 368.665
+},
+{
+"w": "el",
+"n": "el",
+"s": 368.665,
+"e": 368.825
+},
+{
+"w": "vecino",
+"n": "vecino",
+"s": 368.825,
+"e": 369.225
+},
+{
+"w": "de",
+"n": "de",
+"s": 369.225,
+"e": 369.385
+},
+{
+"w": "enfrente",
+"n": "enfrente",
+"s": 369.385,
+"e": 370.105
+},
+{
+"w": "Reino",
+"n": "reino",
+"s": 370.105,
+"e": 370.505
+},
+{
+"w": "Unido",
+"n": "unido",
+"s": 370.505,
+"e": 370.985
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 370.985,
+"e": 371.305
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 371.305,
+"e": 371.637
+}
+],
+"ph": false
+},
+{
+"n": 66,
+"id": "c_CHL2",
+"sp": "CHL",
+"text": "Grande eres, pero estás lejísimos, po.",
+"say": "Grande eres, pero estás lejísimos, po.",
+"s": 371.857,
+"e": 373.964,
+"words": [
+{
+"w": "Grande",
+"n": "grande",
+"s": 371.857,
+"e": 372.235
+},
+{
+"w": "eres,",
+"n": "eres",
+"s": 372.235,
+"e": 372.559
+},
+{
+"w": "pero",
+"n": "pero",
+"s": 372.559,
+"e": 372.829
+},
+{
+"w": "estás",
+"n": "estas",
+"s": 372.829,
+"e": 373.154
+},
+{
+"w": "lejísimos,",
+"n": "lejisimos",
+"s": 373.154,
+"e": 373.748
+},
+{
+"w": "po.",
+"n": "po",
+"s": 373.748,
+"e": 373.964
+}
+],
+"ph": false
+},
+{
+"n": 67,
+"id": "d5a1",
+"sp": "N",
+"text": "Asalto uno: ¿quién está más cerca? Reino Unido está a más de trece mil kilómetros. Desde el cabo de Hornos, en Chile, hasta la Antártida hay unos ochocientos. Solo el paso de Drake de por medio. Asalto para Chile.",
+"say": "Asalto uno: ¿quién está más cerca? Reino Unido está a más de trece mil kilómetros. Desde el cabo de Hornos, en Chile, hasta la Antártida hay unos ochocientos. Solo el paso de Drake de por medio. Asalto para Chile.",
+"s": 374.314,
+"e": 387.475,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 374.314,
+"e": 374.709
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 374.709,
+"e": 375.189
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 375.189,
+"e": 375.589
+},
+{
+"w": "está",
+"n": "esta",
+"s": 375.589,
+"e": 375.749
+},
+{
+"w": "más",
+"n": "mas",
+"s": 375.749,
+"e": 375.909
+},
+{
+"w": "cerca",
+"n": "cerca",
+"s": 375.909,
+"e": 376.549
+},
+{
+"w": "Reino",
+"n": "reino",
+"s": 376.549,
+"e": 377.029
+},
+{
+"w": "Unido",
+"n": "unido",
+"s": 377.029,
+"e": 377.429
+},
+{
+"w": "está",
+"n": "esta",
+"s": 377.429,
+"e": 377.669
+},
+{
+"w": "a",
+"n": "a",
+"s": 377.669,
+"e": 377.829
+},
+{
+"w": "más",
+"n": "mas",
+"s": 377.829,
+"e": 377.989
+},
+{
+"w": "de",
+"n": "de",
+"s": 377.989,
+"e": 378.256
+},
+{
+"w": "trece",
+"n": "trece",
+"s": 378.256,
+"e": 378.522
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 378.522,
+"e": 378.789
+},
+{
+"w": "kilómetros",
+"n": "kilometros",
+"s": 378.789,
+"e": 379.589
+},
+{
+"w": "Desde",
+"n": "desde",
+"s": 379.589,
+"e": 379.829
+},
+{
+"w": "el",
+"n": "el",
+"s": 379.829,
+"e": 379.909
+},
+{
+"w": "cabo",
+"n": "cabo",
+"s": 379.909,
+"e": 380.229
+},
+{
+"w": "de",
+"n": "de",
+"s": 380.229,
+"e": 380.389
+},
+{
+"w": "Hornos",
+"n": "hornos",
+"s": 380.389,
+"e": 381.029
+},
+{
+"w": "en",
+"n": "en",
+"s": 381.029,
+"e": 381.189
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 381.189,
+"e": 381.749
+},
+{
+"w": "hasta",
+"n": "hasta",
+"s": 381.749,
+"e": 381.989
+},
+{
+"w": "la",
+"n": "la",
+"s": 381.989,
+"e": 382.149
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 382.149,
+"e": 382.789
+},
+{
+"w": "hay",
+"n": "hay",
+"s": 382.789,
+"e": 383.029
+},
+{
+"w": "unos",
+"n": "unos",
+"s": 383.029,
+"e": 383.589
+},
+{
+"w": "ochocientos",
+"n": "ochocientos",
+"s": 383.589,
+"e": 384.149
+},
+{
+"w": "Solo",
+"n": "solo",
+"s": 384.149,
+"e": 384.469
+},
+{
+"w": "el",
+"n": "el",
+"s": 384.469,
+"e": 384.549
+},
+{
+"w": "paso",
+"n": "paso",
+"s": 384.549,
+"e": 384.789
+},
+{
+"w": "de",
+"n": "de",
+"s": 384.789,
+"e": 384.949
+},
+{
+"w": "Drake",
+"n": "drake",
+"s": 384.949,
+"e": 385.509
+},
+{
+"w": "de",
+"n": "de",
+"s": 385.509,
+"e": 385.669
+},
+{
+"w": "por",
+"n": "por",
+"s": 385.669,
+"e": 385.829
+},
+{
+"w": "medio",
+"n": "medio",
+"s": 385.829,
+"e": 386.369
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 386.369,
+"e": 386.929
+},
+{
+"w": "para",
+"n": "para",
+"s": 386.929,
+"e": 387.169
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 387.169,
+"e": 387.475
+}
+],
+"ph": false
+},
+{
+"n": 68,
+"id": "d5a2",
+"sp": "N",
+"text": "Asalto dos: ¿quién hizo el descubrimiento más importante? Mil novecientos ochenta y cinco. Científicos británicos de la base Halley descubren algo que asusta al mundo entero: el agujero de la capa de ozono.",
+"say": "Asalto dos: ¿quién hizo el descubrimiento más importante? Mil novecientos ochenta y cinco. Científicos británicos de la base Halley descubren algo que asusta al mundo entero: el agujero de la capa de ozono.",
+"s": 388.075,
+"e": 400.23,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 388.075,
+"e": 388.509
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 388.509,
+"e": 389.029
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 389.029,
+"e": 389.429
+},
+{
+"w": "hizo",
+"n": "hizo",
+"s": 389.429,
+"e": 389.749
+},
+{
+"w": "el",
+"n": "el",
+"s": 389.749,
+"e": 389.829
+},
+{
+"w": "descubrimiento",
+"n": "descubrimiento",
+"s": 389.829,
+"e": 390.549
+},
+{
+"w": "más",
+"n": "mas",
+"s": 390.549,
+"e": 390.869
+},
+{
+"w": "importante",
+"n": "importante",
+"s": 390.869,
+"e": 391.336
+},
+{
+"w": "Mil",
+"n": "mil",
+"s": 391.336,
+"e": 391.802
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 391.802,
+"e": 392.269
+},
+{
+"w": "ochenta",
+"n": "ochenta",
+"s": 392.269,
+"e": 392.736
+},
+{
+"w": "y",
+"n": "y",
+"s": 392.736,
+"e": 393.202
+},
+{
+"w": "cinco",
+"n": "cinco",
+"s": 393.202,
+"e": 393.669
+},
+{
+"w": "Científicos",
+"n": "cientificos",
+"s": 393.669,
+"e": 394.309
+},
+{
+"w": "británicos",
+"n": "britanicos",
+"s": 394.309,
+"e": 394.789
+},
+{
+"w": "de",
+"n": "de",
+"s": 394.789,
+"e": 394.869
+},
+{
+"w": "la",
+"n": "la",
+"s": 394.869,
+"e": 394.949
+},
+{
+"w": "base",
+"n": "base",
+"s": 394.949,
+"e": 395.269
+},
+{
+"w": "Halley",
+"n": "halley",
+"s": 395.269,
+"e": 395.909
+},
+{
+"w": "descubren",
+"n": "descubren",
+"s": 395.909,
+"e": 396.469
+},
+{
+"w": "algo",
+"n": "algo",
+"s": 396.469,
+"e": 396.629
+},
+{
+"w": "que",
+"n": "que",
+"s": 396.629,
+"e": 396.789
+},
+{
+"w": "asusta",
+"n": "asusta",
+"s": 396.789,
+"e": 397.269
+},
+{
+"w": "al",
+"n": "al",
+"s": 397.269,
+"e": 397.429
+},
+{
+"w": "mundo",
+"n": "mundo",
+"s": 397.429,
+"e": 397.669
+},
+{
+"w": "entero",
+"n": "entero",
+"s": 397.669,
+"e": 398.309
+},
+{
+"w": "el",
+"n": "el",
+"s": 398.309,
+"e": 398.469
+},
+{
+"w": "agujero",
+"n": "agujero",
+"s": 398.469,
+"e": 399.029
+},
+{
+"w": "de",
+"n": "de",
+"s": 399.029,
+"e": 399.109
+},
+{
+"w": "la",
+"n": "la",
+"s": 399.109,
+"e": 399.269
+},
+{
+"w": "capa",
+"n": "capa",
+"s": 399.269,
+"e": 399.589
+},
+{
+"w": "de",
+"n": "de",
+"s": 399.589,
+"e": 399.749
+},
+{
+"w": "ozono",
+"n": "ozono",
+"s": 399.749,
+"e": 400.23
+}
+],
+"ph": false
+},
+{
+"n": 69,
+"id": "d5a2b",
+"sp": "N",
+"text": "Gracias a eso, el mundo prohibió los gases que lo causaban, y hoy el agujero se está cerrando. Asalto para Reino Unido.",
+"say": "Gracias a eso, el mundo prohibió los gases que lo causaban, y hoy el agujero se está cerrando. Asalto para Reino Unido.",
+"s": 400.65,
+"e": 408.171,
+"words": [
+{
+"w": "Gracias",
+"n": "gracias",
+"s": 400.65,
+"e": 401.098
+},
+{
+"w": "a",
+"n": "a",
+"s": 401.098,
+"e": 401.178
+},
+{
+"w": "eso",
+"n": "eso",
+"s": 401.178,
+"e": 401.578
+},
+{
+"w": "el",
+"n": "el",
+"s": 401.578,
+"e": 401.738
+},
+{
+"w": "mundo",
+"n": "mundo",
+"s": 401.738,
+"e": 402.058
+},
+{
+"w": "prohibió",
+"n": "prohibio",
+"s": 402.058,
+"e": 402.538
+},
+{
+"w": "los",
+"n": "los",
+"s": 402.538,
+"e": 402.698
+},
+{
+"w": "gases",
+"n": "gases",
+"s": 402.698,
+"e": 403.018
+},
+{
+"w": "que",
+"n": "que",
+"s": 403.018,
+"e": 403.178
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 403.178,
+"e": 403.338
+},
+{
+"w": "causaban",
+"n": "causaban",
+"s": 403.338,
+"e": 404.058
+},
+{
+"w": "y",
+"n": "y",
+"s": 404.058,
+"e": 404.218
+},
+{
+"w": "hoy",
+"n": "hoy",
+"s": 404.218,
+"e": 404.538
+},
+{
+"w": "el",
+"n": "el",
+"s": 404.538,
+"e": 404.698
+},
+{
+"w": "agujero",
+"n": "agujero",
+"s": 404.698,
+"e": 405.338
+},
+{
+"w": "se",
+"n": "se",
+"s": 405.338,
+"e": 405.498
+},
+{
+"w": "está",
+"n": "esta",
+"s": 405.498,
+"e": 405.658
+},
+{
+"w": "cerrando",
+"n": "cerrando",
+"s": 405.658,
+"e": 406.538
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 406.538,
+"e": 407.098
+},
+{
+"w": "para",
+"n": "para",
+"s": 407.098,
+"e": 407.418
+},
+{
+"w": "Reino",
+"n": "reino",
+"s": 407.418,
+"e": 407.738
+},
+{
+"w": "Unido",
+"n": "unido",
+"s": 407.738,
+"e": 408.171
+}
+],
+"ph": false
+},
+{
+"n": 70,
+"id": "c_GBR5",
+"sp": "GBR",
+"text": "Ciencia británica. De nada.",
+"say": "Ciencia británica. De nada.",
+"s": 408.391,
+"e": 410.646,
+"words": [
+{
+"w": "Ciencia",
+"n": "ciencia",
+"s": 408.391,
+"e": 409.035
+},
+{
+"w": "británica.",
+"n": "britanica",
+"s": 409.035,
+"e": 409.921
+},
+{
+"w": "De",
+"n": "de",
+"s": 409.921,
+"e": 410.163
+},
+{
+"w": "nada.",
+"n": "nada",
+"s": 410.163,
+"e": 410.646
+}
+],
+"ph": false
+},
+{
+"n": 71,
+"id": "d5a3",
+"sp": "N",
+"text": "Asalto tres: ¿quién salvó a quién? Mil novecientos dieciséis. El barco del británico Érnest Sháckleton queda atrapado en el hielo y se hunde. Veintidós hombres se quedan en la isla Elefante, comiendo focas y pingüinos.",
+"say": "Asalto tres: ¿quién salvó a quién? Mil novecientos dieciséis. El barco del británico Érnest Sháckleton queda atrapado en el hielo y se hunde. Veintidós hombres se quedan en la isla Elefante, comiendo focas y pingüinos.",
+"s": 410.996,
+"e": 425.311,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 410.996,
+"e": 411.441
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 411.441,
+"e": 412.041
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 412.041,
+"e": 412.601
+},
+{
+"w": "salvó",
+"n": "salvo",
+"s": 412.601,
+"e": 413.081
+},
+{
+"w": "a",
+"n": "a",
+"s": 413.081,
+"e": 413.241
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 413.241,
+"e": 413.881
+},
+{
+"w": "Mil",
+"n": "mil",
+"s": 413.881,
+"e": 414.521
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 414.521,
+"e": 415.161
+},
+{
+"w": "dieciséis",
+"n": "dieciseis",
+"s": 415.161,
+"e": 415.801
+},
+{
+"w": "El",
+"n": "el",
+"s": 415.801,
+"e": 416.041
+},
+{
+"w": "barco",
+"n": "barco",
+"s": 416.041,
+"e": 416.361
+},
+{
+"w": "del",
+"n": "del",
+"s": 416.361,
+"e": 416.521
+},
+{
+"w": "británico",
+"n": "britanico",
+"s": 416.521,
+"e": 417.081
+},
+{
+"w": "Érnest",
+"n": "ernest",
+"s": 417.081,
+"e": 417.561
+},
+{
+"w": "Sháckleton",
+"n": "shackleton",
+"s": 417.561,
+"e": 418.361
+},
+{
+"w": "queda",
+"n": "queda",
+"s": 418.361,
+"e": 418.601
+},
+{
+"w": "atrapado",
+"n": "atrapado",
+"s": 418.601,
+"e": 419.081
+},
+{
+"w": "en",
+"n": "en",
+"s": 419.081,
+"e": 419.161
+},
+{
+"w": "el",
+"n": "el",
+"s": 419.161,
+"e": 419.321
+},
+{
+"w": "hielo",
+"n": "hielo",
+"s": 419.321,
+"e": 419.721
+},
+{
+"w": "y",
+"n": "y",
+"s": 419.721,
+"e": 419.881
+},
+{
+"w": "se",
+"n": "se",
+"s": 419.881,
+"e": 420.121
+},
+{
+"w": "hunde",
+"n": "hunde",
+"s": 420.121,
+"e": 420.721
+},
+{
+"w": "Veintidós",
+"n": "veintidos",
+"s": 420.721,
+"e": 421.321
+},
+{
+"w": "hombres",
+"n": "hombres",
+"s": 421.321,
+"e": 421.641
+},
+{
+"w": "se",
+"n": "se",
+"s": 421.641,
+"e": 421.801
+},
+{
+"w": "quedan",
+"n": "quedan",
+"s": 421.801,
+"e": 422.121
+},
+{
+"w": "en",
+"n": "en",
+"s": 422.121,
+"e": 422.201
+},
+{
+"w": "la",
+"n": "la",
+"s": 422.201,
+"e": 422.281
+},
+{
+"w": "isla",
+"n": "isla",
+"s": 422.281,
+"e": 422.681
+},
+{
+"w": "Elefante",
+"n": "elefante",
+"s": 422.681,
+"e": 423.401
+},
+{
+"w": "comiendo",
+"n": "comiendo",
+"s": 423.401,
+"e": 423.961
+},
+{
+"w": "focas",
+"n": "focas",
+"s": 423.961,
+"e": 424.441
+},
+{
+"w": "y",
+"n": "y",
+"s": 424.441,
+"e": 424.601
+},
+{
+"w": "pingüinos",
+"n": "pinguinos",
+"s": 424.601,
+"e": 425.311
+}
+],
+"ph": false
+},
+{
+"n": 72,
+"id": "d5a3b",
+"sp": "N",
+"text": "Los británicos intentan rescatarlos tres veces... y fallan las tres. Hasta que un pequeño barco chileno, el Yelcho, del piloto Luis Pardo, llega el treinta de agosto y los salva a los veintidós. Todos vivos.",
+"say": "Los británicos intentan rescatarlos tres veces... y fallan las tres. Hasta que un pequeño barco chileno, el Yelcho, del piloto Luis Pardo, llega el treinta de agosto y los salva a los veintidós. Todos vivos.",
+"s": 425.731,
+"e": 438.669,
+"words": [
+{
+"w": "Los",
+"n": "los",
+"s": 425.849,
+"e": 426.009
+},
+{
+"w": "británicos",
+"n": "britanicos",
+"s": 426.009,
+"e": 426.569
+},
+{
+"w": "intentan",
+"n": "intentan",
+"s": 426.569,
+"e": 427.049
+},
+{
+"w": "rescatarlos",
+"n": "rescatarlos",
+"s": 427.049,
+"e": 427.849
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 427.849,
+"e": 428.089
+},
+{
+"w": "veces",
+"n": "veces",
+"s": 428.089,
+"e": 428.569
+},
+{
+"w": "y",
+"n": "y",
+"s": 428.569,
+"e": 428.809
+},
+{
+"w": "fallan",
+"n": "fallan",
+"s": 428.809,
+"e": 429.289
+},
+{
+"w": "las",
+"n": "las",
+"s": 429.289,
+"e": 429.449
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 429.449,
+"e": 430.009
+},
+{
+"w": "Hasta",
+"n": "hasta",
+"s": 430.009,
+"e": 430.329
+},
+{
+"w": "que",
+"n": "que",
+"s": 430.329,
+"e": 430.569
+},
+{
+"w": "un",
+"n": "un",
+"s": 430.569,
+"e": 430.649
+},
+{
+"w": "pequeño",
+"n": "pequeno",
+"s": 430.649,
+"e": 430.969
+},
+{
+"w": "barco",
+"n": "barco",
+"s": 430.969,
+"e": 431.289
+},
+{
+"w": "chileno",
+"n": "chileno",
+"s": 431.289,
+"e": 431.769
+},
+{
+"w": "el",
+"n": "el",
+"s": 431.769,
+"e": 431.929
+},
+{
+"w": "Yelcho",
+"n": "yelcho",
+"s": 431.929,
+"e": 432.809
+},
+{
+"w": "del",
+"n": "del",
+"s": 432.809,
+"e": 432.969
+},
+{
+"w": "piloto",
+"n": "piloto",
+"s": 432.969,
+"e": 433.289
+},
+{
+"w": "Luis",
+"n": "luis",
+"s": 433.289,
+"e": 433.609
+},
+{
+"w": "Pardo",
+"n": "pardo",
+"s": 433.609,
+"e": 434.329
+},
+{
+"w": "llega",
+"n": "llega",
+"s": 434.329,
+"e": 434.649
+},
+{
+"w": "el",
+"n": "el",
+"s": 434.649,
+"e": 434.889
+},
+{
+"w": "treinta",
+"n": "treinta",
+"s": 434.889,
+"e": 435.129
+},
+{
+"w": "de",
+"n": "de",
+"s": 435.129,
+"e": 435.289
+},
+{
+"w": "agosto",
+"n": "agosto",
+"s": 435.289,
+"e": 435.689
+},
+{
+"w": "y",
+"n": "y",
+"s": 435.689,
+"e": 435.849
+},
+{
+"w": "los",
+"n": "los",
+"s": 435.849,
+"e": 436.089
+},
+{
+"w": "salva",
+"n": "salva",
+"s": 436.089,
+"e": 436.569
+},
+{
+"w": "a",
+"n": "a",
+"s": 436.569,
+"e": 436.649
+},
+{
+"w": "los",
+"n": "los",
+"s": 436.649,
+"e": 437.209
+},
+{
+"w": "veintidós",
+"n": "veintidos",
+"s": 437.209,
+"e": 437.769
+},
+{
+"w": "Todos",
+"n": "todos",
+"s": 437.769,
+"e": 438.249
+},
+{
+"w": "vivos",
+"n": "vivos",
+"s": 438.249,
+"e": 438.669
+}
+],
+"ph": false
+},
+{
+"n": 73,
+"id": "c_GBR6",
+"sp": "GBR",
+"text": "Thank you, Chile... espera. ¿Qué?",
+"say": "Thank you, Chile... espera. ¿Qué?",
+"s": 438.889,
+"e": 441.544,
+"words": [
+{
+"w": "Thank",
+"n": "thank",
+"s": 438.889,
+"e": 439.358
+},
+{
+"w": "you,",
+"n": "you",
+"s": 439.358,
+"e": 439.748
+},
+{
+"w": "Chile...",
+"n": "chile",
+"s": 439.748,
+"e": 440.451
+},
+{
+"w": "espera.",
+"n": "espera",
+"s": 440.451,
+"e": 441.076
+},
+{
+"w": "¿Qué?",
+"n": "que",
+"s": 441.076,
+"e": 441.544
+}
+],
+"ph": false
+},
+{
+"n": 74,
+"id": "d5r",
+"sp": "N",
+"text": "Asalto para Chile. ¡Dos a uno! Y Chile se come de golpe todo lo británico.",
+"say": "Asalto para Chile. ¡Dos a uno! Y Chile se come de golpe todo lo británico.",
+"s": 441.894,
+"e": 447.381,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 442.137,
+"e": 442.617
+},
+{
+"w": "para",
+"n": "para",
+"s": 442.617,
+"e": 442.857
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 442.857,
+"e": 443.257
+},
+{
+"w": "Dos",
+"n": "dos",
+"s": 443.257,
+"e": 443.657
+},
+{
+"w": "a",
+"n": "a",
+"s": 443.657,
+"e": 443.817
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 443.817,
+"e": 444.377
+},
+{
+"w": "Y",
+"n": "y",
+"s": 444.377,
+"e": 444.617
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 444.617,
+"e": 445.097
+},
+{
+"w": "se",
+"n": "se",
+"s": 445.097,
+"e": 445.257
+},
+{
+"w": "come",
+"n": "come",
+"s": 445.257,
+"e": 445.657
+},
+{
+"w": "de",
+"n": "de",
+"s": 445.657,
+"e": 445.817
+},
+{
+"w": "golpe",
+"n": "golpe",
+"s": 445.817,
+"e": 446.297
+},
+{
+"w": "todo",
+"n": "todo",
+"s": 446.297,
+"e": 446.537
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 446.537,
+"e": 446.697
+},
+{
+"w": "británico",
+"n": "britanico",
+"s": 446.697,
+"e": 447.381
+}
+],
+"ph": false
+},
+{
+"n": 75,
+"id": "c_CHL3",
+"sp": "CHL",
+"text": "¡Al tiro! ¡Toda la Antártida es mía!",
+"say": "¡Al tiro! ¡Toda la Antártida es mía!",
+"s": 449.681,
+"e": 452.314,
+"words": [
+{
+"w": "¡Al",
+"n": "al",
+"s": 449.681,
+"e": 449.966
+},
+{
+"w": "tiro!",
+"n": "tiro",
+"s": 449.966,
+"e": 450.393
+},
+{
+"w": "¡Toda",
+"n": "toda",
+"s": 450.393,
+"e": 450.82
+},
+{
+"w": "la",
+"n": "la",
+"s": 450.82,
+"e": 451.033
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 451.033,
+"e": 451.745
+},
+{
+"w": "es",
+"n": "es",
+"s": 451.745,
+"e": 451.959
+},
+{
+"w": "mía!",
+"n": "mia",
+"s": 451.959,
+"e": 452.314
+}
+],
+"ph": false
+},
+{
+"n": 76,
+"id": "c_ARG2",
+"sp": "ARG",
+"text": "Toda no, che. Falto yo.",
+"say": "Toda no, che. Falto yo.",
+"s": 452.534,
+"e": 454.164,
+"words": [
+{
+"w": "Toda",
+"n": "toda",
+"s": 452.534,
+"e": 452.874
+},
+{
+"w": "no,",
+"n": "no",
+"s": 452.874,
+"e": 453.145
+},
+{
+"w": "che.",
+"n": "che",
+"s": 453.145,
+"e": 453.485
+},
+{
+"w": "Falto",
+"n": "falto",
+"s": 453.485,
+"e": 453.892
+},
+{
+"w": "yo.",
+"n": "yo",
+"s": 453.892,
+"e": 454.164
+}
+],
+"ph": false
+},
+{
+"n": 77,
+"id": "d6",
+"sp": "N",
+"text": "Y llegamos a la gran final. Los hermanos enemigos: Chile contra Argentina. Y como es la final... cuatro asaltos.",
+"say": "Y llegamos a la gran final. Los hermanos enemigos: Chile contra Argentina. Y como es la final... cuatro asaltos.",
+"s": 455.464,
+"e": 463.176,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 455.464,
+"e": 455.61
+},
+{
+"w": "llegamos",
+"n": "llegamos",
+"s": 455.61,
+"e": 456.25
+},
+{
+"w": "a",
+"n": "a",
+"s": 456.25,
+"e": 456.41
+},
+{
+"w": "la",
+"n": "la",
+"s": 456.41,
+"e": 456.65
+},
+{
+"w": "gran",
+"n": "gran",
+"s": 456.65,
+"e": 456.97
+},
+{
+"w": "final",
+"n": "final",
+"s": 456.97,
+"e": 457.61
+},
+{
+"w": "Los",
+"n": "los",
+"s": 457.61,
+"e": 457.85
+},
+{
+"w": "hermanos",
+"n": "hermanos",
+"s": 457.85,
+"e": 458.33
+},
+{
+"w": "enemigos",
+"n": "enemigos",
+"s": 458.33,
+"e": 459.13
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 459.13,
+"e": 459.69
+},
+{
+"w": "contra",
+"n": "contra",
+"s": 459.69,
+"e": 460.01
+},
+{
+"w": "Argentina",
+"n": "argentina",
+"s": 460.01,
+"e": 460.81
+},
+{
+"w": "Y",
+"n": "y",
+"s": 460.81,
+"e": 461.05
+},
+{
+"w": "como",
+"n": "como",
+"s": 461.05,
+"e": 461.21
+},
+{
+"w": "es",
+"n": "es",
+"s": 461.21,
+"e": 461.37
+},
+{
+"w": "la",
+"n": "la",
+"s": 461.37,
+"e": 461.53
+},
+{
+"w": "final",
+"n": "final",
+"s": 461.53,
+"e": 462.09
+},
+{
+"w": "cuatro",
+"n": "cuatro",
+"s": 462.09,
+"e": 462.49
+},
+{
+"w": "asaltos",
+"n": "asaltos",
+"s": 462.49,
+"e": 463.176
+}
+],
+"ph": false
+},
+{
+"n": 78,
+"id": "d6a1",
+"sp": "N",
+"text": "Asalto uno: ¿quién lleva más tiempo viviendo allí? Argentina. La base Orcadas está abierta sin parar desde el veintidós de febrero de mil novecientos cuatro. Más de ciento veinte años, todos los inviernos, con gente dentro.",
+"say": "Asalto uno: ¿quién lleva más tiempo viviendo allí? Argentina. La base Orcadas está abierta sin parar desde el veintidós de febrero de mil novecientos cuatro. Más de ciento veinte años, todos los inviernos, con gente dentro.",
+"s": 463.776,
+"e": 477.059,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 463.776,
+"e": 464.222
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 464.222,
+"e": 464.542
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 464.542,
+"e": 464.862
+},
+{
+"w": "lleva",
+"n": "lleva",
+"s": 464.862,
+"e": 465.182
+},
+{
+"w": "más",
+"n": "mas",
+"s": 465.182,
+"e": 465.342
+},
+{
+"w": "tiempo",
+"n": "tiempo",
+"s": 465.342,
+"e": 465.662
+},
+{
+"w": "viviendo",
+"n": "viviendo",
+"s": 465.662,
+"e": 465.982
+},
+{
+"w": "allí",
+"n": "alli",
+"s": 465.982,
+"e": 466.542
+},
+{
+"w": "Argentina",
+"n": "argentina",
+"s": 466.542,
+"e": 467.342
+},
+{
+"w": "La",
+"n": "la",
+"s": 467.342,
+"e": 467.502
+},
+{
+"w": "base",
+"n": "base",
+"s": 467.502,
+"e": 467.822
+},
+{
+"w": "Orcadas",
+"n": "orcadas",
+"s": 467.822,
+"e": 468.462
+},
+{
+"w": "está",
+"n": "esta",
+"s": 468.462,
+"e": 468.622
+},
+{
+"w": "abierta",
+"n": "abierta",
+"s": 468.622,
+"e": 469.022
+},
+{
+"w": "sin",
+"n": "sin",
+"s": 469.022,
+"e": 469.262
+},
+{
+"w": "parar",
+"n": "parar",
+"s": 469.262,
+"e": 469.582
+},
+{
+"w": "desde",
+"n": "desde",
+"s": 469.582,
+"e": 469.822
+},
+{
+"w": "el",
+"n": "el",
+"s": 469.822,
+"e": 470.102
+},
+{
+"w": "veintidós",
+"n": "veintidos",
+"s": 470.102,
+"e": 470.382
+},
+{
+"w": "de",
+"n": "de",
+"s": 470.382,
+"e": 470.542
+},
+{
+"w": "febrero",
+"n": "febrero",
+"s": 470.542,
+"e": 470.942
+},
+{
+"w": "de",
+"n": "de",
+"s": 470.942,
+"e": 471.402
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 471.402,
+"e": 471.862
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 471.862,
+"e": 472.322
+},
+{
+"w": "cuatro",
+"n": "cuatro",
+"s": 472.322,
+"e": 472.782
+},
+{
+"w": "Más",
+"n": "mas",
+"s": 472.782,
+"e": 473.102
+},
+{
+"w": "de",
+"n": "de",
+"s": 473.102,
+"e": 473.449
+},
+{
+"w": "ciento",
+"n": "ciento",
+"s": 473.449,
+"e": 473.795
+},
+{
+"w": "veinte",
+"n": "veinte",
+"s": 473.795,
+"e": 474.142
+},
+{
+"w": "años",
+"n": "anos",
+"s": 474.142,
+"e": 474.882
+},
+{
+"w": "todos",
+"n": "todos",
+"s": 474.882,
+"e": 475.202
+},
+{
+"w": "los",
+"n": "los",
+"s": 475.202,
+"e": 475.362
+},
+{
+"w": "inviernos",
+"n": "inviernos",
+"s": 475.362,
+"e": 476.082
+},
+{
+"w": "con",
+"n": "con",
+"s": 476.082,
+"e": 476.322
+},
+{
+"w": "gente",
+"n": "gente",
+"s": 476.322,
+"e": 476.642
+},
+{
+"w": "dentro",
+"n": "dentro",
+"s": 476.642,
+"e": 477.059
+}
+],
+"ph": false
+},
+{
+"n": 79,
+"id": "c_CHL4",
+"sp": "CHL",
+"text": "¡Esa casa la construyeron los escoceses!",
+"say": "¡Esa casa la construyeron los escoceses!",
+"s": 477.279,
+"e": 479.202,
+"words": [
+{
+"w": "¡Esa",
+"n": "esa",
+"s": 477.279,
+"e": 477.513
+},
+{
+"w": "casa",
+"n": "casa",
+"s": 477.513,
+"e": 477.748
+},
+{
+"w": "la",
+"n": "la",
+"s": 477.748,
+"e": 477.889
+},
+{
+"w": "construyeron",
+"n": "construyeron",
+"s": 477.889,
+"e": 478.499
+},
+{
+"w": "los",
+"n": "los",
+"s": 478.499,
+"e": 478.686
+},
+{
+"w": "escoceses!",
+"n": "escoceses",
+"s": 478.686,
+"e": 479.202
+}
+],
+"ph": false
+},
+{
+"n": 80,
+"id": "c_ARG3",
+"sp": "ARG",
+"text": "¡Y nos la dieron a nosotros, che!",
+"say": "¡Y nos la dieron a nosotros, che!",
+"s": 479.422,
+"e": 481.021,
+"words": [
+{
+"w": "¡Y",
+"n": "y",
+"s": 479.422,
+"e": 479.563
+},
+{
+"w": "nos",
+"n": "nos",
+"s": 479.563,
+"e": 479.751
+},
+{
+"w": "la",
+"n": "la",
+"s": 479.751,
+"e": 479.893
+},
+{
+"w": "dieron",
+"n": "dieron",
+"s": 479.893,
+"e": 480.222
+},
+{
+"w": "a",
+"n": "a",
+"s": 480.222,
+"e": 480.316
+},
+{
+"w": "nosotros,",
+"n": "nosotros",
+"s": 480.316,
+"e": 480.786
+},
+{
+"w": "che!",
+"n": "che",
+"s": 480.786,
+"e": 481.021
+}
+],
+"ph": false
+},
+{
+"n": 81,
+"id": "d6a1b",
+"sp": "N",
+"text": "Es verdad, la levantó una expedición escocesa. Pero quien lleva ciento veinte años sin irse... es Argentina. Asalto argentino.",
+"say": "Es verdad, la levantó una expedición escocesa. Pero quien lleva ciento veinte años sin irse... es Argentina. Asalto argentino.",
+"s": 481.371,
+"e": 488.827,
+"words": [
+{
+"w": "Es",
+"n": "es",
+"s": 481.371,
+"e": 481.611
+},
+{
+"w": "verdad",
+"n": "verdad",
+"s": 481.611,
+"e": 482.011
+},
+{
+"w": "la",
+"n": "la",
+"s": 482.011,
+"e": 482.171
+},
+{
+"w": "levantó",
+"n": "levanto",
+"s": 482.171,
+"e": 482.651
+},
+{
+"w": "una",
+"n": "una",
+"s": 482.651,
+"e": 482.811
+},
+{
+"w": "expedición",
+"n": "expedicion",
+"s": 482.811,
+"e": 483.291
+},
+{
+"w": "escocesa",
+"n": "escocesa",
+"s": 483.291,
+"e": 484.011
+},
+{
+"w": "Pero",
+"n": "pero",
+"s": 484.011,
+"e": 484.251
+},
+{
+"w": "quien",
+"n": "quien",
+"s": 484.251,
+"e": 484.491
+},
+{
+"w": "lleva",
+"n": "lleva",
+"s": 484.491,
+"e": 484.838
+},
+{
+"w": "ciento",
+"n": "ciento",
+"s": 484.838,
+"e": 485.184
+},
+{
+"w": "veinte",
+"n": "veinte",
+"s": 485.184,
+"e": 485.531
+},
+{
+"w": "años",
+"n": "anos",
+"s": 485.531,
+"e": 485.771
+},
+{
+"w": "sin",
+"n": "sin",
+"s": 485.771,
+"e": 486.011
+},
+{
+"w": "irse",
+"n": "irse",
+"s": 486.011,
+"e": 486.571
+},
+{
+"w": "es",
+"n": "es",
+"s": 486.571,
+"e": 486.811
+},
+{
+"w": "Argentina",
+"n": "argentina",
+"s": 486.811,
+"e": 487.691
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 487.691,
+"e": 488.251
+},
+{
+"w": "argentino",
+"n": "argentino",
+"s": 488.251,
+"e": 488.827
+}
+],
+"ph": false
+},
+{
+"n": 82,
+"id": "d6a2",
+"sp": "N",
+"text": "Asalto dos: ¿quién la reclamó antes? Chile, en mil novecientos cuarenta. Argentina, tres años después. Asalto para Chile.",
+"say": "Asalto dos: ¿quién la reclamó antes? Chile, en mil novecientos cuarenta. Argentina, tres años después. Asalto para Chile.",
+"s": 489.427,
+"e": 497.06,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 489.427,
+"e": 489.764
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 489.764,
+"e": 490.204
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 490.204,
+"e": 490.524
+},
+{
+"w": "la",
+"n": "la",
+"s": 490.524,
+"e": 490.684
+},
+{
+"w": "reclamó",
+"n": "reclamo",
+"s": 490.684,
+"e": 491.244
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 491.244,
+"e": 491.724
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 491.724,
+"e": 492.284
+},
+{
+"w": "en",
+"n": "en",
+"s": 492.284,
+"e": 492.664
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 492.664,
+"e": 493.044
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 493.044,
+"e": 493.424
+},
+{
+"w": "cuarenta",
+"n": "cuarenta",
+"s": 493.424,
+"e": 493.804
+},
+{
+"w": "Argentina",
+"n": "argentina",
+"s": 493.804,
+"e": 494.684
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 494.684,
+"e": 495.004
+},
+{
+"w": "años",
+"n": "anos",
+"s": 495.004,
+"e": 495.324
+},
+{
+"w": "después",
+"n": "despues",
+"s": 495.324,
+"e": 495.964
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 495.964,
+"e": 496.524
+},
+{
+"w": "para",
+"n": "para",
+"s": 496.524,
+"e": 496.764
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 496.764,
+"e": 497.06
+}
+],
+"ph": false
+},
+{
+"n": 83,
+"id": "d6a3",
+"sp": "N",
+"text": "Asalto tres: ¿quién ha nacido allí? En toda la historia, solo han nacido once personas en la Antártida. Y el primero fue argentino: Emilio Palma, en la base Esperanza, en mil novecientos setenta y ocho.",
+"say": "Asalto tres: ¿quién ha nacido allí? En toda la historia, solo han nacido once personas en la Antártida. Y el primero fue argentino: Emilio Palma, en la base Esperanza, en mil novecientos setenta y ocho.",
+"s": 497.66,
+"e": 510.359,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 497.775,
+"e": 498.295
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 498.295,
+"e": 498.815
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 498.815,
+"e": 499.215
+},
+{
+"w": "ha",
+"n": "ha",
+"s": 499.215,
+"e": 499.562
+},
+{
+"w": "nacido",
+"n": "nacido",
+"s": 499.562,
+"e": 499.908
+},
+{
+"w": "allí",
+"n": "alli",
+"s": 499.908,
+"e": 500.255
+},
+{
+"w": "En",
+"n": "en",
+"s": 500.255,
+"e": 500.495
+},
+{
+"w": "toda",
+"n": "toda",
+"s": 500.495,
+"e": 500.735
+},
+{
+"w": "la",
+"n": "la",
+"s": 500.735,
+"e": 500.975
+},
+{
+"w": "historia",
+"n": "historia",
+"s": 500.975,
+"e": 501.535
+},
+{
+"w": "solo",
+"n": "solo",
+"s": 501.535,
+"e": 501.855
+},
+{
+"w": "han",
+"n": "han",
+"s": 501.855,
+"e": 502.015
+},
+{
+"w": "nacido",
+"n": "nacido",
+"s": 502.015,
+"e": 502.455
+},
+{
+"w": "once",
+"n": "once",
+"s": 502.455,
+"e": 502.895
+},
+{
+"w": "personas",
+"n": "personas",
+"s": 502.895,
+"e": 503.215
+},
+{
+"w": "en",
+"n": "en",
+"s": 503.215,
+"e": 503.375
+},
+{
+"w": "la",
+"n": "la",
+"s": 503.375,
+"e": 503.535
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 503.535,
+"e": 504.335
+},
+{
+"w": "Y",
+"n": "y",
+"s": 504.335,
+"e": 504.495
+},
+{
+"w": "el",
+"n": "el",
+"s": 504.495,
+"e": 504.655
+},
+{
+"w": "primero",
+"n": "primero",
+"s": 504.655,
+"e": 504.975
+},
+{
+"w": "fue",
+"n": "fue",
+"s": 504.975,
+"e": 505.215
+},
+{
+"w": "argentino",
+"n": "argentino",
+"s": 505.215,
+"e": 505.935
+},
+{
+"w": "Emilio",
+"n": "emilio",
+"s": 505.935,
+"e": 506.575
+},
+{
+"w": "Palma",
+"n": "palma",
+"s": 506.575,
+"e": 507.135
+},
+{
+"w": "en",
+"n": "en",
+"s": 507.135,
+"e": 507.295
+},
+{
+"w": "la",
+"n": "la",
+"s": 507.295,
+"e": 507.375
+},
+{
+"w": "base",
+"n": "base",
+"s": 507.375,
+"e": 507.855
+},
+{
+"w": "Esperanza",
+"n": "esperanza",
+"s": 507.855,
+"e": 508.655
+},
+{
+"w": "en",
+"n": "en",
+"s": 508.655,
+"e": 508.975
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 508.975,
+"e": 509.295
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 509.295,
+"e": 509.615
+},
+{
+"w": "setenta",
+"n": "setenta",
+"s": 509.615,
+"e": 509.935
+},
+{
+"w": "y",
+"n": "y",
+"s": 509.935,
+"e": 510.255
+},
+{
+"w": "ocho",
+"n": "ocho",
+"s": 510.255,
+"e": 510.359
+}
+],
+"ph": false
+},
+{
+"n": 84,
+"id": "d6a3b",
+"sp": "N",
+"text": "Argentina llevó a propósito a una embarazada a dar a luz allí. Hoy, ocho de esos once bebés son argentinos. Los otros tres, chilenos. Asalto para Argentina.",
+"say": "Argentina llevó a propósito a una embarazada a dar a luz allí. Hoy, ocho de esos once bebés son argentinos. Los otros tres, chilenos. Asalto para Argentina.",
+"s": 510.779,
+"e": 521.378,
+"words": [
+{
+"w": "Argentina",
+"n": "argentina",
+"s": 510.789,
+"e": 511.429
+},
+{
+"w": "llevó",
+"n": "llevo",
+"s": 511.429,
+"e": 511.829
+},
+{
+"w": "a",
+"n": "a",
+"s": 511.829,
+"e": 511.909
+},
+{
+"w": "propósito",
+"n": "proposito",
+"s": 511.909,
+"e": 512.389
+},
+{
+"w": "a",
+"n": "a",
+"s": 512.389,
+"e": 512.549
+},
+{
+"w": "una",
+"n": "una",
+"s": 512.549,
+"e": 512.789
+},
+{
+"w": "embarazada",
+"n": "embarazada",
+"s": 512.789,
+"e": 513.429
+},
+{
+"w": "a",
+"n": "a",
+"s": 513.429,
+"e": 513.509
+},
+{
+"w": "dar",
+"n": "dar",
+"s": 513.509,
+"e": 513.749
+},
+{
+"w": "a",
+"n": "a",
+"s": 513.749,
+"e": 513.829
+},
+{
+"w": "luz",
+"n": "luz",
+"s": 513.829,
+"e": 514.149
+},
+{
+"w": "allí",
+"n": "alli",
+"s": 514.149,
+"e": 514.629
+},
+{
+"w": "Hoy",
+"n": "hoy",
+"s": 514.629,
+"e": 515.029
+},
+{
+"w": "ocho",
+"n": "ocho",
+"s": 515.029,
+"e": 515.429
+},
+{
+"w": "de",
+"n": "de",
+"s": 515.429,
+"e": 515.589
+},
+{
+"w": "esos",
+"n": "esos",
+"s": 515.589,
+"e": 515.909
+},
+{
+"w": "once",
+"n": "once",
+"s": 515.909,
+"e": 516.229
+},
+{
+"w": "bebés",
+"n": "bebes",
+"s": 516.229,
+"e": 516.789
+},
+{
+"w": "son",
+"n": "son",
+"s": 516.789,
+"e": 517.029
+},
+{
+"w": "argentinos",
+"n": "argentinos",
+"s": 517.029,
+"e": 517.989
+},
+{
+"w": "Los",
+"n": "los",
+"s": 517.989,
+"e": 518.229
+},
+{
+"w": "otros",
+"n": "otros",
+"s": 518.229,
+"e": 518.549
+},
+{
+"w": "tres",
+"n": "tres",
+"s": 518.549,
+"e": 519.109
+},
+{
+"w": "chilenos",
+"n": "chilenos",
+"s": 519.109,
+"e": 519.989
+},
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 519.989,
+"e": 520.549
+},
+{
+"w": "para",
+"n": "para",
+"s": 520.549,
+"e": 520.789
+},
+{
+"w": "Argentina",
+"n": "argentina",
+"s": 520.789,
+"e": 521.378
+}
+],
+"ph": false
+},
+{
+"n": 85,
+"id": "c_CHL5",
+"sp": "CHL",
+"text": "¡Oye, que los nuestros también cuentan!",
+"say": "¡Oye, que los nuestros también cuentan!",
+"s": 521.598,
+"e": 523.378,
+"words": [
+{
+"w": "¡Oye,",
+"n": "oye",
+"s": 521.598,
+"e": 521.865
+},
+{
+"w": "que",
+"n": "que",
+"s": 521.865,
+"e": 522.043
+},
+{
+"w": "los",
+"n": "los",
+"s": 522.043,
+"e": 522.221
+},
+{
+"w": "nuestros",
+"n": "nuestros",
+"s": 522.221,
+"e": 522.621
+},
+{
+"w": "también",
+"n": "tambien",
+"s": 522.621,
+"e": 522.977
+},
+{
+"w": "cuentan!",
+"n": "cuentan",
+"s": 522.977,
+"e": 523.378
+}
+],
+"ph": false
+},
+{
+"n": 86,
+"id": "d6a4",
+"sp": "N",
+"text": "Asalto cuatro: ¿quién llevó antes a su presidente? Febrero de mil novecientos cuarenta y ocho. Gabriel González Videla, presidente de Chile, pisa la Antártida. Es el primer jefe de Estado del mundo en hacerlo.",
+"say": "Asalto cuatro: ¿quién llevó antes a su presidente? Febrero de mil novecientos cuarenta y ocho. Gabriel González Videla, presidente de Chile, pisa la Antártida. Es el primer jefe de Estado del mundo en hacerlo.",
+"s": 523.728,
+"e": 536.216,
+"words": [
+{
+"w": "Asalto",
+"n": "asalto",
+"s": 523.728,
+"e": 524.196
+},
+{
+"w": "cuatro",
+"n": "cuatro",
+"s": 524.196,
+"e": 524.756
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 524.756,
+"e": 525.156
+},
+{
+"w": "llevó",
+"n": "llevo",
+"s": 525.156,
+"e": 525.556
+},
+{
+"w": "antes",
+"n": "antes",
+"s": 525.556,
+"e": 525.876
+},
+{
+"w": "a",
+"n": "a",
+"s": 525.876,
+"e": 525.956
+},
+{
+"w": "su",
+"n": "su",
+"s": 525.956,
+"e": 526.116
+},
+{
+"w": "presidente",
+"n": "presidente",
+"s": 526.116,
+"e": 526.916
+},
+{
+"w": "Febrero",
+"n": "febrero",
+"s": 526.916,
+"e": 527.476
+},
+{
+"w": "de",
+"n": "de",
+"s": 527.476,
+"e": 527.769
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 527.769,
+"e": 528.063
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 528.063,
+"e": 528.356
+},
+{
+"w": "cuarenta",
+"n": "cuarenta",
+"s": 528.356,
+"e": 528.649
+},
+{
+"w": "y",
+"n": "y",
+"s": 528.649,
+"e": 528.943
+},
+{
+"w": "ocho",
+"n": "ocho",
+"s": 528.943,
+"e": 529.236
+},
+{
+"w": "Gabriel",
+"n": "gabriel",
+"s": 529.236,
+"e": 529.716
+},
+{
+"w": "González",
+"n": "gonzalez",
+"s": 529.716,
+"e": 530.356
+},
+{
+"w": "Videla",
+"n": "videla",
+"s": 530.356,
+"e": 531.076
+},
+{
+"w": "presidente",
+"n": "presidente",
+"s": 531.076,
+"e": 531.556
+},
+{
+"w": "de",
+"n": "de",
+"s": 531.556,
+"e": 531.636
+},
+{
+"w": "Chile",
+"n": "chile",
+"s": 531.636,
+"e": 532.196
+},
+{
+"w": "pisa",
+"n": "pisa",
+"s": 532.196,
+"e": 532.596
+},
+{
+"w": "la",
+"n": "la",
+"s": 532.596,
+"e": 532.756
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 532.756,
+"e": 533.576
+},
+{
+"w": "Es",
+"n": "es",
+"s": 533.576,
+"e": 533.896
+},
+{
+"w": "el",
+"n": "el",
+"s": 533.896,
+"e": 534.056
+},
+{
+"w": "primer",
+"n": "primer",
+"s": 534.056,
+"e": 534.296
+},
+{
+"w": "jefe",
+"n": "jefe",
+"s": 534.296,
+"e": 534.696
+},
+{
+"w": "de",
+"n": "de",
+"s": 534.696,
+"e": 534.856
+},
+{
+"w": "Estado",
+"n": "estado",
+"s": 534.856,
+"e": 535.176
+},
+{
+"w": "del",
+"n": "del",
+"s": 535.176,
+"e": 535.336
+},
+{
+"w": "mundo",
+"n": "mundo",
+"s": 535.336,
+"e": 535.656
+},
+{
+"w": "en",
+"n": "en",
+"s": 535.656,
+"e": 535.816
+},
+{
+"w": "hacerlo",
+"n": "hacerlo",
+"s": 535.816,
+"e": 536.216
+}
+],
+"ph": false
+},
+{
+"n": 87,
+"id": "c_CHL6",
+"sp": "CHL",
+"text": "¡Empate, po!",
+"say": "¡Empate, po!",
+"s": 536.436,
+"e": 537.698,
+"words": [
+{
+"w": "¡Empate,",
+"n": "empate",
+"s": 536.436,
+"e": 537.309
+},
+{
+"w": "po!",
+"n": "po",
+"s": 537.309,
+"e": 537.698
+}
+],
+"ph": false
+},
+{
+"n": 88,
+"id": "f1",
+"sp": "N",
+"text": "¡Dos a dos! Empate en la final. Y solo queda un bocado para quedarse con toda la Antártida...",
+"say": "¡Dos a dos! Empate en la final. Y solo queda un bocado para quedarse con toda la Antártida...",
+"s": 538.048,
+"e": 543.934,
+"words": [
+{
+"w": "Dos",
+"n": "dos",
+"s": 538.16,
+"e": 538.56
+},
+{
+"w": "a",
+"n": "a",
+"s": 538.56,
+"e": 538.72
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 538.72,
+"e": 539.2
+},
+{
+"w": "Empate",
+"n": "empate",
+"s": 539.2,
+"e": 539.92
+},
+{
+"w": "en",
+"n": "en",
+"s": 539.92,
+"e": 540.0
+},
+{
+"w": "la",
+"n": "la",
+"s": 540.0,
+"e": 540.16
+},
+{
+"w": "final",
+"n": "final",
+"s": 540.16,
+"e": 540.64
+},
+{
+"w": "Y",
+"n": "y",
+"s": 540.64,
+"e": 540.8
+},
+{
+"w": "solo",
+"n": "solo",
+"s": 540.8,
+"e": 541.04
+},
+{
+"w": "queda",
+"n": "queda",
+"s": 541.04,
+"e": 541.36
+},
+{
+"w": "un",
+"n": "un",
+"s": 541.36,
+"e": 541.52
+},
+{
+"w": "bocado",
+"n": "bocado",
+"s": 541.52,
+"e": 542.0
+},
+{
+"w": "para",
+"n": "para",
+"s": 542.0,
+"e": 542.16
+},
+{
+"w": "quedarse",
+"n": "quedarse",
+"s": 542.16,
+"e": 542.72
+},
+{
+"w": "con",
+"n": "con",
+"s": 542.72,
+"e": 542.88
+},
+{
+"w": "toda",
+"n": "toda",
+"s": 542.88,
+"e": 543.12
+},
+{
+"w": "la",
+"n": "la",
+"s": 543.12,
+"e": 543.28
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 543.28,
+"e": 543.934
+}
+],
+"ph": false
+},
+{
+"n": 89,
+"id": "c_ARG4",
+"sp": "ARG",
+"text": "¡Es mía, che! ¡Dame ese trozo!",
+"say": "¡Es mía, che! ¡Dame ese trozo!",
+"s": 544.154,
+"e": 546.148,
+"words": [
+{
+"w": "¡Es",
+"n": "es",
+"s": 544.154,
+"e": 544.411
+},
+{
+"w": "mía,",
+"n": "mia",
+"s": 544.411,
+"e": 544.733
+},
+{
+"w": "che!",
+"n": "che",
+"s": 544.733,
+"e": 545.054
+},
+{
+"w": "¡Dame",
+"n": "dame",
+"s": 545.054,
+"e": 545.44
+},
+{
+"w": "ese",
+"n": "ese",
+"s": 545.44,
+"e": 545.698
+},
+{
+"w": "trozo!",
+"n": "trozo",
+"s": 545.698,
+"e": 546.148
+}
+],
+"ph": false
+},
+{
+"n": 90,
+"id": "c_CHL7",
+"sp": "CHL",
+"text": "¡Ni lo sueñes!",
+"say": "¡Ni lo sueñes!",
+"s": 546.368,
+"e": 547.254,
+"words": [
+{
+"w": "¡Ni",
+"n": "ni",
+"s": 546.368,
+"e": 546.604
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 546.604,
+"e": 546.782
+},
+{
+"w": "sueñes!",
+"n": "suenes",
+"s": 546.782,
+"e": 547.254
+}
+],
+"ph": false
+},
+{
+"n": 91,
+"id": "f2",
+"sp": "N",
+"text": "Y justo cuando los dos abren la boca para el último mordisco... aparece alguien.",
+"say": "Y justo cuando los dos abren la boca para el último mordisco... aparece alguien.",
+"s": 547.604,
+"e": 552.138,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 547.782,
+"e": 548.022
+},
+{
+"w": "justo",
+"n": "justo",
+"s": 548.022,
+"e": 548.342
+},
+{
+"w": "cuando",
+"n": "cuando",
+"s": 548.342,
+"e": 548.582
+},
+{
+"w": "los",
+"n": "los",
+"s": 548.582,
+"e": 548.742
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 548.742,
+"e": 548.902
+},
+{
+"w": "abren",
+"n": "abren",
+"s": 548.902,
+"e": 549.302
+},
+{
+"w": "la",
+"n": "la",
+"s": 549.302,
+"e": 549.382
+},
+{
+"w": "boca",
+"n": "boca",
+"s": 549.382,
+"e": 549.702
+},
+{
+"w": "para",
+"n": "para",
+"s": 549.702,
+"e": 549.782
+},
+{
+"w": "el",
+"n": "el",
+"s": 549.782,
+"e": 549.942
+},
+{
+"w": "último",
+"n": "ultimo",
+"s": 549.942,
+"e": 550.262
+},
+{
+"w": "mordisco",
+"n": "mordisco",
+"s": 550.262,
+"e": 551.222
+},
+{
+"w": "aparece",
+"n": "aparece",
+"s": 551.222,
+"e": 551.782
+},
+{
+"w": "alguien",
+"n": "alguien",
+"s": 551.782,
+"e": 552.138
+}
+],
+"ph": false
+},
+{
+"n": 92,
+"id": "c_TRA",
+"sp": "TRA",
+"text": "Quietos. Todos.",
+"say": "Quietos. Todos.",
+"s": 553.038,
+"e": 554.67,
+"words": [
+{
+"w": "Quietos.",
+"n": "quietos",
+"s": 553.038,
+"e": 553.956
+},
+{
+"w": "Todos.",
+"n": "todos",
+"s": 553.956,
+"e": 554.67
+}
+],
+"ph": false
+},
+{
+"n": 93,
+"id": "f3",
+"sp": "N",
+"text": "El Tratado Antártico. Firmado en Washington el uno de diciembre de mil novecientos cincuenta y nueve, en plena Guerra Fría, por doce países. Entre ellos, los siete.",
+"say": "El Tratado Antártico. Firmado en Washington el uno de diciembre de mil novecientos cincuenta y nueve, en plena Guerra Fría, por doce países. Entre ellos, los siete.",
+"s": 555.47,
+"e": 565.713,
+"words": [
+{
+"w": "El",
+"n": "el",
+"s": 555.47,
+"e": 555.573
+},
+{
+"w": "Tratado",
+"n": "tratado",
+"s": 555.573,
+"e": 556.213
+},
+{
+"w": "Antártico",
+"n": "antartico",
+"s": 556.213,
+"e": 557.173
+},
+{
+"w": "Firmado",
+"n": "firmado",
+"s": 557.173,
+"e": 557.573
+},
+{
+"w": "en",
+"n": "en",
+"s": 557.573,
+"e": 557.733
+},
+{
+"w": "Washington",
+"n": "washington",
+"s": 557.733,
+"e": 558.373
+},
+{
+"w": "el",
+"n": "el",
+"s": 558.373,
+"e": 558.613
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 558.613,
+"e": 558.853
+},
+{
+"w": "de",
+"n": "de",
+"s": 558.853,
+"e": 558.933
+},
+{
+"w": "diciembre",
+"n": "diciembre",
+"s": 558.933,
+"e": 559.413
+},
+{
+"w": "de",
+"n": "de",
+"s": 559.413,
+"e": 559.733
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 559.733,
+"e": 560.053
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 560.053,
+"e": 560.373
+},
+{
+"w": "cincuenta",
+"n": "cincuenta",
+"s": 560.373,
+"e": 560.693
+},
+{
+"w": "y",
+"n": "y",
+"s": 560.693,
+"e": 561.013
+},
+{
+"w": "nueve",
+"n": "nueve",
+"s": 561.013,
+"e": 561.333
+},
+{
+"w": "en",
+"n": "en",
+"s": 561.333,
+"e": 561.573
+},
+{
+"w": "plena",
+"n": "plena",
+"s": 561.573,
+"e": 561.973
+},
+{
+"w": "Guerra",
+"n": "guerra",
+"s": 561.973,
+"e": 562.293
+},
+{
+"w": "Fría",
+"n": "fria",
+"s": 562.293,
+"e": 562.853
+},
+{
+"w": "por",
+"n": "por",
+"s": 562.853,
+"e": 563.013
+},
+{
+"w": "doce",
+"n": "doce",
+"s": 563.013,
+"e": 563.413
+},
+{
+"w": "países",
+"n": "paises",
+"s": 563.413,
+"e": 564.213
+},
+{
+"w": "Entre",
+"n": "entre",
+"s": 564.213,
+"e": 564.533
+},
+{
+"w": "ellos",
+"n": "ellos",
+"s": 564.533,
+"e": 564.933
+},
+{
+"w": "los",
+"n": "los",
+"s": 564.933,
+"e": 565.173
+},
+{
+"w": "siete",
+"n": "siete",
+"s": 565.173,
+"e": 565.713
+}
+],
+"ph": false
+},
+{
+"n": 94,
+"id": "f4",
+"sp": "N",
+"text": "Su artículo cuatro lo congela todo: nadie puede reclamar nada nuevo ni ampliar lo que ya pidió. Las reclamaciones siguen ahí... pero congeladas.",
+"say": "Su artículo cuatro lo congela todo: nadie puede reclamar nada nuevo ni ampliar lo que ya pidió. Las reclamaciones siguen ahí... pero congeladas.",
+"s": 566.133,
+"e": 574.493,
+"words": [
+{
+"w": "Su",
+"n": "su",
+"s": 566.133,
+"e": 566.303
+},
+{
+"w": "artículo",
+"n": "articulo",
+"s": 566.303,
+"e": 566.663
+},
+{
+"w": "cuatro",
+"n": "cuatro",
+"s": 566.663,
+"e": 567.023
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 567.023,
+"e": 567.183
+},
+{
+"w": "congela",
+"n": "congela",
+"s": 567.183,
+"e": 567.743
+},
+{
+"w": "todo",
+"n": "todo",
+"s": 567.743,
+"e": 568.143
+},
+{
+"w": "nadie",
+"n": "nadie",
+"s": 568.143,
+"e": 568.543
+},
+{
+"w": "puede",
+"n": "puede",
+"s": 568.543,
+"e": 568.863
+},
+{
+"w": "reclamar",
+"n": "reclamar",
+"s": 568.863,
+"e": 569.503
+},
+{
+"w": "nada",
+"n": "nada",
+"s": 569.503,
+"e": 569.743
+},
+{
+"w": "nuevo",
+"n": "nuevo",
+"s": 569.743,
+"e": 570.063
+},
+{
+"w": "ni",
+"n": "ni",
+"s": 570.063,
+"e": 570.303
+},
+{
+"w": "ampliar",
+"n": "ampliar",
+"s": 570.303,
+"e": 570.783
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 570.783,
+"e": 570.863
+},
+{
+"w": "que",
+"n": "que",
+"s": 570.863,
+"e": 571.023
+},
+{
+"w": "ya",
+"n": "ya",
+"s": 571.023,
+"e": 571.263
+},
+{
+"w": "pidió",
+"n": "pidio",
+"s": 571.263,
+"e": 571.903
+},
+{
+"w": "Las",
+"n": "las",
+"s": 571.903,
+"e": 572.343
+},
+{
+"w": "reclamaciones",
+"n": "reclamaciones",
+"s": 572.343,
+"e": 572.783
+},
+{
+"w": "siguen",
+"n": "siguen",
+"s": 572.783,
+"e": 573.103
+},
+{
+"w": "ahí",
+"n": "ahi",
+"s": 573.103,
+"e": 573.503
+},
+{
+"w": "pero",
+"n": "pero",
+"s": 573.503,
+"e": 573.743
+},
+{
+"w": "congeladas",
+"n": "congeladas",
+"s": 573.743,
+"e": 574.493
+}
+],
+"ph": false
+},
+{
+"n": 95,
+"id": "f5",
+"sp": "N",
+"text": "Nada de ejércitos. Nada de bombas nucleares. Y desde mil novecientos noventa y uno, nada de minas: el subsuelo no se toca.",
+"say": "Nada de ejércitos. Nada de bombas nucleares. Y desde mil novecientos noventa y uno, nada de minas: el subsuelo no se toca.",
+"s": 574.913,
+"e": 582.797,
+"words": [
+{
+"w": "Nada",
+"n": "nada",
+"s": 574.937,
+"e": 575.257
+},
+{
+"w": "de",
+"n": "de",
+"s": 575.257,
+"e": 575.497
+},
+{
+"w": "ejércitos",
+"n": "ejercitos",
+"s": 575.497,
+"e": 576.457
+},
+{
+"w": "Nada",
+"n": "nada",
+"s": 576.457,
+"e": 576.777
+},
+{
+"w": "de",
+"n": "de",
+"s": 576.777,
+"e": 576.937
+},
+{
+"w": "bombas",
+"n": "bombas",
+"s": 576.937,
+"e": 577.337
+},
+{
+"w": "nucleares",
+"n": "nucleares",
+"s": 577.337,
+"e": 578.057
+},
+{
+"w": "Y",
+"n": "y",
+"s": 578.057,
+"e": 578.217
+},
+{
+"w": "desde",
+"n": "desde",
+"s": 578.217,
+"e": 578.524
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 578.524,
+"e": 578.83
+},
+{
+"w": "novecientos",
+"n": "novecientos",
+"s": 578.83,
+"e": 579.137
+},
+{
+"w": "noventa",
+"n": "noventa",
+"s": 579.137,
+"e": 579.444
+},
+{
+"w": "y",
+"n": "y",
+"s": 579.444,
+"e": 579.75
+},
+{
+"w": "uno",
+"n": "uno",
+"s": 579.75,
+"e": 580.057
+},
+{
+"w": "nada",
+"n": "nada",
+"s": 580.057,
+"e": 580.377
+},
+{
+"w": "de",
+"n": "de",
+"s": 580.377,
+"e": 580.537
+},
+{
+"w": "minas",
+"n": "minas",
+"s": 580.537,
+"e": 581.257
+},
+{
+"w": "el",
+"n": "el",
+"s": 581.257,
+"e": 581.417
+},
+{
+"w": "subsuelo",
+"n": "subsuelo",
+"s": 581.417,
+"e": 582.137
+},
+{
+"w": "no",
+"n": "no",
+"s": 582.137,
+"e": 582.297
+},
+{
+"w": "se",
+"n": "se",
+"s": 582.297,
+"e": 582.377
+},
+{
+"w": "toca",
+"n": "toca",
+"s": 582.377,
+"e": 582.797
+}
+],
+"ph": false
+},
+{
+"n": 96,
+"id": "c_USA1",
+"sp": "USA",
+"text": "Nosotros no reclamamos nada... pero tampoco reconocemos lo de nadie.",
+"say": "Nosotros no reclamamos nada... pero tampoco reconocemos lo de nadie.",
+"s": 583.017,
+"e": 587.703,
+"words": [
+{
+"w": "Nosotros",
+"n": "nosotros",
+"s": 583.017,
+"e": 583.628
+},
+{
+"w": "no",
+"n": "no",
+"s": 583.628,
+"e": 583.832
+},
+{
+"w": "reclamamos",
+"n": "reclamamos",
+"s": 583.832,
+"e": 584.579
+},
+{
+"w": "nada...",
+"n": "nada",
+"s": 584.579,
+"e": 585.122
+},
+{
+"w": "pero",
+"n": "pero",
+"s": 585.122,
+"e": 585.462
+},
+{
+"w": "tampoco",
+"n": "tampoco",
+"s": 585.462,
+"e": 586.005
+},
+{
+"w": "reconocemos",
+"n": "reconocemos",
+"s": 586.005,
+"e": 586.82
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 586.82,
+"e": 587.024
+},
+{
+"w": "de",
+"n": "de",
+"s": 587.024,
+"e": 587.228
+},
+{
+"w": "nadie.",
+"n": "nadie",
+"s": 587.228,
+"e": 587.703
+}
+],
+"ph": false
+},
+{
+"n": 97,
+"id": "c_RUS2",
+"sp": "RUS",
+"text": "Lo mismo digo.",
+"say": "Lo mismo digo.",
+"s": 587.923,
+"e": 588.718,
+"words": [
+{
+"w": "Lo",
+"n": "lo",
+"s": 587.923,
+"e": 588.082
+},
+{
+"w": "mismo",
+"n": "mismo",
+"s": 588.082,
+"e": 588.4
+},
+{
+"w": "digo.",
+"n": "digo",
+"s": 588.4,
+"e": 588.718
+}
+],
+"ph": false
+},
+{
+"n": 98,
+"id": "f6",
+"sp": "N",
+"text": "Hoy lo han firmado cincuenta y ocho países. Y la Antártida no es de nadie: es de la ciencia.",
+"say": "Hoy lo han firmado cincuenta y ocho países. Y la Antártida no es de nadie: es de la ciencia.",
+"s": 589.068,
+"e": 594.561,
+"words": [
+{
+"w": "Hoy",
+"n": "hoy",
+"s": 589.225,
+"e": 589.465
+},
+{
+"w": "lo",
+"n": "lo",
+"s": 589.465,
+"e": 589.705
+},
+{
+"w": "han",
+"n": "han",
+"s": 589.705,
+"e": 589.865
+},
+{
+"w": "firmado",
+"n": "firmado",
+"s": 589.865,
+"e": 590.205
+},
+{
+"w": "cincuenta",
+"n": "cincuenta",
+"s": 590.205,
+"e": 590.545
+},
+{
+"w": "y",
+"n": "y",
+"s": 590.545,
+"e": 590.885
+},
+{
+"w": "ocho",
+"n": "ocho",
+"s": 590.885,
+"e": 591.225
+},
+{
+"w": "países",
+"n": "paises",
+"s": 591.225,
+"e": 591.865
+},
+{
+"w": "Y",
+"n": "y",
+"s": 591.865,
+"e": 592.025
+},
+{
+"w": "la",
+"n": "la",
+"s": 592.025,
+"e": 592.185
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 592.185,
+"e": 592.825
+},
+{
+"w": "no",
+"n": "no",
+"s": 592.825,
+"e": 592.985
+},
+{
+"w": "es",
+"n": "es",
+"s": 592.985,
+"e": 593.065
+},
+{
+"w": "de",
+"n": "de",
+"s": 593.065,
+"e": 593.225
+},
+{
+"w": "nadie",
+"n": "nadie",
+"s": 593.225,
+"e": 593.705
+},
+{
+"w": "es",
+"n": "es",
+"s": 593.705,
+"e": 593.865
+},
+{
+"w": "de",
+"n": "de",
+"s": 593.865,
+"e": 594.025
+},
+{
+"w": "la",
+"n": "la",
+"s": 594.025,
+"e": 594.105
+},
+{
+"w": "ciencia",
+"n": "ciencia",
+"s": 594.105,
+"e": 594.56
+}
+],
+"ph": false
+},
+{
+"n": 99,
+"id": "f7",
+"sp": "N",
+"text": "Y así se quedan los siete: congelados, con la boca abierta. Al menos... de momento. Porque a partir de dos mil cuarenta y ocho, la prohibición de las minas se podrá revisar.",
+"say": "Y así se quedan los siete: congelados, con la boca abierta. Al menos... de momento. Porque a partir de dos mil cuarenta y ocho, la prohibición de las minas se podrá revisar.",
+"s": 594.981,
+"e": 605.502,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 595.094,
+"e": 595.254
+},
+{
+"w": "así",
+"n": "asi",
+"s": 595.254,
+"e": 595.494
+},
+{
+"w": "se",
+"n": "se",
+"s": 595.494,
+"e": 595.574
+},
+{
+"w": "quedan",
+"n": "quedan",
+"s": 595.574,
+"e": 595.894
+},
+{
+"w": "los",
+"n": "los",
+"s": 595.894,
+"e": 596.054
+},
+{
+"w": "siete",
+"n": "siete",
+"s": 596.054,
+"e": 596.834
+},
+{
+"w": "congelados",
+"n": "congelados",
+"s": 596.834,
+"e": 597.714
+},
+{
+"w": "con",
+"n": "con",
+"s": 597.714,
+"e": 597.874
+},
+{
+"w": "la",
+"n": "la",
+"s": 597.874,
+"e": 597.954
+},
+{
+"w": "boca",
+"n": "boca",
+"s": 597.954,
+"e": 598.274
+},
+{
+"w": "abierta",
+"n": "abierta",
+"s": 598.274,
+"e": 599.234
+},
+{
+"w": "Al",
+"n": "al",
+"s": 599.234,
+"e": 599.554
+},
+{
+"w": "menos",
+"n": "menos",
+"s": 599.554,
+"e": 600.114
+},
+{
+"w": "de",
+"n": "de",
+"s": 600.114,
+"e": 600.434
+},
+{
+"w": "momento",
+"n": "momento",
+"s": 600.434,
+"e": 601.074
+},
+{
+"w": "Porque",
+"n": "porque",
+"s": 601.074,
+"e": 601.474
+},
+{
+"w": "a",
+"n": "a",
+"s": 601.474,
+"e": 601.554
+},
+{
+"w": "partir",
+"n": "partir",
+"s": 601.554,
+"e": 601.714
+},
+{
+"w": "de",
+"n": "de",
+"s": 601.714,
+"e": 601.941
+},
+{
+"w": "dos",
+"n": "dos",
+"s": 601.941,
+"e": 602.167
+},
+{
+"w": "mil",
+"n": "mil",
+"s": 602.167,
+"e": 602.394
+},
+{
+"w": "cuarenta",
+"n": "cuarenta",
+"s": 602.394,
+"e": 602.621
+},
+{
+"w": "y",
+"n": "y",
+"s": 602.621,
+"e": 602.847
+},
+{
+"w": "ocho",
+"n": "ocho",
+"s": 602.847,
+"e": 603.074
+},
+{
+"w": "la",
+"n": "la",
+"s": 603.074,
+"e": 603.234
+},
+{
+"w": "prohibición",
+"n": "prohibicion",
+"s": 603.234,
+"e": 603.794
+},
+{
+"w": "de",
+"n": "de",
+"s": 603.794,
+"e": 603.874
+},
+{
+"w": "las",
+"n": "las",
+"s": 603.874,
+"e": 604.114
+},
+{
+"w": "minas",
+"n": "minas",
+"s": 604.114,
+"e": 604.514
+},
+{
+"w": "se",
+"n": "se",
+"s": 604.514,
+"e": 604.674
+},
+{
+"w": "podrá",
+"n": "podra",
+"s": 604.674,
+"e": 605.074
+},
+{
+"w": "revisar",
+"n": "revisar",
+"s": 605.074,
+"e": 605.502
+}
+],
+"ph": false
+},
+{
+"n": 100,
+"id": "e1",
+"sp": "N",
+"text": "Y este es el resultado final.",
+"say": "Y este es el resultado final.",
+"s": 606.502,
+"e": 608.352,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 606.502,
+"e": 606.684
+},
+{
+"w": "este",
+"n": "este",
+"s": 606.684,
+"e": 607.004
+},
+{
+"w": "es",
+"n": "es",
+"s": 607.004,
+"e": 607.244
+},
+{
+"w": "el",
+"n": "el",
+"s": 607.244,
+"e": 607.484
+},
+{
+"w": "resultado",
+"n": "resultado",
+"s": 607.484,
+"e": 608.044
+},
+{
+"w": "final",
+"n": "final",
+"s": 608.044,
+"e": 608.352
+}
+],
+"ph": false
+},
+{
+"n": 101,
+"id": "e2",
+"sp": "N",
+"text": "Seis duelos. Una final empatada. Y el ganador... nadie. Gana el hielo.",
+"say": "Seis duelos. Una final empatada. Y el ganador... nadie. Gana el hielo.",
+"s": 608.752,
+"e": 614.706,
+"words": [
+{
+"w": "Seis",
+"n": "seis",
+"s": 608.752,
+"e": 609.122
+},
+{
+"w": "duelos",
+"n": "duelos",
+"s": 609.122,
+"e": 610.082
+},
+{
+"w": "Una",
+"n": "una",
+"s": 610.082,
+"e": 610.402
+},
+{
+"w": "final",
+"n": "final",
+"s": 610.402,
+"e": 610.802
+},
+{
+"w": "empatada",
+"n": "empatada",
+"s": 610.802,
+"e": 611.682
+},
+{
+"w": "Y",
+"n": "y",
+"s": 611.682,
+"e": 611.842
+},
+{
+"w": "el",
+"n": "el",
+"s": 611.842,
+"e": 612.002
+},
+{
+"w": "ganador",
+"n": "ganador",
+"s": 612.002,
+"e": 612.962
+},
+{
+"w": "nadie",
+"n": "nadie",
+"s": 612.962,
+"e": 613.762
+},
+{
+"w": "Gana",
+"n": "gana",
+"s": 613.762,
+"e": 614.242
+},
+{
+"w": "el",
+"n": "el",
+"s": 614.242,
+"e": 614.402
+},
+{
+"w": "hielo",
+"n": "hielo",
+"s": 614.402,
+"e": 614.706
+}
+],
+"ph": false
+},
+{
+"n": 102,
+"id": "e3",
+"sp": "N",
+"text": "¿Y tú? ¿A quién le darías la Antártida? Te leo en los comentarios.",
+"say": "¿Y tú? ¿A quién le darías la Antártida? Te leo en los comentarios.",
+"s": 615.106,
+"e": 618.975,
+"words": [
+{
+"w": "Y",
+"n": "y",
+"s": 615.106,
+"e": 615.142
+},
+{
+"w": "tú",
+"n": "tu",
+"s": 615.142,
+"e": 615.542
+},
+{
+"w": "A",
+"n": "a",
+"s": 615.542,
+"e": 615.862
+},
+{
+"w": "quién",
+"n": "quien",
+"s": 615.862,
+"e": 616.102
+},
+{
+"w": "le",
+"n": "le",
+"s": 616.102,
+"e": 616.262
+},
+{
+"w": "darías",
+"n": "darias",
+"s": 616.262,
+"e": 616.582
+},
+{
+"w": "la",
+"n": "la",
+"s": 616.582,
+"e": 616.742
+},
+{
+"w": "Antártida",
+"n": "antartida",
+"s": 616.742,
+"e": 617.622
+},
+{
+"w": "Te",
+"n": "te",
+"s": 617.622,
+"e": 617.782
+},
+{
+"w": "leo",
+"n": "leo",
+"s": 617.782,
+"e": 618.182
+},
+{
+"w": "en",
+"n": "en",
+"s": 618.182,
+"e": 618.262
+},
+{
+"w": "los",
+"n": "los",
+"s": 618.262,
+"e": 618.342
+},
+{
+"w": "comentarios",
+"n": "comentarios",
+"s": 618.342,
+"e": 618.975
+}
+],
+"ph": false
+}
+]
+}

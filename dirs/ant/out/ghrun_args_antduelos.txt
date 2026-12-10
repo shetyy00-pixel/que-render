@@ -1,0 +1,1 @@
+48168280648 37193 out/audio.wav out/Quien_se_queda_la_Antartida.mp4 20 antduelos-1208-2142 /home/user/ant 60 ant tools/render_ant.py 2
