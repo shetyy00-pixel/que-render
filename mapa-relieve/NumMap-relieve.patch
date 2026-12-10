@@ -1,0 +1,216 @@
+diff --git a/src/num/NumMap.tsx b/src/num/NumMap.tsx
+index 25191b7..aad4052 100644
+--- a/src/num/NumMap.tsx
++++ b/src/num/NumMap.tsx
+@@ -20,6 +20,7 @@ import B8 from './pen.json';
+ import B9 from './alc.json';
+ import G0 from '../mcd/geo.json';
+ import {drawFace} from '../mcd/McMap';
++import {drawRelief, drawReliefWorld, loadMissing, loadReliefBase, FILL_A} from './Relief';
+ 
+ const REG: Record<string, any> = {alt: A0, sue: S0, sol: W1, los: W2, mil: W3, last: W4, riv: W5, ally: W6, nav: B1, rbx: B2, sbx: B3, tbl: B4, tkt: B5, iai: B6, bmc: B7, pen: B8, alc: B9};
+ export const numFrames = (v: string) => Math.max(30, Math.round(REG[v].dur * 30));
+@@ -58,7 +59,7 @@ if (typeof window !== 'undefined') {
+     im.onerror = () => res();
+     im.src = staticFile(`wflags/${c.toLowerCase()}.svg`);
+   }));
+-  Promise.all([...fonts, ...imgs]).then(() => { READY = true; continueRender(h); });
++  Promise.all([...fonts, ...imgs, loadReliefBase()]).then(() => { READY = true; continueRender(h); });
+ }
+ 
+ // ---------------- utilidades ----------------
+@@ -87,34 +88,31 @@ function roundRect(ctx: CanvasRenderingContext2D, x: number, y: number, w: numbe
+ }
+ 
+ // ---------------- mapa ----------------
++// tras pintar: si faltaban teselas del relieve, retiene el fotograma, las carga y repinta
++function useReliefTiles(): [number, () => void] {
++  const [rv, setRv] = useState(0);
++  const after = () => { const p = loadMissing(); if (!p) return; const h = delayRender('relief-tiles', {timeoutInMilliseconds: 120000}); p.then(() => { setRv((x) => x + 1); continueRender(h); }); };
++  return [rv, after];
++}
+ const MapCanvas: React.FC<{t: number; f: number}> = ({t, f}) => {
+   const ref = useRef<HTMLCanvasElement>(null);
++  const [rv, afterDraw] = useReliefTiles();
+   useLayoutEffect(() => {
+     const cv = ref.current; if (!cv || !READY) return;
+     const ctx = cv.getContext('2d')!;
+     const [cx, cy, s] = D.cam[Math.min(f, D.cam.length - 1)];
+-    ctx.setTransform(1, 0, 0, 1, 0, 0);
+-    const g = ctx.createRadialGradient(W / 2, H * 0.45, 100, W / 2, H / 2, 1250);
+-    g.addColorStop(0, '#2a8fd0'); g.addColorStop(0.6, '#1a6aa8'); g.addColorStop(1, '#0d3f73');
+-    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+-    ctx.setTransform(s, 0, 0, s, W / 2 - cx * s, H / 2 - cy * s);
+-    ctx.strokeStyle = 'rgba(255,255,255,0.07)'; ctx.lineWidth = 1.2 / s;
+-    for (let x = 0; x <= 5500; x += 228) { ctx.beginPath(); ctx.moveTo(x, -50); ctx.lineTo(x, 2700); ctx.stroke(); }
+-    for (let y = 0; y <= 2700; y += 223) { ctx.beginPath(); ctx.moveTo(-50, y); ctx.lineTo(5520, y); ctx.stroke(); }
++    // mapa de relieve (océano turquesa, tierras verdes/desierto) en lugar del degradado + cuadrícula
++    drawRelief(ctx, cx, cy, s, W, H);
+     const i = idxAt(t);
+     const decided: Record<string, string> = {};
+     for (const c of C) if (t >= c.td) decided[c.c] = c.st;
+     const cur = i >= 0 ? C[i] : null;
+     const prev = i > 0 ? C[i - 1] : null;
+-    ctx.save(); ctx.translate(2 / s, 4 / s); ctx.fillStyle = 'rgba(0,20,50,0.35)';
+-    for (const k in PATHS) ctx.fill(PATHS[k]);
+-    ctx.restore();
+-    for (const k in PATHS) {
+-      const st = decided[k];
+-      ctx.fillStyle = st ? COL[st] : k[0] === '_' ? '#c9ced6' : '#e6e9ee';
+-      ctx.fill(PATHS[k]);
+-    }
+-    ctx.lineWidth = Math.max(0.35, 1.1 / s); ctx.strokeStyle = 'rgba(40,55,80,0.55)'; ctx.lineJoin = 'round';
++    // países sin decidir: se ve el relieve; decididos: color de su categoría translúcido encima
++    ctx.globalAlpha = FILL_A;
++    for (const k in PATHS) { const st = decided[k]; if (!st) continue; ctx.fillStyle = COL[st]; ctx.fill(PATHS[k]); }
++    ctx.globalAlpha = 1;
++    ctx.lineWidth = Math.max(0.35, 1.1 / s); ctx.strokeStyle = 'rgba(20,38,32,0.6)'; ctx.lineJoin = 'round';
+     for (const k in PATHS) ctx.stroke(PATHS[k]);
+     const flagOn = (c: any, a: number, scl: number) => {
+       const p = PATHM[c.c]; if (!p) return;
+@@ -132,7 +130,9 @@ const MapCanvas: React.FC<{t: number; f: number}> = ({t, f}) => {
+       const p = PATHM[c.c]; if (!p || k <= 0) return;
+       const [x0, y0, x1, y1] = G[c.c].bm;
+       const R = Math.hypot(Math.max(c.ax - x0, x1 - c.ax), Math.max(c.ay - y0, y1 - c.ay)) * easeOut(k) * 1.05;
+-      ctx.save(); ctx.clip(p); ctx.beginPath(); ctx.arc(c.ax, c.ay, Math.max(0.01, R), 0, Math.PI * 2); ctx.fillStyle = COL[c.st]; ctx.fill(); ctx.restore();
++      // el círculo destapa el relieve y lo tiñe con el color de la categoría (queda igual que un país ya decidido)
++      ctx.save(); ctx.clip(p); ctx.beginPath(); ctx.arc(c.ax, c.ay, Math.max(0.01, R), 0, Math.PI * 2); ctx.clip();
++      drawReliefWorld(ctx, cx, cy, s, W, H); ctx.globalAlpha = FILL_A; ctx.fillStyle = COL[c.st]; ctx.fill(p); ctx.globalAlpha = 1; ctx.restore();
+       ctx.lineWidth = 2 / s; ctx.strokeStyle = COLD[c.st]; ctx.globalAlpha = clamp(k * 1.5); ctx.stroke(p); ctx.globalAlpha = 1;
+     };
+     if (prev && !prev.pin && t < prev.t1 + 0.5) { flagOn(prev, 1, 1); recolor(prev, lerp(t, prev.t1, prev.t1 + 0.45)); }
+@@ -181,7 +181,8 @@ const MapCanvas: React.FC<{t: number; f: number}> = ({t, f}) => {
+       ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 1);
+       ctx.restore();
+     }
+-  }, [f, t]);
++    afterDraw();
++  }, [f, t, rv]);
+   return <canvas ref={ref} width={W} height={H} style={{position: 'absolute', inset: 0}} />;
+ };
+ 
+@@ -412,14 +413,12 @@ export const NumMap: React.FC<{v: string}> = ({v}) => {
+ // ================= MINIATURAS (2560x1440) =================
+ const TW = 2560, TH = 1440;
+ function drawWorld(ctx: CanvasRenderingContext2D, cx: number, cy: number, s: number, blur: number, dim: number) {
+-  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+-  const g = ctx.createRadialGradient(TW / 2, TH * 0.45, 200, TW / 2, TH / 2, 1700);
+-  g.addColorStop(0, '#2a8fd0'); g.addColorStop(1, '#0b3566'); ctx.fillStyle = g; ctx.fillRect(0, 0, TW, TH);
++  ctx.save();
+   if (blur) ctx.filter = `blur(${blur}px)`;
+-  ctx.setTransform(s, 0, 0, s, TW / 2 - cx * s, TH / 2 - cy * s);
++  drawRelief(ctx, cx, cy, s, TW, TH);
+   const ST: Record<string, string> = {}; for (const c of C) ST[c.c] = c.st;
+-  for (const k in PATHS) { const st = ST[k]; ctx.fillStyle = st ? COL[st] : k[0] === '_' ? '#b9c0ca' : '#dfe3e9'; ctx.fill(PATHS[k]); }
+-  ctx.lineWidth = 1.4 / s; ctx.strokeStyle = 'rgba(30,45,70,0.6)'; for (const k in PATHS) ctx.stroke(PATHS[k]);
++  ctx.globalAlpha = FILL_A; for (const k in PATHS) { const st = ST[k]; if (!st) continue; ctx.fillStyle = COL[st]; ctx.fill(PATHS[k]); } ctx.globalAlpha = 1;
++  ctx.lineWidth = 1.4 / s; ctx.strokeStyle = 'rgba(20,38,32,0.6)'; for (const k in PATHS) ctx.stroke(PATHS[k]);
+   ctx.restore();
+   if (dim) { ctx.fillStyle = `rgba(6,18,45,${dim})`; ctx.fillRect(0, 0, TW, TH); }
+ }
+@@ -528,6 +527,7 @@ export const NumThumb: React.FC<{v: string; n: number}> = ({v, n}) => {
+   use(v);
+   const ref = useRef<HTMLCanvasElement>(null);
+   const [, force] = useState(0);
++  const [rv, afterDraw] = useReliefTiles();
+   useLayoutEffect(() => { if (!READY) { const id = setInterval(() => { if (READY) { force((x) => x + 1); clearInterval(id); } }, 50); return () => clearInterval(id); } }, []);
+   useLayoutEffect(() => {
+     const cv = ref.current; if (!cv || !READY) return; const ctx = cv.getContext('2d')!;
+@@ -559,7 +559,8 @@ export const NumThumb: React.FC<{v: string; n: number}> = ({v, n}) => {
+         for (let i = 0; i < 26; i++) { ctx.fillStyle = `rgba(255,255,255,${i % 2 ? 0.06 : 0})`; ctx.beginPath(); const a = (i / 26) * Math.PI * 2; ctx.moveTo(TW / 2, TH / 2); ctx.arc(TW / 2, TH / 2, 2400, a, a + Math.PI / 26); ctx.fill(); }
+         drawBall(ctx, 'LU', 660, 720, 300, 'happy', '#fff'); drawBall(ctx, 'VE', 1900, 720, 300, 'sad', '#fff'); }
+     }
+-  }, [v, n, READY]);
++    afterDraw();
++  }, [v, n, READY, rv]);
+   return (
+     <AbsoluteFill style={{background: '#0d3f73', overflow: 'hidden'}}>
+       <canvas ref={ref} width={TW} height={TH} style={{position: 'absolute', inset: 0}} />
+diff --git a/src/num/Relief.ts b/src/num/Relief.ts
+new file mode 100644
+index 0000000..d7682e8
+--- /dev/null
++++ b/src/num/Relief.ts
+@@ -0,0 +1,82 @@
++// Fondo de relieve (océano turquesa + tierras verdes/desierto) en la MISMA proyección que geo.json
++// (Natural Earth I: x = X*1000+2736, y = -Y*1000+1340). Se genera con make_ne1_tiles.py.
++//   public/relief/world.jpg  -> nivel 0, 1 px por unidad (mundo entero, siempre cargado)
++//   public/relief/1/x_y.jpg  -> nivel 1, 2 px por unidad, teselas de 1024
++//   public/relief/2/x_y.jpg  -> nivel 2, 4 px por unidad, teselas de 1024 (zoom fuerte)
++// Las teselas se cargan bajo demanda: drawRelief dibuja lo que ya hay y apunta lo que falta en MISSING;
++// el componente llama a loadMissing() justo después de dibujar (con delayRender) y vuelve a pintar.
++import {staticFile} from 'remotion';
++
++export const RX0 = -420, RY0 = -300, RX1 = 5892, RY1 = 2980, RTILE = 1024;
++const PPU = [1, 2, 4];
++export const RBG = '#0060aa';
++export const FILL_A = 0.72; // opacidad del color de categoría sobre el relieve
++
++let WORLD: HTMLImageElement | null = null;
++const CACHE = new Map<string, HTMLImageElement>();
++const LOADING = new Map<string, Promise<void>>();
++const MISSING = new Set<string>();
++const MAXC = 90;
++
++function loadImg(key: string, src: string): Promise<void> {
++  if (CACHE.has(key)) return Promise.resolve();
++  if (LOADING.has(key)) return LOADING.get(key)!;
++  const p = new Promise<void>((res) => {
++    const im = new Image();
++    im.onload = () => {
++      im.decode().catch(() => null).then(() => {
++        CACHE.set(key, im); LOADING.delete(key);
++        if (CACHE.size > MAXC) { const k0 = CACHE.keys().next().value; if (k0) CACHE.delete(k0); }
++        res();
++      });
++    };
++    im.onerror = () => { LOADING.delete(key); res(); };
++    im.src = staticFile(`relief/${key}.jpg`);
++  });
++  LOADING.set(key, p);
++  return p;
++}
++
++export function loadReliefBase(): Promise<void> {
++  return new Promise((res) => {
++    const im = new Image();
++    im.onload = () => { im.decode().catch(() => null).then(() => { WORLD = im; res(); }); };
++    im.onerror = () => res();
++    im.src = staticFile('relief/world.jpg');
++  });
++}
++
++export const reliefLevel = (s: number) => (s < 1.05 ? 0 : s < 2.1 ? 1 : 2);
++
++// Pinta el relieve con la transformación de MUNDO ya puesta en ctx (escala s, centro cx,cy, lienzo w x h).
++export function drawReliefWorld(ctx: CanvasRenderingContext2D, cx: number, cy: number, s: number, w: number, h: number) {
++  ctx.imageSmoothingEnabled = true; (ctx as any).imageSmoothingQuality = 'high';
++  if (WORLD) ctx.drawImage(WORLD, RX0, RY0, RX1 - RX0, RY1 - RY0);
++  const L = reliefLevel(s); if (L === 0) return;
++  const ppu = PPU[L], span = RTILE / ppu;
++  const nx = Math.ceil(((RX1 - RX0) * ppu) / RTILE), ny = Math.ceil(((RY1 - RY0) * ppu) / RTILE);
++  const vx0 = cx - w / 2 / s, vx1 = cx + w / 2 / s, vy0 = cy - h / 2 / s, vy1 = cy + h / 2 / s;
++  const tx0 = Math.max(0, Math.floor((vx0 - RX0) / span)), tx1 = Math.min(nx - 1, Math.floor((vx1 - RX0) / span));
++  const ty0 = Math.max(0, Math.floor((vy0 - RY0) / span)), ty1 = Math.min(ny - 1, Math.floor((vy1 - RY0) / span));
++  for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
++    const key = `${L}/${tx}_${ty}`; const im = CACHE.get(key);
++    if (!im) { MISSING.add(key); continue; }
++    // +0.5 px de solape para que no se vean juntas entre teselas
++    const ov = 0.5 / s;
++    ctx.drawImage(im, RX0 + tx * span, RY0 + ty * span, (im.naturalWidth / ppu) + ov, (im.naturalHeight / ppu) + ov);
++  }
++}
++
++// Fondo completo: color de fondo + relieve. Deja la transformación de mundo puesta.
++export function drawRelief(ctx: CanvasRenderingContext2D, cx: number, cy: number, s: number, w: number, h: number) {
++  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = RBG; ctx.fillRect(0, 0, w, h);
++  ctx.setTransform(s, 0, 0, s, w / 2 - cx * s, h / 2 - cy * s);
++  drawReliefWorld(ctx, cx, cy, s, w, h);
++}
++
++// Carga las teselas que faltaron en el último dibujo. Devuelve null si no faltaba ninguna.
++export function loadMissing(): Promise<void> | null {
++  if (!MISSING.size) return null;
++  const keys = [...MISSING]; MISSING.clear();
++  return Promise.all(keys.map((k) => loadImg(k, k))).then(() => undefined);
++}
