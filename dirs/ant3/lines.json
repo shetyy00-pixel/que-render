@@ -1,0 +1,639 @@
+[
+ {
+  "n": 1,
+  "id": "I1",
+  "sp": "N",
+  "text": "Catorce millones de kilómetros cuadrados de hielo, más que Europa entera... y siete países dicen que es suya.",
+  "say": "Catorce millones de kilómetros cuadrados de hielo, más que Europa entera... y siete países dicen que es suya."
+ },
+ {
+  "n": 2,
+  "id": "I2",
+  "sp": "N",
+  "text": "Y no se ponen de acuerdo: tres de ellos reclaman exactamente el mismo trozo.",
+  "say": "Y no se ponen de acuerdo: tres de ellos reclaman exactamente el mismo trozo."
+ },
+ {
+  "n": 3,
+  "id": "I3",
+  "sp": "N",
+  "text": "Hoy lo arreglamos a lo grande: seis duelos, seis pruebas. Y el que gana... se come el trozo del que pierde.",
+  "say": "Hoy lo arreglamos a lo grande: seis duelos, seis pruebas. Y el que gana... se come el trozo del que pierde."
+ },
+ {
+  "n": 4,
+  "id": "I4",
+  "sp": "N",
+  "text": "Pero primero, los aspirantes.",
+  "say": "Pero primero, los aspirantes."
+ },
+ {
+  "n": 5,
+  "id": "P_GBR",
+  "sp": "N",
+  "text": "Reino Unido. Pide la Península y todo lo que hay detrás.",
+  "say": "Reino Unido. Pide la Península y todo lo que hay detrás."
+ },
+ {
+  "n": 6,
+  "id": "c_GBR1",
+  "sp": "GBR",
+  "text": "Lo reclamé yo primero, darling. Que conste.",
+  "say": "Lo reclamé yo primero, darling. Que conste."
+ },
+ {
+  "n": 7,
+  "id": "P_ARG",
+  "sp": "N",
+  "text": "Argentina. Casi el mismo trozo.",
+  "say": "Argentina. Casi el mismo trozo."
+ },
+ {
+  "n": 8,
+  "id": "c_ARG1",
+  "sp": "ARG",
+  "text": "¡Che, que está acá al lado! ¡Es nuestra!",
+  "say": "¡Che, que está acá al lado! ¡Es nuestra!"
+ },
+ {
+  "n": 9,
+  "id": "P_CHL",
+  "sp": "N",
+  "text": "Y Chile. Otra vez el mismo trozo.",
+  "say": "Y Chile. Otra vez el mismo trozo."
+ },
+ {
+  "n": 10,
+  "id": "c_CHL1",
+  "sp": "CHL",
+  "text": "Oye, ¿y por qué tu trozo se mete en el mío, po?",
+  "say": "Oye, ¿y por qué tu trozo se mete en el mío, po?"
+ },
+ {
+  "n": 11,
+  "id": "P_NOR",
+  "sp": "N",
+  "text": "Noruega. Una franja enorme... sin final por el sur.",
+  "say": "Noruega. Una franja enorme... sin final por el sur."
+ },
+ {
+  "n": 12,
+  "id": "c_NOR1",
+  "sp": "NOR",
+  "text": "Hasta donde haga falta.",
+  "say": "Hasta donde haga falta."
+ },
+ {
+  "n": 13,
+  "id": "P_AUS",
+  "sp": "N",
+  "text": "Australia. La más ambiciosa: el cuarenta y dos por ciento del continente.",
+  "say": "Australia. La más ambiciosa: el cuarenta y dos por ciento del continente."
+ },
+ {
+  "n": 14,
+  "id": "c_AUS1",
+  "sp": "AUS",
+  "text": "¿Qué pasa, mate? Hay sitio de sobra.",
+  "say": "¿Qué pasa, mate? Hay sitio de sobra."
+ },
+ {
+  "n": 15,
+  "id": "P_NZL",
+  "sp": "N",
+  "text": "Nueva Zelanda. El mar de Ross.",
+  "say": "Nueva Zelanda. El mar de Ross."
+ },
+ {
+  "n": 16,
+  "id": "c_NZL1",
+  "sp": "NZL",
+  "text": "Yo con mi trocito estoy contento, bro.",
+  "say": "Yo con mi trocito estoy contento, bro."
+ },
+ {
+  "n": 17,
+  "id": "P_FRA",
+  "sp": "N",
+  "text": "Y Francia. Una porción finísima, la más pequeña de todas.",
+  "say": "Y Francia. Una porción finísima, la más pequeña de todas."
+ },
+ {
+  "n": 18,
+  "id": "c_FRA1",
+  "sp": "FRA",
+  "text": "Pequeño... pero muy elegante.",
+  "say": "Pequeño... pero muy elegante."
+ },
+ {
+  "n": 19,
+  "id": "P_MBL",
+  "sp": "N",
+  "text": "Y un trozo gigante que nadie ha pedido: la Tierra de Marie Byrd. La mayor tierra sin dueño del planeta.",
+  "say": "Y un trozo gigante que nadie ha pedido: la Tierra de Marie Byrd. La mayor tierra sin dueño del planeta."
+ },
+ {
+  "n": 20,
+  "id": "R1",
+  "sp": "N",
+  "text": "Las reglas: uno contra uno, y el ganador espera al siguiente. ¡Vamos allá!",
+  "say": "Las reglas: uno contra uno, y el ganador espera al siguiente. ¡Vamos allá!"
+ },
+ {
+  "n": 21,
+  "id": "D1",
+  "sp": "N",
+  "text": "Primer duelo: Francia contra Nueva Zelanda. La prueba: una carrera en trineo por la historia. Quien llega antes a cada fecha, avanza.",
+  "say": "Primer duelo: Francia contra Nueva Zelanda. La prueba: una carrera en trineo por la historia. Quien llega antes a cada fecha, avanza."
+ },
+ {
+  "n": 22,
+  "id": "c_FRA2",
+  "sp": "FRA",
+  "text": "Esto va a ser rápido, mon ami.",
+  "say": "Esto va a ser rápido, mon ami."
+ },
+ {
+  "n": 23,
+  "id": "c_NZL2",
+  "sp": "NZL",
+  "text": "Eso ya lo veremos, bro.",
+  "say": "Eso ya lo veremos, bro."
+ },
+ {
+  "n": 24,
+  "id": "D1a",
+  "sp": "N",
+  "text": "¡Sale Francia como un cohete! Mil ochocientos cuarenta: Dumón Durvíl llega y la bautiza Tierra Adelia, por su mujer, Adèle. Y a los pingüinos, también: pingüinos Adelia.",
+  "say": "¡Sale Francia como un cohete! Mil ochocientos cuarenta: Dumón Durvíl llega y la bautiza Tierra Adelia, por su mujer, Adèle. Y a los pingüinos, también: pingüinos Adelia."
+ },
+ {
+  "n": 25,
+  "id": "c_FRA3",
+  "sp": "FRA",
+  "text": "L'amour, mon ami.",
+  "say": "L'amour, mon ami."
+ },
+ {
+  "n": 26,
+  "id": "D1b",
+  "sp": "N",
+  "text": "Pero Nueva Zelanda aprieta: la reclama en mil novecientos veintitrés. Francia, en mil novecientos veinticuatro. ¡La adelanta por un solo año!",
+  "say": "Pero Nueva Zelanda aprieta: la reclama en mil novecientos veintitrés. Francia, en mil novecientos veinticuatro. ¡La adelanta por un solo año!"
+ },
+ {
+  "n": 27,
+  "id": "D1c",
+  "sp": "N",
+  "text": "Y el remate: en mil novecientos cincuenta y ocho, Edmund Jílari, el del Everest, llega al Polo Sur... ¡en tractores de granja!",
+  "say": "Y el remate: en mil novecientos cincuenta y ocho, Edmund Jílari, el del Everest, llega al Polo Sur... ¡en tractores de granja!"
+ },
+ {
+  "n": 28,
+  "id": "c_NZL3",
+  "sp": "NZL",
+  "text": "Everest y Polo Sur. ¿Quién da más, bro?",
+  "say": "Everest y Polo Sur. ¿Quién da más, bro?"
+ },
+ {
+  "n": 29,
+  "id": "D1r",
+  "sp": "N",
+  "text": "¡Nueva Zelanda cruza la meta! Y se come la Tierra Adelia, con pingüinos incluidos.",
+  "say": "¡Nueva Zelanda cruza la meta! Y se come la Tierra Adelia, con pingüinos incluidos."
+ },
+ {
+  "n": 30,
+  "id": "c_FRA4",
+  "sp": "FRA",
+  "text": "Esto es una injusticia.",
+  "say": "Esto es una injusticia."
+ },
+ {
+  "n": 31,
+  "id": "D2",
+  "sp": "N",
+  "text": "Segundo duelo: Nueva Zelanda contra Australia. Sumo encima de un témpano: cada argumento es un empujón... y el que cae al agua, pierde.",
+  "say": "Segundo duelo: Nueva Zelanda contra Australia. Sumo encima de un témpano: cada argumento es un empujón... y el que cae al agua, pierde."
+ },
+ {
+  "n": 32,
+  "id": "c_AUS2",
+  "sp": "AUS",
+  "text": "Hola, primito. Esto se acaba pronto.",
+  "say": "Hola, primito. Esto se acaba pronto."
+ },
+ {
+  "n": 33,
+  "id": "D2a",
+  "sp": "N",
+  "text": "Primer empujón: Australia reclama diez veces más que Nueva Zelanda. ¡Pum! Directo al borde.",
+  "say": "Primer empujón: Australia reclama diez veces más que Nueva Zelanda. ¡Pum! Directo al borde."
+ },
+ {
+  "n": 34,
+  "id": "D2b",
+  "sp": "N",
+  "text": "Pero Nueva Zelanda tiene un as: de Christchurch salen cada verano los aviones de Estados Unidos, Italia y Corea hacia la Antártida. ¡Contraataque!",
+  "say": "Pero Nueva Zelanda tiene un as: de Christchurch salen cada verano los aviones de Estados Unidos, Italia y Corea hacia la Antártida. ¡Contraataque!"
+ },
+ {
+  "n": 35,
+  "id": "c_NZL4",
+  "sp": "NZL",
+  "text": "Sin mí no llega nadie, bro.",
+  "say": "Sin mí no llega nadie, bro."
+ },
+ {
+  "n": 36,
+  "id": "D2c",
+  "sp": "N",
+  "text": "Y el empujón final: en mil novecientos doce, el australiano Douglas Móson pierde a sus dos compañeros. Camina solo ciento cincuenta kilómetros... y llega horas después de que zarpe su barco.",
+  "say": "Y el empujón final: en mil novecientos doce, el australiano Douglas Móson pierde a sus dos compañeros. Camina solo ciento cincuenta kilómetros... y llega horas después de que zarpe su barco."
+ },
+ {
+  "n": 37,
+  "id": "D2d",
+  "sp": "N",
+  "text": "Otro invierno entero allí. Hoy, la base Móson es la más antigua al sur del círculo polar. ¡Y Nueva Zelanda, al agua!",
+  "say": "Otro invierno entero allí. Hoy, la base Móson es la más antigua al sur del círculo polar. ¡Y Nueva Zelanda, al agua!"
+ },
+ {
+  "n": 38,
+  "id": "D2r",
+  "sp": "N",
+  "text": "Australia se come a Nueva Zelanda. Con pingüinos franceses incluidos.",
+  "say": "Australia se come a Nueva Zelanda. Con pingüinos franceses incluidos."
+ },
+ {
+  "n": 39,
+  "id": "c_NZL5",
+  "sp": "NZL",
+  "text": "Bueno... yo me vuelvo al Everest.",
+  "say": "Bueno... yo me vuelvo al Everest."
+ },
+ {
+  "n": 40,
+  "id": "D3",
+  "sp": "N",
+  "text": "Tercer duelo: Australia contra Noruega. Y la prueba no podía ser otra: una carrera al Polo Sur.",
+  "say": "Tercer duelo: Australia contra Noruega. Y la prueba no podía ser otra: una carrera al Polo Sur."
+ },
+ {
+  "n": 41,
+  "id": "c_NOR2",
+  "sp": "NOR",
+  "text": "Grande no significa fuerte.",
+  "say": "Grande no significa fuerte."
+ },
+ {
+  "n": 42,
+  "id": "D3a",
+  "sp": "N",
+  "text": "Australia sale con ventaja: reclamó en mil novecientos treinta y tres. Noruega, en el treinta y nueve... cinco días antes de que llegaran los nazis.",
+  "say": "Australia sale con ventaja: reclamó en mil novecientos treinta y tres. Noruega, en el treinta y nueve... cinco días antes de que llegaran los nazis."
+ },
+ {
+  "n": 43,
+  "id": "c_NOR3",
+  "sp": "NOR",
+  "text": "Por los pelos, pero mía.",
+  "say": "Por los pelos, pero mía."
+ },
+ {
+  "n": 44,
+  "id": "D3b",
+  "sp": "N",
+  "text": "Pero en mil ochocientos noventa y cinco, un ballenero noruego da el primer paso confirmado sobre el continente.",
+  "say": "Pero en mil ochocientos noventa y cinco, un ballenero noruego da el primer paso confirmado sobre el continente."
+ },
+ {
+  "n": 45,
+  "id": "D3c",
+  "sp": "N",
+  "text": "Y el sprint final: catorce de diciembre de mil novecientos once. Roald Ámundsen planta la bandera noruega en el Polo.",
+  "say": "Y el sprint final: catorce de diciembre de mil novecientos once. Roald Ámundsen planta la bandera noruega en el Polo."
+ },
+ {
+  "n": 46,
+  "id": "D3d",
+  "sp": "N",
+  "text": "El británico Robert Scot llega treinta y cuatro días después... y no vuelve a casa.",
+  "say": "El británico Robert Scot llega treinta y cuatro días después... y no vuelve a casa."
+ },
+ {
+  "n": 47,
+  "id": "c_GBR2",
+  "sp": "GBR",
+  "text": "No quiero hablar de ello.",
+  "say": "No quiero hablar de ello."
+ },
+ {
+  "n": 48,
+  "id": "D3r",
+  "sp": "N",
+  "text": "¡Noruega gana! Y se come el cuarenta y dos por ciento de la Antártida de un bocado.",
+  "say": "¡Noruega gana! Y se come el cuarenta y dos por ciento de la Antártida de un bocado."
+ },
+ {
+  "n": 49,
+  "id": "c_AUS3",
+  "sp": "AUS",
+  "text": "¿Qué? ¡Si yo era la más grande!",
+  "say": "¿Qué? ¡Si yo era la más grande!"
+ },
+ {
+  "n": 50,
+  "id": "D4",
+  "sp": "N",
+  "text": "Cuarto duelo, la revancha: Noruega contra Reino Unido. Una cuerda, una grieta sin fondo... y a tirar.",
+  "say": "Cuarto duelo, la revancha: Noruega contra Reino Unido. Una cuerda, una grieta sin fondo... y a tirar."
+ },
+ {
+  "n": 51,
+  "id": "c_GBR3",
+  "sp": "GBR",
+  "text": "Llevo más de cien años esperando esto.",
+  "say": "Llevo más de cien años esperando esto."
+ },
+ {
+  "n": 52,
+  "id": "D4a",
+  "sp": "N",
+  "text": "Primer tirón británico: en mil ochocientos veinte, Edward Bránsfild ve la Península desde su barco.",
+  "say": "Primer tirón británico: en mil ochocientos veinte, Edward Bránsfild ve la Península desde su barco."
+ },
+ {
+  "n": 53,
+  "id": "D4b",
+  "sp": "N",
+  "text": "Aunque tres días antes, un barco ruso ya la había visto.",
+  "say": "Aunque tres días antes, un barco ruso ya la había visto."
+ },
+ {
+  "n": 54,
+  "id": "c_RUS1",
+  "sp": "RUS",
+  "text": "¡Yo la vi primero! Pero no reclamo nada... de momento.",
+  "say": "¡Yo la vi primero! Pero no reclamo nada... de momento."
+ },
+ {
+  "n": 55,
+  "id": "D4c",
+  "sp": "N",
+  "text": "Rusia no juega. Y Noruega tira con todo: ya tiene más de la mitad de la Antártida.",
+  "say": "Rusia no juega. Y Noruega tira con todo: ya tiene más de la mitad de la Antártida."
+ },
+ {
+  "n": 56,
+  "id": "c_NOR4",
+  "sp": "NOR",
+  "text": "Me gusta este juego.",
+  "say": "Me gusta este juego."
+ },
+ {
+  "n": 57,
+  "id": "D4d",
+  "sp": "N",
+  "text": "Pero el último tirón es británico: mil novecientos ocho, la reclamación más antigua. ¡Y Noruega, a la grieta!",
+  "say": "Pero el último tirón es británico: mil novecientos ocho, la reclamación más antigua. ¡Y Noruega, a la grieta!"
+ },
+ {
+  "n": 58,
+  "id": "D4r",
+  "sp": "N",
+  "text": "Reino Unido se lo come todo: más de tres cuartas partes de la Antártida.",
+  "say": "Reino Unido se lo come todo: más de tres cuartas partes de la Antártida."
+ },
+ {
+  "n": 59,
+  "id": "c_GBR4",
+  "sp": "GBR",
+  "text": "Revancha servida. With milk, please.",
+  "say": "Revancha servida. With milk, please."
+ },
+ {
+  "n": 60,
+  "id": "D5",
+  "sp": "N",
+  "text": "Quinto duelo: Reino Unido contra Chile. Una carrera de barcos por el paso de Drake, el mar más bravo del mundo.",
+  "say": "Quinto duelo: Reino Unido contra Chile. Una carrera de barcos por el paso de Drake, el mar más bravo del mundo."
+ },
+ {
+  "n": 61,
+  "id": "c_CHL2",
+  "sp": "CHL",
+  "text": "Grande eres, pero estás lejísimos, po.",
+  "say": "Grande eres, pero estás lejísimos, po."
+ },
+ {
+  "n": 62,
+  "id": "D5a",
+  "sp": "N",
+  "text": "Reino Unido sale a trece mil kilómetros. Chile, a ochocientos. ¡Ventaja chilena!",
+  "say": "Reino Unido sale a trece mil kilómetros. Chile, a ochocientos. ¡Ventaja chilena!"
+ },
+ {
+  "n": 63,
+  "id": "D5b",
+  "sp": "N",
+  "text": "Pero los británicos tiran de ciencia: en mil novecientos ochenta y cinco descubren el agujero de la capa de ozono. Hoy, ese agujero se está cerrando.",
+  "say": "Pero los británicos tiran de ciencia: en mil novecientos ochenta y cinco descubren el agujero de la capa de ozono. Hoy, ese agujero se está cerrando."
+ },
+ {
+  "n": 64,
+  "id": "c_GBR5",
+  "sp": "GBR",
+  "text": "Ciencia británica. De nada.",
+  "say": "Ciencia británica. De nada."
+ },
+ {
+  "n": 65,
+  "id": "D5c",
+  "sp": "N",
+  "text": "Y el golpe final: en mil novecientos dieciséis, el barco de Érnest Sháckleton se hunde en el hielo. Veintidós hombres esperan rescate. Los británicos fallan tres veces...",
+  "say": "Y el golpe final: en mil novecientos dieciséis, el barco de Érnest Sháckleton se hunde en el hielo. Veintidós hombres esperan rescate. Los británicos fallan tres veces..."
+ },
+ {
+  "n": 66,
+  "id": "D5d",
+  "sp": "N",
+  "text": "...hasta que el pequeño Yelcho chileno, del piloto Luis Pardo, los salva a los veintidós.",
+  "say": "...hasta que el pequeño Yelcho chileno, del piloto Luis Pardo, los salva a los veintidós."
+ },
+ {
+  "n": 67,
+  "id": "c_GBR6",
+  "sp": "GBR",
+  "text": "Thank you, Chile... espera. ¿Qué?",
+  "say": "Thank you, Chile... espera. ¿Qué?"
+ },
+ {
+  "n": 68,
+  "id": "D5r",
+  "sp": "N",
+  "text": "¡Chile gana la carrera! Y se come de golpe todo lo británico.",
+  "say": "¡Chile gana la carrera! Y se come de golpe todo lo británico."
+ },
+ {
+  "n": 69,
+  "id": "c_CHL3",
+  "sp": "CHL",
+  "text": "¡Al tiro! ¡Toda la Antártida es mía!",
+  "say": "¡Al tiro! ¡Toda la Antártida es mía!"
+ },
+ {
+  "n": 70,
+  "id": "c_ARG2",
+  "sp": "ARG",
+  "text": "Toda no, che. Falto yo.",
+  "say": "Toda no, che. Falto yo."
+ },
+ {
+  "n": 71,
+  "id": "D6",
+  "sp": "N",
+  "text": "La gran final: Chile contra Argentina. Sumo en el último iceberg... que se derrite en cada asalto.",
+  "say": "La gran final: Chile contra Argentina. Sumo en el último iceberg... que se derrite en cada asalto."
+ },
+ {
+  "n": 72,
+  "id": "D6a",
+  "sp": "N",
+  "text": "Primer empujón argentino: la base Orcadas lleva abierta sin parar desde mil novecientos cuatro.",
+  "say": "Primer empujón argentino: la base Orcadas lleva abierta sin parar desde mil novecientos cuatro."
+ },
+ {
+  "n": 73,
+  "id": "c_CHL4",
+  "sp": "CHL",
+  "text": "¡Esa casa la construyeron los escoceses!",
+  "say": "¡Esa casa la construyeron los escoceses!"
+ },
+ {
+  "n": 74,
+  "id": "c_ARG3",
+  "sp": "ARG",
+  "text": "¡Y nos la dieron a nosotros, che!",
+  "say": "¡Y nos la dieron a nosotros, che!"
+ },
+ {
+  "n": 75,
+  "id": "D6b",
+  "sp": "N",
+  "text": "Chile responde: reclamó su trozo en mil novecientos cuarenta. Argentina, tres años después.",
+  "say": "Chile responde: reclamó su trozo en mil novecientos cuarenta. Argentina, tres años después."
+ },
+ {
+  "n": 76,
+  "id": "D6c",
+  "sp": "N",
+  "text": "Argentina aprieta: en la Antártida solo han nacido once personas... y ocho son argentinas.",
+  "say": "Argentina aprieta: en la Antártida solo han nacido once personas... y ocho son argentinas."
+ },
+ {
+  "n": 77,
+  "id": "c_CHL5",
+  "sp": "CHL",
+  "text": "¡Oye, que los nuestros también cuentan!",
+  "say": "¡Oye, que los nuestros también cuentan!"
+ },
+ {
+  "n": 78,
+  "id": "D6d",
+  "sp": "N",
+  "text": "Y Chile, al límite: en mil novecientos cuarenta y ocho, González Videla es el primer presidente que pisa la Antártida.",
+  "say": "Y Chile, al límite: en mil novecientos cuarenta y ocho, González Videla es el primer presidente que pisa la Antártida."
+ },
+ {
+  "n": 79,
+  "id": "c_CHL6",
+  "sp": "CHL",
+  "text": "¡Empate, po!",
+  "say": "¡Empate, po!"
+ },
+ {
+  "n": 80,
+  "id": "F1",
+  "sp": "N",
+  "text": "¡Dos a dos! Los dos al borde del hielo... y solo queda un bocado.",
+  "say": "¡Dos a dos! Los dos al borde del hielo... y solo queda un bocado."
+ },
+ {
+  "n": 81,
+  "id": "c_ARG4",
+  "sp": "ARG",
+  "text": "¡Es mía, che! ¡Dame ese trozo!",
+  "say": "¡Es mía, che! ¡Dame ese trozo!"
+ },
+ {
+  "n": 82,
+  "id": "c_CHL7",
+  "sp": "CHL",
+  "text": "¡Ni lo sueñes!",
+  "say": "¡Ni lo sueñes!"
+ },
+ {
+  "n": 83,
+  "id": "F2",
+  "sp": "N",
+  "text": "Y justo cuando abren la boca para el último mordisco... aparece alguien.",
+  "say": "Y justo cuando abren la boca para el último mordisco... aparece alguien."
+ },
+ {
+  "n": 84,
+  "id": "c_TRA",
+  "sp": "TRA",
+  "text": "Quietos. Todos.",
+  "say": "Quietos. Todos."
+ },
+ {
+  "n": 85,
+  "id": "F3",
+  "sp": "N",
+  "text": "El Tratado Antártico. Firmado en mil novecientos cincuenta y nueve, en plena Guerra Fría, por doce países. Los siete, incluidos.",
+  "say": "El Tratado Antártico. Firmado en mil novecientos cincuenta y nueve, en plena Guerra Fría, por doce países. Los siete, incluidos."
+ },
+ {
+  "n": 86,
+  "id": "F4",
+  "sp": "N",
+  "text": "Lo congela todo: nadie puede reclamar nada nuevo. Ni ejércitos, ni bombas... ni minas.",
+  "say": "Lo congela todo: nadie puede reclamar nada nuevo. Ni ejércitos, ni bombas... ni minas."
+ },
+ {
+  "n": 87,
+  "id": "c_USA1",
+  "sp": "USA",
+  "text": "Nosotros no reclamamos nada... pero tampoco reconocemos lo de nadie.",
+  "say": "Nosotros no reclamamos nada... pero tampoco reconocemos lo de nadie."
+ },
+ {
+  "n": 88,
+  "id": "c_RUS2",
+  "sp": "RUS",
+  "text": "Lo mismo digo.",
+  "say": "Lo mismo digo."
+ },
+ {
+  "n": 89,
+  "id": "F5",
+  "sp": "N",
+  "text": "Hoy lo han firmado cincuenta y ocho países. Y la Antártida no es de nadie: es de la ciencia.",
+  "say": "Hoy lo han firmado cincuenta y ocho países. Y la Antártida no es de nadie: es de la ciencia."
+ },
+ {
+  "n": 90,
+  "id": "F6",
+  "sp": "N",
+  "text": "Así que los siete se quedan congelados... con la boca abierta. Al menos, hasta dos mil cuarenta y ocho.",
+  "say": "Así que los siete se quedan congelados... con la boca abierta. Al menos, hasta dos mil cuarenta y ocho."
+ },
+ {
+  "n": 91,
+  "id": "E1",
+  "sp": "N",
+  "text": "¿Y tú? ¿A quién le darías la Antártida? Te leo en los comentarios.",
+  "say": "¿Y tú? ¿A quién le darías la Antártida? Te leo en los comentarios."
+ }
+]
