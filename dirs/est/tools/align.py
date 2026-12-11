@@ -65,7 +65,7 @@ for li, l in enumerate(lines):
     segs.append(seg); cur += len(seg) / SR
     bo = BOL.get(str(li))
     if bo:
-        fs = glob.glob(P + f'voz/bolitas/{bo[0]}*')
+        fs = glob.glob(P + f'voz/bolitas/{bo[1]}.*')
         if fs:
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', fs[0], '-ac', '1', '-ar', str(SR), '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse', '/tmp/b.wav'], check=True)
             y, _ = sf.read('/tmp/b.wav'); g = np.zeros(int(0.12 * SR)); gap2 = np.zeros(int(0.35 * SR))

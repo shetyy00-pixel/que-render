@@ -209,13 +209,17 @@ def bubble(base, words, t, anchor):
     bw = int(max(f.getlength(x) for x in lines)) + 48; bh = 50 * len(lines) + 26
     ax, ay = anchor; side = 1 if ax + 70 + bw < W - 330 else -1
     bx = ax + 70 if side > 0 else ax - 70 - bw; by = ay - bh - 60
+    below = by < 105
+    if below: by = ay + 80
     bx = min(max(20, bx), W - 320 - bw); by = max(105, by)
     d = ImageDraw.Draw(base)
     d.rounded_rectangle((bx + 4, by + 7, bx + bw + 4, by + bh + 7), 20, fill=(0, 0, 0, 70))
     tx = min(max(bx + 40, ax), bx + bw - 40)
-    d.polygon([(tx - 18, by + bh - 3), (tx + 18, by + bh - 3), (ax, ay - 18)], fill=(255, 255, 255, 255), outline=(20, 20, 24, 255))
+    ey = by + 3 if below else by + bh - 3; py = ay + 18 if below else ay - 18
+    d.polygon([(tx - 18, ey), (tx + 18, ey), (ax, py)], fill=(255, 255, 255, 255), outline=(20, 20, 24, 255))
     d.rounded_rectangle((bx, by, bx + bw, by + bh), 20, fill=(255, 255, 255, 255), outline=(20, 20, 24, 255), width=4)
-    d.polygon([(tx - 15, by + bh - 6), (tx + 15, by + bh - 6), (ax + (tx - ax) * 0.1, ay - 22)], fill=(255, 255, 255, 255))
+    ey2 = by + 6 if below else by + bh - 6; py2 = ay + 22 if below else ay - 22
+    d.polygon([(tx - 15, ey2), (tx + 15, ey2), (ax + (tx - ax) * 0.1, py2)], fill=(255, 255, 255, 255))
     n = len(shown); k = 0
     for i, ln in enumerate(lines):
         ws = ln.split(); vis = ' '.join(ws[:max(0, n - k)]); k += len(ws)
@@ -908,8 +912,8 @@ def frame(t):
         if any(x[0] == iso and on_screen(iso, cam) for x in showing): continue
         a = fio(t, tl['t0'] - 0.3, tl['t1'] + 0.3); bx, by = 250, 760
         if iso in G and on_screen(iso, cam, -80):
-            x, y = to_scr(*anchor(iso), cam)
-            if 80 < x < 1550 and 200 < y < 900: bx, by = x, y
+            x, y = to_scr(*(tuple(float(v) for v in ee.to_px(75, 60)) if iso == 'RUS' else anchor(iso)), cam)
+            if -100 < x < 2020 and -100 < y < 1180: bx, by = min(max(x, 120), 1250), min(max(y, 175 if iso == 'RUS' else 260), 860)
         R0 = int(64 * min(1.1, back((t - tl['t0'] + 0.3) / 0.4)))
         if R0 > 4:
             ball = countryball(i2(iso) if not iso.startswith('US-') else iso.lower(), R0); paste_c(base, ball, bx, by, a)
