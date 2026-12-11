@@ -1,0 +1,1 @@
+48663571830 600 - out/test.mp4 1 aertest-1210-2233 /home/claude/aer 60 aer,qt,gcd tools/render_aer.py 2

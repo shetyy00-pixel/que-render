@@ -109,7 +109,9 @@ for c in CT:
     if c['kind_'] == 'c':
         nxt = c['t1']
         # si la siguiente es su escena especial, la tarjeta sigue
-        if c['talk']: c['t1'] = max(c['t1'], c['talk']['t1'] + 0.4)
+        nx_ = [x['t0'] for x in ITEMS if x['t0'] > c['t0'] + 0.01 and x['kind_'] != 's']
+        if c['talk'] and (not nx_ or c['talk']['t0'] < nx_[0]): c['t1'] = max(c['t1'], c['talk']['t1'] + 0.4)
+        elif c['talk']: c['guest'] = True   # habla más tarde, durante otro país
     elif c['kind_'] in ('cb', 'cg'): c['t1'] = c['tsize'] + 0.3
 prev_reg = None
 for x in ITEMS:
@@ -488,12 +490,17 @@ for x in ITEMS:
             SEG.append((c['tsize'] - 0.2, 1.1, view_country(c, grown=True), 0.004))
     elif x['kind_'] == 'b':
         isos = [m['iso'] for m in x['members']]
-        n = len(isos); cols = n if n <= 5 else (n + 1) // 2; rows = (n + cols - 1) // cols
+        n = len(isos)
+        if any(G[i]['label'][0] > 0.8 * ee.W for i in isos) and any(G[i]['label'][0] < 0.2 * ee.W for i in isos):
+            isos = [i for i in isos if G[i]['label'][0] > 0.5 * ee.W]   # no cruzar la línea de cambio de fecha
+        cols = n if n <= 5 else (n + 1) // 2; rows = (n + cols - 1) // cols
         top = 1050 - rows * 176 - 16; avail = top - 110
         bs = np.array([mbox(i) for i in isos]); b = (bs[:, 0].min(), bs[:, 1].min(), bs[:, 2].max(), bs[:, 3].max())
         w = max((b[2] - b[0]) * W / 1450, (b[3] - b[1]) * W / (avail * 0.85), 900.0); s_ = w / W
         cyc = (b[1] + b[3]) / 2 - ((110 + top) / 2 - H / 2) * s_
-        SEG.append((x['t0'] - 0.6, 1.25, ((b[0] + b[2]) / 2 - 60 * s_, cyc, w), 0.003))
+        tgt = ((b[0] + b[2]) / 2 - 60 * s_, cyc, w)
+        if x['id'] == 'r_POL': tgt = view_pt(170.0, -2.0, 3000, 0, 250)
+        SEG.append((x['t0'] - 0.6, 1.25, tgt, 0.003))
     elif x['kind_'] == 'g':
         isos = [i for i in x['isos'] if i not in ('KIR', 'TUV', 'FJI', 'WSM', 'TON', 'MDV', 'SYC', 'MUS', 'COM', 'CPV', 'STP', 'BHR', 'PLW', 'MHL', 'FSM', 'NRU')] or x['isos']
         SEG.append((x['t0'] - 0.6, 1.3, view_box(isos, 1.35, up=-60, minw=1500.0 if x['id'] != 'g_OCE' else 3800.0), 0.004))
@@ -693,6 +700,14 @@ def burst_hud(t, base, cam):
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     badge(lay, t, b['t0'], b['title'])
     mem = b['members']; n = len(mem)
+    for j, c in enumerate(mem):   # países diminutos: bolita con su bandera sobre el mapa al nombrarlos
+        if t < c['tnum'] - 0.35 or not tiny(c['iso'], cam): continue
+        x, y = to_scr(*anchor(c['iso']), cam)
+        if not (40 < x < W - 40 and 120 < y < H - 60): continue
+        if y < 215 and 430 < x < 1490: continue   # no tapar la insignia de la ráfaga
+        u = back((t - c['tnum'] + 0.35) / 0.4); R0 = max(4, int(24 * min(1.15, u)))
+        ball = countryball(c['iso2'], R0); lay.alpha_composite(ball, (int(x - ball.width / 2), int(y - ball.height / 2)))
+        face(lay, x, y - R0 * 0.05, R0 * 0.36, t, look=(0.3 * math.sin(t + j), 0.1), blink_seed=j * 0.7)
     cols = n if n <= 5 else (n + 1) // 2; rows = (n + cols - 1) // cols
     cw, ch = (300, 176) if cols <= 4 else (232, 176)
     CXB = 960
@@ -822,8 +837,8 @@ def special_hud(t, base, cam):
             def q(l, ox, oy):
                 dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 460, 150, CREAM)
                 txt(dd, (ox + 230, oy + 50), 'ATLANTA', font(40), INK, 'mm'); txt(dd, (ox + 230, oy + 105), '+100 MILLONES DE PASAJEROS', font(25), KRED, 'mm')
-            scaled_layer(lay, q, (p1[0] + 40, p1[1] - 260, p1[0] + 500, p1[1] - 110), max(0.01, back((t - tk) / 0.4)))
-            arrow(dl, (p1[0] + 120, p1[1] - 110), (p1[0] + 10, p1[1] - 18), YEL, 6, 0.2, min(1, u))
+            scaled_layer(lay, q, (p1[0] + 40, p1[1] + 100, p1[0] + 500, p1[1] + 250), max(0.01, back((t - tk) / 0.4)))
+            arrow(dl, (p1[0] + 120, p1[1] + 100), (p1[0] + 10, p1[1] + 18), YEL, 6, 0.2, min(1, u))
             for k_ in range(3):
                 ph = (t * 0.35 + k_ / 3) % 1; ang = k_ * 2.1 + t * 0.2
                 xx = p1[0] + math.cos(ang) * 260 * ph; yy = p1[1] + math.sin(ang) * 160 * ph
@@ -838,7 +853,7 @@ def special_hud(t, base, cam):
             for k_ in range(10):
                 ang = k_ * 0.63 + t * 0.6; rr_ = R0 + 40 + 25 * math.sin(t * 3 + k_)
                 plane(dl, bx + math.cos(ang) * rr_, by + math.sin(ang) * rr_ * 0.8, 1.0, (255, 255, 255, int(230 * min(1, (u - 0.3) * 3))), ang + math.pi)
-        val = 1 + (518 - 1) * ease(u)
+        val = 518 if u >= 0.97 else 1 + (518 - 1) * ease(u)
         def pn(l, ox, oy):
             dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 700, 220, DARK, YEL, 5)
             txt(dd, (ox + 350, oy + 100), f'×{val:.0f}', font(120), YEL, 'mm', 5, (14, 18, 26))
@@ -1044,6 +1059,15 @@ def frame(t):
         base.alpha_composite(fl)
         if tk and tk['t0'] - 0.05 <= t <= min(tk['t1'] + 0.7, c['t1'] - 0.3):
             bubble(base, bubble_words(tk['id']), t, (hx + 40, hy - 30))
+        for g in CT:   # país invitado: habla durante el turno de otro (ARG en Chile)
+            gk = g.get('talk') if g.get('guest') else None
+            if not gk or not (gk['t0'] - 0.3 <= t <= gk['t1'] + 0.7): continue
+            gx, gy = to_scr(*anchor(g['iso']), cam); gy += 70; ug = back((t - gk['t0'] + 0.3) / 0.4) * (1 - ease((t - gk['t1'] - 0.4) / 0.3))
+            if ug <= 0.01: continue
+            gl = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+            face(gl, gx, gy, 34 * ug, t, talk=(min(1.0, vox_env(t) * 9) if gk['t0'] <= t <= gk['t1'] else 0), look=(-0.4, -0.1), blink_seed=g['idx'] * 1.3, mood='sad')
+            base.alpha_composite(gl)
+            if gk['t0'] - 0.05 <= t <= gk['t1'] + 0.7: bubble(base, bubble_words(gk['id']), t, (gx + 40, gy - 30))
         # ×N sobre el país
         if t >= c['tsize']:
             u = back((t - c['tsize'] - 0.25) / 0.35)

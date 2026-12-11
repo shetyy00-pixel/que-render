@@ -1,3 +1,4 @@
+import os
 """Alinea el guion con la voz de Cartesia (transcripción Parakeet) y corta cada frase en su silencio.
 Genera out/voice.wav, out/timeline.json y out/vox_env.npy.   python3 align_aer.py voz/narrador.wav out/asr_narr.json"""
 import sys, json, re, difflib, unicodedata, subprocess, os
@@ -103,13 +104,35 @@ def pause_after(i):
     if b['kind'] == 'e': return 0.38
     ra = REG.get(a['id']); rb = REG.get(b['id'])
     return 1.2 if (rb and ra and rb != ra) else 0.8
+TALK = {'c_GBR': 'n_GBR', 'c_USA': 's_USA', 'c_MEX': 'n_MEX', 'c_BRA': 'n_BRA', 'c_ARG': 'n_CHL'}
+TALK_TXT = {'c_GBR': '¿Una pista en la playa? Muy británico: antes de despegar, miramos la marea.',
+            'c_USA': '¿Uno de cada tres? Easy. Aquí tenemos aeropuerto hasta para ir a por pan.',
+            'c_MEX': '¡Más que Canadá, güey! ¡Órale!',
+            'c_BRA': '¡Oi! En la selva, la avioneta es el autobús.',
+            'c_ARG': '¿Que yo encojo y Chile crece? ¡Che, esto es una injusticia!'}
+def load_talk(path, ref):
+    import subprocess
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.float32).astype(np.float64)
+    nz = np.where(np.abs(x) > 10 ** (-45 / 20))[0]
+    if len(nz): x = x[max(0, nz[0] - int(0.03 * SR)): nz[-1] + int(0.08 * SR)]
+    rms = lambda v: np.sqrt(np.mean(v[np.abs(v) > 0.01] ** 2)) if np.any(np.abs(v) > 0.01) else 1e-3
+    return x * (rms(ref) / rms(x))
 if __name__ == '__main__':
     SEG = cut_lines(sys.argv[1], sys.argv[2], LINES, 'narr')
     t = 0.0; chunks = []; out = []
     for i, l in enumerate(LINES):
         seg, ws = SEG[l['id']]; d = len(seg) / SR
         out.append(dict(id=l['id'], t0=round(t, 3), t1=round(t + d, 3), words=[dict(w=x['w'], s=round(t + x['s'], 3), e=round(t + x['e'], 3)) for x in ws]))
-        p = pause_after(i); chunks.append(seg); chunks.append(np.zeros(int(p * SR))); t += d + p
+        p = pause_after(i); chunks.append(seg)
+        for cid in [k for k, v in TALK.items() if v == l['id'] and os.path.exists(P + 'voz/%s.wav' % k)]:
+            cs = load_talk(P + 'voz/%s.wav' % cid, seg); t += d + 0.18; chunks.append(np.zeros(int(0.18 * SR))); d = len(cs) / SR
+            txt = TALK_TXT[cid].split(); tot = sum(len(w) + 1 for w in txt); acc = 0.0; ws = []
+            for w in txt:
+                s0 = acc / tot * d * 0.94 + 0.05; acc += len(w) + 1; ws.append(dict(w=w, s=round(t + s0, 3), e=round(t + acc / tot * d * 0.94, 3)))
+            out.append(dict(id=cid, t0=round(t, 3), t1=round(t + d, 3), words=ws)); chunks.append(cs)
+            print('bolita', cid, '%.2f s' % d)
+        chunks.append(np.zeros(int(p * SR))); t += d + p
     voice = np.concatenate(chunks); voice = voice / max(1e-6, np.abs(voice).max()) * 0.95
     sf.write(P + 'out/voice.wav', voice, SR, subtype='PCM_16')
     hop = SR // 100; env = np.sqrt(np.convolve(voice ** 2, np.ones(hop) / hop, 'same')[::hop])

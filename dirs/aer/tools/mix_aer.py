@@ -1,6 +1,6 @@
 """Mezcla: voz + música (Kevin MacLeod, CC BY, la misma base del vídeo de KFC) + pops en cada dato y silbidos en los cambios de región.
 Salida out/audio.wav a -14 LUFS."""
-import subprocess, json, sys, numpy as np, soundfile as sf
+import re, subprocess, json, sys, numpy as np, soundfile as sf
 sys.argv = ['x']; sys.path.insert(0, '/home/claude/aer/tools')
 P = '/home/claude/aer/'; SR = 48000
 v, sr = sf.read(P + 'out/voice.wav')
@@ -36,6 +36,15 @@ y = v + m + s; y = y / np.abs(y).max() * 0.95
 sf.write(P + 'out/audio_raw.wav', y, SR)
 o = subprocess.run(['ffmpeg', '-hide_banner', '-i', P + 'out/audio_raw.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
 js = json.loads(o[o.rindex('{'):o.rindex('}') + 1])
-af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true")
+def chain(g): return f'acompressor=threshold=-20dB:ratio=2.5:attack=6:release=120,volume={g:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=false'
+def meas(g):
+    o = subprocess.run(['ffmpeg', '-hide_banner', '-i', P + 'out/audio_raw.wav', '-af', chain(g) + ',ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', o)[-1])
+g = -14.0 - float(js['input_i'])
+for _ in range(5):
+    i_ = meas(g); print('loud', round(g, 2), i_)
+    if abs(i_ + 14) < 0.25: break
+    g += (-14 - i_) * 1.15
+af = chain(g)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', P + 'out/audio_raw.wav', '-af', af, '-ar', '48000', '-ac', '2', P + 'out/audio.wav'], check=True)
 print('ok', round(N / SR, 2), len(ev))
