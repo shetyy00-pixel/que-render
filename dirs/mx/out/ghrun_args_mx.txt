@@ -1,0 +1,1 @@
+48893210801 31200 out/audio.wav out/Cuantos_paises_caben_dentro_de_Mexico.mp4 20 mx-1211-2254 /home/claude/mx 60 mx,qt tools/render_mx.py 2
