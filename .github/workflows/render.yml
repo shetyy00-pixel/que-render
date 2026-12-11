@@ -41,7 +41,9 @@ jobs:
       - id: k
         name: Clave de la caché del mapa (cambia si cambia la proyección)
         run: |
-          if [ -f dirs/qt/tools/ee.py ] && grep -q '^FLAT' dirs/qt/tools/ee.py; then
+          if [ -f dirs/qt/tools/build_map_relief.py ]; then
+            echo "key=qtmap-relief-$(cat dirs/qt/tools/ee.py dirs/qt/tools/build_map_relief.py | sha1sum | cut -c1-12)" >> "$GITHUB_OUTPUT"
+          elif [ -f dirs/qt/tools/ee.py ] && grep -q '^FLAT' dirs/qt/tools/ee.py; then
             echo "key=qtmap-$(cat dirs/qt/tools/ee.py dirs/qt/tools/build_map.py | sha1sum | cut -c1-12)" >> "$GITHUB_OUTPUT"
           else echo "key=qtmap-v1" >> "$GITHUB_OUTPUT"; fi
       - id: c
@@ -54,8 +56,14 @@ jobs:
           find dirs -name '*.part-000' | while read p; do b=${p%.part-000}; cat "$b".part-* > "$b"; rm "$b".part-*; done
           sudo mkdir -p /home/claude && sudo chown $USER /home/claude
           mkdir -p /home/claude/qt/data && cp -r dirs/qt/tools /home/claude/qt/ && ln -s $PWD/dirs/gcd /home/claude/gcd
-          curl -sL -o /home/claude/qt/data/ne1.tif https://raw.githubusercontent.com/nvkelso/natural-earth-raster/master/10m_rasters/NE1_HR_LC_SR_W/NE1_HR_LC_SR_W.tif
-          python3 /home/claude/qt/tools/build_map.py
+          if [ -f /home/claude/qt/tools/build_map_relief.py ]; then
+            pip install -q pillow
+            curl -sL -o /tmp/hyp.zip https://naciscdn.org/naturalearth/10m/raster/HYP_HR_SR_OB_DR.zip && unzip -q -o /tmp/hyp.zip -d /tmp/hyp && rm /tmp/hyp.zip
+            python3 /home/claude/qt/tools/build_map_relief.py /tmp/hyp/HYP_HR_SR_OB_DR.tif
+          else
+            curl -sL -o /home/claude/qt/data/ne1.tif https://raw.githubusercontent.com/nvkelso/natural-earth-raster/master/10m_rasters/NE1_HR_LC_SR_W/NE1_HR_LC_SR_W.tif
+            python3 /home/claude/qt/tools/build_map.py
+          fi
           mkdir -p qtmap && mv /home/claude/qt/data/map*.npy qtmap/ && ls -la qtmap
       - if: steps.c.outputs.cache-hit != 'true' && hashFiles('qtmap/map.npy') != ''
         uses: actions/cache/save@v4

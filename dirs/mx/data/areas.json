@@ -1,0 +1,1184 @@
+{
+"MEX": {
+"es": "México",
+"en": "Mexico",
+"km2": 1964375,
+"reg": "NORTEAMÉRICA Y CENTROAMÉRICA"
+},
+"USA": {
+"es": "Estados Unidos",
+"en": "United States",
+"km2": 9833517,
+"reg": "NORTEAMÉRICA Y CENTROAMÉRICA"
+},
+"CAN": {
+"es": "Canadá",
+"en": "Canada",
+"km2": 9984670,
+"reg": "NORTEAMÉRICA Y CENTROAMÉRICA"
+},
+"GTM": {
+"es": "Guatemala",
+"en": "Guatemala",
+"km2": 108889,
+"reg": "NORTEAMÉRICA Y CENTROAMÉRICA"
+},
+"BLZ": {
+"es": "Belice",
+"en": "Belize",
+"km2": 22965,
+"reg": "NORTEAMÉRICA Y CENTROAMÉRICA"
+},
+"SLV": {
+"es": "El Salvador",
+"en": "El Salvador",
+"km2": 21041,
+"reg": "NORTEAMÉRICA Y CENTROAMÉRICA"
+},
+"HND": {
+"es": "Honduras",
+"en": "Honduras",
+"km2": 112492,
+"reg": "NORTEAMÉRICA Y CENTROAMÉRICA"
+},
+"NIC": {
+"es": "Nicaragua",
+"en": "Nicaragua",
+"km2": 130373,
+"reg": "NORTEAMÉRICA Y CENTROAMÉRICA"
+},
+"CRI": {
+"es": "Costa Rica",
+"en": "Costa Rica",
+"km2": 51180,
+"reg": "NORTEAMÉRICA Y CENTROAMÉRICA"
+},
+"PAN": {
+"es": "Panamá",
+"en": "Panama",
+"km2": 75320,
+"reg": "NORTEAMÉRICA Y CENTROAMÉRICA"
+},
+"CUB": {
+"es": "Cuba",
+"en": "Cuba",
+"km2": 109884,
+"reg": "EL CARIBE"
+},
+"JAM": {
+"es": "Jamaica",
+"en": "Jamaica",
+"km2": 10991,
+"reg": "EL CARIBE"
+},
+"HTI": {
+"es": "Haití",
+"en": "Haiti",
+"km2": 27750,
+"reg": "EL CARIBE"
+},
+"DOM": {
+"es": "República Dominicana",
+"en": "Dominican Republic",
+"km2": 48670,
+"reg": "EL CARIBE"
+},
+"BHS": {
+"es": "Bahamas",
+"en": "Bahamas",
+"km2": 13880,
+"reg": "EL CARIBE"
+},
+"KNA": {
+"es": "San Cristóbal y Nieves",
+"en": "Saint Kitts and Nevis",
+"km2": 261,
+"reg": "EL CARIBE"
+},
+"ATG": {
+"es": "Antigua y Barbuda",
+"en": "Antigua and Barbuda",
+"km2": 442,
+"reg": "EL CARIBE"
+},
+"DMA": {
+"es": "Dominica",
+"en": "Dominica",
+"km2": 750,
+"reg": "EL CARIBE"
+},
+"LCA": {
+"es": "Santa Lucía",
+"en": "Saint Lucia",
+"km2": 616,
+"reg": "EL CARIBE"
+},
+"VCT": {
+"es": "San Vicente y las Granadinas",
+"en": "Saint Vincent and the Grenadines",
+"km2": 389,
+"reg": "EL CARIBE"
+},
+"BRB": {
+"es": "Barbados",
+"en": "Barbados",
+"km2": 431,
+"reg": "EL CARIBE"
+},
+"GRD": {
+"es": "Granada",
+"en": "Grenada",
+"km2": 345,
+"reg": "EL CARIBE"
+},
+"TTO": {
+"es": "Trinidad y Tobago",
+"en": "Trinidad and Tobago",
+"km2": 5127,
+"reg": "EL CARIBE"
+},
+"COL": {
+"es": "Colombia",
+"en": "Colombia",
+"km2": 1138910,
+"reg": "SUDAMÉRICA"
+},
+"VEN": {
+"es": "Venezuela",
+"en": "Venezuela",
+"km2": 912050,
+"reg": "SUDAMÉRICA"
+},
+"GUY": {
+"es": "Guyana",
+"en": "Guyana",
+"km2": 214969,
+"reg": "SUDAMÉRICA"
+},
+"SUR": {
+"es": "Surinam",
+"en": "Suriname",
+"km2": 163820,
+"reg": "SUDAMÉRICA"
+},
+"ECU": {
+"es": "Ecuador",
+"en": "Ecuador",
+"km2": 283561,
+"reg": "SUDAMÉRICA"
+},
+"PER": {
+"es": "Perú",
+"en": "Peru",
+"km2": 1285216,
+"reg": "SUDAMÉRICA"
+},
+"BRA": {
+"es": "Brasil",
+"en": "Brazil",
+"km2": 8510346,
+"reg": "SUDAMÉRICA"
+},
+"BOL": {
+"es": "Bolivia",
+"en": "Bolivia",
+"km2": 1098581,
+"reg": "SUDAMÉRICA"
+},
+"PRY": {
+"es": "Paraguay",
+"en": "Paraguay",
+"km2": 406752,
+"reg": "SUDAMÉRICA"
+},
+"URY": {
+"es": "Uruguay",
+"en": "Uruguay",
+"km2": 176215,
+"reg": "SUDAMÉRICA"
+},
+"ARG": {
+"es": "Argentina",
+"en": "Argentina",
+"km2": 2780400,
+"reg": "SUDAMÉRICA"
+},
+"CHL": {
+"es": "Chile",
+"en": "Chile",
+"km2": 756102,
+"reg": "SUDAMÉRICA"
+},
+"ESP": {
+"es": "España",
+"en": "Spain",
+"km2": 505370,
+"reg": "EUROPA"
+},
+"PRT": {
+"es": "Portugal",
+"en": "Portugal",
+"km2": 92090,
+"reg": "EUROPA"
+},
+"AND": {
+"es": "Andorra",
+"en": "Andorra",
+"km2": 468,
+"reg": "EUROPA"
+},
+"FRA": {
+"es": "Francia",
+"en": "France",
+"km2": 643801,
+"reg": "EUROPA"
+},
+"MCO": {
+"es": "Mónaco",
+"en": "Monaco",
+"km2": 2,
+"reg": "EUROPA"
+},
+"GBR": {
+"es": "Reino Unido",
+"en": "United Kingdom",
+"km2": 244376,
+"reg": "EUROPA"
+},
+"IRL": {
+"es": "Irlanda",
+"en": "Ireland",
+"km2": 70273,
+"reg": "EUROPA"
+},
+"ISL": {
+"es": "Islandia",
+"en": "Iceland",
+"km2": 103000,
+"reg": "EUROPA"
+},
+"NOR": {
+"es": "Noruega",
+"en": "Norway",
+"km2": 386224,
+"reg": "EUROPA"
+},
+"SWE": {
+"es": "Suecia",
+"en": "Sweden",
+"km2": 450295,
+"reg": "EUROPA"
+},
+"FIN": {
+"es": "Finlandia",
+"en": "Finland",
+"km2": 338145,
+"reg": "EUROPA"
+},
+"DNK": {
+"es": "Dinamarca",
+"en": "Denmark",
+"km2": 42947,
+"reg": "EUROPA"
+},
+"NLD": {
+"es": "Países Bajos",
+"en": "Netherlands",
+"km2": 41865,
+"reg": "EUROPA"
+},
+"BEL": {
+"es": "Bélgica",
+"en": "Belgium",
+"km2": 30528,
+"reg": "EUROPA"
+},
+"LUX": {
+"es": "Luxemburgo",
+"en": "Luxembourg",
+"km2": 2586,
+"reg": "EUROPA"
+},
+"DEU": {
+"es": "Alemania",
+"en": "Germany",
+"km2": 357581,
+"reg": "EUROPA"
+},
+"CHE": {
+"es": "Suiza",
+"en": "Switzerland",
+"km2": 41291,
+"reg": "EUROPA"
+},
+"LIE": {
+"es": "Liechtenstein",
+"en": "Liechtenstein",
+"km2": 160,
+"reg": "EUROPA"
+},
+"AUT": {
+"es": "Austria",
+"en": "Austria",
+"km2": 83878,
+"reg": "EUROPA"
+},
+"ITA": {
+"es": "Italia",
+"en": "Italy",
+"km2": 302068,
+"reg": "EUROPA"
+},
+"SMR": {
+"es": "San Marino",
+"en": "San Marino",
+"km2": 61,
+"reg": "EUROPA"
+},
+"MLT": {
+"es": "Malta",
+"en": "Malta",
+"km2": 315,
+"reg": "EUROPA"
+},
+"SVN": {
+"es": "Eslovenia",
+"en": "Slovenia",
+"km2": 20273,
+"reg": "EUROPA"
+},
+"HRV": {
+"es": "Croacia",
+"en": "Croatia",
+"km2": 56594,
+"reg": "EUROPA"
+},
+"BIH": {
+"es": "Bosnia y Herzegovina",
+"en": "Bosnia and Herzegovina",
+"km2": 51209,
+"reg": "EUROPA"
+},
+"MNE": {
+"es": "Montenegro",
+"en": "Montenegro",
+"km2": 13888,
+"reg": "EUROPA"
+},
+"ALB": {
+"es": "Albania",
+"en": "Albania",
+"km2": 28748,
+"reg": "EUROPA"
+},
+"KOS": {
+"es": "Kosovo",
+"en": "Kosovo",
+"km2": 10887,
+"reg": "EUROPA"
+},
+"SRB": {
+"es": "Serbia",
+"en": "Serbia",
+"km2": 77612,
+"reg": "EUROPA"
+},
+"MKD": {
+"es": "Macedonia del Norte",
+"en": "North Macedonia",
+"km2": 25713,
+"reg": "EUROPA"
+},
+"GRC": {
+"es": "Grecia",
+"en": "Greece",
+"km2": 131957,
+"reg": "EUROPA"
+},
+"BGR": {
+"es": "Bulgaria",
+"en": "Bulgaria",
+"km2": 110879,
+"reg": "EUROPA"
+},
+"ROU": {
+"es": "Rumanía",
+"en": "Romania",
+"km2": 238398,
+"reg": "EUROPA"
+},
+"MDA": {
+"es": "Moldavia",
+"en": "Moldova",
+"km2": 33847,
+"reg": "EUROPA"
+},
+"HUN": {
+"es": "Hungría",
+"en": "Hungary",
+"km2": 93025,
+"reg": "EUROPA"
+},
+"SVK": {
+"es": "Eslovaquia",
+"en": "Slovakia",
+"km2": 49035,
+"reg": "EUROPA"
+},
+"CZE": {
+"es": "Chequia",
+"en": "Czech Republic",
+"km2": 78871,
+"reg": "EUROPA"
+},
+"POL": {
+"es": "Polonia",
+"en": "Poland",
+"km2": 312685,
+"reg": "EUROPA"
+},
+"LTU": {
+"es": "Lituania",
+"en": "Lithuania",
+"km2": 65286,
+"reg": "EUROPA"
+},
+"LVA": {
+"es": "Letonia",
+"en": "Latvia",
+"km2": 64594,
+"reg": "EUROPA"
+},
+"EST": {
+"es": "Estonia",
+"en": "Estonia",
+"km2": 45339,
+"reg": "EUROPA"
+},
+"BLR": {
+"es": "Bielorrusia",
+"en": "Belarus",
+"km2": 207600,
+"reg": "EUROPA"
+},
+"UKR": {
+"es": "Ucrania",
+"en": "Ukraine",
+"km2": 603550,
+"reg": "EUROPA"
+},
+"RUS": {
+"es": "Rusia",
+"en": "Russia",
+"km2": 17098246,
+"reg": "EUROPA"
+},
+"CYP": {
+"es": "Chipre",
+"en": "Cyprus",
+"km2": 9251,
+"reg": "EUROPA"
+},
+"TUR": {
+"es": "Turquía",
+"en": "Turkey",
+"km2": 783562,
+"reg": "ASIA"
+},
+"GEO": {
+"es": "Georgia",
+"en": "Georgia",
+"km2": 69700,
+"reg": "ASIA"
+},
+"ARM": {
+"es": "Armenia",
+"en": "Armenia",
+"km2": 29743,
+"reg": "ASIA"
+},
+"AZE": {
+"es": "Azerbaiyán",
+"en": "Azerbaijan",
+"km2": 86600,
+"reg": "ASIA"
+},
+"KAZ": {
+"es": "Kazajistán",
+"en": "Kazakhstan",
+"km2": 2724910,
+"reg": "ASIA"
+},
+"UZB": {
+"es": "Uzbekistán",
+"en": "Uzbekistan",
+"km2": 447400,
+"reg": "ASIA"
+},
+"TKM": {
+"es": "Turkmenistán",
+"en": "Turkmenistan",
+"km2": 488100,
+"reg": "ASIA"
+},
+"KGZ": {
+"es": "Kirguistán",
+"en": "Kyrgyzstan",
+"km2": 199949,
+"reg": "ASIA"
+},
+"TJK": {
+"es": "Tayikistán",
+"en": "Tajikistan",
+"km2": 144100,
+"reg": "ASIA"
+},
+"AFG": {
+"es": "Afganistán",
+"en": "Afghanistan",
+"km2": 652864,
+"reg": "ASIA"
+},
+"IRN": {
+"es": "Irán",
+"en": "Iran",
+"km2": 1648195,
+"reg": "ASIA"
+},
+"IRQ": {
+"es": "Irak",
+"en": "Iraq",
+"km2": 438317,
+"reg": "ASIA"
+},
+"SYR": {
+"es": "Siria",
+"en": "Syria",
+"km2": 185180,
+"reg": "ASIA"
+},
+"LBN": {
+"es": "Líbano",
+"en": "Lebanon",
+"km2": 10452,
+"reg": "ASIA"
+},
+"ISR": {
+"es": "Israel",
+"en": "Israel",
+"km2": 21937,
+"reg": "ASIA"
+},
+"PSX": {
+"es": "Palestina",
+"en": "Palestine",
+"km2": 6020,
+"reg": "ASIA"
+},
+"JOR": {
+"es": "Jordania",
+"en": "Jordan",
+"km2": 89318,
+"reg": "ASIA"
+},
+"SAU": {
+"es": "Arabia Saudí",
+"en": "Saudi Arabia",
+"km2": 2149690,
+"reg": "ASIA"
+},
+"KWT": {
+"es": "Kuwait",
+"en": "Kuwait",
+"km2": 17818,
+"reg": "ASIA"
+},
+"BHR": {
+"es": "Baréin",
+"en": "Bahrain",
+"km2": 778,
+"reg": "ASIA"
+},
+"QAT": {
+"es": "Catar",
+"en": "Qatar",
+"km2": 11586,
+"reg": "ASIA"
+},
+"ARE": {
+"es": "Emiratos Árabes Unidos",
+"en": "United Arab Emirates",
+"km2": 83600,
+"reg": "ASIA"
+},
+"OMN": {
+"es": "Omán",
+"en": "Oman",
+"km2": 309500,
+"reg": "ASIA"
+},
+"YEM": {
+"es": "Yemen",
+"en": "Yemen",
+"km2": 455503,
+"reg": "ASIA"
+},
+"PAK": {
+"es": "Pakistán",
+"en": "Pakistan",
+"km2": 882363,
+"reg": "ASIA"
+},
+"IND": {
+"es": "India",
+"en": "India",
+"km2": 3287263,
+"reg": "ASIA"
+},
+"NPL": {
+"es": "Nepal",
+"en": "Nepal",
+"km2": 147181,
+"reg": "ASIA"
+},
+"BTN": {
+"es": "Bután",
+"en": "Bhutan",
+"km2": 38394,
+"reg": "ASIA"
+},
+"BGD": {
+"es": "Bangladés",
+"en": "Bangladesh",
+"km2": 148460,
+"reg": "ASIA"
+},
+"LKA": {
+"es": "Sri Lanka",
+"en": "Sri Lanka",
+"km2": 67240,
+"reg": "ASIA"
+},
+"MDV": {
+"es": "Maldivas",
+"en": "Maldives",
+"km2": 300,
+"reg": "ASIA"
+},
+"CHN": {
+"es": "China",
+"en": "China",
+"km2": 9596960,
+"reg": "ASIA"
+},
+"MNG": {
+"es": "Mongolia",
+"en": "Mongolia",
+"km2": 1564116,
+"reg": "ASIA"
+},
+"PRK": {
+"es": "Corea del Norte",
+"en": "North Korea",
+"km2": 120538,
+"reg": "ASIA"
+},
+"KOR": {
+"es": "Corea del Sur",
+"en": "South Korea",
+"km2": 100432,
+"reg": "ASIA"
+},
+"JPN": {
+"es": "Japón",
+"en": "Japan",
+"km2": 377915,
+"reg": "ASIA"
+},
+"TWN": {
+"es": "Taiwán",
+"en": "Taiwan",
+"km2": 35980,
+"reg": "ASIA"
+},
+"MMR": {
+"es": "Birmania",
+"en": "Myanmar",
+"km2": 676578,
+"reg": "ASIA"
+},
+"THA": {
+"es": "Tailandia",
+"en": "Thailand",
+"km2": 513120,
+"reg": "ASIA"
+},
+"LAO": {
+"es": "Laos",
+"en": "Laos",
+"km2": 236800,
+"reg": "ASIA"
+},
+"KHM": {
+"es": "Camboya",
+"en": "Cambodia",
+"km2": 181035,
+"reg": "ASIA"
+},
+"VNM": {
+"es": "Vietnam",
+"en": "Vietnam",
+"km2": 331340,
+"reg": "ASIA"
+},
+"MYS": {
+"es": "Malasia",
+"en": "Malaysia",
+"km2": 330621,
+"reg": "ASIA"
+},
+"SGP": {
+"es": "Singapur",
+"en": "Singapore",
+"km2": 745,
+"reg": "ASIA"
+},
+"BRN": {
+"es": "Brunéi",
+"en": "Brunei",
+"km2": 5765,
+"reg": "ASIA"
+},
+"IDN": {
+"es": "Indonesia",
+"en": "Indonesia",
+"km2": 1904569,
+"reg": "ASIA"
+},
+"TLS": {
+"es": "Timor Oriental",
+"en": "Timor-Leste",
+"km2": 14874,
+"reg": "ASIA"
+},
+"PHL": {
+"es": "Filipinas",
+"en": "Philippines",
+"km2": 300000,
+"reg": "ASIA"
+},
+"AUS": {
+"es": "Australia",
+"en": "Australia",
+"km2": 7741220,
+"reg": "OCEANÍA"
+},
+"PNG": {
+"es": "Papúa Nueva Guinea",
+"en": "Papua New Guinea",
+"km2": 462840,
+"reg": "OCEANÍA"
+},
+"NZL": {
+"es": "Nueva Zelanda",
+"en": "New Zealand",
+"km2": 268838,
+"reg": "OCEANÍA"
+},
+"FJI": {
+"es": "Fiyi",
+"en": "Fiji",
+"km2": 18272,
+"reg": "OCEANÍA"
+},
+"SLB": {
+"es": "Islas Salomón",
+"en": "Solomon Islands",
+"km2": 28896,
+"reg": "OCEANÍA"
+},
+"VUT": {
+"es": "Vanuatu",
+"en": "Vanuatu",
+"km2": 12189,
+"reg": "OCEANÍA"
+},
+"WSM": {
+"es": "Samoa",
+"en": "Samoa",
+"km2": 2842,
+"reg": "OCEANÍA"
+},
+"TON": {
+"es": "Tonga",
+"en": "Tonga",
+"km2": 747,
+"reg": "OCEANÍA"
+},
+"KIR": {
+"es": "Kiribati",
+"en": "Kiribati",
+"km2": 811,
+"reg": "OCEANÍA"
+},
+"TUV": {
+"es": "Tuvalu",
+"en": "Tuvalu",
+"km2": 26,
+"reg": "OCEANÍA"
+},
+"NRU": {
+"es": "Nauru",
+"en": "Nauru",
+"km2": 21,
+"reg": "OCEANÍA"
+},
+"MHL": {
+"es": "Islas Marshall",
+"en": "Marshall Islands",
+"km2": 181,
+"reg": "OCEANÍA"
+},
+"FSM": {
+"es": "Micronesia",
+"en": "Micronesia",
+"km2": 702,
+"reg": "OCEANÍA"
+},
+"PLW": {
+"es": "Palaos",
+"en": "Palau",
+"km2": 459,
+"reg": "OCEANÍA"
+},
+"EGY": {
+"es": "Egipto",
+"en": "Egypt",
+"km2": 1001450,
+"reg": "ÁFRICA"
+},
+"LBY": {
+"es": "Libia",
+"en": "Libya",
+"km2": 1759540,
+"reg": "ÁFRICA"
+},
+"TUN": {
+"es": "Túnez",
+"en": "Tunisia",
+"km2": 163610,
+"reg": "ÁFRICA"
+},
+"DZA": {
+"es": "Argelia",
+"en": "Algeria",
+"km2": 2381741,
+"reg": "ÁFRICA"
+},
+"MAR": {
+"es": "Marruecos",
+"en": "Morocco",
+"km2": 446550,
+"reg": "ÁFRICA"
+},
+"MRT": {
+"es": "Mauritania",
+"en": "Mauritania",
+"km2": 1030700,
+"reg": "ÁFRICA"
+},
+"MLI": {
+"es": "Malí",
+"en": "Mali",
+"km2": 1240192,
+"reg": "ÁFRICA"
+},
+"NER": {
+"es": "Níger",
+"en": "Niger",
+"km2": 1267000,
+"reg": "ÁFRICA"
+},
+"TCD": {
+"es": "Chad",
+"en": "Chad",
+"km2": 1284000,
+"reg": "ÁFRICA"
+},
+"SDN": {
+"es": "Sudán",
+"en": "Sudan",
+"km2": 1878000,
+"reg": "ÁFRICA"
+},
+"SDS": {
+"es": "Sudán del Sur",
+"en": "South Sudan",
+"km2": 644329,
+"reg": "ÁFRICA"
+},
+"ERI": {
+"es": "Eritrea",
+"en": "Eritrea",
+"km2": 117600,
+"reg": "ÁFRICA"
+},
+"DJI": {
+"es": "Yibuti",
+"en": "Djibouti",
+"km2": 23200,
+"reg": "ÁFRICA"
+},
+"ETH": {
+"es": "Etiopía",
+"en": "Ethiopia",
+"km2": 1104300,
+"reg": "ÁFRICA"
+},
+"SOM": {
+"es": "Somalia",
+"en": "Somalia",
+"km2": 637657,
+"reg": "ÁFRICA"
+},
+"KEN": {
+"es": "Kenia",
+"en": "Kenya",
+"km2": 580367,
+"reg": "ÁFRICA"
+},
+"UGA": {
+"es": "Uganda",
+"en": "Uganda",
+"km2": 241550,
+"reg": "ÁFRICA"
+},
+"RWA": {
+"es": "Ruanda",
+"en": "Rwanda",
+"km2": 26338,
+"reg": "ÁFRICA"
+},
+"BDI": {
+"es": "Burundi",
+"en": "Burundi",
+"km2": 27834,
+"reg": "ÁFRICA"
+},
+"TZA": {
+"es": "Tanzania",
+"en": "Tanzania",
+"km2": 947303,
+"reg": "ÁFRICA"
+},
+"COD": {
+"es": "R. D. del Congo",
+"en": "Democratic Republic of the Congo",
+"km2": 2344858,
+"reg": "ÁFRICA"
+},
+"COG": {
+"es": "Congo",
+"en": "Republic of the Congo",
+"km2": 342000,
+"reg": "ÁFRICA"
+},
+"CAF": {
+"es": "República Centroafricana",
+"en": "Central African Republic",
+"km2": 622984,
+"reg": "ÁFRICA"
+},
+"CMR": {
+"es": "Camerún",
+"en": "Cameroon",
+"km2": 475650,
+"reg": "ÁFRICA"
+},
+"NGA": {
+"es": "Nigeria",
+"en": "Nigeria",
+"km2": 923768,
+"reg": "ÁFRICA"
+},
+"BEN": {
+"es": "Benín",
+"en": "Benin",
+"km2": 114763,
+"reg": "ÁFRICA"
+},
+"TGO": {
+"es": "Togo",
+"en": "Togo",
+"km2": 56785,
+"reg": "ÁFRICA"
+},
+"GHA": {
+"es": "Ghana",
+"en": "Ghana",
+"km2": 238537,
+"reg": "ÁFRICA"
+},
+"CIV": {
+"es": "Costa de Marfil",
+"en": "Ivory Coast",
+"km2": 322462,
+"reg": "ÁFRICA"
+},
+"LBR": {
+"es": "Liberia",
+"en": "Liberia",
+"km2": 111369,
+"reg": "ÁFRICA"
+},
+"SLE": {
+"es": "Sierra Leona",
+"en": "Sierra Leone",
+"km2": 72300,
+"reg": "ÁFRICA"
+},
+"GIN": {
+"es": "Guinea",
+"en": "Guinea",
+"km2": 245857,
+"reg": "ÁFRICA"
+},
+"GNB": {
+"es": "Guinea-Bisáu",
+"en": "Guinea-Bissau",
+"km2": 36125,
+"reg": "ÁFRICA"
+},
+"SEN": {
+"es": "Senegal",
+"en": "Senegal",
+"km2": 196712,
+"reg": "ÁFRICA"
+},
+"GMB": {
+"es": "Gambia",
+"en": "The Gambia",
+"km2": 11295,
+"reg": "ÁFRICA"
+},
+"CPV": {
+"es": "Cabo Verde",
+"en": "Cape Verde",
+"km2": 4033,
+"reg": "ÁFRICA"
+},
+"BFA": {
+"es": "Burkina Faso",
+"en": "Burkina Faso",
+"km2": 274200,
+"reg": "ÁFRICA"
+},
+"GAB": {
+"es": "Gabón",
+"en": "Gabon",
+"km2": 267668,
+"reg": "ÁFRICA"
+},
+"GNQ": {
+"es": "Guinea Ecuatorial",
+"en": "Equatorial Guinea",
+"km2": 28051,
+"reg": "ÁFRICA"
+},
+"STP": {
+"es": "Santo Tomé y Príncipe",
+"en": "São Tomé and Príncipe",
+"km2": 964,
+"reg": "ÁFRICA"
+},
+"AGO": {
+"es": "Angola",
+"en": "Angola",
+"km2": 1246700,
+"reg": "ÁFRICA"
+},
+"ZMB": {
+"es": "Zambia",
+"en": "Zambia",
+"km2": 752612,
+"reg": "ÁFRICA"
+},
+"MWI": {
+"es": "Malaui",
+"en": "Malawi",
+"km2": 118484,
+"reg": "ÁFRICA"
+},
+"MOZ": {
+"es": "Mozambique",
+"en": "Mozambique",
+"km2": 799380,
+"reg": "ÁFRICA"
+},
+"ZWE": {
+"es": "Zimbabue",
+"en": "Zimbabwe",
+"km2": 390757,
+"reg": "ÁFRICA"
+},
+"BWA": {
+"es": "Botsuana",
+"en": "Botswana",
+"km2": 582000,
+"reg": "ÁFRICA"
+},
+"NAM": {
+"es": "Namibia",
+"en": "Namibia",
+"km2": 824292,
+"reg": "ÁFRICA"
+},
+"ZAF": {
+"es": "Sudáfrica",
+"en": "South Africa",
+"km2": 1219090,
+"reg": "ÁFRICA"
+},
+"LSO": {
+"es": "Lesoto",
+"en": "Lesotho",
+"km2": 30355,
+"reg": "ÁFRICA"
+},
+"SWZ": {
+"es": "Esuatini",
+"en": "Eswatini",
+"km2": 17363,
+"reg": "ÁFRICA"
+},
+"MDG": {
+"es": "Madagascar",
+"en": "Madagascar",
+"km2": 587041,
+"reg": "ÁFRICA"
+},
+"COM": {
+"es": "Comoras",
+"en": "Comoros",
+"km2": 1861,
+"reg": "ÁFRICA"
+},
+"MUS": {
+"es": "Mauricio",
+"en": "Mauritius",
+"km2": 2096,
+"reg": "ÁFRICA"
+},
+"SYC": {
+"es": "Seychelles",
+"en": "Seychelles",
+"km2": 457,
+"reg": "ÁFRICA"
+},
+"VAT": {
+"es": "Vaticano",
+"en": "Vatican City",
+"km2": 0.44,
+"reg": "EL MÁS PEQUEÑO"
+}
+}
