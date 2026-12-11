@@ -1,0 +1,1 @@
+48892801804 39110 out/audio.wav out/Estados_contra_paises.mp4 20 est-1211-2251 /home/claude/est 60 est,qt tools/render_est.py 2
