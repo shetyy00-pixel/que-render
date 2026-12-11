@@ -175,8 +175,11 @@ def map_frame(cx, cy, w):
     x0 = (cx - W / 2 * s) / k; y0 = (cy - H / 2 * s) / k
     ix0, iy0 = int(math.floor(x0)) - 2, int(math.floor(y0)) - 2
     ix1, iy1 = int(math.ceil(x0 + W * sk)) + 3, int(math.ceil(y0 + H * sk)) + 3
-    cx0, cy0 = max(0, ix0), max(0, iy0); cx1, cy1 = min(A.shape[1], ix1), min(A.shape[0], iy1)
-    crop = np.ascontiguousarray(A[cy0:cy1, cx0:cx1])
+    cy0, cy1 = max(0, iy0), min(A.shape[0], iy1)
+    if ix0 < 0 or ix1 > A.shape[1]:   # mapa aplanado: da la vuelta por la línea de cambio de fecha
+        cx0 = ix0; crop = np.ascontiguousarray(A[cy0:cy1][:, np.arange(ix0, ix1) % A.shape[1]])
+    else:
+        cx0 = ix0; crop = np.ascontiguousarray(A[cy0:cy1, ix0:ix1])
     M = np.array([[sk, 0, x0 - cx0], [0, sk, y0 - cy0]], np.float64)
     return cv2.warpAffine(crop, M, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_CONSTANT, borderValue=OCEAN)
 def poly_screen(iso, cam):
@@ -529,6 +532,12 @@ def _hold(k, tq):
     if tq >= t0 + dur: return (tgt[0], tgt[1], tgt[2] * (1 - push * min(tq - t0 - dur, 25)))
     return cam_at(tq - 1e-6)
 def cam_eval_hold(k, t): return _hold(k, t)
+def clamp_cam(c):
+    """mapa aplanado: nunca enseñar fuera del rectángulo del mapa al alejar."""
+    x, y, w = c; w = min(w, ee.W * 1.0, ee.H * 16 / 9 * 0.995); h = w * 9 / 16
+    if w > 7000: x = min(max(x, w / 2), ee.W - w / 2)
+    y = min(max(y, h / 2), ee.H - h / 2)
+    return (x, y, w)
 
 def pt_scr(lon, lat, cam):
     x, y = ee.to_px(lon, lat); return to_scr(float(x), float(y), cam)
@@ -983,7 +992,7 @@ def ending(t, base):
 # ------------------------------------------------------------------ fotograma
 def bubble_words(lid): return [{'w': w['w'], 's': w['s'], 'e': w['e']} for w in L[lid]['words']]
 def frame(t):
-    cam = cam_at(t); s = cam[2] / W
+    cam = clamp_cam(cam_at(t)); s = cam[2] / W
     img = map_frame(*cam).astype(np.float32)
     sp = at(SPS, t); gr = at(GR, t); bu = at(BU, t)
     act = None
