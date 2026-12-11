@@ -1,0 +1,4409 @@
+{
+ "lines": [
+  {
+   "id": "l000",
+   "i": 0,
+   "say": "Si un estado de Estados Unidos es más grande que tu país... tu país desaparece."
+  },
+  {
+   "id": "l001",
+   "i": 1,
+   "say": "Y no hace falta ir a lo grande: el estado más pequeño de todos ya borra a veintitrés países de un plumazo."
+  },
+  {
+   "id": "l002",
+   "i": 2,
+   "say": "Y te adelanto algo: hay un país que se salva... por solo cuatro kilómetros cuadrados."
+  },
+  {
+   "id": "l003",
+   "i": 3,
+   "say": "Apunta en los comentarios cuántos países crees que sobreviven. Al final lo comprobamos."
+  },
+  {
+   "id": "l004",
+   "i": 4,
+   "say": "Las reglas: soltamos los estados uno a uno, del más pequeño al más grande. Y cada país más pequeño que el estado... se pinta de gris. Desaparece."
+  },
+  {
+   "id": "l005",
+   "i": 5,
+   "say": "Empezamos con ciento noventa y seis países vivos. ¡Vamos!"
+  },
+  {
+   "id": "l006",
+   "i": 6,
+   "say": "Para calentar, ni siquiera es un estado: Washington D. C., la capital. Ciento setenta y siete kilómetros cuadrados."
+  },
+  {
+   "id": "l007",
+   "i": 7,
+   "say": "Y ya borra a seis: el Vaticano, Mónaco, Nauru, Tuvalu, San Marino y Liechtenstein."
+  },
+  {
+   "id": "l008",
+   "i": 8,
+   "say": "Pero mira las Islas Marshall: ciento ochenta y uno. ¡Se salvan por cuatro kilómetros cuadrados! Unos quinientos campos de fútbol."
+  },
+  {
+   "id": "l009",
+   "i": 9,
+   "say": "Ahora sí, el primer estado: Ród Áiland, el más pequeño de los cincuenta. Cuatro mil kilómetros cuadrados."
+  },
+  {
+   "id": "l010",
+   "i": 10,
+   "say": "Y arrasa: veintitrés países de golpe. Luxemburgo, Singapur, Malta, Andorra, Baréin, las Maldivas, Mauricio... y casi todo el Caribe: Barbados, Granada, Santa Lucía, Dominica..."
+  },
+  {
+   "id": "l011",
+   "i": 11,
+   "say": "Y las Islas Marshall, que se salvaron un suspiro."
+  },
+  {
+   "id": "l012",
+   "i": 12,
+   "say": "Cabo Verde aguanta... por treinta y dos kilómetros cuadrados."
+  },
+  {
+   "id": "l013",
+   "i": 13,
+   "say": "Délawer: seis mil cuatrocientos. Se lleva a Cabo Verde, Trinidad y Tobago, Brunéi y Palestina."
+  },
+  {
+   "id": "l014",
+   "i": 14,
+   "say": "Conéticat: catorce mil. Nueve más: Chipre, Líbano, Kosovo, Jamaica, Gambia, Catar, Vanuatu, Bahamas y Montenegro."
+  },
+  {
+   "id": "l015",
+   "i": 15,
+   "say": "Nueva Yérsey: veintidós mil. Timor Oriental, Esuatini, Kuwait, Fiyi, Eslovenia, El Salvador... e Israel."
+  },
+  {
+   "id": "l016",
+   "i": 16,
+   "say": "Belice se salva por trescientos setenta y cuatro kilómetros cuadrados."
+  },
+  {
+   "id": "l017",
+   "i": 17,
+   "say": "Nuevo Hámpshir: y Belice dura un estado. Cae con Yibuti."
+  },
+  {
+   "id": "l018",
+   "i": 18,
+   "say": "Vermont: no borra a nadie. Macedonia del Norte respira."
+  },
+  {
+   "id": "l019",
+   "i": 19,
+   "say": "Masachúsets: Macedonia del Norte y Ruanda."
+  },
+  {
+   "id": "l020",
+   "i": 20,
+   "say": "Hawái: Haití, Burundi y Guinea Ecuatorial."
+  },
+  {
+   "id": "l021",
+   "i": 21,
+   "say": "Máriland: Albania, Islas Salomón, Armenia, Lesoto... y Bélgica."
+  },
+  {
+   "id": "l022",
+   "i": 22,
+   "say": "Ciento treinta y cinco vivos. Ya han caído sesenta y uno... y solo llevamos los diez estados más pequeños."
+  },
+  {
+   "id": "l023",
+   "i": 23,
+   "say": "Virginia Occidental: sesenta y dos mil. ¡Catorce de golpe! Moldavia, Taiwán, Bután, Guinea-Bisáu, República Dominicana, Costa Rica, Togo... y media Europa: Suiza, Países Bajos, Dinamarca, Estonia, Eslovaquia, Bosnia y Croacia."
+  },
+  {
+   "id": "l024",
+   "i": 24,
+   "say": "Carolina del Sur: nueve. Letonia, Lituania, Sri Lanka, Irlanda, Sierra Leona, Panamá, Serbia, Chequia... y Georgia, el país. Acuérdate de ese nombre."
+  },
+  {
+   "id": "l025",
+   "i": 25,
+   "say": "Méin: Emiratos Árabes, Austria, Azerbaiyán y Jordania. Portugal se salva por cuatrocientos cincuenta kilómetros cuadrados."
+  },
+  {
+   "id": "l026",
+   "i": 26,
+   "say": "Indiana: y Portugal cae. Con Hungría."
+  },
+  {
+   "id": "l027",
+   "i": 27,
+   "say": "Kentáki: Corea del Sur e Islandia."
+  },
+  {
+   "id": "l028",
+   "i": 28,
+   "say": "Tenesí: Guatemala."
+  },
+  {
+   "id": "l029",
+   "i": 29,
+   "say": "Virginia: Cuba. ¡Y Bulgaria se salva por noventa y dos kilómetros cuadrados!"
+  },
+  {
+   "id": "l030",
+   "i": 30,
+   "say": "Ojáio: pero solo un estado más. Bulgaria, Liberia, Honduras y Benín."
+  },
+  {
+   "id": "l031",
+   "i": 31,
+   "say": "Pensilvania: Eritrea y Malaui."
+  },
+  {
+   "id": "l032",
+   "i": 32,
+   "say": "Misisipi: Corea del Norte."
+  },
+  {
+   "id": "l033",
+   "i": 33,
+   "say": "Luisiana: Nicaragua y Grecia."
+  },
+  {
+   "id": "l034",
+   "i": 34,
+   "say": "Ráfaga del sur: Alabama, Árkansas, Carolina del Norte y Nueva York. ¡Ninguno borra a nadie! Tayikistán aguanta cuatro estados seguidos..."
+  },
+  {
+   "id": "l035",
+   "i": 35,
+   "say": "...hasta que llega Áioua. Adiós, Tayikistán."
+  },
+  {
+   "id": "l036",
+   "i": 36,
+   "say": "Ilinói: Nepal y Bangladés. Ciento setenta millones de personas... borradas por un estado de doce."
+  },
+  {
+   "id": "l037",
+   "i": 37,
+   "say": "Georgia, el estado. ¿Borra a Georgia, el país? ¡No hace falta! Ya la borró Carolina del Sur."
+  },
+  {
+   "id": "l038",
+   "i": 38,
+   "say": "Uiscónsin: Túnez y Surinam."
+  },
+  {
+   "id": "l039",
+   "i": 39,
+   "say": "Florida, con todas sus playas: no borra a nadie."
+  },
+  {
+   "id": "l040",
+   "i": 40,
+   "say": "Misuri: Uruguay."
+  },
+  {
+   "id": "l041",
+   "i": 41,
+   "say": "Oklajoma: Camboya, que se había librado de Misuri por cuatrocientos noventa y cinco."
+  },
+  {
+   "id": "l042",
+   "i": 42,
+   "say": "Dakota del Norte y Uáshington: nadie. Siria aguanta... por quinientos kilómetros cuadrados."
+  },
+  {
+   "id": "l043",
+   "i": 43,
+   "say": "Dakota del Sur: Siria y Senegal. Y Kirguistán se salva por doscientos veinte."
+  },
+  {
+   "id": "l044",
+   "i": 44,
+   "say": "Nebraska: Kirguistán, que no duró nada."
+  },
+  {
+   "id": "l045",
+   "i": 45,
+   "say": "Kansas: Bielorrusia."
+  },
+  {
+   "id": "l046",
+   "i": 46,
+   "say": "Áidajo: Guyana."
+  },
+  {
+   "id": "l047",
+   "i": 47,
+   "say": "Iúta y Minnesota: nadie. Laos respira."
+  },
+  {
+   "id": "l048",
+   "i": 48,
+   "say": "Míchigan: doscientos cincuenta mil. Pero con trampa: cuatro de cada diez kilómetros cuadrados son agua de los Grandes Lagos."
+  },
+  {
+   "id": "l049",
+   "i": 49,
+   "say": "Y con esa agua se lleva a seis: Laos, Rumanía, Ghana, Uganda, Guinea... ¡y el Reino Unido!"
+  },
+  {
+   "id": "l050",
+   "i": 50,
+   "say": "Uaióming y Oregón: nadie."
+  },
+  {
+   "id": "l051",
+   "i": 51,
+   "say": "Colorado: Gabón y Nueva Zelanda."
+  },
+  {
+   "id": "l052",
+   "i": 52,
+   "say": "Nevada: Burkina Faso y Ecuador."
+  },
+  {
+   "id": "l053",
+   "i": 53,
+   "say": "Arizona: nadie. Filipinas aguanta."
+  },
+  {
+   "id": "l054",
+   "i": 54,
+   "say": "Nuevo México: Filipinas, Omán, Polonia... e Italia."
+  },
+  {
+   "id": "l055",
+   "i": 55,
+   "say": "Quedan sesenta y siete. Y faltan los cuatro gigantes."
+  },
+  {
+   "id": "l056",
+   "i": 56,
+   "say": "Montana: trescientos ochenta mil. Siete: Costa de Marfil, Malasia, Vietnam, Finlandia, el Congo... ¡Alemania y Japón!"
+  },
+  {
+   "id": "l057",
+   "i": 57,
+   "say": "Noruega se salva por cinco mil."
+  },
+  {
+   "id": "l058",
+   "i": 58,
+   "say": "California: Noruega, Zimbabue y Paraguay."
+  },
+  {
+   "id": "l059",
+   "i": 59,
+   "say": "Texas: seiscientos noventa y cinco mil. ¡Y aquí empieza la masacre!"
+  },
+  {
+   "id": "l060",
+   "i": 60,
+   "say": "Veinte países de golpe: Irak, Marruecos, Uzbekistán, Suecia, Yemen, Papúa Nueva Guinea, Camerún, Turkmenistán, Tailandia, Kenia, Botsuana, Madagascar, Ucrania, República Centroafricana, Somalia, Sudán del Sur, Afganistán, Birmania... ¡Francia y España!"
+  },
+  {
+   "id": "l061",
+   "i": 61,
+   "say": "Y el último. El gigante: Alaska. Un millón setecientos mil kilómetros cuadrados. Más del doble que Texas."
+  },
+  {
+   "id": "l062",
+   "i": 62,
+   "say": "Veintidós países: Zambia, Chile, Turquía, Mozambique, Namibia, Pakistán, Venezuela, Nigeria, Tanzania, Egipto, Mauritania, Bolivia, Etiopía, Colombia, Sudáfrica, Mali, Angola, Níger, Chad, Perú, Mongolia... e Irán."
+  },
+  {
+   "id": "l063",
+   "i": 63,
+   "say": "¿Y Libia? Se salva por treinta y seis mil."
+  },
+  {
+   "id": "l064",
+   "i": 64,
+   "say": "Solo sobreviven quince: Libia, Sudán, Indonesia, México, Arabia Saudí, el Congo, Argelia, Kazajistán, Argentina, India, Australia, Brasil, China, Canadá y Rusia."
+  },
+  {
+   "id": "l065",
+   "i": 65,
+   "say": "Ciento ochenta y uno borrados... cada uno por un solo estado."
+  },
+  {
+   "id": "l066",
+   "i": 66,
+   "say": "Pero... ¿y si dos estados se juntan?"
+  },
+  {
+   "id": "l067",
+   "i": 67,
+   "say": "Alaska más Texas: dos millones cuatrocientos mil. Y caen siete más: Libia, Sudán, Indonesia, Arabia Saudí, el Congo, Argelia... y México."
+  },
+  {
+   "id": "l068",
+   "i": 68,
+   "say": "Y si se les une California: Kazajistán y Argentina, fuera."
+  },
+  {
+   "id": "l069",
+   "i": 69,
+   "say": "¿Y todo Estados Unidos junto? Nueve millones ochocientos mil kilómetros cuadrados. Caen India, Australia, Brasil... y China."
+  },
+  {
+   "id": "l070",
+   "i": 70,
+   "say": "Bueno, China solo si contamos las aguas de la costa. Sin ellas, Estados Unidos se queda en nueve millones y medio... y China se salva."
+  },
+  {
+   "id": "l071",
+   "i": 71,
+   "say": "Y aguantan Canadá... y Rusia, que es casi el doble que todo Estados Unidos."
+  },
+  {
+   "id": "l072",
+   "i": 72,
+   "say": "Pero el tamaño no lo es todo. Segunda ronda: si un estado tiene más gente que tu país... desaparece."
+  },
+  {
+   "id": "l073",
+   "i": 73,
+   "say": "Volvemos a empezar: ciento noventa y seis vivos."
+  },
+  {
+   "id": "l074",
+   "i": 74,
+   "say": "Y el más pequeño ya no es Ród Áiland: es Uaióming. Quinientas ochenta y ocho mil personas."
+  },
+  {
+   "id": "l075",
+   "i": 75,
+   "say": "Y borra a treinta países: Islandia, Bahamas, Belice, Brunéi, Cabo Verde, las Maldivas, San Marino, Mónaco, el Vaticano..."
+  },
+  {
+   "id": "l076",
+   "i": 76,
+   "say": "Y Malta: cae por menos de quinientas personas."
+  },
+  {
+   "id": "l077",
+   "i": 77,
+   "say": "Vermont: Surinam y Montenegro. Washington D. C.: Luxemburgo."
+  },
+  {
+   "id": "l078",
+   "i": 78,
+   "say": "Alaska, el gigante de la primera ronda... aquí no borra a nadie."
+  },
+  {
+   "id": "l079",
+   "i": 79,
+   "say": "Méin: Estonia, Mauricio, Esuatini, Trinidad y Tobago y Timor Oriental."
+  },
+  {
+   "id": "l080",
+   "i": 80,
+   "say": "Misisipi: ocho de golpe. Eslovenia, Albania, Moldavia, Gambia, Gabón, Botsuana, Jamaica y Lituania."
+  },
+  {
+   "id": "l081",
+   "i": 81,
+   "say": "Carolina del Sur: siete. Costa Rica, Liberia, Nueva Zelanda, Eslovaquia, Omán, Irlanda y Palestina."
+  },
+  {
+   "id": "l082",
+   "i": 82,
+   "say": "Minnesota: Noruega y Finlandia."
+  },
+  {
+   "id": "l083",
+   "i": 83,
+   "say": "Máriland: El Salvador, Dinamarca, Paraguay, el Congo y Singapur."
+  },
+  {
+   "id": "l084",
+   "i": 84,
+   "say": "Indiana: Bulgaria, Serbia, Nicaragua y República Centroafricana."
+  },
+  {
+   "id": "l085",
+   "i": 85,
+   "say": "Nueva Yérsey: Bielorrusia, Suiza, Austria, Sierra Leona, Hungría... y Cuba."
+  },
+  {
+   "id": "l086",
+   "i": 86,
+   "say": "Carolina del Norte: nueve. Papúa Nueva Guinea, Honduras, Azerbaiyán, Israel, Grecia, Suecia, Tayikistán, República Dominicana y Chequia."
+  },
+  {
+   "id": "l087",
+   "i": 87,
+   "say": "Ojáio: Bolivia, Portugal y Haití. Y Jordania se salva por treinta y seis mil personas."
+  },
+  {
+   "id": "l088",
+   "i": 88,
+   "say": "Ilinói: Jordania, Bélgica, Túnez, Emiratos y Burundi."
+  },
+  {
+   "id": "l089",
+   "i": 89,
+   "say": "Quedan setenta y siete. Y llegan los cuatro grandes."
+  },
+  {
+   "id": "l090",
+   "i": 90,
+   "say": "Nueva York: veinte millones. Once países: Benín, Ruanda, Sudán del Sur, Zimbabue, Guinea, Camboya, Países Bajos, Ecuador, Guatemala, Rumanía y Senegal."
+  },
+  {
+   "id": "l091",
+   "i": 91,
+   "say": "Y Chad se salva por veintinueve mil personas. Menos que un estadio lleno."
+  },
+  {
+   "id": "l092",
+   "i": 92,
+   "say": "Florida: Chad, Chile, Somalia, Kazajistán, Malaui, Sri Lanka, Zambia y Taiwán."
+  },
+  {
+   "id": "l093",
+   "i": 93,
+   "say": "Texas: Mali, Burkina Faso, Corea del Norte, Siria, Níger, Ucrania, Venezuela, Camerún, Nepal... y Australia. Más gente en Texas que en toda Australia."
+  },
+  {
+   "id": "l094",
+   "i": 94,
+   "say": "California: treinta y nueve millones. Doce más: Madagascar, Yemen, Costa de Marfil, Perú, Ghana, Malasia, Mozambique, Arabia Saudí, Polonia, Marruecos, Angola y Uzbekistán."
+  },
+  {
+   "id": "l095",
+   "i": 95,
+   "say": "Y Canadá se salva por dos millones y medio."
+  },
+  {
+   "id": "l096",
+   "i": 96,
+   "say": "Quedan treinta y seis. ¿Y todo Estados Unidos junto? Trescientos cuarenta y un millones de personas."
+  },
+  {
+   "id": "l097",
+   "i": 97,
+   "say": "Caen todos... menos dos: China e India."
+  },
+  {
+   "id": "l098",
+   "i": 98,
+   "say": "Y estos son los que se salvaron por menos."
+  },
+  {
+   "id": "l099",
+   "i": 99,
+   "say": "Islas Marshall: cuatro kilómetros cuadrados, frente a Washington D. C."
+  },
+  {
+   "id": "l100",
+   "i": 100,
+   "say": "Cabo Verde: treinta y dos, frente a Ród Áiland."
+  },
+  {
+   "id": "l101",
+   "i": 101,
+   "say": "Bulgaria: noventa y dos, frente a Virginia."
+  },
+  {
+   "id": "l102",
+   "i": 102,
+   "say": "Kirguistán: doscientos veinte, frente a Dakota del Sur."
+  },
+  {
+   "id": "l103",
+   "i": 103,
+   "say": "Y Chad: veintinueve mil personas, frente a Nueva York."
+  },
+  {
+   "id": "l104",
+   "i": 104,
+   "say": "¿Qué estado borró a tu país? ¿Acertaste cuántos sobrevivían? Te leo en los comentarios."
+  }
+ ],
+ "states": [
+  {
+   "st": "DC",
+   "name": "Washington D. C.",
+   "val": 177,
+   "vic": [
+    "VAT",
+    "MCO",
+    "NRU",
+    "TUV",
+    "SMR",
+    "LIE"
+   ],
+   "alive": 190,
+   "rnd": 1,
+   "k": 0,
+   "line": 6,
+   "vlines": [
+    6,
+    7
+   ],
+   "keys": {
+    "VAT": [
+     7,
+     "vaticano"
+    ],
+    "MCO": [
+     7,
+     "monaco"
+    ],
+    "NRU": [
+     7,
+     "nauru"
+    ],
+    "TUV": [
+     7,
+     "tuvalu"
+    ],
+    "SMR": [
+     7,
+     "san"
+    ],
+    "LIE": [
+     7,
+     "liechtenstein"
+    ]
+   },
+   "skey": "washington"
+  },
+  {
+   "st": "RI",
+   "name": "Rhode Island",
+   "val": 4001,
+   "vic": [
+    "MHL",
+    "KNA",
+    "MDV",
+    "MLT",
+    "GRD",
+    "VCT",
+    "BRB",
+    "ATG",
+    "SYC",
+    "PLW",
+    "AND",
+    "LCA",
+    "FSM",
+    "SGP",
+    "TON",
+    "DMA",
+    "BHR",
+    "KIR",
+    "STP",
+    "COM",
+    "MUS",
+    "LUX",
+    "WSM"
+   ],
+   "alive": 167,
+   "rnd": 1,
+   "k": 1,
+   "line": 9,
+   "vlines": [
+    9,
+    10,
+    11
+   ],
+   "keys": {
+    "MDV": [
+     10,
+     "maldivas"
+    ],
+    "MLT": [
+     10,
+     "malta"
+    ],
+    "GRD": [
+     10,
+     "granada"
+    ],
+    "BRB": [
+     10,
+     "barbados"
+    ],
+    "AND": [
+     10,
+     "andorra"
+    ],
+    "LCA": [
+     10,
+     "lucia"
+    ],
+    "SGP": [
+     10,
+     "singapur"
+    ],
+    "DMA": [
+     10,
+     "dominica"
+    ],
+    "BHR": [
+     10,
+     "barein"
+    ],
+    "MUS": [
+     10,
+     "mauricio"
+    ],
+    "LUX": [
+     10,
+     "luxemburgo"
+    ],
+    "MHL": [
+     11,
+     "marshall"
+    ]
+   },
+   "skey": "rod"
+  },
+  {
+   "st": "DE",
+   "name": "Delaware",
+   "val": 6446,
+   "vic": [
+    "CPV",
+    "TTO",
+    "BRN",
+    "PSX"
+   ],
+   "alive": 163,
+   "rnd": 1,
+   "k": 2,
+   "line": 13,
+   "vlines": [
+    13
+   ],
+   "keys": {
+    "CPV": [
+     13,
+     "cabo"
+    ],
+    "TTO": [
+     13,
+     "trinidad"
+    ],
+    "BRN": [
+     13,
+     "brunei"
+    ],
+    "PSX": [
+     13,
+     "palestina"
+    ]
+   },
+   "skey": "delawer"
+  },
+  {
+   "st": "CT",
+   "name": "Connecticut",
+   "val": 14357,
+   "vic": [
+    "CYP",
+    "LBN",
+    "KOS",
+    "JAM",
+    "GMB",
+    "QAT",
+    "VUT",
+    "BHS",
+    "MNE"
+   ],
+   "alive": 154,
+   "rnd": 1,
+   "k": 3,
+   "line": 14,
+   "vlines": [
+    14
+   ],
+   "keys": {
+    "CYP": [
+     14,
+     "chipre"
+    ],
+    "LBN": [
+     14,
+     "libano"
+    ],
+    "KOS": [
+     14,
+     "kosovo"
+    ],
+    "JAM": [
+     14,
+     "jamaica"
+    ],
+    "GMB": [
+     14,
+     "gambia"
+    ],
+    "QAT": [
+     14,
+     "catar"
+    ],
+    "VUT": [
+     14,
+     "vanuatu"
+    ],
+    "BHS": [
+     14,
+     "bahamas"
+    ],
+    "MNE": [
+     14,
+     "montenegro"
+    ]
+   },
+   "skey": "coneticat"
+  },
+  {
+   "st": "NJ",
+   "name": "Nueva Jersey",
+   "val": 22591,
+   "vic": [
+    "TLS",
+    "SWZ",
+    "KWT",
+    "FJI",
+    "SVN",
+    "SLV",
+    "ISR"
+   ],
+   "alive": 147,
+   "rnd": 1,
+   "k": 4,
+   "line": 15,
+   "vlines": [
+    15
+   ],
+   "keys": {
+    "TLS": [
+     15,
+     "timor"
+    ],
+    "SWZ": [
+     15,
+     "esuatini"
+    ],
+    "KWT": [
+     15,
+     "kuwait"
+    ],
+    "FJI": [
+     15,
+     "fiyi"
+    ],
+    "SVN": [
+     15,
+     "eslovenia"
+    ],
+    "SLV": [
+     15,
+     "salvador"
+    ],
+    "ISR": [
+     15,
+     "israel"
+    ]
+   },
+   "skey": "nueva"
+  },
+  {
+   "st": "NH",
+   "name": "Nuevo Hampshire",
+   "val": 24214,
+   "vic": [
+    "BLZ",
+    "DJI"
+   ],
+   "alive": 145,
+   "rnd": 1,
+   "k": 5,
+   "line": 17,
+   "vlines": [
+    17
+   ],
+   "keys": {
+    "BLZ": [
+     17,
+     "belice"
+    ],
+    "DJI": [
+     17,
+     "yibuti"
+    ]
+   },
+   "skey": "nuevo"
+  },
+  {
+   "st": "VT",
+   "name": "Vermont",
+   "val": 24906,
+   "vic": [],
+   "alive": 145,
+   "rnd": 1,
+   "k": 6,
+   "line": 18,
+   "vlines": [
+    18
+   ],
+   "keys": {},
+   "skey": "vermont"
+  },
+  {
+   "st": "MA",
+   "name": "Massachusetts",
+   "val": 27336,
+   "vic": [
+    "MKD",
+    "RWA"
+   ],
+   "alive": 143,
+   "rnd": 1,
+   "k": 7,
+   "line": 19,
+   "vlines": [
+    19
+   ],
+   "keys": {
+    "MKD": [
+     19,
+     "macedonia"
+    ],
+    "RWA": [
+     19,
+     "ruanda"
+    ]
+   },
+   "skey": "masachusets"
+  },
+  {
+   "st": "HI",
+   "name": "Hawái",
+   "val": 28313,
+   "vic": [
+    "HTI",
+    "BDI",
+    "GNQ"
+   ],
+   "alive": 140,
+   "rnd": 1,
+   "k": 8,
+   "line": 20,
+   "vlines": [
+    20
+   ],
+   "keys": {
+    "HTI": [
+     20,
+     "haiti"
+    ],
+    "BDI": [
+     20,
+     "burundi"
+    ],
+    "GNQ": [
+     20,
+     "ecuatorial"
+    ]
+   },
+   "skey": "hawai"
+  },
+  {
+   "st": "MD",
+   "name": "Maryland",
+   "val": 32131,
+   "vic": [
+    "ALB",
+    "SLB",
+    "ARM",
+    "LSO",
+    "BEL"
+   ],
+   "alive": 135,
+   "rnd": 1,
+   "k": 9,
+   "line": 21,
+   "vlines": [
+    21
+   ],
+   "keys": {
+    "ALB": [
+     21,
+     "albania"
+    ],
+    "SLB": [
+     21,
+     "salomon"
+    ],
+    "ARM": [
+     21,
+     "armenia"
+    ],
+    "LSO": [
+     21,
+     "lesoto"
+    ],
+    "BEL": [
+     21,
+     "belgica"
+    ]
+   },
+   "skey": "mariland"
+  },
+  {
+   "st": "WV",
+   "name": "Virginia Occidental",
+   "val": 62756,
+   "vic": [
+    "MDA",
+    "TWN",
+    "GNB",
+    "BTN",
+    "CHE",
+    "NLD",
+    "DNK",
+    "EST",
+    "DOM",
+    "SVK",
+    "CRI",
+    "BIH",
+    "HRV",
+    "TGO"
+   ],
+   "alive": 121,
+   "rnd": 1,
+   "k": 10,
+   "line": 23,
+   "vlines": [
+    23
+   ],
+   "keys": {
+    "MDA": [
+     23,
+     "moldavia"
+    ],
+    "TWN": [
+     23,
+     "taiwan"
+    ],
+    "GNB": [
+     23,
+     "guinea-bisau"
+    ],
+    "BTN": [
+     23,
+     "butan"
+    ],
+    "CHE": [
+     23,
+     "suiza"
+    ],
+    "NLD": [
+     23,
+     "paises"
+    ],
+    "DNK": [
+     23,
+     "dinamarca"
+    ],
+    "EST": [
+     23,
+     "estonia"
+    ],
+    "DOM": [
+     23,
+     "dominicana"
+    ],
+    "SVK": [
+     23,
+     "eslovaquia"
+    ],
+    "CRI": [
+     23,
+     "costa"
+    ],
+    "BIH": [
+     23,
+     "bosnia"
+    ],
+    "HRV": [
+     23,
+     "croacia"
+    ],
+    "TGO": [
+     23,
+     "togo"
+    ]
+   },
+   "skey": "virginia"
+  },
+  {
+   "st": "SC",
+   "name": "Carolina del Sur",
+   "val": 82933,
+   "vic": [
+    "LVA",
+    "LTU",
+    "LKA",
+    "GEO",
+    "IRL",
+    "SLE",
+    "PAN",
+    "SRB",
+    "CZE"
+   ],
+   "alive": 112,
+   "rnd": 1,
+   "k": 11,
+   "line": 24,
+   "vlines": [
+    24
+   ],
+   "keys": {
+    "LVA": [
+     24,
+     "letonia"
+    ],
+    "LTU": [
+     24,
+     "lituania"
+    ],
+    "LKA": [
+     24,
+     "sri"
+    ],
+    "GEO": [
+     24,
+     "georgia"
+    ],
+    "IRL": [
+     24,
+     "irlanda"
+    ],
+    "SLE": [
+     24,
+     "sierra"
+    ],
+    "PAN": [
+     24,
+     "panama"
+    ],
+    "SRB": [
+     24,
+     "serbia"
+    ],
+    "CZE": [
+     24,
+     "chequia"
+    ]
+   },
+   "skey": "carolina"
+  },
+  {
+   "st": "ME",
+   "name": "Maine",
+   "val": 91633,
+   "vic": [
+    "ARE",
+    "AUT",
+    "AZE",
+    "JOR"
+   ],
+   "alive": 108,
+   "rnd": 1,
+   "k": 12,
+   "line": 25,
+   "vlines": [
+    25
+   ],
+   "keys": {
+    "ARE": [
+     25,
+     "emiratos"
+    ],
+    "AUT": [
+     25,
+     "austria"
+    ],
+    "AZE": [
+     25,
+     "azerbaiyan"
+    ],
+    "JOR": [
+     25,
+     "jordania"
+    ]
+   },
+   "skey": "mein"
+  },
+  {
+   "st": "IN",
+   "name": "Indiana",
+   "val": 94326,
+   "vic": [
+    "PRT",
+    "HUN"
+   ],
+   "alive": 106,
+   "rnd": 1,
+   "k": 13,
+   "line": 26,
+   "vlines": [
+    26
+   ],
+   "keys": {
+    "PRT": [
+     26,
+     "portugal"
+    ],
+    "HUN": [
+     26,
+     "hungria"
+    ]
+   },
+   "skey": "indiana"
+  },
+  {
+   "st": "KY",
+   "name": "Kentucky",
+   "val": 104656,
+   "vic": [
+    "KOR",
+    "ISL"
+   ],
+   "alive": 104,
+   "rnd": 1,
+   "k": 14,
+   "line": 27,
+   "vlines": [
+    27
+   ],
+   "keys": {
+    "KOR": [
+     27,
+     "corea"
+    ],
+    "ISL": [
+     27,
+     "islandia"
+    ]
+   },
+   "skey": "kentaki"
+  },
+  {
+   "st": "TN",
+   "name": "Tennessee",
+   "val": 109153,
+   "vic": [
+    "GTM"
+   ],
+   "alive": 103,
+   "rnd": 1,
+   "k": 15,
+   "line": 28,
+   "vlines": [
+    28
+   ],
+   "keys": {
+    "GTM": [
+     28,
+     "guatemala"
+    ]
+   },
+   "skey": "tenesi"
+  },
+  {
+   "st": "VA",
+   "name": "Virginia",
+   "val": 110787,
+   "vic": [
+    "CUB"
+   ],
+   "alive": 102,
+   "rnd": 1,
+   "k": 16,
+   "line": 29,
+   "vlines": [
+    29
+   ],
+   "keys": {
+    "CUB": [
+     29,
+     "cuba"
+    ]
+   },
+   "skey": "virginia"
+  },
+  {
+   "st": "OH",
+   "name": "Ohio",
+   "val": 116098,
+   "vic": [
+    "BGR",
+    "LBR",
+    "HND",
+    "BEN"
+   ],
+   "alive": 98,
+   "rnd": 1,
+   "k": 17,
+   "line": 30,
+   "vlines": [
+    30
+   ],
+   "keys": {
+    "BGR": [
+     30,
+     "bulgaria"
+    ],
+    "LBR": [
+     30,
+     "liberia"
+    ],
+    "HND": [
+     30,
+     "honduras"
+    ],
+    "BEN": [
+     30,
+     "benin"
+    ]
+   },
+   "skey": "ojaio"
+  },
+  {
+   "st": "PA",
+   "name": "Pensilvania",
+   "val": 119280,
+   "vic": [
+    "ERI",
+    "MWI"
+   ],
+   "alive": 96,
+   "rnd": 1,
+   "k": 18,
+   "line": 31,
+   "vlines": [
+    31
+   ],
+   "keys": {
+    "ERI": [
+     31,
+     "eritrea"
+    ],
+    "MWI": [
+     31,
+     "malaui"
+    ]
+   },
+   "skey": "pensilvania"
+  },
+  {
+   "st": "MS",
+   "name": "Misisipi",
+   "val": 125438,
+   "vic": [
+    "PRK"
+   ],
+   "alive": 95,
+   "rnd": 1,
+   "k": 19,
+   "line": 32,
+   "vlines": [
+    32
+   ],
+   "keys": {
+    "PRK": [
+     32,
+     "corea"
+    ]
+   },
+   "skey": "misisipi"
+  },
+  {
+   "st": "LA",
+   "name": "Luisiana",
+   "val": 135659,
+   "vic": [
+    "NIC",
+    "GRC"
+   ],
+   "alive": 93,
+   "rnd": 1,
+   "k": 20,
+   "line": 33,
+   "vlines": [
+    33
+   ],
+   "keys": {
+    "NIC": [
+     33,
+     "nicaragua"
+    ],
+    "GRC": [
+     33,
+     "grecia"
+    ]
+   },
+   "skey": "luisiana"
+  },
+  {
+   "st": "AL",
+   "name": "Alabama",
+   "val": 135767,
+   "vic": [],
+   "alive": 93,
+   "rnd": 1,
+   "k": 21,
+   "line": 34,
+   "vlines": [
+    34
+   ],
+   "keys": {},
+   "skey": "alabama"
+  },
+  {
+   "st": "AR",
+   "name": "Arkansas",
+   "val": 137732,
+   "vic": [],
+   "alive": 93,
+   "rnd": 1,
+   "k": 22,
+   "line": 34,
+   "vlines": [
+    34
+   ],
+   "keys": {},
+   "skey": "arkansas"
+  },
+  {
+   "st": "NC",
+   "name": "Carolina del Norte",
+   "val": 139391,
+   "vic": [],
+   "alive": 93,
+   "rnd": 1,
+   "k": 23,
+   "line": 34,
+   "vlines": [
+    34
+   ],
+   "keys": {},
+   "skey": "carolina"
+  },
+  {
+   "st": "NY",
+   "name": "Nueva York",
+   "val": 141297,
+   "vic": [],
+   "alive": 93,
+   "rnd": 1,
+   "k": 24,
+   "line": 34,
+   "vlines": [
+    34
+   ],
+   "keys": {},
+   "skey": "nueva"
+  },
+  {
+   "st": "IA",
+   "name": "Iowa",
+   "val": 145746,
+   "vic": [
+    "TJK"
+   ],
+   "alive": 92,
+   "rnd": 1,
+   "k": 25,
+   "line": 35,
+   "vlines": [
+    35
+   ],
+   "keys": {
+    "TJK": [
+     35,
+     "tayikistan"
+    ]
+   },
+   "skey": "aioua"
+  },
+  {
+   "st": "IL",
+   "name": "Illinois",
+   "val": 149995,
+   "vic": [
+    "NPL",
+    "BGD"
+   ],
+   "alive": 90,
+   "rnd": 1,
+   "k": 26,
+   "line": 36,
+   "vlines": [
+    36
+   ],
+   "keys": {
+    "NPL": [
+     36,
+     "nepal"
+    ],
+    "BGD": [
+     36,
+     "banglades"
+    ]
+   },
+   "skey": "ilinoi"
+  },
+  {
+   "st": "GA",
+   "name": "Georgia",
+   "val": 153910,
+   "vic": [],
+   "alive": 90,
+   "rnd": 1,
+   "k": 27,
+   "line": 37,
+   "vlines": [
+    37
+   ],
+   "keys": {},
+   "skey": "georgia"
+  },
+  {
+   "st": "WI",
+   "name": "Wisconsin",
+   "val": 169635,
+   "vic": [
+    "TUN",
+    "SUR"
+   ],
+   "alive": 88,
+   "rnd": 1,
+   "k": 28,
+   "line": 38,
+   "vlines": [
+    38
+   ],
+   "keys": {
+    "TUN": [
+     38,
+     "tunez"
+    ],
+    "SUR": [
+     38,
+     "surinam"
+    ]
+   },
+   "skey": "uisconsin"
+  },
+  {
+   "st": "FL",
+   "name": "Florida",
+   "val": 170312,
+   "vic": [],
+   "alive": 88,
+   "rnd": 1,
+   "k": 29,
+   "line": 39,
+   "vlines": [
+    39
+   ],
+   "keys": {},
+   "skey": "florida"
+  },
+  {
+   "st": "MO",
+   "name": "Misuri",
+   "val": 180540,
+   "vic": [
+    "URY"
+   ],
+   "alive": 87,
+   "rnd": 1,
+   "k": 30,
+   "line": 40,
+   "vlines": [
+    40
+   ],
+   "keys": {
+    "URY": [
+     40,
+     "uruguay"
+    ]
+   },
+   "skey": "misuri"
+  },
+  {
+   "st": "OK",
+   "name": "Oklahoma",
+   "val": 181037,
+   "vic": [
+    "KHM"
+   ],
+   "alive": 86,
+   "rnd": 1,
+   "k": 31,
+   "line": 41,
+   "vlines": [
+    41
+   ],
+   "keys": {
+    "KHM": [
+     41,
+     "camboya"
+    ]
+   },
+   "skey": "oklajoma"
+  },
+  {
+   "st": "ND",
+   "name": "Dakota del Norte",
+   "val": 183108,
+   "vic": [],
+   "alive": 86,
+   "rnd": 1,
+   "k": 32,
+   "line": 42,
+   "vlines": [
+    42
+   ],
+   "keys": {},
+   "skey": "dakota"
+  },
+  {
+   "st": "WA",
+   "name": "Washington",
+   "val": 184661,
+   "vic": [],
+   "alive": 86,
+   "rnd": 1,
+   "k": 33,
+   "line": 42,
+   "vlines": [
+    42
+   ],
+   "keys": {},
+   "skey": "uashington"
+  },
+  {
+   "st": "SD",
+   "name": "Dakota del Sur",
+   "val": 199729,
+   "vic": [
+    "SYR",
+    "SEN"
+   ],
+   "alive": 84,
+   "rnd": 1,
+   "k": 34,
+   "line": 43,
+   "vlines": [
+    43
+   ],
+   "keys": {
+    "SYR": [
+     43,
+     "siria"
+    ],
+    "SEN": [
+     43,
+     "senegal"
+    ]
+   },
+   "skey": "dakota"
+  },
+  {
+   "st": "NE",
+   "name": "Nebraska",
+   "val": 200330,
+   "vic": [
+    "KGZ"
+   ],
+   "alive": 83,
+   "rnd": 1,
+   "k": 35,
+   "line": 44,
+   "vlines": [
+    44
+   ],
+   "keys": {
+    "KGZ": [
+     44,
+     "kirguistan"
+    ]
+   },
+   "skey": "nebraska"
+  },
+  {
+   "st": "KS",
+   "name": "Kansas",
+   "val": 213100,
+   "vic": [
+    "BLR"
+   ],
+   "alive": 82,
+   "rnd": 1,
+   "k": 36,
+   "line": 45,
+   "vlines": [
+    45
+   ],
+   "keys": {
+    "BLR": [
+     45,
+     "bielorrusia"
+    ]
+   },
+   "skey": "kansas"
+  },
+  {
+   "st": "ID",
+   "name": "Idaho",
+   "val": 216443,
+   "vic": [
+    "GUY"
+   ],
+   "alive": 81,
+   "rnd": 1,
+   "k": 37,
+   "line": 46,
+   "vlines": [
+    46
+   ],
+   "keys": {
+    "GUY": [
+     46,
+     "guyana"
+    ]
+   },
+   "skey": "aidajo"
+  },
+  {
+   "st": "UT",
+   "name": "Utah",
+   "val": 219882,
+   "vic": [],
+   "alive": 81,
+   "rnd": 1,
+   "k": 38,
+   "line": 47,
+   "vlines": [
+    47
+   ],
+   "keys": {},
+   "skey": "iuta"
+  },
+  {
+   "st": "MN",
+   "name": "Minnesota",
+   "val": 225163,
+   "vic": [],
+   "alive": 81,
+   "rnd": 1,
+   "k": 39,
+   "line": 47,
+   "vlines": [
+    47
+   ],
+   "keys": {},
+   "skey": "minnesota"
+  },
+  {
+   "st": "MI",
+   "name": "Míchigan",
+   "val": 250487,
+   "vic": [
+    "LAO",
+    "ROU",
+    "GHA",
+    "UGA",
+    "GBR",
+    "GIN"
+   ],
+   "alive": 75,
+   "rnd": 1,
+   "k": 40,
+   "line": 48,
+   "vlines": [
+    48,
+    49
+   ],
+   "keys": {
+    "LAO": [
+     49,
+     "laos"
+    ],
+    "ROU": [
+     49,
+     "rumania"
+    ],
+    "GHA": [
+     49,
+     "ghana"
+    ],
+    "UGA": [
+     49,
+     "uganda"
+    ],
+    "GBR": [
+     49,
+     "reino"
+    ],
+    "GIN": [
+     49,
+     "guinea"
+    ]
+   },
+   "skey": "michigan"
+  },
+  {
+   "st": "WY",
+   "name": "Wyoming",
+   "val": 253335,
+   "vic": [],
+   "alive": 75,
+   "rnd": 1,
+   "k": 41,
+   "line": 50,
+   "vlines": [
+    50
+   ],
+   "keys": {},
+   "skey": "uaioming"
+  },
+  {
+   "st": "OR",
+   "name": "Oregón",
+   "val": 254799,
+   "vic": [],
+   "alive": 75,
+   "rnd": 1,
+   "k": 42,
+   "line": 50,
+   "vlines": [
+    50
+   ],
+   "keys": {},
+   "skey": "oregon"
+  },
+  {
+   "st": "CO",
+   "name": "Colorado",
+   "val": 269601,
+   "vic": [
+    "GAB",
+    "NZL"
+   ],
+   "alive": 73,
+   "rnd": 1,
+   "k": 43,
+   "line": 51,
+   "vlines": [
+    51
+   ],
+   "keys": {
+    "GAB": [
+     51,
+     "gabon"
+    ],
+    "NZL": [
+     51,
+     "nueva"
+    ]
+   },
+   "skey": "colorado"
+  },
+  {
+   "st": "NV",
+   "name": "Nevada",
+   "val": 286382,
+   "vic": [
+    "BFA",
+    "ECU"
+   ],
+   "alive": 71,
+   "rnd": 1,
+   "k": 44,
+   "line": 52,
+   "vlines": [
+    52
+   ],
+   "keys": {
+    "BFA": [
+     52,
+     "burkina"
+    ],
+    "ECU": [
+     52,
+     "ecuador"
+    ]
+   },
+   "skey": "nevada"
+  },
+  {
+   "st": "AZ",
+   "name": "Arizona",
+   "val": 295234,
+   "vic": [],
+   "alive": 71,
+   "rnd": 1,
+   "k": 45,
+   "line": 53,
+   "vlines": [
+    53
+   ],
+   "keys": {},
+   "skey": "arizona"
+  },
+  {
+   "st": "NM",
+   "name": "Nuevo México",
+   "val": 314917,
+   "vic": [
+    "PHL",
+    "ITA",
+    "OMN",
+    "POL"
+   ],
+   "alive": 67,
+   "rnd": 1,
+   "k": 46,
+   "line": 54,
+   "vlines": [
+    54
+   ],
+   "keys": {
+    "PHL": [
+     54,
+     "filipinas"
+    ],
+    "ITA": [
+     54,
+     "italia"
+    ],
+    "OMN": [
+     54,
+     "oman"
+    ],
+    "POL": [
+     54,
+     "polonia"
+    ]
+   },
+   "skey": "nuevo"
+  },
+  {
+   "st": "MT",
+   "name": "Montana",
+   "val": 380831,
+   "vic": [
+    "CIV",
+    "MYS",
+    "VNM",
+    "FIN",
+    "COG",
+    "DEU",
+    "JPN"
+   ],
+   "alive": 60,
+   "rnd": 1,
+   "k": 47,
+   "line": 56,
+   "vlines": [
+    56
+   ],
+   "keys": {
+    "CIV": [
+     56,
+     "costa"
+    ],
+    "MYS": [
+     56,
+     "malasia"
+    ],
+    "VNM": [
+     56,
+     "vietnam"
+    ],
+    "FIN": [
+     56,
+     "finlandia"
+    ],
+    "COG": [
+     56,
+     "congo"
+    ],
+    "DEU": [
+     56,
+     "alemania"
+    ],
+    "JPN": [
+     56,
+     "japon"
+    ]
+   },
+   "skey": "montana"
+  },
+  {
+   "st": "CA",
+   "name": "California",
+   "val": 423967,
+   "vic": [
+    "NOR",
+    "ZWE",
+    "PRY"
+   ],
+   "alive": 57,
+   "rnd": 1,
+   "k": 48,
+   "line": 58,
+   "vlines": [
+    58
+   ],
+   "keys": {
+    "NOR": [
+     58,
+     "noruega"
+    ],
+    "ZWE": [
+     58,
+     "zimbabue"
+    ],
+    "PRY": [
+     58,
+     "paraguay"
+    ]
+   },
+   "skey": "california"
+  },
+  {
+   "st": "TX",
+   "name": "Texas",
+   "val": 695662,
+   "vic": [
+    "IRQ",
+    "MAR",
+    "UZB",
+    "SWE",
+    "YEM",
+    "PNG",
+    "CMR",
+    "TKM",
+    "ESP",
+    "THA",
+    "KEN",
+    "BWA",
+    "MDG",
+    "UKR",
+    "CAF",
+    "SOM",
+    "FRA",
+    "SDS",
+    "AFG",
+    "MMR"
+   ],
+   "alive": 37,
+   "rnd": 1,
+   "k": 49,
+   "line": 59,
+   "vlines": [
+    59,
+    60
+   ],
+   "keys": {
+    "IRQ": [
+     60,
+     "irak"
+    ],
+    "MAR": [
+     60,
+     "marruecos"
+    ],
+    "UZB": [
+     60,
+     "uzbekistan"
+    ],
+    "SWE": [
+     60,
+     "suecia"
+    ],
+    "YEM": [
+     60,
+     "yemen"
+    ],
+    "PNG": [
+     60,
+     "papua"
+    ],
+    "CMR": [
+     60,
+     "camerun"
+    ],
+    "TKM": [
+     60,
+     "turkmenistan"
+    ],
+    "ESP": [
+     60,
+     "espana"
+    ],
+    "THA": [
+     60,
+     "tailandia"
+    ],
+    "KEN": [
+     60,
+     "kenia"
+    ],
+    "BWA": [
+     60,
+     "botsuana"
+    ],
+    "MDG": [
+     60,
+     "madagascar"
+    ],
+    "UKR": [
+     60,
+     "ucrania"
+    ],
+    "CAF": [
+     60,
+     "centroafricana"
+    ],
+    "SOM": [
+     60,
+     "somalia"
+    ],
+    "FRA": [
+     60,
+     "francia"
+    ],
+    "SDS": [
+     60,
+     "sudan"
+    ],
+    "AFG": [
+     60,
+     "afganistan"
+    ],
+    "MMR": [
+     60,
+     "birmania"
+    ]
+   },
+   "skey": "texas"
+  },
+  {
+   "st": "AK",
+   "name": "Alaska",
+   "val": 1723337,
+   "vic": [
+    "ZMB",
+    "CHL",
+    "TUR",
+    "MOZ",
+    "NAM",
+    "PAK",
+    "VEN",
+    "NGA",
+    "TZA",
+    "EGY",
+    "MRT",
+    "BOL",
+    "ETH",
+    "COL",
+    "ZAF",
+    "MLI",
+    "AGO",
+    "NER",
+    "TCD",
+    "PER",
+    "MNG",
+    "IRN"
+   ],
+   "alive": 15,
+   "rnd": 1,
+   "k": 50,
+   "line": 61,
+   "vlines": [
+    61,
+    62
+   ],
+   "keys": {
+    "ZMB": [
+     62,
+     "zambia"
+    ],
+    "CHL": [
+     62,
+     "chile"
+    ],
+    "TUR": [
+     62,
+     "turquia"
+    ],
+    "MOZ": [
+     62,
+     "mozambique"
+    ],
+    "NAM": [
+     62,
+     "namibia"
+    ],
+    "PAK": [
+     62,
+     "pakistan"
+    ],
+    "VEN": [
+     62,
+     "venezuela"
+    ],
+    "NGA": [
+     62,
+     "nigeria"
+    ],
+    "TZA": [
+     62,
+     "tanzania"
+    ],
+    "EGY": [
+     62,
+     "egipto"
+    ],
+    "MRT": [
+     62,
+     "mauritania"
+    ],
+    "BOL": [
+     62,
+     "bolivia"
+    ],
+    "ETH": [
+     62,
+     "etiopia"
+    ],
+    "COL": [
+     62,
+     "colombia"
+    ],
+    "ZAF": [
+     62,
+     "sudafrica"
+    ],
+    "MLI": [
+     62,
+     "mali"
+    ],
+    "AGO": [
+     62,
+     "angola"
+    ],
+    "NER": [
+     62,
+     "niger"
+    ],
+    "TCD": [
+     62,
+     "chad"
+    ],
+    "PER": [
+     62,
+     "peru"
+    ],
+    "MNG": [
+     62,
+     "mongolia"
+    ],
+    "IRN": [
+     62,
+     "iran"
+    ]
+   },
+   "skey": "alaska"
+  },
+  {
+   "st": "WY",
+   "name": "Wyoming",
+   "val": 588753,
+   "vic": [
+    "VAT",
+    "TUV",
+    "NRU",
+    "PLW",
+    "SMR",
+    "MCO",
+    "LIE",
+    "MHL",
+    "KNA",
+    "DMA",
+    "FSM",
+    "AND",
+    "TON",
+    "ATG",
+    "GRD",
+    "VCT",
+    "KIR",
+    "SYC",
+    "LCA",
+    "WSM",
+    "STP",
+    "BRB",
+    "VUT",
+    "ISL",
+    "BHS",
+    "BLZ",
+    "BRN",
+    "CPV",
+    "MDV",
+    "MLT"
+   ],
+   "alive": 166,
+   "rnd": 2,
+   "k": 0,
+   "line": 74,
+   "vlines": [
+    74,
+    75,
+    76
+   ],
+   "keys": {
+    "VAT": [
+     75,
+     "vaticano"
+    ],
+    "SMR": [
+     75,
+     "san"
+    ],
+    "MCO": [
+     75,
+     "monaco"
+    ],
+    "ISL": [
+     75,
+     "islandia"
+    ],
+    "BHS": [
+     75,
+     "bahamas"
+    ],
+    "BLZ": [
+     75,
+     "belice"
+    ],
+    "BRN": [
+     75,
+     "brunei"
+    ],
+    "CPV": [
+     75,
+     "cabo"
+    ],
+    "MDV": [
+     75,
+     "maldivas"
+    ],
+    "MLT": [
+     76,
+     "malta"
+    ]
+   },
+   "skey": "uaioming"
+  },
+  {
+   "st": "VT",
+   "name": "Vermont",
+   "val": 644663,
+   "vic": [
+    "SUR",
+    "MNE"
+   ],
+   "alive": 164,
+   "rnd": 2,
+   "k": 1,
+   "line": 77,
+   "vlines": [
+    77
+   ],
+   "keys": {
+    "SUR": [
+     77,
+     "surinam"
+    ],
+    "MNE": [
+     77,
+     "montenegro"
+    ]
+   },
+   "skey": "vermont"
+  },
+  {
+   "st": "DC",
+   "name": "Washington D. C.",
+   "val": 693645,
+   "vic": [
+    "LUX"
+   ],
+   "alive": 163,
+   "rnd": 2,
+   "k": 2,
+   "line": 77,
+   "vlines": [
+    77
+   ],
+   "keys": {
+    "LUX": [
+     77,
+     "luxemburgo"
+    ]
+   },
+   "skey": "washington"
+  },
+  {
+   "st": "AK",
+   "name": "Alaska",
+   "val": 737270,
+   "vic": [],
+   "alive": 163,
+   "rnd": 2,
+   "k": 3,
+   "line": 78,
+   "vlines": [
+    78
+   ],
+   "keys": {},
+   "skey": "alaska"
+  },
+  {
+   "st": "ND",
+   "name": "Dakota del Norte",
+   "val": 799358,
+   "vic": [
+    "SLB",
+    "BTN"
+   ],
+   "alive": 161,
+   "rnd": 2,
+   "k": 4,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "dakota"
+  },
+  {
+   "st": "SD",
+   "name": "Dakota del Sur",
+   "val": 935094,
+   "vic": [
+    "FJI"
+   ],
+   "alive": 160,
+   "rnd": 2,
+   "k": 5,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "dakota"
+  },
+  {
+   "st": "DE",
+   "name": "Delaware",
+   "val": 1059952,
+   "vic": [
+    "COM",
+    "GUY",
+    "CYP"
+   ],
+   "alive": 157,
+   "rnd": 2,
+   "k": 6,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "delawer"
+  },
+  {
+   "st": "RI",
+   "name": "Rhode Island",
+   "val": 1114521,
+   "vic": [
+    "DJI"
+   ],
+   "alive": 156,
+   "rnd": 2,
+   "k": 7,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "rod"
+  },
+  {
+   "st": "MT",
+   "name": "Montana",
+   "val": 1144694,
+   "vic": [],
+   "alive": 156,
+   "rnd": 2,
+   "k": 8,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "montana"
+  },
+  {
+   "st": "ME",
+   "name": "Maine",
+   "val": 1414874,
+   "vic": [
+    "SWZ",
+    "MUS",
+    "EST",
+    "TTO",
+    "TLS"
+   ],
+   "alive": 151,
+   "rnd": 2,
+   "k": 9,
+   "line": 79,
+   "vlines": [
+    79
+   ],
+   "keys": {
+    "SWZ": [
+     79,
+     "esuatini"
+    ],
+    "MUS": [
+     79,
+     "mauricio"
+    ],
+    "EST": [
+     79,
+     "estonia"
+    ],
+    "TTO": [
+     79,
+     "trinidad"
+    ],
+    "TLS": [
+     79,
+     "timor"
+    ]
+   },
+   "skey": "mein"
+  },
+  {
+   "st": "NH",
+   "name": "Nuevo Hampshire",
+   "val": 1415342,
+   "vic": [],
+   "alive": 151,
+   "rnd": 2,
+   "k": 10,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "nuevo"
+  },
+  {
+   "st": "HI",
+   "name": "Hawái",
+   "val": 1432820,
+   "vic": [],
+   "alive": 151,
+   "rnd": 2,
+   "k": 11,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "hawai"
+  },
+  {
+   "st": "WV",
+   "name": "Virginia Occidental",
+   "val": 1766147,
+   "vic": [
+    "KOS",
+    "BHR",
+    "GNQ"
+   ],
+   "alive": 148,
+   "rnd": 2,
+   "k": 12,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "virginia"
+  },
+  {
+   "st": "NE",
+   "name": "Nebraska",
+   "val": 2018006,
+   "vic": [
+    "MKD",
+    "LVA",
+    "GNB"
+   ],
+   "alive": 145,
+   "rnd": 2,
+   "k": 13,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "nebraska"
+  },
+  {
+   "st": "ID",
+   "name": "Idaho",
+   "val": 2029733,
+   "vic": [],
+   "alive": 145,
+   "rnd": 2,
+   "k": 14,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "aidajo"
+  },
+  {
+   "st": "NM",
+   "name": "Nuevo México",
+   "val": 2125498,
+   "vic": [
+    "LSO"
+   ],
+   "alive": 144,
+   "rnd": 2,
+   "k": 15,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "nuevo"
+  },
+  {
+   "st": "MS",
+   "name": "Misisipi",
+   "val": 2954160,
+   "vic": [
+    "SVN",
+    "ALB",
+    "MDA",
+    "GMB",
+    "GAB",
+    "BWA",
+    "JAM",
+    "LTU"
+   ],
+   "alive": 136,
+   "rnd": 2,
+   "k": 16,
+   "line": 80,
+   "vlines": [
+    80
+   ],
+   "keys": {
+    "SVN": [
+     80,
+     "eslovenia"
+    ],
+    "ALB": [
+     80,
+     "albania"
+    ],
+    "MDA": [
+     80,
+     "moldavia"
+    ],
+    "GMB": [
+     80,
+     "gambia"
+    ],
+    "GAB": [
+     80,
+     "gabon"
+    ],
+    "BWA": [
+     80,
+     "botsuana"
+    ],
+    "JAM": [
+     80,
+     "jamaica"
+    ],
+    "LTU": [
+     80,
+     "lituania"
+    ]
+   },
+   "skey": "misisipi"
+  },
+  {
+   "st": "KS",
+   "name": "Kansas",
+   "val": 2977220,
+   "vic": [],
+   "alive": 136,
+   "rnd": 2,
+   "k": 17,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "kansas"
+  },
+  {
+   "st": "AR",
+   "name": "Arkansas",
+   "val": 3114791,
+   "vic": [
+    "NAM",
+    "ARM"
+   ],
+   "alive": 134,
+   "rnd": 2,
+   "k": 18,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "arkansas"
+  },
+  {
+   "st": "IA",
+   "name": "Iowa",
+   "val": 3238387,
+   "vic": [],
+   "alive": 134,
+   "rnd": 2,
+   "k": 19,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "aioua"
+  },
+  {
+   "st": "NV",
+   "name": "Nevada",
+   "val": 3282188,
+   "vic": [],
+   "alive": 134,
+   "rnd": 2,
+   "k": 20,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "nevada"
+  },
+  {
+   "st": "UT",
+   "name": "Utah",
+   "val": 3538904,
+   "vic": [
+    "QAT",
+    "BIH",
+    "URY"
+   ],
+   "alive": 131,
+   "rnd": 2,
+   "k": 21,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "iuta"
+  },
+  {
+   "st": "CT",
+   "name": "Connecticut",
+   "val": 3688496,
+   "vic": [
+    "MNG",
+    "ERI"
+   ],
+   "alive": 129,
+   "rnd": 2,
+   "k": 22,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "coneticat"
+  },
+  {
+   "st": "OK",
+   "name": "Oklahoma",
+   "val": 4123288,
+   "vic": [
+    "HRV",
+    "GEO",
+    "PAN"
+   ],
+   "alive": 126,
+   "rnd": 2,
+   "k": 23,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "oklajoma"
+  },
+  {
+   "st": "OR",
+   "name": "Oregón",
+   "val": 4273586,
+   "vic": [],
+   "alive": 126,
+   "rnd": 2,
+   "k": 24,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "oregon"
+  },
+  {
+   "st": "KY",
+   "name": "Kentucky",
+   "val": 4606864,
+   "vic": [],
+   "alive": 126,
+   "rnd": 2,
+   "k": 25,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "kentaki"
+  },
+  {
+   "st": "LA",
+   "name": "Luisiana",
+   "val": 4618789,
+   "vic": [],
+   "alive": 126,
+   "rnd": 2,
+   "k": 26,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "luisiana"
+  },
+  {
+   "st": "AL",
+   "name": "Alabama",
+   "val": 5193088,
+   "vic": [
+    "KWT",
+    "MRT"
+   ],
+   "alive": 124,
+   "rnd": 2,
+   "k": 27,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "alabama"
+  },
+  {
+   "st": "SC",
+   "name": "Carolina del Sur",
+   "val": 5570274,
+   "vic": [
+    "CRI",
+    "LBR",
+    "NZL",
+    "SVK",
+    "OMN",
+    "IRL",
+    "PSX"
+   ],
+   "alive": 117,
+   "rnd": 2,
+   "k": 28,
+   "line": 81,
+   "vlines": [
+    81
+   ],
+   "keys": {
+    "CRI": [
+     81,
+     "costa"
+    ],
+    "LBR": [
+     81,
+     "liberia"
+    ],
+    "NZL": [
+     81,
+     "nueva"
+    ],
+    "SVK": [
+     81,
+     "eslovaquia"
+    ],
+    "OMN": [
+     81,
+     "oman"
+    ],
+    "IRL": [
+     81,
+     "irlanda"
+    ],
+    "PSX": [
+     81,
+     "palestina"
+    ]
+   },
+   "skey": "carolina"
+  },
+  {
+   "st": "MN",
+   "name": "Minnesota",
+   "val": 5830405,
+   "vic": [
+    "NOR",
+    "FIN"
+   ],
+   "alive": 115,
+   "rnd": 2,
+   "k": 29,
+   "line": 82,
+   "vlines": [
+    82
+   ],
+   "keys": {
+    "NOR": [
+     82,
+     "noruega"
+    ],
+    "FIN": [
+     82,
+     "finlandia"
+    ]
+   },
+   "skey": "minnesota"
+  },
+  {
+   "st": "WI",
+   "name": "Wisconsin",
+   "val": 5972787,
+   "vic": [
+    "LBN"
+   ],
+   "alive": 114,
+   "rnd": 2,
+   "k": 30,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "uisconsin"
+  },
+  {
+   "st": "CO",
+   "name": "Colorado",
+   "val": 6012561,
+   "vic": [],
+   "alive": 114,
+   "rnd": 2,
+   "k": 31,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "colorado"
+  },
+  {
+   "st": "MD",
+   "name": "Maryland",
+   "val": 6265347,
+   "vic": [
+    "SLV",
+    "DNK",
+    "PRY",
+    "COG",
+    "SGP"
+   ],
+   "alive": 109,
+   "rnd": 2,
+   "k": 32,
+   "line": 83,
+   "vlines": [
+    83
+   ],
+   "keys": {
+    "SLV": [
+     83,
+     "salvador"
+    ],
+    "DNK": [
+     83,
+     "dinamarca"
+    ],
+    "PRY": [
+     83,
+     "paraguay"
+    ],
+    "COG": [
+     83,
+     "congo"
+    ],
+    "SGP": [
+     83,
+     "singapur"
+    ]
+   },
+   "skey": "mariland"
+  },
+  {
+   "st": "MO",
+   "name": "Misuri",
+   "val": 6270541,
+   "vic": [],
+   "alive": 109,
+   "rnd": 2,
+   "k": 33,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "misuri"
+  },
+  {
+   "st": "IN",
+   "name": "Indiana",
+   "val": 6973333,
+   "vic": [
+    "BGR",
+    "CAF",
+    "SRB",
+    "NIC"
+   ],
+   "alive": 105,
+   "rnd": 2,
+   "k": 34,
+   "line": 84,
+   "vlines": [
+    84
+   ],
+   "keys": {
+    "BGR": [
+     84,
+     "bulgaria"
+    ],
+    "CAF": [
+     84,
+     "centroafricana"
+    ],
+    "SRB": [
+     84,
+     "serbia"
+    ],
+    "NIC": [
+     84,
+     "nicaragua"
+    ]
+   },
+   "skey": "indiana"
+  },
+  {
+   "st": "MA",
+   "name": "Massachusetts",
+   "val": 7154084,
+   "vic": [
+    "TKM"
+   ],
+   "alive": 104,
+   "rnd": 2,
+   "k": 35,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "masachusets"
+  },
+  {
+   "st": "TN",
+   "name": "Tennessee",
+   "val": 7315076,
+   "vic": [],
+   "alive": 104,
+   "rnd": 2,
+   "k": 36,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "tenesi"
+  },
+  {
+   "st": "AZ",
+   "name": "Arizona",
+   "val": 7623818,
+   "vic": [
+    "KGZ",
+    "LBY"
+   ],
+   "alive": 102,
+   "rnd": 2,
+   "k": 37,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "arizona"
+  },
+  {
+   "st": "WA",
+   "name": "Washington",
+   "val": 8001020,
+   "vic": [
+    "LAO"
+   ],
+   "alive": 101,
+   "rnd": 2,
+   "k": 38,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "uashington"
+  },
+  {
+   "st": "VA",
+   "name": "Virginia",
+   "val": 8880107,
+   "vic": [
+    "TGO"
+   ],
+   "alive": 100,
+   "rnd": 2,
+   "k": 39,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "virginia"
+  },
+  {
+   "st": "NJ",
+   "name": "Nueva Jersey",
+   "val": 9548215,
+   "vic": [
+    "BLR",
+    "CHE",
+    "AUT",
+    "SLE",
+    "CUB",
+    "HUN"
+   ],
+   "alive": 94,
+   "rnd": 2,
+   "k": 40,
+   "line": 85,
+   "vlines": [
+    85
+   ],
+   "keys": {
+    "BLR": [
+     85,
+     "bielorrusia"
+    ],
+    "CHE": [
+     85,
+     "suiza"
+    ],
+    "AUT": [
+     85,
+     "austria"
+    ],
+    "SLE": [
+     85,
+     "sierra"
+    ],
+    "CUB": [
+     85,
+     "cuba"
+    ],
+    "HUN": [
+     85,
+     "hungria"
+    ]
+   },
+   "skey": "nueva"
+  },
+  {
+   "st": "MI",
+   "name": "Míchigan",
+   "val": 10127884,
+   "vic": [],
+   "alive": 94,
+   "rnd": 2,
+   "k": 41,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "michigan"
+  },
+  {
+   "st": "NC",
+   "name": "Carolina del Norte",
+   "val": 11197968,
+   "vic": [
+    "PNG",
+    "HND",
+    "AZE",
+    "ISR",
+    "GRC",
+    "SWE",
+    "TJK",
+    "DOM",
+    "CZE"
+   ],
+   "alive": 85,
+   "rnd": 2,
+   "k": 42,
+   "line": 86,
+   "vlines": [
+    86
+   ],
+   "keys": {
+    "PNG": [
+     86,
+     "papua"
+    ],
+    "HND": [
+     86,
+     "honduras"
+    ],
+    "AZE": [
+     86,
+     "azerbaiyan"
+    ],
+    "ISR": [
+     86,
+     "israel"
+    ],
+    "GRC": [
+     86,
+     "grecia"
+    ],
+    "SWE": [
+     86,
+     "suecia"
+    ],
+    "TJK": [
+     86,
+     "tayikistan"
+    ],
+    "DOM": [
+     86,
+     "dominicana"
+    ],
+    "CZE": [
+     86,
+     "chequia"
+    ]
+   },
+   "skey": "carolina"
+  },
+  {
+   "st": "GA",
+   "name": "Georgia",
+   "val": 11302748,
+   "vic": [],
+   "alive": 85,
+   "rnd": 2,
+   "k": 43,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "georgia"
+  },
+  {
+   "st": "OH",
+   "name": "Ohio",
+   "val": 11900510,
+   "vic": [
+    "BOL",
+    "PRT",
+    "HTI"
+   ],
+   "alive": 82,
+   "rnd": 2,
+   "k": 44,
+   "line": 87,
+   "vlines": [
+    87
+   ],
+   "keys": {
+    "BOL": [
+     87,
+     "bolivia"
+    ],
+    "PRT": [
+     87,
+     "portugal"
+    ],
+    "HTI": [
+     87,
+     "haiti"
+    ]
+   },
+   "skey": "ojaio"
+  },
+  {
+   "st": "IL",
+   "name": "Illinois",
+   "val": 12719141,
+   "vic": [
+    "JOR",
+    "BEL",
+    "TUN",
+    "ARE",
+    "BDI"
+   ],
+   "alive": 77,
+   "rnd": 2,
+   "k": 45,
+   "line": 88,
+   "vlines": [
+    88
+   ],
+   "keys": {
+    "JOR": [
+     88,
+     "jordania"
+    ],
+    "BEL": [
+     88,
+     "belgica"
+    ],
+    "TUN": [
+     88,
+     "tunez"
+    ],
+    "ARE": [
+     88,
+     "emiratos"
+    ],
+    "BDI": [
+     88,
+     "burundi"
+    ]
+   },
+   "skey": "ilinoi"
+  },
+  {
+   "st": "PA",
+   "name": "Pensilvania",
+   "val": 13059432,
+   "vic": [],
+   "alive": 77,
+   "rnd": 2,
+   "k": 46,
+   "line": null,
+   "vlines": [],
+   "keys": {},
+   "skey": "pensilvania"
+  },
+  {
+   "st": "NY",
+   "name": "Nueva York",
+   "val": 20002427,
+   "vic": [
+    "BEN",
+    "RWA",
+    "SDS",
+    "ZWE",
+    "GIN",
+    "KHM",
+    "NLD",
+    "ECU",
+    "GTM",
+    "ROU",
+    "SEN"
+   ],
+   "alive": 66,
+   "rnd": 2,
+   "k": 47,
+   "line": 90,
+   "vlines": [
+    90
+   ],
+   "keys": {
+    "BEN": [
+     90,
+     "benin"
+    ],
+    "RWA": [
+     90,
+     "ruanda"
+    ],
+    "SDS": [
+     90,
+     "sudan"
+    ],
+    "ZWE": [
+     90,
+     "zimbabue"
+    ],
+    "GIN": [
+     90,
+     "guinea"
+    ],
+    "KHM": [
+     90,
+     "camboya"
+    ],
+    "NLD": [
+     90,
+     "paises"
+    ],
+    "ECU": [
+     90,
+     "ecuador"
+    ],
+    "GTM": [
+     90,
+     "guatemala"
+    ],
+    "ROU": [
+     90,
+     "rumania"
+    ],
+    "SEN": [
+     90,
+     "senegal"
+    ]
+   },
+   "skey": "nueva"
+  },
+  {
+   "st": "FL",
+   "name": "Florida",
+   "val": 23462518,
+   "vic": [
+    "TCD",
+    "CHL",
+    "SOM",
+    "KAZ",
+    "MWI",
+    "LKA",
+    "ZMB",
+    "TWN"
+   ],
+   "alive": 58,
+   "rnd": 2,
+   "k": 48,
+   "line": 92,
+   "vlines": [
+    92
+   ],
+   "keys": {
+    "TCD": [
+     92,
+     "chad"
+    ],
+    "CHL": [
+     92,
+     "chile"
+    ],
+    "SOM": [
+     92,
+     "somalia"
+    ],
+    "KAZ": [
+     92,
+     "kazajistan"
+    ],
+    "MWI": [
+     92,
+     "malaui"
+    ],
+    "LKA": [
+     92,
+     "sri"
+    ],
+    "ZMB": [
+     92,
+     "zambia"
+    ],
+    "TWN": [
+     92,
+     "taiwan"
+    ]
+   },
+   "skey": "florida"
+  },
+  {
+   "st": "TX",
+   "name": "Texas",
+   "val": 31709821,
+   "vic": [
+    "MLI",
+    "BFA",
+    "PRK",
+    "SYR",
+    "NER",
+    "AUS",
+    "UKR",
+    "VEN",
+    "CMR",
+    "NPL"
+   ],
+   "alive": 48,
+   "rnd": 2,
+   "k": 49,
+   "line": 93,
+   "vlines": [
+    93
+   ],
+   "keys": {
+    "MLI": [
+     93,
+     "mali"
+    ],
+    "BFA": [
+     93,
+     "burkina"
+    ],
+    "PRK": [
+     93,
+     "corea"
+    ],
+    "SYR": [
+     93,
+     "siria"
+    ],
+    "NER": [
+     93,
+     "niger"
+    ],
+    "AUS": [
+     93,
+     "australia"
+    ],
+    "UKR": [
+     93,
+     "ucrania"
+    ],
+    "VEN": [
+     93,
+     "venezuela"
+    ],
+    "CMR": [
+     93,
+     "camerun"
+    ],
+    "NPL": [
+     93,
+     "nepal"
+    ]
+   },
+   "skey": "texas"
+  },
+  {
+   "st": "CA",
+   "name": "California",
+   "val": 39355309,
+   "vic": [
+    "MDG",
+    "YEM",
+    "CIV",
+    "PER",
+    "GHA",
+    "MYS",
+    "MOZ",
+    "SAU",
+    "POL",
+    "MAR",
+    "AGO",
+    "UZB"
+   ],
+   "alive": 36,
+   "rnd": 2,
+   "k": 50,
+   "line": 94,
+   "vlines": [
+    94
+   ],
+   "keys": {
+    "MDG": [
+     94,
+     "madagascar"
+    ],
+    "YEM": [
+     94,
+     "yemen"
+    ],
+    "CIV": [
+     94,
+     "costa"
+    ],
+    "PER": [
+     94,
+     "peru"
+    ],
+    "GHA": [
+     94,
+     "ghana"
+    ],
+    "MYS": [
+     94,
+     "malasia"
+    ],
+    "MOZ": [
+     94,
+     "mozambique"
+    ],
+    "SAU": [
+     94,
+     "arabia"
+    ],
+    "POL": [
+     94,
+     "polonia"
+    ],
+    "MAR": [
+     94,
+     "marruecos"
+    ],
+    "AGO": [
+     94,
+     "angola"
+    ],
+    "UZB": [
+     94,
+     "uzbekistan"
+    ]
+   },
+   "skey": "california"
+  }
+ ],
+ "saves": {
+  "8": [
+   "MHL",
+   "DC",
+   1,
+   "SE SALVA POR 4 KM²"
+  ],
+  "12": [
+   "CPV",
+   "RI",
+   1,
+   "SE SALVA POR 32 KM²"
+  ],
+  "16": [
+   "BLZ",
+   "NJ",
+   1,
+   "SE SALVA POR 374 KM²"
+  ],
+  "25": [
+   "PRT",
+   "ME",
+   1,
+   "SE SALVA POR 457 KM²"
+  ],
+  "29": [
+   "BGR",
+   "VA",
+   1,
+   "SE SALVA POR 92 KM²"
+  ],
+  "42": [
+   "SYR",
+   "WA",
+   1,
+   "SE SALVA POR 519 KM²"
+  ],
+  "43": [
+   "KGZ",
+   "SD",
+   1,
+   "SE SALVA POR 220 KM²"
+  ],
+  "57": [
+   "NOR",
+   "MT",
+   1,
+   "SE SALVA POR 5.393 KM²"
+  ],
+  "63": [
+   "LBY",
+   "AK",
+   1,
+   "SE SALVA POR 36.203 KM²"
+  ],
+  "76": [
+   "MLT",
+   "WY",
+   2,
+   "CAE POR 499 PERSONAS"
+  ],
+  "87": [
+   "JOR",
+   "OH",
+   2,
+   "SE SALVA POR 36.490 PERSONAS"
+  ],
+  "91": [
+   "TCD",
+   "NY",
+   2,
+   "SE SALVA POR 29.175 PERSONAS"
+  ],
+  "95": [
+   "CAN",
+   "CA",
+   2,
+   "SE SALVA POR 2,4 MILLONES"
+  ]
+ },
+ "chips": {
+  "37": [
+   "pais",
+   "GEORGIA, EL PAÍS: YA BORRADA"
+  ],
+  "48": [
+   "cuatro",
+   "41 % ES AGUA DE LOS GRANDES LAGOS"
+  ],
+  "36": [
+   "ciento",
+   "170 MILLONES DE PERSONAS"
+  ],
+  "59": [
+   "masacre",
+   "LA MASACRE"
+  ],
+  "61": [
+   "doble",
+   "MÁS DEL DOBLE QUE TEXAS"
+  ],
+  "22": [
+   "ciento",
+   "135 VIVOS · 61 BORRADOS"
+  ],
+  "55": [
+   "quedan",
+   "QUEDAN 67"
+  ],
+  "89": [
+   "quedan",
+   "QUEDAN 77"
+  ]
+ },
+ "banners": {
+  "34": "RÁFAGA DEL SUR",
+  "66": "¿Y SI DOS ESTADOS SE JUNTAN?",
+  "72": "RONDA 2 · POR POBLACIÓN",
+  "98": "SE SALVARON POR MENOS"
+ },
+ "combo": {
+  "67": [
+   [
+    "AK",
+    "TX"
+   ],
+   "mas",
+   [
+    "LBY",
+    "SDN",
+    "IDN",
+    "SAU",
+    "COD",
+    "DZA",
+    "MEX"
+   ],
+   2418999
+  ],
+  "68": [
+   [
+    "AK",
+    "TX",
+    "CA"
+   ],
+   "une",
+   [
+    "KAZ",
+    "ARG"
+   ],
+   2842966
+  ],
+  "69": [
+   "ALL",
+   "junto",
+   [
+    "IND",
+    "AUS",
+    "BRA",
+    "CHN"
+   ],
+   9833521
+  ]
+ },
+ "surv1": [
+  "LBY",
+  "SDN",
+  "IDN",
+  "MEX",
+  "SAU",
+  "COD",
+  "DZA",
+  "KAZ",
+  "ARG",
+  "IND",
+  "AUS",
+  "BRA",
+  "CHN",
+  "CAN",
+  "RUS"
+ ],
+ "name": {
+  "MEX": "México",
+  "USA": "Estados Unidos",
+  "CAN": "Canadá",
+  "GTM": "Guatemala",
+  "BLZ": "Belice",
+  "SLV": "El Salvador",
+  "HND": "Honduras",
+  "NIC": "Nicaragua",
+  "CRI": "Costa Rica",
+  "PAN": "Panamá",
+  "CUB": "Cuba",
+  "JAM": "Jamaica",
+  "HTI": "Haití",
+  "DOM": "República Dominicana",
+  "BHS": "Bahamas",
+  "KNA": "San Cristóbal y Nieves",
+  "ATG": "Antigua y Barbuda",
+  "DMA": "Dominica",
+  "LCA": "Santa Lucía",
+  "VCT": "San Vicente y Granadinas",
+  "BRB": "Barbados",
+  "GRD": "Granada",
+  "TTO": "Trinidad y Tobago",
+  "COL": "Colombia",
+  "VEN": "Venezuela",
+  "GUY": "Guyana",
+  "SUR": "Surinam",
+  "ECU": "Ecuador",
+  "PER": "Perú",
+  "BRA": "Brasil",
+  "BOL": "Bolivia",
+  "PRY": "Paraguay",
+  "URY": "Uruguay",
+  "ARG": "Argentina",
+  "CHL": "Chile",
+  "ESP": "España",
+  "PRT": "Portugal",
+  "AND": "Andorra",
+  "FRA": "Francia",
+  "MCO": "Mónaco",
+  "GBR": "Reino Unido",
+  "IRL": "Irlanda",
+  "ISL": "Islandia",
+  "NOR": "Noruega",
+  "SWE": "Suecia",
+  "FIN": "Finlandia",
+  "DNK": "Dinamarca",
+  "NLD": "Países Bajos",
+  "BEL": "Bélgica",
+  "LUX": "Luxemburgo",
+  "DEU": "Alemania",
+  "CHE": "Suiza",
+  "LIE": "Liechtenstein",
+  "AUT": "Austria",
+  "ITA": "Italia",
+  "SMR": "San Marino",
+  "MLT": "Malta",
+  "SVN": "Eslovenia",
+  "HRV": "Croacia",
+  "BIH": "Bosnia",
+  "MNE": "Montenegro",
+  "ALB": "Albania",
+  "KOS": "Kosovo",
+  "SRB": "Serbia",
+  "MKD": "Macedonia del Norte",
+  "GRC": "Grecia",
+  "BGR": "Bulgaria",
+  "ROU": "Rumanía",
+  "MDA": "Moldavia",
+  "HUN": "Hungría",
+  "SVK": "Eslovaquia",
+  "CZE": "Chequia",
+  "POL": "Polonia",
+  "LTU": "Lituania",
+  "LVA": "Letonia",
+  "EST": "Estonia",
+  "BLR": "Bielorrusia",
+  "UKR": "Ucrania",
+  "RUS": "Rusia",
+  "CYP": "Chipre",
+  "TUR": "Turquía",
+  "GEO": "Georgia",
+  "ARM": "Armenia",
+  "AZE": "Azerbaiyán",
+  "KAZ": "Kazajistán",
+  "UZB": "Uzbekistán",
+  "TKM": "Turkmenistán",
+  "KGZ": "Kirguistán",
+  "TJK": "Tayikistán",
+  "AFG": "Afganistán",
+  "IRN": "Irán",
+  "IRQ": "Irak",
+  "SYR": "Siria",
+  "LBN": "Líbano",
+  "ISR": "Israel",
+  "PSX": "Palestina",
+  "JOR": "Jordania",
+  "SAU": "Arabia Saudí",
+  "KWT": "Kuwait",
+  "BHR": "Baréin",
+  "QAT": "Catar",
+  "ARE": "Emiratos Árabes",
+  "OMN": "Omán",
+  "YEM": "Yemen",
+  "PAK": "Pakistán",
+  "IND": "India",
+  "NPL": "Nepal",
+  "BTN": "Bután",
+  "BGD": "Bangladés",
+  "LKA": "Sri Lanka",
+  "MDV": "Maldivas",
+  "CHN": "China",
+  "MNG": "Mongolia",
+  "PRK": "Corea del Norte",
+  "KOR": "Corea del Sur",
+  "JPN": "Japón",
+  "TWN": "Taiwán",
+  "MMR": "Birmania",
+  "THA": "Tailandia",
+  "LAO": "Laos",
+  "KHM": "Camboya",
+  "VNM": "Vietnam",
+  "MYS": "Malasia",
+  "SGP": "Singapur",
+  "BRN": "Brunéi",
+  "IDN": "Indonesia",
+  "TLS": "Timor Oriental",
+  "PHL": "Filipinas",
+  "AUS": "Australia",
+  "PNG": "Papúa Nueva Guinea",
+  "NZL": "Nueva Zelanda",
+  "FJI": "Fiyi",
+  "SLB": "Islas Salomón",
+  "VUT": "Vanuatu",
+  "WSM": "Samoa",
+  "TON": "Tonga",
+  "KIR": "Kiribati",
+  "TUV": "Tuvalu",
+  "NRU": "Nauru",
+  "MHL": "Islas Marshall",
+  "FSM": "Micronesia",
+  "PLW": "Palaos",
+  "EGY": "Egipto",
+  "LBY": "Libia",
+  "TUN": "Túnez",
+  "DZA": "Argelia",
+  "MAR": "Marruecos",
+  "MRT": "Mauritania",
+  "MLI": "Malí",
+  "NER": "Níger",
+  "TCD": "Chad",
+  "SDN": "Sudán",
+  "SDS": "Sudán del Sur",
+  "ERI": "Eritrea",
+  "DJI": "Yibuti",
+  "ETH": "Etiopía",
+  "SOM": "Somalia",
+  "KEN": "Kenia",
+  "UGA": "Uganda",
+  "RWA": "Ruanda",
+  "BDI": "Burundi",
+  "TZA": "Tanzania",
+  "COD": "R. D. del Congo",
+  "COG": "Congo",
+  "CAF": "R. Centroafricana",
+  "CMR": "Camerún",
+  "NGA": "Nigeria",
+  "BEN": "Benín",
+  "TGO": "Togo",
+  "GHA": "Ghana",
+  "CIV": "Costa de Marfil",
+  "LBR": "Liberia",
+  "SLE": "Sierra Leona",
+  "GIN": "Guinea",
+  "GNB": "Guinea-Bisáu",
+  "SEN": "Senegal",
+  "GMB": "Gambia",
+  "CPV": "Cabo Verde",
+  "BFA": "Burkina Faso",
+  "GAB": "Gabón",
+  "GNQ": "Guinea Ecuatorial",
+  "STP": "Santo Tomé y Príncipe",
+  "AGO": "Angola",
+  "ZMB": "Zambia",
+  "MWI": "Malaui",
+  "MOZ": "Mozambique",
+  "ZWE": "Zimbabue",
+  "BWA": "Botsuana",
+  "NAM": "Namibia",
+  "ZAF": "Sudáfrica",
+  "LSO": "Lesoto",
+  "SWZ": "Esuatini",
+  "MDG": "Madagascar",
+  "COM": "Comoras",
+  "MUS": "Mauricio",
+  "SYC": "Seychelles",
+  "VAT": "Vaticano"
+ },
+ "pop": {
+  "RUS": 146028325,
+  "CAN": 41798407,
+  "CHN": 1404890000,
+  "BRA": 214211951,
+  "AUS": 27921150,
+  "IND": 1429404000,
+  "ARG": 46466688,
+  "KAZ": 20633529,
+  "DZA": 47400000,
+  "COD": 116452162,
+  "SAU": 35300280,
+  "MEX": 131231919,
+  "IDN": 290125073,
+  "SDN": 53282719,
+  "LBY": 7539852,
+  "IRN": 87134000,
+  "MNG": 3591120,
+  "PER": 34157732,
+  "TCD": 20031602,
+  "NER": 27522750,
+  "AGO": 38778554,
+  "MLI": 23929000,
+  "ZAF": 63522380,
+  "COL": 53399171,
+  "ETH": 111652998,
+  "BOL": 11365333,
+  "MRT": 4927532,
+  "EGY": 108613296,
+  "TZA": 70038850,
+  "NGA": 223800000,
+  "VEN": 28633711,
+  "PAK": 241499431,
+  "NAM": 3022401,
+  "MOZ": 34958973,
+  "TUR": 86092168,
+  "CHL": 20150948,
+  "ZMB": 23003214,
+  "MMR": 51375327,
+  "AFG": 43844000,
+  "SDS": 15786898,
+  "FRA": 69081996,
+  "SOM": 20305907,
+  "CAF": 6470307,
+  "UKR": 28500000,
+  "MDG": 32658977,
+  "BWA": 2515633,
+  "KEN": 54227015,
+  "THA": 70250751,
+  "ESP": 49935642,
+  "TKM": 7057841,
+  "CMR": 29442327,
+  "PNG": 10185363,
+  "YEM": 32684503,
+  "SWE": 10623148,
+  "UZB": 39047321,
+  "MAR": 37254695,
+  "IRQ": 46118793,
+  "PRY": 6109644,
+  "ZWE": 16175966,
+  "NOR": 5646598,
+  "JPN": 122430000,
+  "DEU": 83298787,
+  "COG": 6142180,
+  "FIN": 5664010,
+  "VNM": 102300000,
+  "MYS": 34389400,
+  "CIV": 33293101,
+  "POL": 37212000,
+  "OMN": 5454352,
+  "ITA": 58946570,
+  "PHL": 114849400,
+  "ECU": 18243816,
+  "BFA": 24736828,
+  "NZL": 5372400,
+  "GAB": 2469296,
+  "GIN": 17521167,
+  "GBR": 69487000,
+  "UGA": 45905417,
+  "GHA": 34378768,
+  "ROU": 19041322,
+  "LAO": 7745000,
+  "GUY": 956044,
+  "BLR": 9056080,
+  "KGZ": 7404300,
+  "SEN": 19575061,
+  "SYR": 26472497,
+  "KHM": 17816143,
+  "URY": 3480601,
+  "SUR": 616500,
+  "TUN": 11992843,
+  "BGD": 169828911,
+  "NPL": 30034040,
+  "TJK": 10721000,
+  "GRC": 10372335,
+  "NIC": 6874748,
+  "PRK": 25950000,
+  "MWI": 21201635,
+  "ERI": 3682669,
+  "BEN": 13551992,
+  "HND": 10186738,
+  "LBR": 5248621,
+  "BGR": 6423207,
+  "CUB": 9434593,
+  "GTM": 18312373,
+  "ISL": 397710,
+  "KOR": 51088284,
+  "HUN": 9488428,
+  "PRT": 11424031,
+  "JOR": 11937000,
+  "SRB": 6532019,
+  "AZE": 10273450,
+  "AUT": 9228795,
+  "ARE": 12063953,
+  "CZE": 10903655,
+  "PAN": 4064780,
+  "SLE": 9270700,
+  "IRL": 5525600,
+  "GEO": 3941100,
+  "LKA": 21778000,
+  "LTU": 2890874,
+  "LVA": 1828600,
+  "TGO": 8095498,
+  "HRV": 3874993,
+  "BIH": 3402000,
+  "CRI": 5217296,
+  "SVK": 5403009,
+  "DOM": 10771504,
+  "EST": 1360745,
+  "DNK": 6047010,
+  "NLD": 18192693,
+  "CHE": 9175991,
+  "BTN": 790718,
+  "GNB": 1890252,
+  "MDA": 2365600,
+  "BEL": 11956868,
+  "LSO": 2116427,
+  "ARM": 3103900,
+  "SLB": 750325,
+  "ALB": 2335930,
+  "GNQ": 1727151,
+  "BDI": 12332788,
+  "HTI": 11867032,
+  "RWA": 14418145,
+  "MKD": 1819074,
+  "DJI": 1066809,
+  "BLZ": 418982,
+  "ISR": 10310300,
+  "SLV": 6029976,
+  "SVN": 2138751,
+  "FJI": 902623,
+  "KWT": 4691416,
+  "SWZ": 1235549,
+  "TLS": 1409452,
+  "MNE": 622902,
+  "BHS": 398165,
+  "VUT": 343320,
+  "QAT": 3370611,
+  "GMB": 2422712,
+  "JAM": 2774538,
+  "LBN": 5897467,
+  "CYP": 996600,
+  "PSX": 5557096,
+  "BRN": 458600,
+  "TTO": 1367764,
+  "CPV": 491233,
+  "WSM": 205557,
+  "LUX": 690959,
+  "MUS": 1240316,
+  "COM": 944388,
+  "STP": 209607,
+  "KIR": 120740,
+  "BHR": 1603260,
+  "DMA": 65390,
+  "TON": 100179,
+  "SGP": 6208500,
+  "FSM": 75817,
+  "LCA": 184100,
+  "AND": 90271,
+  "PLW": 16733,
+  "SYC": 123565,
+  "ATG": 106365,
+  "BRB": 261692,
+  "VCT": 109296,
+  "GRD": 109021,
+  "MLT": 588254,
+  "MDV": 515132,
+  "KNA": 51320,
+  "MHL": 42418,
+  "LIE": 41228,
+  "SMR": 34151,
+  "TUV": 10643,
+  "NRU": 11680,
+  "MCO": 38857,
+  "VAT": 882,
+  "KOS": 1582322,
+  "TWN": 23204000
+ },
+ "area": {
+  "RUS": 17098246.0,
+  "CAN": 9984670.0,
+  "CHN": 9596960.0,
+  "BRA": 8510346.0,
+  "AUS": 7741220.0,
+  "IND": 3287263.0,
+  "ARG": 2780400.0,
+  "KAZ": 2724910.0,
+  "DZA": 2381741.0,
+  "COD": 2344858.0,
+  "SAU": 2149690.0,
+  "MEX": 1964375.0,
+  "IDN": 1904569.0,
+  "SDN": 1878000.0,
+  "LBY": 1759540.0,
+  "IRN": 1648195.0,
+  "MNG": 1564116.0,
+  "PER": 1285216.0,
+  "TCD": 1284000.0,
+  "NER": 1267000.0,
+  "AGO": 1246700.0,
+  "MLI": 1240192.0,
+  "ZAF": 1219090.0,
+  "COL": 1138910.0,
+  "ETH": 1104300.0,
+  "BOL": 1098581.0,
+  "MRT": 1030700.0,
+  "EGY": 1001450.0,
+  "TZA": 947303.0,
+  "NGA": 923768.0,
+  "VEN": 912050.0,
+  "PAK": 882363.0,
+  "NAM": 824292.0,
+  "MOZ": 799380.0,
+  "TUR": 783562.0,
+  "CHL": 756102.0,
+  "ZMB": 752612.0,
+  "MMR": 676578.0,
+  "AFG": 652864.0,
+  "SDS": 644329.0,
+  "FRA": 643801.0,
+  "SOM": 637657.0,
+  "CAF": 622984.0,
+  "UKR": 603550.0,
+  "MDG": 587041.0,
+  "BWA": 582000.0,
+  "KEN": 580367.0,
+  "THA": 513120.0,
+  "ESP": 505370.0,
+  "TKM": 488100.0,
+  "CMR": 475650.0,
+  "PNG": 462840.0,
+  "YEM": 455503.0,
+  "SWE": 450295.0,
+  "UZB": 447400.0,
+  "MAR": 446550.0,
+  "IRQ": 438317.0,
+  "PRY": 406752.0,
+  "ZWE": 390757.0,
+  "NOR": 386224.0,
+  "JPN": 377915.0,
+  "DEU": 357581.0,
+  "COG": 342000.0,
+  "FIN": 338145.0,
+  "VNM": 331340.0,
+  "MYS": 330621.0,
+  "CIV": 322462.0,
+  "POL": 312685.0,
+  "OMN": 309500.0,
+  "ITA": 302068.0,
+  "PHL": 300000.0,
+  "ECU": 283561.0,
+  "BFA": 274200.0,
+  "NZL": 268838.0,
+  "GAB": 267668.0,
+  "GIN": 245857.0,
+  "GBR": 244376.0,
+  "UGA": 241550.0,
+  "GHA": 238537.0,
+  "ROU": 238398.0,
+  "LAO": 236800.0,
+  "GUY": 214969.0,
+  "BLR": 207600.0,
+  "KGZ": 199949.0,
+  "SEN": 196712.0,
+  "SYR": 185180.0,
+  "KHM": 181035.0,
+  "URY": 176215.0,
+  "SUR": 163820.0,
+  "TUN": 163610.0,
+  "BGD": 148460.0,
+  "NPL": 147181.0,
+  "TJK": 144100.0,
+  "GRC": 131957.0,
+  "NIC": 130373.0,
+  "PRK": 120538.0,
+  "MWI": 118484.0,
+  "ERI": 117600.0,
+  "BEN": 114763.0,
+  "HND": 112492.0,
+  "LBR": 111369.0,
+  "BGR": 110879.0,
+  "CUB": 109884.0,
+  "GTM": 108889.0,
+  "ISL": 103000.0,
+  "KOR": 100432.0,
+  "HUN": 93025.0,
+  "PRT": 92090.0,
+  "JOR": 89318.0,
+  "SRB": 77474,
+  "AZE": 86600.0,
+  "AUT": 83878.0,
+  "ARE": 83600.0,
+  "CZE": 78871.0,
+  "PAN": 75320.0,
+  "SLE": 72300.0,
+  "IRL": 70273.0,
+  "GEO": 69700.0,
+  "LKA": 67240.0,
+  "LTU": 65286.0,
+  "LVA": 64594.0,
+  "TGO": 56785.0,
+  "HRV": 56594.0,
+  "BIH": 51209.0,
+  "CRI": 51180.0,
+  "SVK": 49035.0,
+  "DOM": 48670.0,
+  "EST": 45339.0,
+  "DNK": 42947.0,
+  "NLD": 41865.0,
+  "CHE": 41291.0,
+  "BTN": 38394.0,
+  "GNB": 36125.0,
+  "MDA": 33847.0,
+  "BEL": 30528.0,
+  "LSO": 30355.0,
+  "ARM": 29743.0,
+  "SLB": 28896.0,
+  "ALB": 28748.0,
+  "GNQ": 28051.0,
+  "BDI": 27834.0,
+  "HTI": 27750.0,
+  "RWA": 26338.0,
+  "MKD": 25713.0,
+  "DJI": 23200.0,
+  "BLZ": 22965.0,
+  "ISR": 21937.0,
+  "SLV": 21041.0,
+  "SVN": 20273.0,
+  "FJI": 18272.0,
+  "KWT": 17818.0,
+  "SWZ": 17363.0,
+  "TLS": 14874.0,
+  "MNE": 13888.0,
+  "BHS": 13880.0,
+  "VUT": 12189.0,
+  "QAT": 11586.0,
+  "GMB": 11295.0,
+  "JAM": 10991.0,
+  "LBN": 10452.0,
+  "CYP": 9251.0,
+  "PSX": 6020.0,
+  "BRN": 5765.0,
+  "TTO": 5127.0,
+  "CPV": 4033.0,
+  "WSM": 2842.0,
+  "LUX": 2586.0,
+  "MUS": 2096.0,
+  "COM": 1861.0,
+  "STP": 964.0,
+  "KIR": 811.0,
+  "BHR": 778.0,
+  "DMA": 750.0,
+  "TON": 747.0,
+  "SGP": 745.0,
+  "FSM": 702.0,
+  "LCA": 616.0,
+  "AND": 468.0,
+  "PLW": 459.0,
+  "SYC": 457.0,
+  "ATG": 442.0,
+  "BRB": 431.0,
+  "VCT": 389.0,
+  "GRD": 345.0,
+  "MLT": 315.0,
+  "MDV": 300.0,
+  "KNA": 261.0,
+  "MHL": 181.0,
+  "LIE": 160.0,
+  "SMR": 61.0,
+  "TUV": 26.0,
+  "NRU": 21.0,
+  "MCO": 2.0,
+  "VAT": 0.44,
+  "KOS": 10887,
+  "TWN": 35980
+ },
+ "st_es": {
+  "DC": "Washington D. C.",
+  "RI": "Rhode Island",
+  "DE": "Delaware",
+  "CT": "Connecticut",
+  "NJ": "Nueva Jersey",
+  "NH": "Nuevo Hampshire",
+  "VT": "Vermont",
+  "MA": "Massachusetts",
+  "HI": "Hawái",
+  "MD": "Maryland",
+  "WV": "Virginia Occidental",
+  "SC": "Carolina del Sur",
+  "ME": "Maine",
+  "IN": "Indiana",
+  "KY": "Kentucky",
+  "TN": "Tennessee",
+  "VA": "Virginia",
+  "OH": "Ohio",
+  "PA": "Pensilvania",
+  "MS": "Misisipi",
+  "LA": "Luisiana",
+  "AL": "Alabama",
+  "AR": "Arkansas",
+  "NC": "Carolina del Norte",
+  "NY": "Nueva York",
+  "IA": "Iowa",
+  "IL": "Illinois",
+  "GA": "Georgia",
+  "WI": "Wisconsin",
+  "FL": "Florida",
+  "MO": "Misuri",
+  "OK": "Oklahoma",
+  "ND": "Dakota del Norte",
+  "WA": "Washington",
+  "SD": "Dakota del Sur",
+  "NE": "Nebraska",
+  "KS": "Kansas",
+  "ID": "Idaho",
+  "UT": "Utah",
+  "MN": "Minnesota",
+  "MI": "Míchigan",
+  "WY": "Wyoming",
+  "OR": "Oregón",
+  "CO": "Colorado",
+  "NV": "Nevada",
+  "AZ": "Arizona",
+  "NM": "Nuevo México",
+  "MT": "Montana",
+  "CA": "California",
+  "TX": "Texas",
+  "AK": "Alaska"
+ }
+}

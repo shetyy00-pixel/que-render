@@ -1,1 +1,0 @@
-48793399504 38008 out/audio.wav out/El_mundo_segun_sus_aeropuertos.mp4 20 aer-1211-1334 /home/claude/aer 60 aer,qt,gcd tools/render_aer.py 2
