@@ -1,0 +1,1 @@
+49189650165 33111 out/audio.wav out/GeoLoco_Antarctica.mp4 20 geoloco-antarctica-1214-0108 /home/claude/geoloco_ant 60 geoloco_ant tools/render.py 3
