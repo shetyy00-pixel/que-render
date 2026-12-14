@@ -1,0 +1,1 @@
+49286056211 30106 out/audio_master.wav out/GeoLoco_Antarctica_v2.mp4 20 antartida-v2-1214-1227 /home/claude/geoloco_ant 60 geoloco_ant tools/render.py 3
