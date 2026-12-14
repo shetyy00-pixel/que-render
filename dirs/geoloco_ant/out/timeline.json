@@ -1,0 +1,9406 @@
+{
+ "fps": 60,
+ "total": 551.84,
+ "frames": 33111,
+ "host_c": [
+  32.912292805604466,
+  0.0
+ ],
+ "cam": [
+  {
+   "t": 0.0,
+   "dur": 0.01,
+   "cx": 32.912292805604466,
+   "cy": 0.0,
+   "s": 11.0
+  },
+  {
+   "t": 3.4,
+   "dur": 1.8,
+   "cx": -1439.0877071943955,
+   "cy": 128.0,
+   "s": 6.4
+  },
+  {
+   "t": 6.0,
+   "dur": 30.0,
+   "cx": -1110.1277071943955,
+   "cy": 120.32,
+   "s": 6.016
+  },
+  {
+   "t": 39.729,
+   "dur": 1.3,
+   "cx": -3367.0877071943955,
+   "cy": 200.0,
+   "s": 10.0
+  },
+  {
+   "t": 109.857,
+   "dur": 1.3,
+   "cx": -1439.0877071943955,
+   "cy": 128.0,
+   "s": 6.4
+  },
+  {
+   "t": 188.819,
+   "dur": 1.3,
+   "cx": -1439.0877071943955,
+   "cy": 128.0,
+   "s": 6.4
+  },
+  {
+   "t": 256.02,
+   "dur": 1.3,
+   "cx": -1439.0877071943955,
+   "cy": 128.0,
+   "s": 6.4
+  },
+  {
+   "t": 324.569,
+   "dur": 1.3,
+   "cx": -1439.0877071943955,
+   "cy": 128.0,
+   "s": 6.4
+  },
+  {
+   "t": 377.226,
+   "dur": 1.3,
+   "cx": -1439.0877071943955,
+   "cy": 128.0,
+   "s": 6.4
+  },
+  {
+   "t": 384.248,
+   "dur": 1.4,
+   "cx": -3230.808010059572,
+   "cy": 1078.1344777674494,
+   "s": 2.8
+  },
+  {
+   "t": 418.469,
+   "dur": 1.4,
+   "cx": -3306.2072757813066,
+   "cy": 979.1344777674494,
+   "s": 3.9
+  },
+  {
+   "t": 434.969,
+   "dur": 1.4,
+   "cx": -3369.67499781095,
+   "cy": 880.1344777674494,
+   "s": 5.0
+  },
+  {
+   "t": 452.969,
+   "dur": 1.6,
+   "cx": -1439.0877071943955,
+   "cy": 128.0,
+   "s": 6.4
+  }
+ ],
+ "rounds": [
+  {
+   "num": 1,
+   "title": "THE GIANTS",
+   "t0": 39.72857142857142,
+   "s": 10.0,
+   "host": [
+    1300,
+    560
+   ],
+   "filled": 13271933.0,
+   "cell": 0,
+   "count": 2,
+   "t_hud": 39.92857142857142,
+   "t_clear": 108.657,
+   "t1": 109.457
+  },
+  {
+   "num": 2,
+   "title": "SOUTH AMERICA",
+   "t0": 109.85714285714283,
+   "s": 6.4,
+   "host": [
+    1190,
+    560
+   ],
+   "filled": 14174648.0,
+   "cell": 0,
+   "count": 6,
+   "t_hud": 110.05714285714284,
+   "t_clear": 179.483,
+   "t1": 180.283
+  },
+  {
+   "num": 3,
+   "title": "EUROPE",
+   "t0": 188.81910191605522,
+   "s": 6.4,
+   "host": [
+    1190,
+    560
+   ],
+   "filled": 5975079.44,
+   "cell": 0,
+   "count": 44,
+   "t_hud": 189.0191019160552,
+   "t_clear": 254.82,
+   "t1": 255.62
+  },
+  {
+   "num": 4,
+   "title": "AFRICA",
+   "t0": 256.01997841324516,
+   "s": 6.4,
+   "host": [
+    1190,
+    560
+   ],
+   "filled": 14190768.0,
+   "cell": 0,
+   "count": 10,
+   "t_hud": 256.21997841324514,
+   "t_clear": 323.369,
+   "t1": 324.169
+  },
+  {
+   "num": 5,
+   "title": "SPANISH-SPEAKING",
+   "t0": 324.56944399181367,
+   "s": 6.4,
+   "host": [
+    1190,
+    560
+   ],
+   "filled": 11994052.0,
+   "cell": 0,
+   "count": 20,
+   "t_hud": 324.76944399181366,
+   "t_clear": 376.026,
+   "t1": 376.826
+  },
+  {
+   "num": 6,
+   "title": "SMALLEST TO LARGEST",
+   "t0": 377.2264285714286,
+   "s": 6.4,
+   "host": [
+    1190,
+    560
+   ],
+   "filled": 13775510.44,
+   "cell": 0,
+   "count": 138,
+   "t_hud": 377.4264285714286,
+   "t_clear": 99999,
+   "t1": 551.8404285714287
+  }
+ ],
+ "events": [
+  {
+   "iso": "RUS",
+   "iso2": "ru",
+   "name": "Russia",
+   "area": 17098246.0,
+   "round": 1,
+   "t_in": 42.35,
+   "fits": false,
+   "ax": -8267.087707194396,
+   "ay": 150.0,
+   "mode": "normal",
+   "idx": 0,
+   "free_before": 14200000.0,
+   "t_move": 46.929,
+   "t_ban": 47.529,
+   "fx": 583.7991768926529,
+   "fy": 79.48690943600253,
+   "sobran": 2898246.0,
+   "bubble": {
+    "text": "Sorry... I am just too big!",
+    "t0": 55.7,
+    "t1": 58.579
+   },
+   "t_leave": 58.579,
+   "t_out": 59.129
+  },
+  {
+   "iso": "CAN",
+   "iso2": "ca",
+   "name": "Canada",
+   "area": 9984670.0,
+   "round": 1,
+   "t_in": 59.079,
+   "fits": true,
+   "ax": -8267.087707194396,
+   "ay": 150.0,
+   "mode": "normal",
+   "idx": 1,
+   "free_before": 14200000.0,
+   "bubble": {
+    "text": "Nice and chilly! Just like home.",
+    "t0": 63.25,
+    "t1": 66.486
+   },
+   "t_pour": 66.336,
+   "P": 2.0,
+   "c0": 0,
+   "c1": 1997,
+   "filled_before": 0.0,
+   "filled_after": 9984670.0,
+   "t_out": 68.336
+  },
+  {
+   "iso": "CHN",
+   "iso2": "cn",
+   "name": "China",
+   "area": 9596960.0,
+   "round": 1,
+   "t_in": 70.479,
+   "fits": false,
+   "ax": -8267.087707194396,
+   "ay": 150.0,
+   "mode": "normal",
+   "idx": 1,
+   "free_before": 4215330.0,
+   "t_move": 72.343,
+   "t_ban": 72.943,
+   "fx": 1948.032932180835,
+   "fy": -103.77798908051751,
+   "sobran": 5381630.0,
+   "bubble": {
+    "text": "Hey! Make some room!",
+    "t0": 78.543,
+    "t1": 80.921
+   },
+   "t_leave": 80.921,
+   "t_out": 81.471
+  },
+  {
+   "iso": "USA",
+   "iso2": "us",
+   "name": "United States",
+   "area": 9525067.0,
+   "round": 1,
+   "t_in": 81.421,
+   "fits": false,
+   "ax": -8267.087707194396,
+   "ay": 150.0,
+   "mode": "normal",
+   "idx": 1,
+   "free_before": 4215330.0,
+   "t_move": 83.5,
+   "t_ban": 84.1,
+   "fx": 1948.032932180835,
+   "fy": -103.77798908051751,
+   "sobran": 5309737.0,
+   "bubble": {
+    "text": "Are you sure there is no gap somewhere?",
+    "t0": 87.7,
+    "t1": 91.436
+   },
+   "t_leave": 91.436,
+   "t_out": 91.986
+  },
+  {
+   "iso": "IND",
+   "iso2": "in",
+   "name": "India",
+   "area": 3287263.0,
+   "round": 1,
+   "t_in": 91.936,
+   "fits": true,
+   "ax": -8267.087707194396,
+   "ay": 150.0,
+   "mode": "normal",
+   "idx": 2,
+   "free_before": 4215330.0,
+   "bubble": {
+    "text": "Excuse me, coming through!",
+    "t0": 96.464,
+    "t1": 99.271
+   },
+   "t_pour": 99.121,
+   "P": 1.98,
+   "c0": 1997,
+   "c1": 2654,
+   "filled_before": 9984670.0,
+   "filled_after": 13271933.0,
+   "t_out": 101.101
+  },
+  {
+   "iso": "BRA",
+   "iso2": "br",
+   "name": "Brazil",
+   "area": 8510346.0,
+   "round": 2,
+   "t_in": 115.336,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 1,
+   "free_before": 14200000.0,
+   "bubble": {
+    "text": "So cold! Where is the beach?",
+    "t0": 118.579,
+    "t1": 121.529
+   },
+   "t_pour": 121.379,
+   "P": 2.0,
+   "c0": 0,
+   "c1": 1702,
+   "filled_before": 0.0,
+   "filled_after": 8510346.0,
+   "t_out": 123.379
+  },
+  {
+   "iso": "ARG",
+   "iso2": "ar",
+   "name": "Argentina",
+   "area": 2780400.0,
+   "round": 2,
+   "t_in": 125.379,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 2,
+   "free_before": 5689654.0,
+   "bubble": {
+    "text": "Plenty of room down here!",
+    "t0": 126.836,
+    "t1": 129.571
+   },
+   "t_pour": 129.421,
+   "P": 1.953,
+   "c0": 1702,
+   "c1": 2258,
+   "filled_before": 8510346.0,
+   "filled_after": 11290746.0,
+   "t_out": 131.375
+  },
+  {
+   "iso": "PER",
+   "iso2": "pe",
+   "name": "Peru",
+   "area": 1285216.0,
+   "round": 2,
+   "t_in": 131.725,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 3,
+   "free_before": 2909254.0,
+   "t_pour": 132.925,
+   "P": 1.831,
+   "c0": 2258,
+   "c1": 2515,
+   "filled_before": 11290746.0,
+   "filled_after": 12575962.0,
+   "t_out": 134.756
+  },
+  {
+   "iso": "COL",
+   "iso2": "co",
+   "name": "Colombia",
+   "area": 1138910.0,
+   "round": 2,
+   "t_in": 135.106,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 4,
+   "free_before": 1624038.0,
+   "bubble": {
+    "text": "Yes! I made it!",
+    "t0": 136.492,
+    "t1": 138.513
+   },
+   "t_pour": 138.363,
+   "P": 1.812,
+   "c0": 2515,
+   "c1": 2743,
+   "filled_before": 12575962.0,
+   "filled_after": 13714872.0,
+   "t_out": 140.175
+  },
+  {
+   "iso": "BOL",
+   "iso2": "bo",
+   "name": "Bolivia",
+   "area": 1098581.0,
+   "round": 2,
+   "t_in": 141.72,
+   "fits": false,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 4,
+   "free_before": 485128.0,
+   "t_move": 143.227,
+   "t_ban": 143.827,
+   "fx": 2570.5518587140205,
+   "fy": -253.09775335427756,
+   "sobran": 613453.0,
+   "bubble": {
+    "text": "Oops! I will not fit in there.",
+    "t0": 150.713,
+    "t1": 153.806
+   },
+   "t_leave": 153.806,
+   "t_out": 154.356
+  },
+  {
+   "iso": "ECU",
+   "iso2": "ec",
+   "name": "Ecuador",
+   "area": 283561.0,
+   "round": 2,
+   "t_in": 154.306,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 5,
+   "free_before": 485128.0,
+   "t_pour": 156.006,
+   "P": 1.594,
+   "c0": 2743,
+   "c1": 2800,
+   "filled_before": 13714872.0,
+   "filled_after": 13998433.0,
+   "t_out": 157.6
+  },
+  {
+   "iso": "URY",
+   "iso2": "uy",
+   "name": "Uruguay",
+   "area": 176215.0,
+   "round": 2,
+   "t_in": 157.95,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 6,
+   "free_before": 201567.0,
+   "bubble": {
+    "text": "I will squeeze in!",
+    "t0": 159.55,
+    "t1": 161.786
+   },
+   "t_pour": 161.636,
+   "P": 1.519,
+   "c0": 2800,
+   "c1": 2835,
+   "filled_before": 13998433.0,
+   "filled_after": 14174648.0,
+   "t_out": 163.155
+  },
+  {
+   "iso": "CHL",
+   "iso2": "cl",
+   "name": "Chile",
+   "area": 756102.0,
+   "round": 2,
+   "t_in": 163.505,
+   "fits": false,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 6,
+   "free_before": 25352.0,
+   "t_move": 166.226,
+   "t_ban": 166.826,
+   "fx": 2764.632595670781,
+   "fy": -349.6353484417296,
+   "sobran": 730750.0,
+   "bubble": {
+    "text": "But we are neighbors!",
+    "t0": 171.141,
+    "t1": 173.591
+   },
+   "t_leave": 173.591,
+   "t_out": 174.141
+  },
+  {
+   "iso": "UKR",
+   "iso2": "ua",
+   "name": "Ukraine",
+   "area": 603550.0,
+   "round": 3,
+   "t_in": 198.012,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 1,
+   "free_before": 14200000.0,
+   "t_pour": 202.283,
+   "P": 1.712,
+   "c0": 0,
+   "c1": 121,
+   "filled_before": 0.0,
+   "filled_after": 603550.0,
+   "t_out": 203.996
+  },
+  {
+   "iso": "FRA",
+   "iso2": "fr",
+   "name": "France",
+   "area": 551695,
+   "round": 3,
+   "t_in": 204.346,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 2,
+   "free_before": 13596450.0,
+   "bubble": {
+    "text": "Oh là là... so cold!",
+    "t0": 205.589,
+    "t1": 207.967
+   },
+   "t_pour": 207.817,
+   "P": 1.697,
+   "c0": 121,
+   "c1": 231,
+   "filled_before": 603550.0,
+   "filled_after": 1155245.0,
+   "t_out": 209.515
+  },
+  {
+   "iso": "ESP",
+   "iso2": "es",
+   "name": "Spain",
+   "area": 505990,
+   "round": 3,
+   "t_in": 209.865,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 3,
+   "free_before": 13044755.0,
+   "bubble": {
+    "text": "There is room for everyone!",
+    "t0": 211.036,
+    "t1": 213.915
+   },
+   "t_pour": 213.765,
+   "P": 1.684,
+   "c0": 231,
+   "c1": 332,
+   "filled_before": 1155245.0,
+   "filled_after": 1661235.0,
+   "t_out": 215.449
+  },
+  {
+   "iso": "SWE",
+   "iso2": "se",
+   "name": "Sweden",
+   "area": 450295.0,
+   "round": 3,
+   "t_in": 215.799,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 4,
+   "free_before": 12538765.0,
+   "t_pour": 216.119,
+   "P": 1.243,
+   "c0": 332,
+   "c1": 422,
+   "filled_before": 1661235.0,
+   "filled_after": 2111530.0,
+   "t_out": 217.362
+  },
+  {
+   "iso": "NOR",
+   "iso2": "no",
+   "name": "Norway",
+   "area": 386224.0,
+   "round": 3,
+   "t_in": 216.749,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 5,
+   "free_before": 12088470.0,
+   "t_pour": 217.069,
+   "P": 1.225,
+   "c0": 422,
+   "c1": 500,
+   "filled_before": 2111530.0,
+   "filled_after": 2497754.0,
+   "t_out": 218.293
+  },
+  {
+   "iso": "DEU",
+   "iso2": "de",
+   "name": "Germany",
+   "area": 357581.0,
+   "round": 3,
+   "t_in": 217.699,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 6,
+   "free_before": 11702246.0,
+   "t_pour": 218.019,
+   "P": 1.213,
+   "c0": 500,
+   "c1": 571,
+   "filled_before": 2497754.0,
+   "filled_after": 2855335.0,
+   "t_out": 219.231
+  },
+  {
+   "iso": "FIN",
+   "iso2": "fi",
+   "name": "Finland",
+   "area": 338145.0,
+   "round": 3,
+   "t_in": 218.649,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 7,
+   "free_before": 11344665.0,
+   "t_pour": 218.969,
+   "P": 1.207,
+   "c0": 571,
+   "c1": 639,
+   "filled_before": 2855335.0,
+   "filled_after": 3193480.0,
+   "t_out": 220.176
+  },
+  {
+   "iso": "POL",
+   "iso2": "pl",
+   "name": "Poland",
+   "area": 312685.0,
+   "round": 3,
+   "t_in": 219.599,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 8,
+   "free_before": 11006520.0,
+   "t_pour": 219.919,
+   "P": 1.195,
+   "c0": 639,
+   "c1": 701,
+   "filled_before": 3193480.0,
+   "filled_after": 3506165.0,
+   "t_out": 221.114
+  },
+  {
+   "iso": "ITA",
+   "iso2": "it",
+   "name": "Italy",
+   "area": 302068.0,
+   "round": 3,
+   "t_in": 220.549,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 9,
+   "free_before": 10693835.0,
+   "t_pour": 220.869,
+   "P": 1.193,
+   "c0": 701,
+   "c1": 762,
+   "filled_before": 3506165.0,
+   "filled_after": 3808233.0,
+   "t_out": 222.062
+  },
+  {
+   "iso": "GBR",
+   "iso2": "gb",
+   "name": "United Kingdom",
+   "area": 244376.0,
+   "round": 3,
+   "t_in": 221.499,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 10,
+   "free_before": 10391767.0,
+   "t_pour": 221.819,
+   "P": 1.165,
+   "c0": 762,
+   "c1": 811,
+   "filled_before": 3808233.0,
+   "filled_after": 4052609.0,
+   "t_out": 222.984
+  },
+  {
+   "iso": "ROU",
+   "iso2": "ro",
+   "name": "Romania",
+   "area": 238398.0,
+   "round": 3,
+   "t_in": 222.449,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 11,
+   "free_before": 10147391.0,
+   "t_pour": 222.769,
+   "P": 1.16,
+   "c0": 811,
+   "c1": 858,
+   "filled_before": 4052609.0,
+   "filled_after": 4291007.0,
+   "t_out": 223.929
+  },
+  {
+   "iso": "BLR",
+   "iso2": "by",
+   "name": "Belarus",
+   "area": 207600.0,
+   "round": 3,
+   "t_in": 223.399,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 12,
+   "free_before": 9908993.0,
+   "t_pour": 223.719,
+   "P": 1.146,
+   "c0": 858,
+   "c1": 900,
+   "filled_before": 4291007.0,
+   "filled_after": 4498607.0,
+   "t_out": 224.864
+  },
+  {
+   "iso": "GRC",
+   "iso2": "gr",
+   "name": "Greece",
+   "area": 131957.0,
+   "round": 3,
+   "t_in": 224.349,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 13,
+   "free_before": 9701393.0,
+   "t_pour": 224.664,
+   "P": 1.023,
+   "c0": 900,
+   "c1": 926,
+   "filled_before": 4498607.0,
+   "filled_after": 4630564.0,
+   "t_out": 225.686
+  },
+  {
+   "iso": "BGR",
+   "iso2": "bg",
+   "name": "Bulgaria",
+   "area": 110879.0,
+   "round": 3,
+   "t_in": 225.049,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 14,
+   "free_before": 9569436.0,
+   "t_pour": 225.364,
+   "P": 1.002,
+   "c0": 926,
+   "c1": 948,
+   "filled_before": 4630564.0,
+   "filled_after": 4741443.0,
+   "t_out": 226.366
+  },
+  {
+   "iso": "ISL",
+   "iso2": "is",
+   "name": "Iceland",
+   "area": 103000.0,
+   "round": 3,
+   "t_in": 225.749,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 15,
+   "free_before": 9458557.0,
+   "t_pour": 226.064,
+   "P": 0.996,
+   "c0": 948,
+   "c1": 969,
+   "filled_before": 4741443.0,
+   "filled_after": 4844443.0,
+   "t_out": 227.06
+  },
+  {
+   "iso": "HUN",
+   "iso2": "hu",
+   "name": "Hungary",
+   "area": 93025.0,
+   "round": 3,
+   "t_in": 226.449,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 16,
+   "free_before": 9355557.0,
+   "t_pour": 226.764,
+   "P": 0.977,
+   "c0": 969,
+   "c1": 987,
+   "filled_before": 4844443.0,
+   "filled_after": 4937468.0,
+   "t_out": 227.741
+  },
+  {
+   "iso": "PRT",
+   "iso2": "pt",
+   "name": "Portugal",
+   "area": 92090.0,
+   "round": 3,
+   "t_in": 227.149,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 17,
+   "free_before": 9262532.0,
+   "t_pour": 227.464,
+   "P": 0.984,
+   "c0": 987,
+   "c1": 1006,
+   "filled_before": 4937468.0,
+   "filled_after": 5029558.0,
+   "t_out": 228.448
+  },
+  {
+   "iso": "SRB",
+   "iso2": "rs",
+   "name": "Serbia",
+   "area": 88499.0,
+   "round": 3,
+   "t_in": 227.849,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 18,
+   "free_before": 9170442.0,
+   "t_pour": 228.164,
+   "P": 0.977,
+   "c0": 1006,
+   "c1": 1024,
+   "filled_before": 5029558.0,
+   "filled_after": 5118057.0,
+   "t_out": 229.141
+  },
+  {
+   "iso": "AUT",
+   "iso2": "at",
+   "name": "Austria",
+   "area": 83878.0,
+   "round": 3,
+   "t_in": 228.549,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 19,
+   "free_before": 9081943.0,
+   "t_pour": 228.864,
+   "P": 0.963,
+   "c0": 1024,
+   "c1": 1040,
+   "filled_before": 5118057.0,
+   "filled_after": 5201935.0,
+   "t_out": 229.826
+  },
+  {
+   "iso": "CZE",
+   "iso2": "cz",
+   "name": "Czechia",
+   "area": 78871.0,
+   "round": 3,
+   "t_in": 229.249,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 20,
+   "free_before": 8998065.0,
+   "t_pour": 229.564,
+   "P": 0.963,
+   "c0": 1040,
+   "c1": 1056,
+   "filled_before": 5201935.0,
+   "filled_after": 5280806.0,
+   "t_out": 230.526
+  },
+  {
+   "iso": "IRL",
+   "iso2": "ie",
+   "name": "Ireland",
+   "area": 70273.0,
+   "round": 3,
+   "t_in": 229.949,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 21,
+   "free_before": 8919194.0,
+   "t_pour": 230.264,
+   "P": 0.947,
+   "c0": 1056,
+   "c1": 1070,
+   "filled_before": 5280806.0,
+   "filled_after": 5351079.0,
+   "t_out": 231.21
+  },
+  {
+   "iso": "LTU",
+   "iso2": "lt",
+   "name": "Lithuania",
+   "area": 65286.0,
+   "round": 3,
+   "t_in": 230.649,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 22,
+   "free_before": 8848921.0,
+   "t_pour": 230.964,
+   "P": 0.938,
+   "c0": 1070,
+   "c1": 1083,
+   "filled_before": 5351079.0,
+   "filled_after": 5416365.0,
+   "t_out": 231.901
+  },
+  {
+   "iso": "LVA",
+   "iso2": "lv",
+   "name": "Latvia",
+   "area": 64594.0,
+   "round": 3,
+   "t_in": 231.349,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 23,
+   "free_before": 8783635.0,
+   "t_pour": 231.664,
+   "P": 0.938,
+   "c0": 1083,
+   "c1": 1096,
+   "filled_before": 5416365.0,
+   "filled_after": 5480959.0,
+   "t_out": 232.601
+  },
+  {
+   "iso": "HRV",
+   "iso2": "hr",
+   "name": "Croatia",
+   "area": 56594.0,
+   "round": 3,
+   "t_in": 232.049,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 24,
+   "free_before": 8719041.0,
+   "t_pour": 232.364,
+   "P": 0.928,
+   "c0": 1096,
+   "c1": 1108,
+   "filled_before": 5480959.0,
+   "filled_after": 5537553.0,
+   "t_out": 233.292
+  },
+  {
+   "iso": "BIH",
+   "iso2": "ba",
+   "name": "Bosnia and Herzegovina",
+   "area": 51209.0,
+   "round": 3,
+   "t_in": 232.749,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 25,
+   "free_before": 8662447.0,
+   "t_pour": 233.064,
+   "P": 0.906,
+   "c0": 1108,
+   "c1": 1118,
+   "filled_before": 5537553.0,
+   "filled_after": 5588762.0,
+   "t_out": 233.97
+  },
+  {
+   "iso": "SVK",
+   "iso2": "sk",
+   "name": "Slovakia",
+   "area": 49035.0,
+   "round": 3,
+   "t_in": 233.449,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 26,
+   "free_before": 8611238.0,
+   "t_pour": 233.764,
+   "P": 0.906,
+   "c0": 1118,
+   "c1": 1128,
+   "filled_before": 5588762.0,
+   "filled_after": 5637797.0,
+   "t_out": 234.67
+  },
+  {
+   "iso": "EST",
+   "iso2": "ee",
+   "name": "Estonia",
+   "area": 45339.0,
+   "round": 3,
+   "t_in": 234.149,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 27,
+   "free_before": 8562203.0,
+   "t_pour": 234.464,
+   "P": 0.894,
+   "c0": 1128,
+   "c1": 1137,
+   "filled_before": 5637797.0,
+   "filled_after": 5683136.0,
+   "t_out": 235.358
+  },
+  {
+   "iso": "DNK",
+   "iso2": "dk",
+   "name": "Denmark",
+   "area": 42947.0,
+   "round": 3,
+   "t_in": 234.849,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 28,
+   "free_before": 8516864.0,
+   "t_pour": 235.164,
+   "P": 0.88,
+   "c0": 1137,
+   "c1": 1145,
+   "filled_before": 5683136.0,
+   "filled_after": 5726083.0,
+   "t_out": 236.044
+  },
+  {
+   "iso": "NLD",
+   "iso2": "nl",
+   "name": "Netherlands",
+   "area": 41865.0,
+   "round": 3,
+   "t_in": 235.549,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 29,
+   "free_before": 8473917.0,
+   "t_pour": 235.864,
+   "P": 0.894,
+   "c0": 1145,
+   "c1": 1154,
+   "filled_before": 5726083.0,
+   "filled_after": 5767948.0,
+   "t_out": 236.758
+  },
+  {
+   "iso": "CHE",
+   "iso2": "ch",
+   "name": "Switzerland",
+   "area": 41291.0,
+   "round": 3,
+   "t_in": 236.249,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 30,
+   "free_before": 8432052.0,
+   "t_pour": 236.564,
+   "P": 0.88,
+   "c0": 1154,
+   "c1": 1162,
+   "filled_before": 5767948.0,
+   "filled_after": 5809239.0,
+   "t_out": 237.444
+  },
+  {
+   "iso": "MDA",
+   "iso2": "md",
+   "name": "Moldova",
+   "area": 33847.0,
+   "round": 3,
+   "t_in": 236.949,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 31,
+   "free_before": 8390761.0,
+   "t_pour": 237.196,
+   "P": 0.827,
+   "c0": 1162,
+   "c1": 1169,
+   "filled_before": 5809239.0,
+   "filled_after": 5843086.0,
+   "t_out": 238.024
+  },
+  {
+   "iso": "BEL",
+   "iso2": "be",
+   "name": "Belgium",
+   "area": 30528.0,
+   "round": 3,
+   "t_in": 237.499,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 32,
+   "free_before": 8356914.0,
+   "t_pour": 237.746,
+   "P": 0.81,
+   "c0": 1169,
+   "c1": 1175,
+   "filled_before": 5843086.0,
+   "filled_after": 5873614.0,
+   "t_out": 238.556
+  },
+  {
+   "iso": "ALB",
+   "iso2": "al",
+   "name": "Albania",
+   "area": 28748.0,
+   "round": 3,
+   "t_in": 238.049,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 33,
+   "free_before": 8326386.0,
+   "t_pour": 238.296,
+   "P": 0.79,
+   "c0": 1175,
+   "c1": 1180,
+   "filled_before": 5873614.0,
+   "filled_after": 5902362.0,
+   "t_out": 239.086
+  },
+  {
+   "iso": "MKD",
+   "iso2": "mk",
+   "name": "North Macedonia",
+   "area": 25713.0,
+   "round": 3,
+   "t_in": 238.599,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 34,
+   "free_before": 8297638.0,
+   "t_pour": 238.846,
+   "P": 0.81,
+   "c0": 1180,
+   "c1": 1186,
+   "filled_before": 5902362.0,
+   "filled_after": 5928075.0,
+   "t_out": 239.656
+  },
+  {
+   "iso": "SVN",
+   "iso2": "si",
+   "name": "Slovenia",
+   "area": 20273.0,
+   "round": 3,
+   "t_in": 239.149,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 35,
+   "free_before": 8271925.0,
+   "t_pour": 239.396,
+   "P": 0.766,
+   "c0": 1186,
+   "c1": 1190,
+   "filled_before": 5928075.0,
+   "filled_after": 5948348.0,
+   "t_out": 240.163
+  },
+  {
+   "iso": "MNE",
+   "iso2": "me",
+   "name": "Montenegro",
+   "area": 13888.0,
+   "round": 3,
+   "t_in": 239.699,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 36,
+   "free_before": 8251652.0,
+   "t_pour": 239.946,
+   "P": 0.7,
+   "c0": 1190,
+   "c1": 1192,
+   "filled_before": 5948348.0,
+   "filled_after": 5962236.0,
+   "t_out": 240.646
+  },
+  {
+   "iso": "CYP",
+   "iso2": "cy",
+   "name": "Cyprus",
+   "area": 9251.0,
+   "round": 3,
+   "t_in": 240.249,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 37,
+   "free_before": 8237764.0,
+   "t_pour": 240.496,
+   "P": 0.7,
+   "c0": 1192,
+   "c1": 1194,
+   "filled_before": 5962236.0,
+   "filled_after": 5971487.0,
+   "t_out": 241.196
+  },
+  {
+   "iso": "LUX",
+   "iso2": "lu",
+   "name": "Luxembourg",
+   "area": 2586.0,
+   "round": 3,
+   "t_in": 240.799,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 38,
+   "free_before": 8228513.0,
+   "t_pour": 241.046,
+   "P": 0.647,
+   "c0": 1194,
+   "c1": 1195,
+   "filled_before": 5971487.0,
+   "filled_after": 5974073.0,
+   "t_out": 241.694
+  },
+  {
+   "iso": "AND",
+   "iso2": "ad",
+   "name": "Andorra",
+   "area": 468.0,
+   "round": 3,
+   "t_in": 241.349,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 39,
+   "free_before": 8225927.0,
+   "t_pour": 241.596,
+   "P": 0.557,
+   "c0": 1195,
+   "c1": 1195,
+   "filled_before": 5974073.0,
+   "filled_after": 5974541.0,
+   "t_out": 242.154
+  },
+  {
+   "iso": "MLT",
+   "iso2": "mt",
+   "name": "Malta",
+   "area": 315.0,
+   "round": 3,
+   "t_in": 241.899,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 40,
+   "free_before": 8225459.0,
+   "t_pour": 242.146,
+   "P": 0.557,
+   "c0": 1195,
+   "c1": 1195,
+   "filled_before": 5974541.0,
+   "filled_after": 5974856.0,
+   "t_out": 242.704
+  },
+  {
+   "iso": "LIE",
+   "iso2": "li",
+   "name": "Liechtenstein",
+   "area": 160.0,
+   "round": 3,
+   "t_in": 242.449,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 41,
+   "free_before": 8225144.0,
+   "t_pour": 242.696,
+   "P": 0.557,
+   "c0": 1195,
+   "c1": 1195,
+   "filled_before": 5974856.0,
+   "filled_after": 5975016.0,
+   "t_out": 243.254
+  },
+  {
+   "iso": "SMR",
+   "iso2": "sm",
+   "name": "San Marino",
+   "area": 61.0,
+   "round": 3,
+   "t_in": 242.999,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 42,
+   "free_before": 8224984.0,
+   "t_pour": 243.246,
+   "P": 0.557,
+   "c0": 1195,
+   "c1": 1195,
+   "filled_before": 5975016.0,
+   "filled_after": 5975077.0,
+   "t_out": 243.804
+  },
+  {
+   "iso": "MCO",
+   "iso2": "mc",
+   "name": "Monaco",
+   "area": 2.0,
+   "round": 3,
+   "t_in": 243.549,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 43,
+   "free_before": 8224923.0,
+   "t_pour": 243.796,
+   "P": 0.557,
+   "c0": 1195,
+   "c1": 1195,
+   "filled_before": 5975077.0,
+   "filled_after": 5975079.0,
+   "t_out": 244.354
+  },
+  {
+   "iso": "VAT",
+   "iso2": "va",
+   "name": "Vatican City",
+   "area": 0.44,
+   "round": 3,
+   "t_in": 244.099,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 44,
+   "free_before": 8224921.0,
+   "bubble": {
+    "text": "I fit anywhere!",
+    "t0": 228.434,
+    "t1": 230.456
+   },
+   "t_pour": 244.419,
+   "P": 1.02,
+   "c0": 1195,
+   "c1": 1195,
+   "filled_before": 5975079.0,
+   "filled_after": 5975079.44,
+   "t_out": 245.439
+  },
+  {
+   "iso": "DZA",
+   "iso2": "dz",
+   "name": "Algeria",
+   "area": 2381741.0,
+   "round": 4,
+   "t_in": 260.284,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 1,
+   "free_before": 14200000.0,
+   "t_pour": 263.913,
+   "P": 1.929,
+   "c0": 0,
+   "c1": 476,
+   "filled_before": 0.0,
+   "filled_after": 2381741.0,
+   "t_out": 265.842
+  },
+  {
+   "iso": "COD",
+   "iso2": "cd",
+   "name": "DR Congo",
+   "area": 2344858.0,
+   "round": 4,
+   "t_in": 266.192,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 2,
+   "free_before": 11818259.0,
+   "t_pour": 269.677,
+   "P": 1.926,
+   "c0": 476,
+   "c1": 945,
+   "filled_before": 2381741.0,
+   "filled_after": 4726599.0,
+   "t_out": 271.604
+  },
+  {
+   "iso": "SDN",
+   "iso2": "sd",
+   "name": "Sudan",
+   "area": 1878000.0,
+   "round": 4,
+   "t_in": 271.954,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 3,
+   "free_before": 9473401.0,
+   "t_pour": 272.274,
+   "P": 1.565,
+   "c0": 945,
+   "c1": 1321,
+   "filled_before": 4726599.0,
+   "filled_after": 6604599.0,
+   "t_out": 273.839
+  },
+  {
+   "iso": "LBY",
+   "iso2": "ly",
+   "name": "Libya",
+   "area": 1759540.0,
+   "round": 4,
+   "t_in": 273.454,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 4,
+   "free_before": 7595401.0,
+   "t_pour": 273.774,
+   "P": 1.532,
+   "c0": 1321,
+   "c1": 1673,
+   "filled_before": 6604599.0,
+   "filled_after": 8364139.0,
+   "t_out": 275.305
+  },
+  {
+   "iso": "TCD",
+   "iso2": "td",
+   "name": "Chad",
+   "area": 1284000.0,
+   "round": 4,
+   "t_in": 274.854,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 5,
+   "free_before": 5835861.0,
+   "t_pour": 275.174,
+   "P": 1.466,
+   "c0": 1673,
+   "c1": 1930,
+   "filled_before": 8364139.0,
+   "filled_after": 9648139.0,
+   "t_out": 276.64
+  },
+  {
+   "iso": "NER",
+   "iso2": "ne",
+   "name": "Niger",
+   "area": 1267000.0,
+   "round": 4,
+   "t_in": 276.154,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 6,
+   "free_before": 4551861.0,
+   "t_pour": 276.474,
+   "P": 1.464,
+   "c0": 1930,
+   "c1": 2183,
+   "filled_before": 9648139.0,
+   "filled_after": 10915139.0,
+   "t_out": 277.938
+  },
+  {
+   "iso": "AGO",
+   "iso2": "ao",
+   "name": "Angola",
+   "area": 1246700.0,
+   "round": 4,
+   "t_in": 277.454,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 7,
+   "free_before": 3284861.0,
+   "t_pour": 277.774,
+   "P": 1.462,
+   "c0": 2183,
+   "c1": 2432,
+   "filled_before": 10915139.0,
+   "filled_after": 12161839.0,
+   "t_out": 279.236
+  },
+  {
+   "iso": "MLI",
+   "iso2": "ml",
+   "name": "Mali",
+   "area": 1240192.0,
+   "round": 4,
+   "t_in": 278.754,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 8,
+   "free_before": 2038161.0,
+   "t_pour": 279.074,
+   "P": 1.536,
+   "c0": 2432,
+   "c1": 2680,
+   "filled_before": 12161839.0,
+   "filled_after": 13402031.0,
+   "t_out": 280.61
+  },
+  {
+   "iso": "ZAF",
+   "iso2": "za",
+   "name": "South Africa",
+   "area": 1219090.0,
+   "round": 4,
+   "t_in": 286.461,
+   "fits": false,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 8,
+   "free_before": 797969.0,
+   "t_move": 288.039,
+   "t_ban": 288.639,
+   "fx": 2484.0552995030025,
+   "fy": -168.64204985980163,
+   "sobran": 421121.0,
+   "bubble": {
+    "text": "Not even with a shoehorn!",
+    "t0": 294.882,
+    "t1": 297.618
+   },
+   "t_leave": 297.618,
+   "t_out": 298.168
+  },
+  {
+   "iso": "ZMB",
+   "iso2": "zm",
+   "name": "Zambia",
+   "area": 752612.0,
+   "round": 4,
+   "t_in": 298.118,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 9,
+   "free_before": 797969.0,
+   "bubble": {
+    "text": "Phew, that was close!",
+    "t0": 300.004,
+    "t1": 302.454
+   },
+   "t_pour": 302.304,
+   "P": 1.747,
+   "c0": 2680,
+   "c1": 2831,
+   "filled_before": 13402031.0,
+   "filled_after": 14154643.0,
+   "t_out": 304.051
+  },
+  {
+   "iso": "GNB",
+   "iso2": "gw",
+   "name": "Guinea-Bissau",
+   "area": 36125.0,
+   "round": 4,
+   "t_in": 308.589,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 10,
+   "free_before": 45357.0,
+   "bubble": {
+    "text": "Not even a pin fits in here now!",
+    "t0": 311.761,
+    "t1": 314.997
+   },
+   "t_pour": 314.847,
+   "P": 1.28,
+   "c0": 2831,
+   "c1": 2838,
+   "filled_before": 14154643.0,
+   "filled_after": 14190768.0,
+   "t_out": 316.127
+  },
+  {
+   "iso": "ARG",
+   "iso2": "ar",
+   "name": "Argentina",
+   "area": 2780400.0,
+   "round": 5,
+   "t_in": 330.691,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 1,
+   "free_before": 14200000.0,
+   "t_pour": 331.011,
+   "P": 1.6,
+   "c0": 0,
+   "c1": 556,
+   "filled_before": 0.0,
+   "filled_after": 2780400.0,
+   "t_out": 332.611
+  },
+  {
+   "iso": "MEX",
+   "iso2": "mx",
+   "name": "Mexico",
+   "area": 1964375.0,
+   "round": 5,
+   "t_in": 332.291,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 2,
+   "free_before": 11419600.0,
+   "bubble": {
+    "text": "¡Órale! So cold!",
+    "t0": 333.434,
+    "t1": 335.527
+   },
+   "t_pour": 335.327,
+   "P": 1.596,
+   "c0": 556,
+   "c1": 949,
+   "filled_before": 2780400.0,
+   "filled_after": 4744775.0,
+   "t_out": 336.923
+  },
+  {
+   "iso": "PER",
+   "iso2": "pe",
+   "name": "Peru",
+   "area": 1285216.0,
+   "round": 5,
+   "t_in": 335.377,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 3,
+   "free_before": 9455225.0,
+   "t_pour": 335.697,
+   "P": 1.491,
+   "c0": 949,
+   "c1": 1206,
+   "filled_before": 4744775.0,
+   "filled_after": 6029991.0,
+   "t_out": 337.188
+  },
+  {
+   "iso": "COL",
+   "iso2": "co",
+   "name": "Colombia",
+   "area": 1138910.0,
+   "round": 5,
+   "t_in": 336.777,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 4,
+   "free_before": 8170009.0,
+   "t_pour": 337.097,
+   "P": 1.476,
+   "c0": 1206,
+   "c1": 1434,
+   "filled_before": 6029991.0,
+   "filled_after": 7168901.0,
+   "t_out": 338.573
+  },
+  {
+   "iso": "BOL",
+   "iso2": "bo",
+   "name": "Bolivia",
+   "area": 1098581.0,
+   "round": 5,
+   "t_in": 338.177,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 5,
+   "free_before": 7031099.0,
+   "t_pour": 338.497,
+   "P": 1.42,
+   "c0": 1434,
+   "c1": 1653,
+   "filled_before": 7168901.0,
+   "filled_after": 8267482.0,
+   "t_out": 339.917
+  },
+  {
+   "iso": "VEN",
+   "iso2": "ve",
+   "name": "Venezuela",
+   "area": 912050.0,
+   "round": 5,
+   "t_in": 339.377,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 6,
+   "free_before": 5932518.0,
+   "t_pour": 339.697,
+   "P": 1.422,
+   "c0": 1653,
+   "c1": 1836,
+   "filled_before": 8267482.0,
+   "filled_after": 9179532.0,
+   "t_out": 341.119
+  },
+  {
+   "iso": "CHL",
+   "iso2": "cl",
+   "name": "Chile",
+   "area": 756102.0,
+   "round": 5,
+   "t_in": 340.677,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 7,
+   "free_before": 5020468.0,
+   "bubble": {
+    "text": "Hello again, neighbors!",
+    "t0": 346.091,
+    "t1": 348.684
+   },
+   "t_pour": 348.484,
+   "P": 1.397,
+   "c0": 1836,
+   "c1": 1987,
+   "filled_before": 9179532.0,
+   "filled_after": 9935634.0,
+   "t_out": 349.881
+  },
+  {
+   "iso": "ESP",
+   "iso2": "es",
+   "name": "Spain",
+   "area": 505990,
+   "round": 5,
+   "t_in": 348.534,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 8,
+   "free_before": 4264366.0,
+   "bubble": {
+    "text": "¡Hola, amigos!",
+    "t0": 349.605,
+    "t1": 351.555
+   },
+   "t_pour": 351.355,
+   "P": 1.346,
+   "c0": 1987,
+   "c1": 2088,
+   "filled_before": 9935634.0,
+   "filled_after": 10441624.0,
+   "t_out": 352.701
+  },
+  {
+   "iso": "PRY",
+   "iso2": "py",
+   "name": "Paraguay",
+   "area": 406752.0,
+   "round": 5,
+   "t_in": 351.405,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 9,
+   "free_before": 3758376.0,
+   "t_pour": 351.725,
+   "P": 1.244,
+   "c0": 2088,
+   "c1": 2170,
+   "filled_before": 10441624.0,
+   "filled_after": 10848376.0,
+   "t_out": 352.969
+  },
+  {
+   "iso": "ECU",
+   "iso2": "ec",
+   "name": "Ecuador",
+   "area": 283561.0,
+   "round": 5,
+   "t_in": 352.405,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 10,
+   "free_before": 3351624.0,
+   "t_pour": 352.725,
+   "P": 1.132,
+   "c0": 2170,
+   "c1": 2226,
+   "filled_before": 10848376.0,
+   "filled_after": 11131937.0,
+   "t_out": 353.857
+  },
+  {
+   "iso": "URY",
+   "iso2": "uy",
+   "name": "Uruguay",
+   "area": 176215.0,
+   "round": 5,
+   "t_in": 353.155,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 11,
+   "free_before": 3068063.0,
+   "t_pour": 353.475,
+   "P": 1.076,
+   "c0": 2226,
+   "c1": 2262,
+   "filled_before": 11131937.0,
+   "filled_after": 11308152.0,
+   "t_out": 354.551
+  },
+  {
+   "iso": "NIC",
+   "iso2": "ni",
+   "name": "Nicaragua",
+   "area": 130373.0,
+   "round": 5,
+   "t_in": 353.905,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 12,
+   "free_before": 2891848.0,
+   "t_pour": 354.225,
+   "P": 1.035,
+   "c0": 2262,
+   "c1": 2288,
+   "filled_before": 11308152.0,
+   "filled_after": 11438525.0,
+   "t_out": 355.26
+  },
+  {
+   "iso": "HND",
+   "iso2": "hn",
+   "name": "Honduras",
+   "area": 112492.0,
+   "round": 5,
+   "t_in": 354.655,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 13,
+   "free_before": 2761475.0,
+   "t_pour": 354.975,
+   "P": 1.015,
+   "c0": 2288,
+   "c1": 2310,
+   "filled_before": 11438525.0,
+   "filled_after": 11551017.0,
+   "t_out": 355.99
+  },
+  {
+   "iso": "CUB",
+   "iso2": "cu",
+   "name": "Cuba",
+   "area": 109884.0,
+   "round": 5,
+   "t_in": 355.405,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 14,
+   "free_before": 2648983.0,
+   "t_pour": 355.725,
+   "P": 1.015,
+   "c0": 2310,
+   "c1": 2332,
+   "filled_before": 11551017.0,
+   "filled_after": 11660901.0,
+   "t_out": 356.74
+  },
+  {
+   "iso": "GTM",
+   "iso2": "gt",
+   "name": "Guatemala",
+   "area": 108889.0,
+   "round": 5,
+   "t_in": 356.155,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 15,
+   "free_before": 2539099.0,
+   "t_pour": 356.475,
+   "P": 1.015,
+   "c0": 2332,
+   "c1": 2354,
+   "filled_before": 11660901.0,
+   "filled_after": 11769790.0,
+   "t_out": 357.49
+  },
+  {
+   "iso": "PAN",
+   "iso2": "pa",
+   "name": "Panama",
+   "area": 75320.0,
+   "round": 5,
+   "t_in": 356.905,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 16,
+   "free_before": 2430210.0,
+   "t_pour": 357.225,
+   "P": 0.968,
+   "c0": 2354,
+   "c1": 2369,
+   "filled_before": 11769790.0,
+   "filled_after": 11845110.0,
+   "t_out": 358.192
+  },
+  {
+   "iso": "CRI",
+   "iso2": "cr",
+   "name": "Costa Rica",
+   "area": 51180.0,
+   "round": 5,
+   "t_in": 357.655,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 17,
+   "free_before": 2354890.0,
+   "t_pour": 357.975,
+   "P": 0.919,
+   "c0": 2369,
+   "c1": 2379,
+   "filled_before": 11845110.0,
+   "filled_after": 11896290.0,
+   "t_out": 358.894
+  },
+  {
+   "iso": "DOM",
+   "iso2": "do",
+   "name": "Dominican Republic",
+   "area": 48670.0,
+   "round": 5,
+   "t_in": 358.405,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 18,
+   "free_before": 2303710.0,
+   "t_pour": 358.725,
+   "P": 0.919,
+   "c0": 2379,
+   "c1": 2389,
+   "filled_before": 11896290.0,
+   "filled_after": 11944960.0,
+   "t_out": 359.644
+  },
+  {
+   "iso": "GNQ",
+   "iso2": "gq",
+   "name": "Equatorial Guinea",
+   "area": 28051.0,
+   "round": 5,
+   "t_in": 359.155,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 19,
+   "free_before": 2255040.0,
+   "t_pour": 359.475,
+   "P": 0.973,
+   "c0": 2389,
+   "c1": 2395,
+   "filled_before": 11944960.0,
+   "filled_after": 11973011.0,
+   "t_out": 360.448
+  },
+  {
+   "iso": "SLV",
+   "iso2": "sv",
+   "name": "El Salvador",
+   "area": 21041.0,
+   "round": 5,
+   "t_in": 360.355,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 20,
+   "free_before": 2226989.0,
+   "t_pour": 360.675,
+   "P": 0.979,
+   "c0": 2395,
+   "c1": 2399,
+   "filled_before": 11973011.0,
+   "filled_after": 11994052.0,
+   "t_out": 361.654
+  },
+  {
+   "iso": "VAT",
+   "iso2": "va",
+   "name": "Vatican City",
+   "area": 0.44,
+   "round": 6,
+   "t_in": 384.848,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 1,
+   "free_before": 14200000.0,
+   "bubble": {
+    "text": "Hello? Can anyone see me?",
+    "t0": 392.634,
+    "t1": 395.369
+   },
+   "t_pour": 395.169,
+   "P": 1.47,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 0.0,
+   "filled_after": 0.44,
+   "t_out": 396.639
+  },
+  {
+   "iso": "MCO",
+   "iso2": "mc",
+   "name": "Monaco",
+   "area": 2.0,
+   "round": 6,
+   "t_in": 395.219,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 2,
+   "free_before": 14199999.56,
+   "t_pour": 395.539,
+   "P": 0.682,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 0.44,
+   "filled_after": 2.44,
+   "t_out": 396.222
+  },
+  {
+   "iso": "NRU",
+   "iso2": "nr",
+   "name": "Nauru",
+   "area": 21.0,
+   "round": 6,
+   "t_in": 396.269,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 3,
+   "free_before": 14199997.56,
+   "t_pour": 396.589,
+   "P": 0.682,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 2.44,
+   "filled_after": 23.44,
+   "t_out": 397.272
+  },
+  {
+   "iso": "TUV",
+   "iso2": "tv",
+   "name": "Tuvalu",
+   "area": 26.0,
+   "round": 6,
+   "t_in": 397.319,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 4,
+   "free_before": 14199976.56,
+   "t_pour": 397.639,
+   "P": 0.682,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 23.44,
+   "filled_after": 49.44,
+   "t_out": 398.322
+  },
+  {
+   "iso": "SMR",
+   "iso2": "sm",
+   "name": "San Marino",
+   "area": 61.0,
+   "round": 6,
+   "t_in": 398.369,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 5,
+   "free_before": 14199950.56,
+   "t_pour": 398.689,
+   "P": 0.682,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 49.44,
+   "filled_after": 110.44,
+   "t_out": 399.372
+  },
+  {
+   "iso": "LIE",
+   "iso2": "li",
+   "name": "Liechtenstein",
+   "area": 160.0,
+   "round": 6,
+   "t_in": 399.419,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 6,
+   "free_before": 14199889.56,
+   "t_pour": 399.739,
+   "P": 0.682,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 110.44,
+   "filled_after": 270.44,
+   "t_out": 400.422
+  },
+  {
+   "iso": "MHL",
+   "iso2": "mh",
+   "name": "Marshall Islands",
+   "area": 181.0,
+   "round": 6,
+   "t_in": 400.469,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 7,
+   "free_before": 14199729.56,
+   "t_pour": 400.789,
+   "P": 0.682,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 270.44,
+   "filled_after": 451.44,
+   "t_out": 401.472
+  },
+  {
+   "iso": "KNA",
+   "iso2": "kn",
+   "name": "St Kitts and Nevis",
+   "area": 261.0,
+   "round": 6,
+   "t_in": 401.519,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 8,
+   "free_before": 14199548.56,
+   "t_pour": 401.839,
+   "P": 0.682,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 451.44,
+   "filled_after": 712.44,
+   "t_out": 402.522
+  },
+  {
+   "iso": "MDV",
+   "iso2": "mv",
+   "name": "Maldives",
+   "area": 300.0,
+   "round": 6,
+   "t_in": 402.569,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 9,
+   "free_before": 14199287.56,
+   "t_pour": 402.889,
+   "P": 0.682,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 712.44,
+   "filled_after": 1012.44,
+   "t_out": 403.572
+  },
+  {
+   "iso": "MLT",
+   "iso2": "mt",
+   "name": "Malta",
+   "area": 315.0,
+   "round": 6,
+   "t_in": 403.619,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 10,
+   "free_before": 14198987.56,
+   "t_pour": 403.939,
+   "P": 0.682,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 1012.44,
+   "filled_after": 1327.44,
+   "t_out": 404.622
+  },
+  {
+   "iso": "GRD",
+   "iso2": "gd",
+   "name": "Grenada",
+   "area": 345.0,
+   "round": 6,
+   "t_in": 404.669,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 11,
+   "free_before": 14198672.56,
+   "t_pour": 404.989,
+   "P": 0.6,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 1327.44,
+   "filled_after": 1672.44,
+   "t_out": 405.589
+  },
+  {
+   "iso": "VCT",
+   "iso2": "vc",
+   "name": "St Vincent & Grenadines",
+   "area": 389.0,
+   "round": 6,
+   "t_in": 405.389,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 12,
+   "free_before": 14198327.56,
+   "t_pour": 405.709,
+   "P": 0.6,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 1672.44,
+   "filled_after": 2061.44,
+   "t_out": 406.309
+  },
+  {
+   "iso": "BRB",
+   "iso2": "bb",
+   "name": "Barbados",
+   "area": 431.0,
+   "round": 6,
+   "t_in": 406.109,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 13,
+   "free_before": 14197938.56,
+   "t_pour": 406.429,
+   "P": 0.6,
+   "c0": 0,
+   "c1": 0,
+   "filled_before": 2061.44,
+   "filled_after": 2492.44,
+   "t_out": 407.029
+  },
+  {
+   "iso": "ATG",
+   "iso2": "ag",
+   "name": "Antigua and Barbuda",
+   "area": 442.0,
+   "round": 6,
+   "t_in": 406.829,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 14,
+   "free_before": 14197507.56,
+   "t_pour": 407.149,
+   "P": 0.69,
+   "c0": 0,
+   "c1": 1,
+   "filled_before": 2492.44,
+   "filled_after": 2934.44,
+   "t_out": 407.839
+  },
+  {
+   "iso": "SYC",
+   "iso2": "sc",
+   "name": "Seychelles",
+   "area": 457.0,
+   "round": 6,
+   "t_in": 407.549,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 15,
+   "free_before": 14197065.56,
+   "t_pour": 407.869,
+   "P": 0.6,
+   "c0": 1,
+   "c1": 1,
+   "filled_before": 2934.44,
+   "filled_after": 3391.44,
+   "t_out": 408.469
+  },
+  {
+   "iso": "PLW",
+   "iso2": "pw",
+   "name": "Palau",
+   "area": 459.0,
+   "round": 6,
+   "t_in": 408.269,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 16,
+   "free_before": 14196608.56,
+   "t_pour": 408.589,
+   "P": 0.6,
+   "c0": 1,
+   "c1": 1,
+   "filled_before": 3391.44,
+   "filled_after": 3850.44,
+   "t_out": 409.189
+  },
+  {
+   "iso": "AND",
+   "iso2": "ad",
+   "name": "Andorra",
+   "area": 468.0,
+   "round": 6,
+   "t_in": 408.989,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 17,
+   "free_before": 14196149.56,
+   "t_pour": 409.309,
+   "P": 0.6,
+   "c0": 1,
+   "c1": 1,
+   "filled_before": 3850.44,
+   "filled_after": 4318.4400000000005,
+   "t_out": 409.909
+  },
+  {
+   "iso": "LCA",
+   "iso2": "lc",
+   "name": "Saint Lucia",
+   "area": 616.0,
+   "round": 6,
+   "t_in": 409.709,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 18,
+   "free_before": 14195681.56,
+   "t_pour": 410.029,
+   "P": 0.6,
+   "c0": 1,
+   "c1": 1,
+   "filled_before": 4318.4400000000005,
+   "filled_after": 4934.4400000000005,
+   "t_out": 410.629
+  },
+  {
+   "iso": "FSM",
+   "iso2": "fm",
+   "name": "Micronesia",
+   "area": 702.0,
+   "round": 6,
+   "t_in": 410.429,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 19,
+   "free_before": 14195065.56,
+   "t_pour": 410.749,
+   "P": 0.6,
+   "c0": 1,
+   "c1": 1,
+   "filled_before": 4934.4400000000005,
+   "filled_after": 5636.4400000000005,
+   "t_out": 411.349
+  },
+  {
+   "iso": "SGP",
+   "iso2": "sg",
+   "name": "Singapore",
+   "area": 745.0,
+   "round": 6,
+   "t_in": 411.149,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 20,
+   "free_before": 14194363.56,
+   "t_pour": 411.469,
+   "P": 0.6,
+   "c0": 1,
+   "c1": 1,
+   "filled_before": 5636.4400000000005,
+   "filled_after": 6381.4400000000005,
+   "t_out": 412.069
+  },
+  {
+   "iso": "TON",
+   "iso2": "to",
+   "name": "Tonga",
+   "area": 747.0,
+   "round": 6,
+   "t_in": 411.869,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 21,
+   "free_before": 14193618.56,
+   "t_pour": 412.189,
+   "P": 0.6,
+   "c0": 1,
+   "c1": 1,
+   "filled_before": 6381.4400000000005,
+   "filled_after": 7128.4400000000005,
+   "t_out": 412.789
+  },
+  {
+   "iso": "DMA",
+   "iso2": "dm",
+   "name": "Dominica",
+   "area": 750.0,
+   "round": 6,
+   "t_in": 412.589,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 22,
+   "free_before": 14192871.56,
+   "t_pour": 412.909,
+   "P": 0.69,
+   "c0": 1,
+   "c1": 2,
+   "filled_before": 7128.4400000000005,
+   "filled_after": 7878.4400000000005,
+   "t_out": 413.599
+  },
+  {
+   "iso": "BHR",
+   "iso2": "bh",
+   "name": "Bahrain",
+   "area": 778.0,
+   "round": 6,
+   "t_in": 413.309,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 23,
+   "free_before": 14192121.56,
+   "t_pour": 413.629,
+   "P": 0.6,
+   "c0": 2,
+   "c1": 2,
+   "filled_before": 7878.4400000000005,
+   "filled_after": 8656.44,
+   "t_out": 414.229
+  },
+  {
+   "iso": "KIR",
+   "iso2": "ki",
+   "name": "Kiribati",
+   "area": 811.0,
+   "round": 6,
+   "t_in": 414.029,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 24,
+   "free_before": 14191343.56,
+   "t_pour": 414.349,
+   "P": 0.6,
+   "c0": 2,
+   "c1": 2,
+   "filled_before": 8656.44,
+   "filled_after": 9467.44,
+   "t_out": 414.949
+  },
+  {
+   "iso": "STP",
+   "iso2": "st",
+   "name": "São Tomé and Príncipe",
+   "area": 964.0,
+   "round": 6,
+   "t_in": 414.749,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 25,
+   "free_before": 14190532.56,
+   "t_pour": 415.069,
+   "P": 0.6,
+   "c0": 2,
+   "c1": 2,
+   "filled_before": 9467.44,
+   "filled_after": 10431.44,
+   "t_out": 415.669
+  },
+  {
+   "iso": "COM",
+   "iso2": "km",
+   "name": "Comoros",
+   "area": 1861.0,
+   "round": 6,
+   "t_in": 415.469,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 26,
+   "free_before": 14189568.56,
+   "t_pour": 415.789,
+   "P": 0.6,
+   "c0": 2,
+   "c1": 2,
+   "filled_before": 10431.44,
+   "filled_after": 12292.44,
+   "t_out": 416.389
+  },
+  {
+   "iso": "MUS",
+   "iso2": "mu",
+   "name": "Mauritius",
+   "area": 2096.0,
+   "round": 6,
+   "t_in": 416.189,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 27,
+   "free_before": 14187707.56,
+   "t_pour": 416.509,
+   "P": 0.69,
+   "c0": 2,
+   "c1": 3,
+   "filled_before": 12292.44,
+   "filled_after": 14388.44,
+   "t_out": 417.199
+  },
+  {
+   "iso": "LUX",
+   "iso2": "lu",
+   "name": "Luxembourg",
+   "area": 2586.0,
+   "round": 6,
+   "t_in": 416.909,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 28,
+   "free_before": 14185611.56,
+   "t_pour": 417.229,
+   "P": 0.6,
+   "c0": 3,
+   "c1": 3,
+   "filled_before": 14388.44,
+   "filled_after": 16974.440000000002,
+   "t_out": 417.829
+  },
+  {
+   "iso": "WSM",
+   "iso2": "ws",
+   "name": "Samoa",
+   "area": 2842.0,
+   "round": 6,
+   "t_in": 417.629,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 29,
+   "free_before": 14183025.56,
+   "t_pour": 417.949,
+   "P": 0.69,
+   "c0": 3,
+   "c1": 4,
+   "filled_before": 16974.440000000002,
+   "filled_after": 19816.440000000002,
+   "t_out": 418.639
+  },
+  {
+   "iso": "CPV",
+   "iso2": "cv",
+   "name": "Cape Verde",
+   "area": 4033.0,
+   "round": 6,
+   "t_in": 418.349,
+   "fits": true,
+   "ax": -4350.808010059573,
+   "ay": 910.1344777674494,
+   "mode": "fast",
+   "idx": 30,
+   "free_before": 14180183.56,
+   "t_pour": 418.669,
+   "P": 0.69,
+   "c0": 4,
+   "c1": 5,
+   "filled_before": 19816.440000000002,
+   "filled_after": 23849.440000000002,
+   "t_out": 419.359
+  },
+  {
+   "iso": "TTO",
+   "iso2": "tt",
+   "name": "Trinidad and Tobago",
+   "area": 5127.0,
+   "round": 6,
+   "t_in": 419.069,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 31,
+   "free_before": 14176150.56,
+   "t_pour": 419.317,
+   "P": 0.647,
+   "c0": 5,
+   "c1": 6,
+   "filled_before": 23849.440000000002,
+   "filled_after": 28976.440000000002,
+   "t_out": 419.964
+  },
+  {
+   "iso": "BRN",
+   "iso2": "bn",
+   "name": "Brunei",
+   "area": 5765.0,
+   "round": 6,
+   "t_in": 419.619,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 32,
+   "free_before": 14171023.56,
+   "t_pour": 419.867,
+   "P": 0.647,
+   "c0": 6,
+   "c1": 7,
+   "filled_before": 28976.440000000002,
+   "filled_after": 34741.44,
+   "t_out": 420.514
+  },
+  {
+   "iso": "PSE",
+   "iso2": "ps",
+   "name": "Palestine",
+   "area": 6020.0,
+   "round": 6,
+   "t_in": 420.169,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 33,
+   "free_before": 14165258.56,
+   "t_pour": 420.417,
+   "P": 0.647,
+   "c0": 7,
+   "c1": 8,
+   "filled_before": 34741.44,
+   "filled_after": 40761.44,
+   "t_out": 421.064
+  },
+  {
+   "iso": "CYP",
+   "iso2": "cy",
+   "name": "Cyprus",
+   "area": 9251.0,
+   "round": 6,
+   "t_in": 420.719,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 34,
+   "free_before": 14159238.56,
+   "t_pour": 420.967,
+   "P": 0.7,
+   "c0": 8,
+   "c1": 10,
+   "filled_before": 40761.44,
+   "filled_after": 50012.44,
+   "t_out": 421.667
+  },
+  {
+   "iso": "LBN",
+   "iso2": "lb",
+   "name": "Lebanon",
+   "area": 10452.0,
+   "round": 6,
+   "t_in": 421.269,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 35,
+   "free_before": 14149987.56,
+   "t_pour": 421.517,
+   "P": 0.7,
+   "c0": 10,
+   "c1": 12,
+   "filled_before": 50012.44,
+   "filled_after": 60464.44,
+   "t_out": 422.217
+  },
+  {
+   "iso": "JAM",
+   "iso2": "jm",
+   "name": "Jamaica",
+   "area": 10991.0,
+   "round": 6,
+   "t_in": 421.819,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 36,
+   "free_before": 14139535.56,
+   "t_pour": 422.067,
+   "P": 0.7,
+   "c0": 12,
+   "c1": 14,
+   "filled_before": 60464.44,
+   "filled_after": 71455.44,
+   "t_out": 422.767
+  },
+  {
+   "iso": "GMB",
+   "iso2": "gm",
+   "name": "The Gambia",
+   "area": 11295.0,
+   "round": 6,
+   "t_in": 422.369,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 37,
+   "free_before": 14128544.56,
+   "t_pour": 422.617,
+   "P": 0.738,
+   "c0": 14,
+   "c1": 17,
+   "filled_before": 71455.44,
+   "filled_after": 82750.44,
+   "t_out": 423.354
+  },
+  {
+   "iso": "QAT",
+   "iso2": "qa",
+   "name": "Qatar",
+   "area": 11586.0,
+   "round": 6,
+   "t_in": 422.919,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 38,
+   "free_before": 14117249.56,
+   "t_pour": 423.167,
+   "P": 0.7,
+   "c0": 17,
+   "c1": 19,
+   "filled_before": 82750.44,
+   "filled_after": 94336.44,
+   "t_out": 423.867
+  },
+  {
+   "iso": "VUT",
+   "iso2": "vu",
+   "name": "Vanuatu",
+   "area": 12189.0,
+   "round": 6,
+   "t_in": 423.469,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 39,
+   "free_before": 14105663.56,
+   "t_pour": 423.717,
+   "P": 0.7,
+   "c0": 19,
+   "c1": 21,
+   "filled_before": 94336.44,
+   "filled_after": 106525.44,
+   "t_out": 424.417
+  },
+  {
+   "iso": "BHS",
+   "iso2": "bs",
+   "name": "Bahamas",
+   "area": 13880.0,
+   "round": 6,
+   "t_in": 424.019,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 40,
+   "free_before": 14093474.56,
+   "t_pour": 424.267,
+   "P": 0.738,
+   "c0": 21,
+   "c1": 24,
+   "filled_before": 106525.44,
+   "filled_after": 120405.44,
+   "t_out": 425.004
+  },
+  {
+   "iso": "MNE",
+   "iso2": "me",
+   "name": "Montenegro",
+   "area": 13888.0,
+   "round": 6,
+   "t_in": 424.569,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 41,
+   "free_before": 14079594.56,
+   "t_pour": 424.817,
+   "P": 0.738,
+   "c0": 24,
+   "c1": 27,
+   "filled_before": 120405.44,
+   "filled_after": 134293.44,
+   "t_out": 425.554
+  },
+  {
+   "iso": "TLS",
+   "iso2": "tl",
+   "name": "Timor-Leste",
+   "area": 14874.0,
+   "round": 6,
+   "t_in": 425.119,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 42,
+   "free_before": 14065706.56,
+   "t_pour": 425.367,
+   "P": 0.738,
+   "c0": 27,
+   "c1": 30,
+   "filled_before": 134293.44,
+   "filled_after": 149167.44,
+   "t_out": 426.104
+  },
+  {
+   "iso": "SWZ",
+   "iso2": "sz",
+   "name": "Eswatini",
+   "area": 17363.0,
+   "round": 6,
+   "t_in": 425.669,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 43,
+   "free_before": 14050832.56,
+   "t_pour": 425.917,
+   "P": 0.738,
+   "c0": 30,
+   "c1": 33,
+   "filled_before": 149167.44,
+   "filled_after": 166530.44,
+   "t_out": 426.654
+  },
+  {
+   "iso": "KWT",
+   "iso2": "kw",
+   "name": "Kuwait",
+   "area": 17818.0,
+   "round": 6,
+   "t_in": 426.219,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 44,
+   "free_before": 14033469.56,
+   "t_pour": 426.467,
+   "P": 0.766,
+   "c0": 33,
+   "c1": 37,
+   "filled_before": 166530.44,
+   "filled_after": 184348.44,
+   "t_out": 427.233
+  },
+  {
+   "iso": "FJI",
+   "iso2": "fj",
+   "name": "Fiji",
+   "area": 18272.0,
+   "round": 6,
+   "t_in": 426.769,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 45,
+   "free_before": 14015651.56,
+   "t_pour": 427.017,
+   "P": 0.766,
+   "c0": 37,
+   "c1": 41,
+   "filled_before": 184348.44,
+   "filled_after": 202620.44,
+   "t_out": 427.783
+  },
+  {
+   "iso": "SVN",
+   "iso2": "si",
+   "name": "Slovenia",
+   "area": 20273.0,
+   "round": 6,
+   "t_in": 427.319,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 46,
+   "free_before": 13997379.56,
+   "t_pour": 427.567,
+   "P": 0.766,
+   "c0": 41,
+   "c1": 45,
+   "filled_before": 202620.44,
+   "filled_after": 222893.44,
+   "t_out": 428.333
+  },
+  {
+   "iso": "SLV",
+   "iso2": "sv",
+   "name": "El Salvador",
+   "area": 21041.0,
+   "round": 6,
+   "t_in": 427.869,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 47,
+   "free_before": 13977106.56,
+   "t_pour": 428.117,
+   "P": 0.766,
+   "c0": 45,
+   "c1": 49,
+   "filled_before": 222893.44,
+   "filled_after": 243934.44,
+   "t_out": 428.883
+  },
+  {
+   "iso": "ISR",
+   "iso2": "il",
+   "name": "Israel",
+   "area": 21937.0,
+   "round": 6,
+   "t_in": 428.419,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 48,
+   "free_before": 13956065.56,
+   "t_pour": 428.667,
+   "P": 0.766,
+   "c0": 49,
+   "c1": 53,
+   "filled_before": 243934.44,
+   "filled_after": 265871.44,
+   "t_out": 429.433
+  },
+  {
+   "iso": "BLZ",
+   "iso2": "bz",
+   "name": "Belize",
+   "area": 22965.0,
+   "round": 6,
+   "t_in": 428.969,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 49,
+   "free_before": 13934128.56,
+   "t_pour": 429.217,
+   "P": 0.79,
+   "c0": 53,
+   "c1": 58,
+   "filled_before": 265871.44,
+   "filled_after": 288836.44,
+   "t_out": 430.007
+  },
+  {
+   "iso": "DJI",
+   "iso2": "dj",
+   "name": "Djibouti",
+   "area": 23200.0,
+   "round": 6,
+   "t_in": 429.519,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 50,
+   "free_before": 13911163.56,
+   "t_pour": 429.767,
+   "P": 0.766,
+   "c0": 58,
+   "c1": 62,
+   "filled_before": 288836.44,
+   "filled_after": 312036.44,
+   "t_out": 430.533
+  },
+  {
+   "iso": "MKD",
+   "iso2": "mk",
+   "name": "North Macedonia",
+   "area": 25713.0,
+   "round": 6,
+   "t_in": 430.069,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 51,
+   "free_before": 13887963.56,
+   "t_pour": 430.317,
+   "P": 0.81,
+   "c0": 62,
+   "c1": 68,
+   "filled_before": 312036.44,
+   "filled_after": 337749.44,
+   "t_out": 431.127
+  },
+  {
+   "iso": "RWA",
+   "iso2": "rw",
+   "name": "Rwanda",
+   "area": 26338.0,
+   "round": 6,
+   "t_in": 430.619,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 52,
+   "free_before": 13862250.56,
+   "t_pour": 430.867,
+   "P": 0.79,
+   "c0": 68,
+   "c1": 73,
+   "filled_before": 337749.44,
+   "filled_after": 364087.44,
+   "t_out": 431.657
+  },
+  {
+   "iso": "HTI",
+   "iso2": "ht",
+   "name": "Haiti",
+   "area": 27750.0,
+   "round": 6,
+   "t_in": 431.169,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 53,
+   "free_before": 13835912.56,
+   "t_pour": 431.417,
+   "P": 0.79,
+   "c0": 73,
+   "c1": 78,
+   "filled_before": 364087.44,
+   "filled_after": 391837.44,
+   "t_out": 432.207
+  },
+  {
+   "iso": "BDI",
+   "iso2": "bi",
+   "name": "Burundi",
+   "area": 27834.0,
+   "round": 6,
+   "t_in": 431.719,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 54,
+   "free_before": 13808162.56,
+   "t_pour": 431.967,
+   "P": 0.81,
+   "c0": 78,
+   "c1": 84,
+   "filled_before": 391837.44,
+   "filled_after": 419671.44,
+   "t_out": 432.777
+  },
+  {
+   "iso": "GNQ",
+   "iso2": "gq",
+   "name": "Equatorial Guinea",
+   "area": 28051.0,
+   "round": 6,
+   "t_in": 432.269,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 55,
+   "free_before": 13780328.56,
+   "t_pour": 432.517,
+   "P": 0.81,
+   "c0": 84,
+   "c1": 90,
+   "filled_before": 419671.44,
+   "filled_after": 447722.44,
+   "t_out": 433.327
+  },
+  {
+   "iso": "ALB",
+   "iso2": "al",
+   "name": "Albania",
+   "area": 28748.0,
+   "round": 6,
+   "t_in": 432.819,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 56,
+   "free_before": 13752277.56,
+   "t_pour": 433.067,
+   "P": 0.79,
+   "c0": 90,
+   "c1": 95,
+   "filled_before": 447722.44,
+   "filled_after": 476470.44,
+   "t_out": 433.857
+  },
+  {
+   "iso": "SLB",
+   "iso2": "sb",
+   "name": "Solomon Islands",
+   "area": 28896.0,
+   "round": 6,
+   "t_in": 433.369,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 57,
+   "free_before": 13723529.56,
+   "t_pour": 433.617,
+   "P": 0.81,
+   "c0": 95,
+   "c1": 101,
+   "filled_before": 476470.44,
+   "filled_after": 505366.44,
+   "t_out": 434.427
+  },
+  {
+   "iso": "ARM",
+   "iso2": "am",
+   "name": "Armenia",
+   "area": 29743.0,
+   "round": 6,
+   "t_in": 433.919,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 58,
+   "free_before": 13694633.56,
+   "t_pour": 434.167,
+   "P": 0.81,
+   "c0": 101,
+   "c1": 107,
+   "filled_before": 505366.44,
+   "filled_after": 535109.44,
+   "t_out": 434.977
+  },
+  {
+   "iso": "LSO",
+   "iso2": "ls",
+   "name": "Lesotho",
+   "area": 30355.0,
+   "round": 6,
+   "t_in": 434.469,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 59,
+   "free_before": 13664890.56,
+   "t_pour": 434.717,
+   "P": 0.81,
+   "c0": 107,
+   "c1": 113,
+   "filled_before": 535109.44,
+   "filled_after": 565464.44,
+   "t_out": 435.527
+  },
+  {
+   "iso": "BEL",
+   "iso2": "be",
+   "name": "Belgium",
+   "area": 30528.0,
+   "round": 6,
+   "t_in": 435.019,
+   "fits": true,
+   "ax": -4866.207275781307,
+   "ay": 745.1344777674494,
+   "mode": "fast",
+   "idx": 60,
+   "free_before": 13634535.56,
+   "t_pour": 435.267,
+   "P": 0.81,
+   "c0": 113,
+   "c1": 119,
+   "filled_before": 565464.44,
+   "filled_after": 595992.44,
+   "t_out": 436.077
+  },
+  {
+   "iso": "MDA",
+   "iso2": "md",
+   "name": "Moldova",
+   "area": 33847.0,
+   "round": 6,
+   "t_in": 435.569,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 61,
+   "free_before": 13604007.56,
+   "t_pour": 435.772,
+   "P": 0.802,
+   "c0": 119,
+   "c1": 126,
+   "filled_before": 595992.44,
+   "filled_after": 629839.44,
+   "t_out": 436.574
+  },
+  {
+   "iso": "GNB",
+   "iso2": "gw",
+   "name": "Guinea-Bissau",
+   "area": 36125.0,
+   "round": 6,
+   "t_in": 436.019,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 62,
+   "free_before": 13570160.56,
+   "t_pour": 436.222,
+   "P": 0.802,
+   "c0": 126,
+   "c1": 133,
+   "filled_before": 629839.44,
+   "filled_after": 665964.44,
+   "t_out": 437.024
+  },
+  {
+   "iso": "BTN",
+   "iso2": "bt",
+   "name": "Bhutan",
+   "area": 38394.0,
+   "round": 6,
+   "t_in": 436.469,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 63,
+   "free_before": 13534035.56,
+   "t_pour": 436.672,
+   "P": 0.818,
+   "c0": 133,
+   "c1": 141,
+   "filled_before": 665964.44,
+   "filled_after": 704358.44,
+   "t_out": 437.489
+  },
+  {
+   "iso": "CHE",
+   "iso2": "ch",
+   "name": "Switzerland",
+   "area": 41291.0,
+   "round": 6,
+   "t_in": 436.919,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 64,
+   "free_before": 13495641.56,
+   "t_pour": 437.122,
+   "P": 0.818,
+   "c0": 141,
+   "c1": 149,
+   "filled_before": 704358.44,
+   "filled_after": 745649.44,
+   "t_out": 437.939
+  },
+  {
+   "iso": "NLD",
+   "iso2": "nl",
+   "name": "Netherlands",
+   "area": 41865.0,
+   "round": 6,
+   "t_in": 437.369,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 65,
+   "free_before": 13454350.56,
+   "t_pour": 437.572,
+   "P": 0.831,
+   "c0": 149,
+   "c1": 158,
+   "filled_before": 745649.44,
+   "filled_after": 787514.44,
+   "t_out": 438.403
+  },
+  {
+   "iso": "DNK",
+   "iso2": "dk",
+   "name": "Denmark",
+   "area": 42947.0,
+   "round": 6,
+   "t_in": 437.819,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 66,
+   "free_before": 13412485.56,
+   "t_pour": 438.022,
+   "P": 0.818,
+   "c0": 158,
+   "c1": 166,
+   "filled_before": 787514.44,
+   "filled_after": 830461.44,
+   "t_out": 438.839
+  },
+  {
+   "iso": "EST",
+   "iso2": "ee",
+   "name": "Estonia",
+   "area": 45339.0,
+   "round": 6,
+   "t_in": 438.269,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 67,
+   "free_before": 13369538.56,
+   "t_pour": 438.472,
+   "P": 0.831,
+   "c0": 166,
+   "c1": 175,
+   "filled_before": 830461.44,
+   "filled_after": 875800.44,
+   "t_out": 439.303
+  },
+  {
+   "iso": "DOM",
+   "iso2": "do",
+   "name": "Dominican Republic",
+   "area": 48670.0,
+   "round": 6,
+   "t_in": 438.719,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 68,
+   "free_before": 13324199.56,
+   "t_pour": 438.922,
+   "P": 0.844,
+   "c0": 175,
+   "c1": 185,
+   "filled_before": 875800.44,
+   "filled_after": 924470.44,
+   "t_out": 439.765
+  },
+  {
+   "iso": "SVK",
+   "iso2": "sk",
+   "name": "Slovakia",
+   "area": 49035.0,
+   "round": 6,
+   "t_in": 439.169,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 69,
+   "free_before": 13275529.56,
+   "t_pour": 439.372,
+   "P": 0.844,
+   "c0": 185,
+   "c1": 195,
+   "filled_before": 924470.44,
+   "filled_after": 973505.44,
+   "t_out": 440.215
+  },
+  {
+   "iso": "CRI",
+   "iso2": "cr",
+   "name": "Costa Rica",
+   "area": 51180.0,
+   "round": 6,
+   "t_in": 439.619,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 70,
+   "free_before": 13226494.56,
+   "t_pour": 439.822,
+   "P": 0.844,
+   "c0": 195,
+   "c1": 205,
+   "filled_before": 973505.44,
+   "filled_after": 1024685.44,
+   "t_out": 440.665
+  },
+  {
+   "iso": "BIH",
+   "iso2": "ba",
+   "name": "Bosnia and Herzegovina",
+   "area": 51209.0,
+   "round": 6,
+   "t_in": 440.069,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 71,
+   "free_before": 13175314.56,
+   "t_pour": 440.272,
+   "P": 0.844,
+   "c0": 205,
+   "c1": 215,
+   "filled_before": 1024685.44,
+   "filled_after": 1075894.44,
+   "t_out": 441.115
+  },
+  {
+   "iso": "HRV",
+   "iso2": "hr",
+   "name": "Croatia",
+   "area": 56594.0,
+   "round": 6,
+   "t_in": 440.519,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 72,
+   "free_before": 13124105.56,
+   "t_pour": 440.722,
+   "P": 0.855,
+   "c0": 215,
+   "c1": 226,
+   "filled_before": 1075894.44,
+   "filled_after": 1132488.44,
+   "t_out": 441.577
+  },
+  {
+   "iso": "TGO",
+   "iso2": "tg",
+   "name": "Togo",
+   "area": 56785.0,
+   "round": 6,
+   "t_in": 440.969,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 73,
+   "free_before": 13067511.56,
+   "t_pour": 441.172,
+   "P": 0.866,
+   "c0": 226,
+   "c1": 238,
+   "filled_before": 1132488.44,
+   "filled_after": 1189273.44,
+   "t_out": 442.037
+  },
+  {
+   "iso": "LVA",
+   "iso2": "lv",
+   "name": "Latvia",
+   "area": 64594.0,
+   "round": 6,
+   "t_in": 441.419,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 74,
+   "free_before": 13010726.56,
+   "t_pour": 441.622,
+   "P": 0.875,
+   "c0": 238,
+   "c1": 251,
+   "filled_before": 1189273.44,
+   "filled_after": 1253867.44,
+   "t_out": 442.497
+  },
+  {
+   "iso": "LTU",
+   "iso2": "lt",
+   "name": "Lithuania",
+   "area": 65286.0,
+   "round": 6,
+   "t_in": 441.869,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 75,
+   "free_before": 12946132.56,
+   "t_pour": 442.072,
+   "P": 0.875,
+   "c0": 251,
+   "c1": 264,
+   "filled_before": 1253867.44,
+   "filled_after": 1319153.44,
+   "t_out": 442.947
+  },
+  {
+   "iso": "LKA",
+   "iso2": "lk",
+   "name": "Sri Lanka",
+   "area": 67240.0,
+   "round": 6,
+   "t_in": 442.319,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 76,
+   "free_before": 12880846.56,
+   "t_pour": 442.522,
+   "P": 0.875,
+   "c0": 264,
+   "c1": 277,
+   "filled_before": 1319153.44,
+   "filled_after": 1386393.44,
+   "t_out": 443.397
+  },
+  {
+   "iso": "GEO",
+   "iso2": "ge",
+   "name": "Georgia",
+   "area": 69700.0,
+   "round": 6,
+   "t_in": 442.769,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 77,
+   "free_before": 12813606.56,
+   "t_pour": 442.972,
+   "P": 0.884,
+   "c0": 277,
+   "c1": 291,
+   "filled_before": 1386393.44,
+   "filled_after": 1456093.44,
+   "t_out": 443.856
+  },
+  {
+   "iso": "IRL",
+   "iso2": "ie",
+   "name": "Ireland",
+   "area": 70273.0,
+   "round": 6,
+   "t_in": 443.219,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 78,
+   "free_before": 12743906.56,
+   "t_pour": 443.422,
+   "P": 0.884,
+   "c0": 291,
+   "c1": 305,
+   "filled_before": 1456093.44,
+   "filled_after": 1526366.44,
+   "t_out": 444.306
+  },
+  {
+   "iso": "SLE",
+   "iso2": "sl",
+   "name": "Sierra Leone",
+   "area": 72300.0,
+   "round": 6,
+   "t_in": 443.669,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 79,
+   "free_before": 12673633.56,
+   "t_pour": 443.872,
+   "P": 0.893,
+   "c0": 305,
+   "c1": 320,
+   "filled_before": 1526366.44,
+   "filled_after": 1598666.44,
+   "t_out": 444.764
+  },
+  {
+   "iso": "PAN",
+   "iso2": "pa",
+   "name": "Panama",
+   "area": 75320.0,
+   "round": 6,
+   "t_in": 444.119,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 80,
+   "free_before": 12601333.56,
+   "t_pour": 444.322,
+   "P": 0.893,
+   "c0": 320,
+   "c1": 335,
+   "filled_before": 1598666.44,
+   "filled_after": 1673986.44,
+   "t_out": 445.214
+  },
+  {
+   "iso": "CZE",
+   "iso2": "cz",
+   "name": "Czechia",
+   "area": 78871.0,
+   "round": 6,
+   "t_in": 444.569,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 81,
+   "free_before": 12526013.56,
+   "t_pour": 444.772,
+   "P": 0.9,
+   "c0": 335,
+   "c1": 351,
+   "filled_before": 1673986.44,
+   "filled_after": 1752857.44,
+   "t_out": 445.672
+  },
+  {
+   "iso": "ARE",
+   "iso2": "ae",
+   "name": "United Arab Emirates",
+   "area": 83600.0,
+   "round": 6,
+   "t_in": 445.019,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 82,
+   "free_before": 12447142.56,
+   "t_pour": 445.222,
+   "P": 0.9,
+   "c0": 351,
+   "c1": 367,
+   "filled_before": 1752857.44,
+   "filled_after": 1836457.44,
+   "t_out": 446.122
+  },
+  {
+   "iso": "AUT",
+   "iso2": "at",
+   "name": "Austria",
+   "area": 83878.0,
+   "round": 6,
+   "t_in": 445.469,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 83,
+   "free_before": 12363542.56,
+   "t_pour": 445.672,
+   "P": 0.908,
+   "c0": 367,
+   "c1": 384,
+   "filled_before": 1836457.44,
+   "filled_after": 1920335.44,
+   "t_out": 446.579
+  },
+  {
+   "iso": "AZE",
+   "iso2": "az",
+   "name": "Azerbaijan",
+   "area": 86600.0,
+   "round": 6,
+   "t_in": 445.919,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 84,
+   "free_before": 12279664.56,
+   "t_pour": 446.122,
+   "P": 0.908,
+   "c0": 384,
+   "c1": 401,
+   "filled_before": 1920335.44,
+   "filled_after": 2006935.44,
+   "t_out": 447.029
+  },
+  {
+   "iso": "SRB",
+   "iso2": "rs",
+   "name": "Serbia",
+   "area": 88499.0,
+   "round": 6,
+   "t_in": 446.369,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 85,
+   "free_before": 12193064.56,
+   "t_pour": 446.572,
+   "P": 0.915,
+   "c0": 401,
+   "c1": 419,
+   "filled_before": 2006935.44,
+   "filled_after": 2095434.44,
+   "t_out": 447.486
+  },
+  {
+   "iso": "JOR",
+   "iso2": "jo",
+   "name": "Jordan",
+   "area": 89318.0,
+   "round": 6,
+   "t_in": 446.819,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 86,
+   "free_before": 12104565.56,
+   "t_pour": 447.022,
+   "P": 0.915,
+   "c0": 419,
+   "c1": 437,
+   "filled_before": 2095434.44,
+   "filled_after": 2184752.44,
+   "t_out": 447.936
+  },
+  {
+   "iso": "PRT",
+   "iso2": "pt",
+   "name": "Portugal",
+   "area": 92090.0,
+   "round": 6,
+   "t_in": 447.269,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 87,
+   "free_before": 12015247.56,
+   "t_pour": 447.472,
+   "P": 0.915,
+   "c0": 437,
+   "c1": 455,
+   "filled_before": 2184752.44,
+   "filled_after": 2276842.44,
+   "t_out": 448.386
+  },
+  {
+   "iso": "HUN",
+   "iso2": "hu",
+   "name": "Hungary",
+   "area": 93025.0,
+   "round": 6,
+   "t_in": 447.719,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 88,
+   "free_before": 11923157.56,
+   "t_pour": 447.922,
+   "P": 0.921,
+   "c0": 455,
+   "c1": 474,
+   "filled_before": 2276842.44,
+   "filled_after": 2369867.44,
+   "t_out": 448.843
+  },
+  {
+   "iso": "KOR",
+   "iso2": "kr",
+   "name": "South Korea",
+   "area": 100432.0,
+   "round": 6,
+   "t_in": 448.169,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 89,
+   "free_before": 11830132.56,
+   "t_pour": 448.372,
+   "P": 0.928,
+   "c0": 474,
+   "c1": 494,
+   "filled_before": 2369867.44,
+   "filled_after": 2470299.44,
+   "t_out": 449.299
+  },
+  {
+   "iso": "ISL",
+   "iso2": "is",
+   "name": "Iceland",
+   "area": 103000.0,
+   "round": 6,
+   "t_in": 448.619,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 90,
+   "free_before": 11729700.56,
+   "t_pour": 448.822,
+   "P": 0.934,
+   "c0": 494,
+   "c1": 515,
+   "filled_before": 2470299.44,
+   "filled_after": 2573299.44,
+   "t_out": 449.755
+  },
+  {
+   "iso": "GTM",
+   "iso2": "gt",
+   "name": "Guatemala",
+   "area": 108889.0,
+   "round": 6,
+   "t_in": 449.069,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 91,
+   "free_before": 11626700.56,
+   "t_pour": 449.272,
+   "P": 0.934,
+   "c0": 515,
+   "c1": 536,
+   "filled_before": 2573299.44,
+   "filled_after": 2682188.44,
+   "t_out": 450.205
+  },
+  {
+   "iso": "CUB",
+   "iso2": "cu",
+   "name": "Cuba",
+   "area": 109884.0,
+   "round": 6,
+   "t_in": 449.519,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 92,
+   "free_before": 11517811.56,
+   "t_pour": 449.722,
+   "P": 0.94,
+   "c0": 536,
+   "c1": 558,
+   "filled_before": 2682188.44,
+   "filled_after": 2792072.44,
+   "t_out": 450.661
+  },
+  {
+   "iso": "BGR",
+   "iso2": "bg",
+   "name": "Bulgaria",
+   "area": 110879.0,
+   "round": 6,
+   "t_in": 449.969,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 93,
+   "free_before": 11407927.56,
+   "t_pour": 450.172,
+   "P": 0.945,
+   "c0": 558,
+   "c1": 581,
+   "filled_before": 2792072.44,
+   "filled_after": 2902951.44,
+   "t_out": 451.117
+  },
+  {
+   "iso": "LBR",
+   "iso2": "lr",
+   "name": "Liberia",
+   "area": 111369.0,
+   "round": 6,
+   "t_in": 450.419,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 94,
+   "free_before": 11297048.56,
+   "t_pour": 450.622,
+   "P": 0.94,
+   "c0": 581,
+   "c1": 603,
+   "filled_before": 2902951.44,
+   "filled_after": 3014320.44,
+   "t_out": 451.561
+  },
+  {
+   "iso": "HND",
+   "iso2": "hn",
+   "name": "Honduras",
+   "area": 112492.0,
+   "round": 6,
+   "t_in": 450.869,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 95,
+   "free_before": 11185679.56,
+   "t_pour": 451.072,
+   "P": 0.94,
+   "c0": 603,
+   "c1": 625,
+   "filled_before": 3014320.44,
+   "filled_after": 3126812.44,
+   "t_out": 452.011
+  },
+  {
+   "iso": "BEN",
+   "iso2": "bj",
+   "name": "Benin",
+   "area": 114763.0,
+   "round": 6,
+   "t_in": 451.319,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 96,
+   "free_before": 11073187.56,
+   "t_pour": 451.522,
+   "P": 0.945,
+   "c0": 625,
+   "c1": 648,
+   "filled_before": 3126812.44,
+   "filled_after": 3241575.44,
+   "t_out": 452.467
+  },
+  {
+   "iso": "ERI",
+   "iso2": "er",
+   "name": "Eritrea",
+   "area": 117600.0,
+   "round": 6,
+   "t_in": 451.769,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 97,
+   "free_before": 10958424.56,
+   "t_pour": 451.972,
+   "P": 0.95,
+   "c0": 648,
+   "c1": 672,
+   "filled_before": 3241575.44,
+   "filled_after": 3359175.44,
+   "t_out": 452.922
+  },
+  {
+   "iso": "MWI",
+   "iso2": "mw",
+   "name": "Malawi",
+   "area": 118484.0,
+   "round": 6,
+   "t_in": 452.219,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 98,
+   "free_before": 10840824.56,
+   "t_pour": 452.422,
+   "P": 0.95,
+   "c0": 672,
+   "c1": 696,
+   "filled_before": 3359175.44,
+   "filled_after": 3477659.44,
+   "t_out": 453.372
+  },
+  {
+   "iso": "PRK",
+   "iso2": "kp",
+   "name": "North Korea",
+   "area": 120538.0,
+   "round": 6,
+   "t_in": 452.669,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 99,
+   "free_before": 10722340.56,
+   "t_pour": 452.872,
+   "P": 0.95,
+   "c0": 696,
+   "c1": 720,
+   "filled_before": 3477659.44,
+   "filled_after": 3598197.44,
+   "t_out": 453.822
+  },
+  {
+   "iso": "NIC",
+   "iso2": "ni",
+   "name": "Nicaragua",
+   "area": 130373.0,
+   "round": 6,
+   "t_in": 453.119,
+   "fits": true,
+   "ax": -5369.67499781095,
+   "ay": 580.1344777674494,
+   "mode": "fast",
+   "idx": 100,
+   "free_before": 10601802.56,
+   "t_pour": 453.322,
+   "P": 0.96,
+   "c0": 720,
+   "c1": 746,
+   "filled_before": 3598197.44,
+   "filled_after": 3728570.44,
+   "t_out": 454.282
+  },
+  {
+   "iso": "GRC",
+   "iso2": "gr",
+   "name": "Greece",
+   "area": 131957.0,
+   "round": 6,
+   "t_in": 453.569,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 101,
+   "free_before": 10471429.56,
+   "t_pour": 453.884,
+   "P": 1.023,
+   "c0": 746,
+   "c1": 772,
+   "filled_before": 3728570.44,
+   "filled_after": 3860527.44,
+   "t_out": 454.907
+  },
+  {
+   "iso": "TJK",
+   "iso2": "tj",
+   "name": "Tajikistan",
+   "area": 144100.0,
+   "round": 6,
+   "t_in": 454.269,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 102,
+   "free_before": 10339472.56,
+   "t_pour": 454.584,
+   "P": 1.037,
+   "c0": 772,
+   "c1": 801,
+   "filled_before": 3860527.44,
+   "filled_after": 4004627.44,
+   "t_out": 455.621
+  },
+  {
+   "iso": "NPL",
+   "iso2": "np",
+   "name": "Nepal",
+   "area": 147181.0,
+   "round": 6,
+   "t_in": 454.969,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 103,
+   "free_before": 10195372.56,
+   "t_pour": 455.284,
+   "P": 1.037,
+   "c0": 801,
+   "c1": 830,
+   "filled_before": 4004627.44,
+   "filled_after": 4151808.44,
+   "t_out": 456.321
+  },
+  {
+   "iso": "BGD",
+   "iso2": "bd",
+   "name": "Bangladesh",
+   "area": 148460.0,
+   "round": 6,
+   "t_in": 455.669,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 104,
+   "free_before": 10048191.56,
+   "t_pour": 455.984,
+   "P": 1.041,
+   "c0": 830,
+   "c1": 860,
+   "filled_before": 4151808.44,
+   "filled_after": 4300268.4399999995,
+   "t_out": 457.025
+  },
+  {
+   "iso": "TUN",
+   "iso2": "tn",
+   "name": "Tunisia",
+   "area": 163610.0,
+   "round": 6,
+   "t_in": 456.369,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 105,
+   "free_before": 9899731.56,
+   "t_pour": 456.684,
+   "P": 1.053,
+   "c0": 860,
+   "c1": 893,
+   "filled_before": 4300268.4399999995,
+   "filled_after": 4463878.4399999995,
+   "t_out": 457.737
+  },
+  {
+   "iso": "SUR",
+   "iso2": "sr",
+   "name": "Suriname",
+   "area": 163820.0,
+   "round": 6,
+   "t_in": 457.069,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 106,
+   "free_before": 9736121.56,
+   "t_pour": 457.384,
+   "P": 1.053,
+   "c0": 893,
+   "c1": 926,
+   "filled_before": 4463878.4399999995,
+   "filled_after": 4627698.4399999995,
+   "t_out": 458.437
+  },
+  {
+   "iso": "URY",
+   "iso2": "uy",
+   "name": "Uruguay",
+   "area": 176215.0,
+   "round": 6,
+   "t_in": 457.769,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 107,
+   "free_before": 9572301.56,
+   "t_pour": 458.084,
+   "P": 1.06,
+   "c0": 926,
+   "c1": 961,
+   "filled_before": 4627698.4399999995,
+   "filled_after": 4803913.4399999995,
+   "t_out": 459.144
+  },
+  {
+   "iso": "KHM",
+   "iso2": "kh",
+   "name": "Cambodia",
+   "area": 181035.0,
+   "round": 6,
+   "t_in": 458.469,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 108,
+   "free_before": 9396086.56,
+   "t_pour": 458.784,
+   "P": 1.064,
+   "c0": 961,
+   "c1": 997,
+   "filled_before": 4803913.4399999995,
+   "filled_after": 4984948.4399999995,
+   "t_out": 459.848
+  },
+  {
+   "iso": "SYR",
+   "iso2": "sy",
+   "name": "Syria",
+   "area": 185180.0,
+   "round": 6,
+   "t_in": 459.169,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 109,
+   "free_before": 9215051.56,
+   "t_pour": 459.484,
+   "P": 1.067,
+   "c0": 997,
+   "c1": 1034,
+   "filled_before": 4984948.4399999995,
+   "filled_after": 5170128.4399999995,
+   "t_out": 460.551
+  },
+  {
+   "iso": "SEN",
+   "iso2": "sn",
+   "name": "Senegal",
+   "area": 196712.0,
+   "round": 6,
+   "t_in": 459.869,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 110,
+   "free_before": 9029871.56,
+   "t_pour": 460.184,
+   "P": 1.074,
+   "c0": 1034,
+   "c1": 1073,
+   "filled_before": 5170128.4399999995,
+   "filled_after": 5366840.4399999995,
+   "t_out": 461.258
+  },
+  {
+   "iso": "KGZ",
+   "iso2": "kg",
+   "name": "Kyrgyzstan",
+   "area": 199949.0,
+   "round": 6,
+   "t_in": 460.569,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 111,
+   "free_before": 8833159.56,
+   "t_pour": 460.884,
+   "P": 1.077,
+   "c0": 1073,
+   "c1": 1113,
+   "filled_before": 5366840.4399999995,
+   "filled_after": 5566789.4399999995,
+   "t_out": 461.961
+  },
+  {
+   "iso": "BLR",
+   "iso2": "by",
+   "name": "Belarus",
+   "area": 207600.0,
+   "round": 6,
+   "t_in": 461.269,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 112,
+   "free_before": 8633210.56,
+   "t_pour": 461.584,
+   "P": 1.083,
+   "c0": 1113,
+   "c1": 1155,
+   "filled_before": 5566789.4399999995,
+   "filled_after": 5774389.4399999995,
+   "t_out": 462.667
+  },
+  {
+   "iso": "GUY",
+   "iso2": "gy",
+   "name": "Guyana",
+   "area": 214969.0,
+   "round": 6,
+   "t_in": 461.969,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 113,
+   "free_before": 8425610.56,
+   "t_pour": 462.284,
+   "P": 1.086,
+   "c0": 1155,
+   "c1": 1198,
+   "filled_before": 5774389.4399999995,
+   "filled_after": 5989358.4399999995,
+   "t_out": 463.37
+  },
+  {
+   "iso": "LAO",
+   "iso2": "la",
+   "name": "Laos",
+   "area": 236800.0,
+   "round": 6,
+   "t_in": 462.669,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 114,
+   "free_before": 8210641.5600000005,
+   "t_pour": 462.984,
+   "P": 1.098,
+   "c0": 1198,
+   "c1": 1245,
+   "filled_before": 5989358.4399999995,
+   "filled_after": 6226158.4399999995,
+   "t_out": 464.082
+  },
+  {
+   "iso": "ROU",
+   "iso2": "ro",
+   "name": "Romania",
+   "area": 238398.0,
+   "round": 6,
+   "t_in": 463.369,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 115,
+   "free_before": 7973841.5600000005,
+   "t_pour": 463.684,
+   "P": 1.1,
+   "c0": 1245,
+   "c1": 1293,
+   "filled_before": 6226158.4399999995,
+   "filled_after": 6464556.4399999995,
+   "t_out": 464.784
+  },
+  {
+   "iso": "GHA",
+   "iso2": "gh",
+   "name": "Ghana",
+   "area": 238537.0,
+   "round": 6,
+   "t_in": 464.069,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 116,
+   "free_before": 7735443.5600000005,
+   "t_pour": 464.384,
+   "P": 1.1,
+   "c0": 1293,
+   "c1": 1341,
+   "filled_before": 6464556.4399999995,
+   "filled_after": 6703093.4399999995,
+   "t_out": 465.484
+  },
+  {
+   "iso": "UGA",
+   "iso2": "ug",
+   "name": "Uganda",
+   "area": 241550.0,
+   "round": 6,
+   "t_in": 464.769,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 117,
+   "free_before": 7496906.5600000005,
+   "t_pour": 465.084,
+   "P": 1.1,
+   "c0": 1341,
+   "c1": 1389,
+   "filled_before": 6703093.4399999995,
+   "filled_after": 6944643.4399999995,
+   "t_out": 466.184
+  },
+  {
+   "iso": "GBR",
+   "iso2": "gb",
+   "name": "United Kingdom",
+   "area": 244376.0,
+   "round": 6,
+   "t_in": 465.469,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 118,
+   "free_before": 7255356.5600000005,
+   "t_pour": 465.784,
+   "P": 1.103,
+   "c0": 1389,
+   "c1": 1438,
+   "filled_before": 6944643.4399999995,
+   "filled_after": 7189019.4399999995,
+   "t_out": 466.887
+  },
+  {
+   "iso": "GIN",
+   "iso2": "gn",
+   "name": "Guinea",
+   "area": 245857.0,
+   "round": 6,
+   "t_in": 466.169,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 119,
+   "free_before": 7010980.5600000005,
+   "t_pour": 466.484,
+   "P": 1.103,
+   "c0": 1438,
+   "c1": 1487,
+   "filled_before": 7189019.4399999995,
+   "filled_after": 7434876.4399999995,
+   "t_out": 467.587
+  },
+  {
+   "iso": "GAB",
+   "iso2": "ga",
+   "name": "Gabon",
+   "area": 267668.0,
+   "round": 6,
+   "t_in": 466.869,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 120,
+   "free_before": 6765123.5600000005,
+   "t_pour": 467.184,
+   "P": 1.115,
+   "c0": 1487,
+   "c1": 1541,
+   "filled_before": 7434876.4399999995,
+   "filled_after": 7702544.4399999995,
+   "t_out": 468.299
+  },
+  {
+   "iso": "NZL",
+   "iso2": "nz",
+   "name": "New Zealand",
+   "area": 268838.0,
+   "round": 6,
+   "t_in": 467.569,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 121,
+   "free_before": 6497455.5600000005,
+   "t_pour": 467.889,
+   "P": 1.163,
+   "c0": 1541,
+   "c1": 1594,
+   "filled_before": 7702544.4399999995,
+   "filled_after": 7971382.4399999995,
+   "t_out": 469.052
+  },
+  {
+   "iso": "BFA",
+   "iso2": "bf",
+   "name": "Burkina Faso",
+   "area": 274200.0,
+   "round": 6,
+   "t_in": 468.469,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 122,
+   "free_before": 6228617.5600000005,
+   "t_pour": 468.789,
+   "P": 1.168,
+   "c0": 1594,
+   "c1": 1649,
+   "filled_before": 7971382.4399999995,
+   "filled_after": 8245582.4399999995,
+   "t_out": 469.957
+  },
+  {
+   "iso": "ECU",
+   "iso2": "ec",
+   "name": "Ecuador",
+   "area": 283561.0,
+   "round": 6,
+   "t_in": 469.369,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 123,
+   "free_before": 5954417.5600000005,
+   "t_pour": 469.689,
+   "P": 1.172,
+   "c0": 1649,
+   "c1": 1706,
+   "filled_before": 8245582.4399999995,
+   "filled_after": 8529143.44,
+   "t_out": 470.861
+  },
+  {
+   "iso": "PHL",
+   "iso2": "ph",
+   "name": "Philippines",
+   "area": 300000.0,
+   "round": 6,
+   "t_in": 470.269,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 124,
+   "free_before": 5670856.5600000005,
+   "t_pour": 470.589,
+   "P": 1.179,
+   "c0": 1706,
+   "c1": 1766,
+   "filled_before": 8529143.44,
+   "filled_after": 8829143.44,
+   "t_out": 471.768
+  },
+  {
+   "iso": "ITA",
+   "iso2": "it",
+   "name": "Italy",
+   "area": 302068.0,
+   "round": 6,
+   "t_in": 471.169,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 125,
+   "free_before": 5370856.5600000005,
+   "t_pour": 471.489,
+   "P": 1.179,
+   "c0": 1766,
+   "c1": 1826,
+   "filled_before": 8829143.44,
+   "filled_after": 9131211.44,
+   "t_out": 472.668
+  },
+  {
+   "iso": "OMN",
+   "iso2": "om",
+   "name": "Oman",
+   "area": 309500.0,
+   "round": 6,
+   "t_in": 472.069,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 126,
+   "free_before": 5068788.5600000005,
+   "t_pour": 472.389,
+   "P": 1.183,
+   "c0": 1826,
+   "c1": 1888,
+   "filled_before": 9131211.44,
+   "filled_after": 9440711.44,
+   "t_out": 473.572
+  },
+  {
+   "iso": "POL",
+   "iso2": "pl",
+   "name": "Poland",
+   "area": 312685.0,
+   "round": 6,
+   "t_in": 472.969,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 127,
+   "free_before": 4759288.5600000005,
+   "t_pour": 473.289,
+   "P": 1.185,
+   "c0": 1888,
+   "c1": 1951,
+   "filled_before": 9440711.44,
+   "filled_after": 9753396.44,
+   "t_out": 474.474
+  },
+  {
+   "iso": "CIV",
+   "iso2": "ci",
+   "name": "Côte d'Ivoire",
+   "area": 322462.0,
+   "round": 6,
+   "t_in": 473.869,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 128,
+   "free_before": 4446603.5600000005,
+   "t_pour": 474.189,
+   "P": 1.187,
+   "c0": 1951,
+   "c1": 2015,
+   "filled_before": 9753396.44,
+   "filled_after": 10075858.44,
+   "t_out": 475.376
+  },
+  {
+   "iso": "MYS",
+   "iso2": "my",
+   "name": "Malaysia",
+   "area": 330621.0,
+   "round": 6,
+   "t_in": 474.769,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 129,
+   "free_before": 4124141.5600000005,
+   "t_pour": 475.089,
+   "P": 1.191,
+   "c0": 2015,
+   "c1": 2081,
+   "filled_before": 10075858.44,
+   "filled_after": 10406479.44,
+   "t_out": 476.28
+  },
+  {
+   "iso": "VNM",
+   "iso2": "vn",
+   "name": "Vietnam",
+   "area": 331340.0,
+   "round": 6,
+   "t_in": 475.669,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 130,
+   "free_before": 3793520.5600000005,
+   "t_pour": 475.989,
+   "P": 1.193,
+   "c0": 2081,
+   "c1": 2148,
+   "filled_before": 10406479.44,
+   "filled_after": 10737819.44,
+   "t_out": 477.182
+  },
+  {
+   "iso": "FIN",
+   "iso2": "fi",
+   "name": "Finland",
+   "area": 338145.0,
+   "round": 6,
+   "t_in": 476.569,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 131,
+   "free_before": 3462180.5600000005,
+   "t_pour": 476.889,
+   "P": 1.193,
+   "c0": 2148,
+   "c1": 2215,
+   "filled_before": 10737819.44,
+   "filled_after": 11075964.44,
+   "t_out": 478.082
+  },
+  {
+   "iso": "COG",
+   "iso2": "cg",
+   "name": "Rep. of the Congo",
+   "area": 342000.0,
+   "round": 6,
+   "t_in": 477.469,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 132,
+   "free_before": 3124035.5600000005,
+   "t_pour": 477.789,
+   "P": 1.197,
+   "c0": 2215,
+   "c1": 2284,
+   "filled_before": 11075964.44,
+   "filled_after": 11417964.44,
+   "t_out": 478.986
+  },
+  {
+   "iso": "DEU",
+   "iso2": "de",
+   "name": "Germany",
+   "area": 357581.0,
+   "round": 6,
+   "t_in": 478.369,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 133,
+   "free_before": 2782035.5600000005,
+   "t_pour": 478.689,
+   "P": 1.375,
+   "c0": 2284,
+   "c1": 2355,
+   "filled_before": 11417964.44,
+   "filled_after": 11775545.44,
+   "t_out": 480.064
+  },
+  {
+   "iso": "JPN",
+   "iso2": "jp",
+   "name": "Japan",
+   "area": 377915.0,
+   "round": 6,
+   "t_in": 479.969,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 134,
+   "free_before": 2424454.5600000005,
+   "t_pour": 480.289,
+   "P": 1.384,
+   "c0": 2355,
+   "c1": 2431,
+   "filled_before": 11775545.44,
+   "filled_after": 12153460.44,
+   "t_out": 481.673
+  },
+  {
+   "iso": "NOR",
+   "iso2": "no",
+   "name": "Norway",
+   "area": 386224.0,
+   "round": 6,
+   "t_in": 481.569,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 135,
+   "free_before": 2046539.5600000005,
+   "t_pour": 481.889,
+   "P": 1.386,
+   "c0": 2431,
+   "c1": 2508,
+   "filled_before": 12153460.44,
+   "filled_after": 12539684.44,
+   "t_out": 483.275
+  },
+  {
+   "iso": "ZWE",
+   "iso2": "zw",
+   "name": "Zimbabwe",
+   "area": 390757.0,
+   "round": 6,
+   "t_in": 483.169,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 136,
+   "free_before": 1660315.5600000005,
+   "t_pour": 483.489,
+   "P": 1.387,
+   "c0": 2508,
+   "c1": 2586,
+   "filled_before": 12539684.44,
+   "filled_after": 12930441.44,
+   "t_out": 484.876
+  },
+  {
+   "iso": "PRY",
+   "iso2": "py",
+   "name": "Paraguay",
+   "area": 406752.0,
+   "round": 6,
+   "t_in": 484.769,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 137,
+   "free_before": 1269558.5600000005,
+   "t_pour": 485.089,
+   "P": 1.392,
+   "c0": 2586,
+   "c1": 2667,
+   "filled_before": 12930441.44,
+   "filled_after": 13337193.44,
+   "t_out": 486.481
+  },
+  {
+   "iso": "IRQ",
+   "iso2": "iq",
+   "name": "Iraq",
+   "area": 438317.0,
+   "round": 6,
+   "t_in": 487.79,
+   "fits": true,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "fast",
+   "idx": 138,
+   "free_before": 862806.5600000005,
+   "t_pour": 488.11,
+   "P": 1.403,
+   "c0": 2667,
+   "c1": 2755,
+   "filled_before": 13337193.44,
+   "filled_after": 13775510.44,
+   "t_out": 489.513
+  },
+  {
+   "iso": "MAR",
+   "iso2": "ma",
+   "name": "Morocco",
+   "area": 446550.0,
+   "round": 6,
+   "t_in": 489.79,
+   "fits": false,
+   "ax": -4831.087707194396,
+   "ay": 96.0,
+   "mode": "normal",
+   "idx": 138,
+   "free_before": 424489.5600000005,
+   "t_move": 494.519,
+   "t_ban": 495.119,
+   "fx": 2589.6166386339196,
+   "fy": -267.3682076319109,
+   "sobran": 22060.43999999948,
+   "bubble": {
+    "text": "By that little? Come on!",
+    "t0": 501.576,
+    "t1": 504.24
+   },
+   "t_leave": 504.24,
+   "t_out": 504.79
+  }
+ ],
+ "ui": [
+  {
+   "kind": "title",
+   "t0": 0.25,
+   "t1": 4.6
+  },
+  {
+   "kind": "hexify",
+   "t0": 5.0,
+   "t1": 6.0
+  },
+  {
+   "kind": "host_eyes",
+   "t0": 5.9,
+   "t1": 9999
+  },
+  {
+   "kind": "info",
+   "t0": 5.4,
+   "t1": 39.42857142857142
+  },
+  {
+   "kind": "bubble_host",
+   "t0": 12.95,
+   "t1": 17.093,
+   "text": "Hi! I have tons of space... and tons of ice."
+  },
+  {
+   "kind": "hexpulse",
+   "t0": 17.193,
+   "t1": 19.393
+  },
+  {
+   "kind": "rule",
+   "t0": 25.614,
+   "t1": 31.507
+  },
+  {
+   "kind": "guess",
+   "t0": 31.007,
+   "t1": 39.429
+  },
+  {
+   "kind": "round_card",
+   "t0": 39.929,
+   "t1": 42.329,
+   "num": 1,
+   "title": "THE GIANTS"
+  },
+  {
+   "kind": "round_card",
+   "t0": 110.057,
+   "t1": 112.457,
+   "num": 2,
+   "title": "SOUTH AMERICA"
+  },
+  {
+   "kind": "tag",
+   "t0": 163.105,
+   "t1": 165.905,
+   "text": "99.8% FULL!"
+  },
+  {
+   "kind": "subscribe",
+   "t0": 180.583,
+   "t1": 188.319,
+   "click": 183.183
+  },
+  {
+   "kind": "round_card",
+   "t0": 189.019,
+   "t1": 191.419,
+   "num": 3,
+   "title": "EUROPE"
+  },
+  {
+   "kind": "tag",
+   "t0": 246.599,
+   "t1": 249.799,
+   "text": "ALL OF EUROPE FITS!"
+  },
+  {
+   "kind": "round_card",
+   "t0": 256.22,
+   "t1": 258.62,
+   "num": 4,
+   "title": "AFRICA"
+  },
+  {
+   "kind": "tag",
+   "t0": 316.577,
+   "t1": 319.777,
+   "text": "99.9% FULL!"
+  },
+  {
+   "kind": "round_card",
+   "t0": 324.769,
+   "t1": 327.169,
+   "num": 5,
+   "title": "SPANISH-SPEAKING"
+  },
+  {
+   "kind": "tag",
+   "t0": 361.855,
+   "t1": 365.055,
+   "text": "ALL 20 FIT!"
+  },
+  {
+   "kind": "round_card",
+   "t0": 377.426,
+   "t1": 379.826,
+   "num": 6,
+   "title": "SMALLEST TO LARGEST"
+  },
+  {
+   "kind": "answer",
+   "t0": 505.04,
+   "t1": 516.376,
+   "n": 138
+  },
+  {
+   "kind": "regions",
+   "t0": 516.476,
+   "t1": 524.74,
+   "n": 138,
+   "regs": [
+    [
+     "Europe",
+     40
+    ],
+    [
+     "Asia",
+     32
+    ],
+    [
+     "Africa",
+     29
+    ],
+    [
+     "Americas",
+     25
+    ],
+    [
+     "Oceania",
+     12
+    ]
+   ]
+  },
+  {
+   "kind": "veces",
+   "t0": 524.84,
+   "t1": 540.448,
+   "rows": [
+    [
+     "United Kingdom",
+     "gb",
+     58.10717910105739
+    ],
+    [
+     "Germany",
+     "de",
+     39.71128219899827
+    ],
+    [
+     "Japan",
+     "jp",
+     37.57458687800167
+    ],
+    [
+     "Spain",
+     "es",
+     28.063795727188285
+    ],
+    [
+     "France",
+     "fr",
+     25.73885933350855
+    ],
+    [
+     "Mexico",
+     "mx",
+     7.228762328985046
+    ],
+    [
+     "India",
+     "in",
+     4.319703047793864
+    ],
+    [
+     "Australia",
+     "au",
+     1.8343361899028836
+    ]
+   ]
+  },
+  {
+   "kind": "outro",
+   "t0": 540.548,
+   "t1": 551.84
+  }
+ ],
+ "lines": [
+  {
+   "id": "N01",
+   "who": "N",
+   "text": "How many countries can fit inside Antarctica?",
+   "t0": 0.45,
+   "t1": 4.114
+  },
+  {
+   "id": "N02",
+   "who": "N",
+   "text": "Antarctica covers fourteen point two million square kilometers. That is bigger than all of Europe.",
+   "t0": 5.5,
+   "t1": 12.95
+  },
+  {
+   "id": "P01",
+   "who": "Antarctica",
+   "text": "Hi! I have tons of space... and tons of ice.",
+   "t0": 13.1,
+   "t1": 16.693
+  },
+  {
+   "id": "N03",
+   "who": "N",
+   "text": "We split it into hexagons of five thousand square kilometers each: two thousand eight hundred and forty in total.",
+   "t0": 16.893,
+   "t1": 25.414
+  },
+  {
+   "id": "N04",
+   "who": "N",
+   "text": "A country fits if its area fits into the free space that is left.",
+   "t0": 25.614,
+   "t1": 30.707
+  },
+  {
+   "id": "N05",
+   "who": "N",
+   "text": "How many do you think will fit? Drop your guess in the comments... and we will check it at the end.",
+   "t0": 31.007,
+   "t1": 38.529
+  },
+  {
+   "id": "N06",
+   "who": "N",
+   "text": "Round one: the giants.",
+   "t0": 40.079,
+   "t1": 42.1
+  },
+  {
+   "id": "N07",
+   "who": "N",
+   "text": "We start with the largest country in the world: Russia.",
+   "t0": 42.5,
+   "t1": 46.879
+  },
+  {
+   "id": "N08",
+   "who": "N",
+   "text": "It does not fit! Russia is bigger than the whole of Antarctica, by almost three million square kilometers.",
+   "t0": 47.679,
+   "t1": 55.7
+  },
+  {
+   "id": "P02",
+   "who": "Russia",
+   "text": "Sorry... I am just too big!",
+   "t0": 55.85,
+   "t1": 58.229
+  },
+  {
+   "id": "N09",
+   "who": "N",
+   "text": "Canada, the second largest country in the world...",
+   "t0": 59.229,
+   "t1": 63.25
+  },
+  {
+   "id": "P03",
+   "who": "Canada",
+   "text": "Nice and chilly! Just like home.",
+   "t0": 63.4,
+   "t1": 66.136
+  },
+  {
+   "id": "N10",
+   "who": "N",
+   "text": "It fits! Canada alone fills seventy percent.",
+   "t0": 66.686,
+   "t1": 70.279
+  },
+  {
+   "id": "N11",
+   "who": "N",
+   "text": "What about China?",
+   "t0": 70.629,
+   "t1": 72.293
+  },
+  {
+   "id": "N12",
+   "who": "N",
+   "text": "No way. There were only four point two million square kilometers left.",
+   "t0": 73.093,
+   "t1": 78.543
+  },
+  {
+   "id": "P04",
+   "who": "China",
+   "text": "Hey! Make some room!",
+   "t0": 78.693,
+   "t1": 80.571
+  },
+  {
+   "id": "N13",
+   "who": "N",
+   "text": "The United States...",
+   "t0": 81.571,
+   "t1": 83.45
+  },
+  {
+   "id": "N14",
+   "who": "N",
+   "text": "Not even close. Over five million too big.",
+   "t0": 84.25,
+   "t1": 87.7
+  },
+  {
+   "id": "P05",
+   "who": "United States",
+   "text": "Are you sure there is no gap somewhere?",
+   "t0": 87.85,
+   "t1": 91.086
+  },
+  {
+   "id": "N15",
+   "who": "N",
+   "text": "And India? Three point two million square kilometers...",
+   "t0": 92.086,
+   "t1": 96.464
+  },
+  {
+   "id": "P06",
+   "who": "India",
+   "text": "Excuse me, coming through!",
+   "t0": 96.614,
+   "t1": 98.921
+  },
+  {
+   "id": "N16",
+   "who": "N",
+   "text": "It fits! Antarctica is now ninety-three percent full.",
+   "t0": 99.471,
+   "t1": 103.707
+  },
+  {
+   "id": "N17",
+   "who": "N",
+   "text": "Only two giants fit at the same time. Next round!",
+   "t0": 104.107,
+   "t1": 108.057
+  },
+  {
+   "id": "N18",
+   "who": "N",
+   "text": "Round two: South America, the closest continent to Antarctica.",
+   "t0": 110.207,
+   "t1": 115.086
+  },
+  {
+   "id": "N19",
+   "who": "N",
+   "text": "Brazil, the giant of South America...",
+   "t0": 115.486,
+   "t1": 118.579
+  },
+  {
+   "id": "P07",
+   "who": "Brazil",
+   "text": "So cold! Where is the beach?",
+   "t0": 118.729,
+   "t1": 121.179
+  },
+  {
+   "id": "N20",
+   "who": "N",
+   "text": "It fits! Brazil alone fills sixty percent.",
+   "t0": 121.729,
+   "t1": 125.179
+  },
+  {
+   "id": "N21",
+   "who": "N",
+   "text": "Argentina...",
+   "t0": 125.529,
+   "t1": 126.836
+  },
+  {
+   "id": "P08",
+   "who": "Argentina",
+   "text": "Plenty of room down here!",
+   "t0": 126.986,
+   "t1": 129.221
+  },
+  {
+   "id": "N22",
+   "who": "N",
+   "text": "In!",
+   "t0": 129.771,
+   "t1": 130.436
+  },
+  {
+   "id": "N23",
+   "who": "N",
+   "text": "Peru...",
+   "t0": 131.875,
+   "t1": 132.825
+  },
+  {
+   "id": "N24",
+   "who": "N",
+   "text": "Fits too!",
+   "t0": 133.275,
+   "t1": 134.368
+  },
+  {
+   "id": "N25",
+   "who": "N",
+   "text": "Colombia...",
+   "t0": 135.256,
+   "t1": 136.492
+  },
+  {
+   "id": "P09",
+   "who": "Colombia",
+   "text": "Yes! I made it!",
+   "t0": 136.642,
+   "t1": 138.163
+  },
+  {
+   "id": "N26",
+   "who": "N",
+   "text": "In! We are at ninety-six percent.",
+   "t0": 138.713,
+   "t1": 141.52
+  },
+  {
+   "id": "N27",
+   "who": "N",
+   "text": "And Bolivia?",
+   "t0": 141.87,
+   "t1": 143.177
+  },
+  {
+   "id": "N28",
+   "who": "N",
+   "text": "It does not fit. Only four hundred and eighty-five thousand square kilometers were left.",
+   "t0": 143.977,
+   "t1": 150.713
+  },
+  {
+   "id": "P10",
+   "who": "Bolivia",
+   "text": "Oops! I will not fit in there.",
+   "t0": 150.863,
+   "t1": 153.456
+  },
+  {
+   "id": "N29",
+   "who": "N",
+   "text": "But Ecuador...",
+   "t0": 154.456,
+   "t1": 155.906
+  },
+  {
+   "id": "N30",
+   "who": "N",
+   "text": "Does fit!",
+   "t0": 156.356,
+   "t1": 157.449
+  },
+  {
+   "id": "N31",
+   "who": "N",
+   "text": "And Uruguay...",
+   "t0": 158.1,
+   "t1": 159.55
+  },
+  {
+   "id": "P11",
+   "who": "Uruguay",
+   "text": "I will squeeze in!",
+   "t0": 159.7,
+   "t1": 161.436
+  },
+  {
+   "id": "N32",
+   "who": "N",
+   "text": "Just barely!",
+   "t0": 161.986,
+   "t1": 163.293
+  },
+  {
+   "id": "N33",
+   "who": "N",
+   "text": "Chile does not fit anymore...",
+   "t0": 163.655,
+   "t1": 166.176
+  },
+  {
+   "id": "N34",
+   "who": "N",
+   "text": "Even though it is the closest country to Antarctica.",
+   "t0": 166.976,
+   "t1": 171.141
+  },
+  {
+   "id": "P12",
+   "who": "Chile",
+   "text": "But we are neighbors!",
+   "t0": 171.291,
+   "t1": 173.241
+  },
+  {
+   "id": "N35",
+   "who": "N",
+   "text": "Six South American countries inside. Antarctica is packed!",
+   "t0": 174.291,
+   "t1": 178.883
+  },
+  {
+   "id": "N36",
+   "who": "N",
+   "text": "If you are enjoying this, subscribe to GeoLoco. It is free and it helps us a lot.",
+   "t0": 180.883,
+   "t1": 187.119
+  },
+  {
+   "id": "N37",
+   "who": "N",
+   "text": "Round three: Europe. We leave Russia out, we already know it does not fit. Can the other forty-four countries fit?",
+   "t0": 189.169,
+   "t1": 197.762
+  },
+  {
+   "id": "N38",
+   "who": "N",
+   "text": "Ukraine, the largest country entirely in Europe...",
+   "t0": 198.162,
+   "t1": 202.183
+  },
+  {
+   "id": "N39",
+   "who": "N",
+   "text": "In!",
+   "t0": 202.633,
+   "t1": 203.298
+  },
+  {
+   "id": "N40",
+   "who": "N",
+   "text": "France...",
+   "t0": 204.496,
+   "t1": 205.589
+  },
+  {
+   "id": "P13",
+   "who": "France",
+   "text": "Oh là là... so cold!",
+   "t0": 205.739,
+   "t1": 207.617
+  },
+  {
+   "id": "N41",
+   "who": "N",
+   "text": "Spain...",
+   "t0": 210.015,
+   "t1": 211.036
+  },
+  {
+   "id": "P14",
+   "who": "Spain",
+   "text": "There is room for everyone!",
+   "t0": 211.186,
+   "t1": 213.565
+  },
+  {
+   "id": "N42",
+   "who": "N",
+   "text": "And now, all the rest, from biggest to smallest.",
+   "t0": 215.849,
+   "t1": 219.727
+  },
+  {
+   "id": "N43",
+   "who": "N",
+   "text": "Italy...",
+   "t0": 220.599,
+   "t1": 221.62
+  },
+  {
+   "id": "N44",
+   "who": "N",
+   "text": "The United Kingdom...",
+   "t0": 221.77,
+   "t1": 223.72
+  },
+  {
+   "id": "N45",
+   "who": "N",
+   "text": "Portugal...",
+   "t0": 227.199,
+   "t1": 228.434
+  },
+  {
+   "id": "P15",
+   "who": "Vatican City",
+   "text": "I fit anywhere!",
+   "t0": 228.584,
+   "t1": 230.106
+  },
+  {
+   "id": "N46",
+   "who": "N",
+   "text": "All forty-four fit! The whole of Europe without Russia covers only forty-two percent of Antarctica.",
+   "t0": 246.699,
+   "t1": 254.22
+  },
+  {
+   "id": "N47",
+   "who": "N",
+   "text": "Round four: Africa, from biggest to smallest.",
+   "t0": 256.37,
+   "t1": 260.034
+  },
+  {
+   "id": "N48",
+   "who": "N",
+   "text": "Algeria, the largest country in Africa...",
+   "t0": 260.434,
+   "t1": 263.813
+  },
+  {
+   "id": "N49",
+   "who": "N",
+   "text": "In!",
+   "t0": 264.263,
+   "t1": 264.927
+  },
+  {
+   "id": "N50",
+   "who": "N",
+   "text": "The Democratic Republic of the Congo...",
+   "t0": 266.342,
+   "t1": 269.577
+  },
+  {
+   "id": "N51",
+   "who": "N",
+   "text": "In too!",
+   "t0": 270.027,
+   "t1": 270.977
+  },
+  {
+   "id": "N52",
+   "who": "N",
+   "text": "Sudan...",
+   "t0": 272.004,
+   "t1": 273.025
+  },
+  {
+   "id": "N53",
+   "who": "N",
+   "text": "Libya...",
+   "t0": 273.504,
+   "t1": 274.525
+  },
+  {
+   "id": "N54",
+   "who": "N",
+   "text": "Chad...",
+   "t0": 274.904,
+   "t1": 275.854
+  },
+  {
+   "id": "N55",
+   "who": "N",
+   "text": "Niger...",
+   "t0": 276.204,
+   "t1": 277.225
+  },
+  {
+   "id": "N56",
+   "who": "N",
+   "text": "Angola...",
+   "t0": 277.504,
+   "t1": 278.597
+  },
+  {
+   "id": "N57",
+   "who": "N",
+   "text": "And Mali.",
+   "t0": 278.804,
+   "t1": 279.897
+  },
+  {
+   "id": "N58",
+   "who": "N",
+   "text": "Eight African countries, and Antarctica is ninety-four percent full!",
+   "t0": 280.854,
+   "t1": 286.161
+  },
+  {
+   "id": "N59",
+   "who": "N",
+   "text": "South Africa?",
+   "t0": 286.611,
+   "t1": 287.989
+  },
+  {
+   "id": "N60",
+   "who": "N",
+   "text": "It does not fit. Only about eight hundred thousand square kilometers were left.",
+   "t0": 288.789,
+   "t1": 294.882
+  },
+  {
+   "id": "P16",
+   "who": "South Africa",
+   "text": "Not even with a shoehorn!",
+   "t0": 295.032,
+   "t1": 297.268
+  },
+  {
+   "id": "N61",
+   "who": "N",
+   "text": "But Zambia does...",
+   "t0": 298.268,
+   "t1": 300.004
+  },
+  {
+   "id": "P17",
+   "who": "Zambia",
+   "text": "Phew, that was close!",
+   "t0": 300.154,
+   "t1": 302.104
+  },
+  {
+   "id": "N62",
+   "who": "N",
+   "text": "Seven hundred and fifty-two thousand square kilometers. A perfect squeeze!",
+   "t0": 302.654,
+   "t1": 308.389
+  },
+  {
+   "id": "N63",
+   "who": "N",
+   "text": "And to finish it off, Guinea-Bissau.",
+   "t0": 308.739,
+   "t1": 311.761
+  },
+  {
+   "id": "P18",
+   "who": "Guinea-Bissau",
+   "text": "Not even a pin fits in here now!",
+   "t0": 311.911,
+   "t1": 314.647
+  },
+  {
+   "id": "N64",
+   "who": "N",
+   "text": "Ten African countries... and Antarctica is ninety-nine point nine percent full!",
+   "t0": 316.677,
+   "t1": 322.769
+  },
+  {
+   "id": "N65",
+   "who": "N",
+   "text": "Round five: the Spanish-speaking countries. Can all twenty fit at once?",
+   "t0": 324.919,
+   "t1": 330.441
+  },
+  {
+   "id": "N66",
+   "who": "N",
+   "text": "Argentina...",
+   "t0": 330.741,
+   "t1": 332.048
+  },
+  {
+   "id": "N67",
+   "who": "N",
+   "text": "Mexico...",
+   "t0": 332.341,
+   "t1": 333.434
+  },
+  {
+   "id": "P19",
+   "who": "Mexico",
+   "text": "¡Órale! So cold!",
+   "t0": 333.584,
+   "t1": 335.177
+  },
+  {
+   "id": "N68",
+   "who": "N",
+   "text": "Peru...",
+   "t0": 335.427,
+   "t1": 336.377
+  },
+  {
+   "id": "N69",
+   "who": "N",
+   "text": "Colombia...",
+   "t0": 336.827,
+   "t1": 338.063
+  },
+  {
+   "id": "N70",
+   "who": "N",
+   "text": "Bolivia, which did not fit before... now it does!",
+   "t0": 338.227,
+   "t1": 342.177
+  },
+  {
+   "id": "N71",
+   "who": "N",
+   "text": "Venezuela...",
+   "t0": 342.327,
+   "t1": 343.634
+  },
+  {
+   "id": "N72",
+   "who": "N",
+   "text": "And Chile, finally inside!",
+   "t0": 343.784,
+   "t1": 346.091
+  },
+  {
+   "id": "P20",
+   "who": "Chile",
+   "text": "Hello again, neighbors!",
+   "t0": 346.241,
+   "t1": 348.334
+  },
+  {
+   "id": "N73",
+   "who": "N",
+   "text": "Spain...",
+   "t0": 348.584,
+   "t1": 349.605
+  },
+  {
+   "id": "P21",
+   "who": "Spain",
+   "text": "¡Hola, amigos!",
+   "t0": 349.755,
+   "t1": 351.205
+  },
+  {
+   "id": "N74",
+   "who": "N",
+   "text": "And the rest, from biggest to smallest...",
+   "t0": 351.455,
+   "t1": 354.834
+  },
+  {
+   "id": "N75",
+   "who": "N",
+   "text": "Equatorial Guinea, the only country in Africa where Spanish is official.",
+   "t0": 359.205,
+   "t1": 364.798
+  },
+  {
+   "id": "N76",
+   "who": "N",
+   "text": "And El Salvador.",
+   "t0": 364.948,
+   "t1": 366.541
+  },
+  {
+   "id": "N77",
+   "who": "N",
+   "text": "All twenty fit! And there are still two point two million square kilometers free. That is room for four more Spains.",
+   "t0": 366.691,
+   "t1": 375.426
+  },
+  {
+   "id": "N78",
+   "who": "N",
+   "text": "Final round: every country in the world, from smallest to largest... until one does not fit.",
+   "t0": 377.576,
+   "t1": 384.598
+  },
+  {
+   "id": "N79",
+   "who": "N",
+   "text": "We start with the smallest country in the world: Vatican City. Zero point four four square kilometers.",
+   "t0": 384.898,
+   "t1": 392.634
+  },
+  {
+   "id": "P22",
+   "who": "Vatican City",
+   "text": "Hello? Can anyone see me?",
+   "t0": 392.784,
+   "t1": 395.019
+  },
+  {
+   "id": "N80",
+   "who": "N",
+   "text": "Then Monaco... Nauru... Tuvalu... San Marino...",
+   "t0": 395.269,
+   "t1": 399.076
+  },
+  {
+   "id": "N81",
+   "who": "N",
+   "text": "They are so small you can barely see them.",
+   "t0": 405.439,
+   "t1": 408.889
+  },
+  {
+   "id": "N82",
+   "who": "N",
+   "text": "Thirty countries inside... and they fill less than zero point two percent!",
+   "t0": 419.119,
+   "t1": 424.855
+  },
+  {
+   "id": "N83",
+   "who": "N",
+   "text": "Let us speed things up.",
+   "t0": 428.469,
+   "t1": 430.562
+  },
+  {
+   "id": "N84",
+   "who": "N",
+   "text": "Sixty countries... and only four percent.",
+   "t0": 435.619,
+   "t1": 438.998
+  },
+  {
+   "id": "N85",
+   "who": "N",
+   "text": "One hundred countries inside! And almost three quarters is still free.",
+   "t0": 453.619,
+   "t1": 459.069
+  },
+  {
+   "id": "N86",
+   "who": "N",
+   "text": "With the United Kingdom, we pass the halfway mark.",
+   "t0": 466.219,
+   "t1": 470.24
+  },
+  {
+   "id": "N87",
+   "who": "N",
+   "text": "Italy...",
+   "t0": 471.219,
+   "t1": 472.24
+  },
+  {
+   "id": "N88",
+   "who": "N",
+   "text": "Germany...",
+   "t0": 478.419,
+   "t1": 479.583
+  },
+  {
+   "id": "N89",
+   "who": "N",
+   "text": "Japan...",
+   "t0": 480.019,
+   "t1": 481.04
+  },
+  {
+   "id": "N90",
+   "who": "N",
+   "text": "Norway...",
+   "t0": 481.619,
+   "t1": 482.712
+  },
+  {
+   "id": "N91",
+   "who": "N",
+   "text": "Paraguay... in! Ninety-four percent.",
+   "t0": 484.819,
+   "t1": 487.84
+  },
+  {
+   "id": "N92",
+   "who": "N",
+   "text": "Iraq... fits too! One hundred and thirty-eight countries!",
+   "t0": 487.99,
+   "t1": 492.512
+  },
+  {
+   "id": "N93",
+   "who": "N",
+   "text": "And now... Morocco.",
+   "t0": 492.662,
+   "t1": 494.469
+  },
+  {
+   "id": "N94",
+   "who": "N",
+   "text": "It does not fit! Morocco misses out by just twenty-two thousand square kilometers.",
+   "t0": 495.269,
+   "t1": 501.576
+  },
+  {
+   "id": "P23",
+   "who": "Morocco",
+   "text": "By that little? Come on!",
+   "t0": 501.726,
+   "t1": 503.89
+  },
+  {
+   "id": "N95",
+   "who": "N",
+   "text": "The answer: one hundred and thirty-eight countries fit inside Antarctica. That is more than two thirds of all the countries in the world!",
+   "t0": 505.34,
+   "t1": 515.576
+  },
+  {
+   "id": "N96",
+   "who": "N",
+   "text": "So where are they from? Most of them are from Europe: 40 countries. Then Asia, with 32.",
+   "t0": 516.776,
+   "t1": 523.44
+  },
+  {
+   "id": "N97",
+   "who": "N",
+   "text": "And how many times does your country fit inside Antarctica? The United Kingdom, fifty-eight times. Germany, almost forty. Japan, over thirty-seven... and even Australia fits almost twice!",
+   "t0": 525.14,
+   "t1": 538.948
+  },
+  {
+   "id": "N98",
+   "who": "N",
+   "text": "Which country should we fill next? Tell us in the comments... and see you in the next GeoLoco video!",
+   "t0": 540.748,
+   "t1": 548.34
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.25,
+   "kind": "whoosh_big",
+   "vol": 0.9
+  },
+  {
+   "t": 3.5,
+   "kind": "zoom",
+   "vol": 0.7
+  },
+  {
+   "t": 5.0,
+   "kind": "shimmer",
+   "vol": 0.8
+  },
+  {
+   "t": 5.9,
+   "kind": "pop",
+   "vol": 0.8
+  },
+  {
+   "t": 25.614,
+   "kind": "pop",
+   "vol": 0.5
+  },
+  {
+   "t": 31.007,
+   "kind": "pop",
+   "vol": 0.5
+  },
+  {
+   "t": 39.929,
+   "kind": "whoosh_big",
+   "vol": 0.8
+  },
+  {
+   "t": 42.35,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 47.529,
+   "kind": "buzz",
+   "vol": 0.8
+  },
+  {
+   "t": 59.079,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 66.336,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 68.336,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 70.479,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 72.943,
+   "kind": "buzz",
+   "vol": 0.8
+  },
+  {
+   "t": 81.421,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 84.1,
+   "kind": "buzz",
+   "vol": 0.8
+  },
+  {
+   "t": 91.936,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 99.121,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 101.101,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 108.657,
+   "kind": "sweep",
+   "vol": 0.5
+  },
+  {
+   "t": 110.057,
+   "kind": "whoosh_big",
+   "vol": 0.8
+  },
+  {
+   "t": 115.336,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 121.379,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 123.379,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 125.379,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 129.421,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 131.375,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 131.725,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 132.925,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 134.756,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 135.106,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 138.363,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 140.175,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 141.72,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 143.827,
+   "kind": "buzz",
+   "vol": 0.8
+  },
+  {
+   "t": 154.306,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 156.006,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 157.6,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 157.95,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 161.636,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 163.155,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 163.505,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 166.826,
+   "kind": "buzz",
+   "vol": 0.8
+  },
+  {
+   "t": 179.483,
+   "kind": "sweep",
+   "vol": 0.5
+  },
+  {
+   "t": 180.583,
+   "kind": "whoosh",
+   "vol": 0.5
+  },
+  {
+   "t": 183.183,
+   "kind": "click",
+   "vol": 0.9
+  },
+  {
+   "t": 183.333,
+   "kind": "ding",
+   "vol": 0.6
+  },
+  {
+   "t": 189.019,
+   "kind": "whoosh_big",
+   "vol": 0.8
+  },
+  {
+   "t": 198.012,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 202.283,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 203.996,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 204.346,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 207.817,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 209.515,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 209.865,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 213.765,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 215.449,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 215.799,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 216.119,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 217.362,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 216.749,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 217.069,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 218.293,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 217.699,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 218.019,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 219.231,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 218.649,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 218.969,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 220.176,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 219.599,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 219.919,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 221.114,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 220.549,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 220.869,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 222.062,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 221.499,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 221.819,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 222.984,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 222.449,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 222.769,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 223.929,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 223.399,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 223.719,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 224.864,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 224.349,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 224.664,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 225.686,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 225.049,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 225.364,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 226.366,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 225.749,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 226.064,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 227.06,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 226.449,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 226.764,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 227.741,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 227.149,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 227.464,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 228.448,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 227.849,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 228.164,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 229.141,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 228.549,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 228.864,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 229.826,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 229.249,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 229.564,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 230.526,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 229.949,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 230.264,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 231.21,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 230.649,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 230.964,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 231.901,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 231.349,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 231.664,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 232.601,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 232.049,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 232.364,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 233.292,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 232.749,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 233.064,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 233.97,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 233.449,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 233.764,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 234.67,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 234.149,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 234.464,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 235.358,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 234.849,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 235.164,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 236.044,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 235.549,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 235.864,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 236.758,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 236.249,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 236.564,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 237.444,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 236.949,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 237.196,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 238.024,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 237.499,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 237.746,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 238.556,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 238.049,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 238.296,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 239.086,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 238.599,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 238.846,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 239.656,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 239.149,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 239.396,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 240.163,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 239.699,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 240.646,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 240.249,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 241.196,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 240.799,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 241.694,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 241.349,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 242.154,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 241.899,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 242.704,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 242.449,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 243.254,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 242.999,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 243.804,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 243.549,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 244.354,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 244.099,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 245.439,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 246.599,
+   "kind": "sparkle",
+   "vol": 0.7
+  },
+  {
+   "t": 254.82,
+   "kind": "sweep",
+   "vol": 0.5
+  },
+  {
+   "t": 256.22,
+   "kind": "whoosh_big",
+   "vol": 0.8
+  },
+  {
+   "t": 260.284,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 263.913,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 265.842,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 266.192,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 269.677,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 271.604,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 271.954,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 272.274,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 273.839,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 273.454,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 273.774,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 275.305,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 274.854,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 275.174,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 276.64,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 276.154,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 276.474,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 277.938,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 277.454,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 277.774,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 279.236,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 278.754,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 279.074,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 280.61,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 286.461,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 288.639,
+   "kind": "buzz",
+   "vol": 0.8
+  },
+  {
+   "t": 298.118,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 302.304,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 304.051,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 308.589,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 314.847,
+   "kind": "whoosh",
+   "vol": 0.6
+  },
+  {
+   "t": 316.127,
+   "kind": "ding",
+   "vol": 0.55
+  },
+  {
+   "t": 316.577,
+   "kind": "sparkle",
+   "vol": 0.7
+  },
+  {
+   "t": 323.369,
+   "kind": "sweep",
+   "vol": 0.5
+  },
+  {
+   "t": 324.769,
+   "kind": "whoosh_big",
+   "vol": 0.8
+  },
+  {
+   "t": 330.691,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 331.011,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 332.611,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 332.291,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 335.327,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 336.923,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 335.377,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 335.697,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 337.188,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 336.777,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 337.097,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 338.573,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 338.177,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 338.497,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 339.917,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 339.377,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 339.697,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 341.119,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 340.677,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 348.484,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 349.881,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 348.534,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 351.355,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 352.701,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 351.405,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 351.725,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 352.969,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 352.405,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 352.725,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 353.857,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 353.155,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 353.475,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 354.551,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 353.905,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 354.225,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 355.26,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 354.655,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 354.975,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 355.99,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 355.405,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 355.725,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 356.74,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 356.155,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 356.475,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 357.49,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 356.905,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 357.225,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 358.192,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 357.655,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 357.975,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 358.894,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 358.405,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 358.725,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 359.644,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 359.155,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 359.475,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 360.448,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 360.355,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 360.675,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 361.654,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 361.855,
+   "kind": "sparkle",
+   "vol": 0.7
+  },
+  {
+   "t": 376.026,
+   "kind": "sweep",
+   "vol": 0.5
+  },
+  {
+   "t": 377.426,
+   "kind": "whoosh_big",
+   "vol": 0.8
+  },
+  {
+   "t": 384.848,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 396.639,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 395.219,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 396.222,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 396.269,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 397.272,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 397.319,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 398.322,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 398.369,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 399.372,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 399.419,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 400.422,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 400.469,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 401.472,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 401.519,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 402.522,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 402.569,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 403.572,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 403.619,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 404.622,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 404.669,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 405.589,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 405.389,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 406.309,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 406.109,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 407.029,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 406.829,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 407.839,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 407.549,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 408.469,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 408.269,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 409.189,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 408.989,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 409.909,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 409.709,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 410.629,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 410.429,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 411.349,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 411.149,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 412.069,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 411.869,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 412.789,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 412.589,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 413.599,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 413.309,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 414.229,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 414.029,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 414.949,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 414.749,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 415.669,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 415.469,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 416.389,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 416.189,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 417.199,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 416.909,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 417.829,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 417.629,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 418.639,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 418.349,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 419.359,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 419.069,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 419.964,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 419.619,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 420.514,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 420.169,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 421.064,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 420.719,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 421.667,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 421.269,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 422.217,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 421.819,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 422.767,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 422.369,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 422.617,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 423.354,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 422.919,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 423.867,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 423.469,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 424.417,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 424.019,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 424.267,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 425.004,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 424.569,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 424.817,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 425.554,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 425.119,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 425.367,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 426.104,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 425.669,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 425.917,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 426.654,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 426.219,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 426.467,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 427.233,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 426.769,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 427.017,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 427.783,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 427.319,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 427.567,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 428.333,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 427.869,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 428.117,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 428.883,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 428.419,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 428.667,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 429.433,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 428.969,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 429.217,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 430.007,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 429.519,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 429.767,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 430.533,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 430.069,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 430.317,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 431.127,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 430.619,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 430.867,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 431.657,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 431.169,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 431.417,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 432.207,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 431.719,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 431.967,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 432.777,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 432.269,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 432.517,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 433.327,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 432.819,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 433.067,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 433.857,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 433.369,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 433.617,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 434.427,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 433.919,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 434.167,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 434.977,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 434.469,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 434.717,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 435.527,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 435.019,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 435.267,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 436.077,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 435.569,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 435.772,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 436.574,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 436.019,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 436.222,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 437.024,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 436.469,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 436.672,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 437.489,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 436.919,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 437.122,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 437.939,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 437.369,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 437.572,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 438.403,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 437.819,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 438.022,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 438.839,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 438.269,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 438.472,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 439.303,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 438.719,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 438.922,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 439.765,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 439.169,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 439.372,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 440.215,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 439.619,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 439.822,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 440.665,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 440.069,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 440.272,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 441.115,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 440.519,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 440.722,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 441.577,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 440.969,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 441.172,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 442.037,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 441.419,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 441.622,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 442.497,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 441.869,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 442.072,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 442.947,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 442.319,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 442.522,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 443.397,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 442.769,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 442.972,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 443.856,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 443.219,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 443.422,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 444.306,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 443.669,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 443.872,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 444.764,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 444.119,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 444.322,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 445.214,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 444.569,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 444.772,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 445.672,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 445.019,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 445.222,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 446.122,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 445.469,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 445.672,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 446.579,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 445.919,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 446.122,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 447.029,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 446.369,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 446.572,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 447.486,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 446.819,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 447.022,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 447.936,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 447.269,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 447.472,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 448.386,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 447.719,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 447.922,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 448.843,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 448.169,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 448.372,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 449.299,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 448.619,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 448.822,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 449.755,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 449.069,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 449.272,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 450.205,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 449.519,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 449.722,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 450.661,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 449.969,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 450.172,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 451.117,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 450.419,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 450.622,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 451.561,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 450.869,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 451.072,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 452.011,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 451.319,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 451.522,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 452.467,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 451.769,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 451.972,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 452.922,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 452.219,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 452.422,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 453.372,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 452.669,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 452.872,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 453.822,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 453.119,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 453.322,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 454.282,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 453.569,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 453.884,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 454.907,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 454.269,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 454.584,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 455.621,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 454.969,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 455.284,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 456.321,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 455.669,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 455.984,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 457.025,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 456.369,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 456.684,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 457.737,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 457.069,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 457.384,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 458.437,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 457.769,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 458.084,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 459.144,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 458.469,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 458.784,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 459.848,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 459.169,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 459.484,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 460.551,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 459.869,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 460.184,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 461.258,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 460.569,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 460.884,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 461.961,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 461.269,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 461.584,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 462.667,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 461.969,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 462.284,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 463.37,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 462.669,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 462.984,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 464.082,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 463.369,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 463.684,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 464.784,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 464.069,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 464.384,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 465.484,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 464.769,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 465.084,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 466.184,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 465.469,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 465.784,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 466.887,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 466.169,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 466.484,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 467.587,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 466.869,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 467.184,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 468.299,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 467.569,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 467.889,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 469.052,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 468.469,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 468.789,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 469.957,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 469.369,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 469.689,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 470.861,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 470.269,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 470.589,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 471.768,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 471.169,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 471.489,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 472.668,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 472.069,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 472.389,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 473.572,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 472.969,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 473.289,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 474.474,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 473.869,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 474.189,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 475.376,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 474.769,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 475.089,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 476.28,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 475.669,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 475.989,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 477.182,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 476.569,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 476.889,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 478.082,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 477.469,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 477.789,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 478.986,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 478.369,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 478.689,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 480.064,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 479.969,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 480.289,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 481.673,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 481.569,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 481.889,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 483.275,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 483.169,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 483.489,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 484.876,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 484.769,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 485.089,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 486.481,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 487.79,
+   "kind": "pop",
+   "vol": 0.35
+  },
+  {
+   "t": 488.11,
+   "kind": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "t": 489.513,
+   "kind": "ding",
+   "vol": 0.25
+  },
+  {
+   "t": 489.79,
+   "kind": "pop",
+   "vol": 0.7
+  },
+  {
+   "t": 495.119,
+   "kind": "buzz",
+   "vol": 0.8
+  },
+  {
+   "t": 505.04,
+   "kind": "impact",
+   "vol": 0.9
+  },
+  {
+   "t": 505.14,
+   "kind": "sparkle",
+   "vol": 0.7
+  },
+  {
+   "t": 516.476,
+   "kind": "whoosh",
+   "vol": 0.5
+  },
+  {
+   "t": 524.84,
+   "kind": "whoosh",
+   "vol": 0.5
+  },
+  {
+   "t": 540.548,
+   "kind": "impact",
+   "vol": 0.7
+  }
+ ]
+}
