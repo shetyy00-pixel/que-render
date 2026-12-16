@@ -20,6 +20,23 @@ for l in ref.split('\n'):
 
 tim = json.load(open(f'{ROOT}/data/tiempos_narrador.json'))
 nar = load_mp3(f'{ROOT}/data/narrador_EN.mp3')
+# Beli: remove the two places where the narrator says the old channel name
+# ("Subscribe to GeoLoco." inside N30, and "...and see you in the next GeoLoco video!" at the end of N90)
+def _cut(x, a, b, fade=0.015):
+    ia, ib, nf = int(a * SR), int(b * SR), int(fade * SR)
+    head, tail = x[:ia].copy(), x[ib:].copy()
+    head[-nf:] *= np.linspace(1, 0, nf, dtype=np.float32); tail[:nf] *= np.linspace(0, 1, nf, dtype=np.float32)
+    return np.concatenate([head, tail])
+C0, C1 = 136.093, 137.513; DL = C1 - C0
+nar = _cut(nar, C0, C1)
+for k in range(29, len(tim)):
+    if k > 29: tim[k]['start'] -= DL
+    tim[k]['end'] -= DL
+END90 = 460.539 - DL
+tim[89]['end'] = END90
+ie = int((END90 + 0.05) * SR); nf = int(0.04 * SR)
+nar = nar[:ie].copy(); nar[-nf:] *= np.linspace(1, 0, nf, dtype=np.float32)
+nar = np.concatenate([nar, np.zeros(int(0.3 * SR), np.float32)])
 T_N = len(nar) / SR
 # cut points: middle of the silence between line i and i+1
 cuts = [0.0]

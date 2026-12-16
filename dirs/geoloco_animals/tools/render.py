@@ -317,34 +317,47 @@ def w2s(x, y, cam):
     return W / 2 + (np.asarray(x) - cx) / s, H / 2 - (np.asarray(y) - cy) / s
 
 # ------------------------------------------------------------------ map
-def _ocean():
+# GeoCrazy identity: Natural Earth relief texture (Equal Earth), dark navy ocean (see build_texture.py)
+TXM, TYM = 2712.0, 1320.0
+OCEAN_EDGE = (22, 62, 104)
+TEX = [(0.34, 'tex_near'), (0.68, 'tex_mid'), (1.36, 'tex_far')]
+_TEXC = {}
+def _tex(i):
+    if i not in _TEXC: _TEXC[i] = cv2.cvtColor(cv2.imread(f'{DATA}/{TEX[i][1]}.jpg', cv2.IMREAD_COLOR), cv2.COLOR_BGR2RGB)
+    return _TEXC[i]
+def _vignette():
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     r = np.hypot((xx - W / 2) / W, (yy - H / 2) / H)
-    c0 = np.array([110, 186, 238], np.float32); c1 = np.array([66, 150, 214], np.float32)
-    k = np.clip(r / 0.75, 0, 1)[..., None]
-    return (c0 * (1 - k) + c1 * k).astype(np.uint8)
-OCEAN = _ocean()
+    return (1.0 - 0.28 * np.clip(r / 0.72, 0, 1) ** 2)[..., None].astype(np.float32)
+VIG = _vignette()
+OCEAN = np.zeros((H, W, 3), np.uint8)
 
 def draw_map(img, cam, dim=0.0):
     cx, cy, s = cam
+    i = 0 if s < 0.68 else (1 if s < 1.36 else 2)
+    upp = TEX[i][0]; tex = _tex(i); k = s / upp
+    x0 = (cx - W / 2 * s + TXM) / upp; y0 = (TYM - (cy + H / 2 * s)) / upp
+    M = np.float32([[k, 0, x0 + 0.5 * k - 0.5], [0, k, y0 + 0.5 * k - 0.5]])
+    cv2.warpAffine(tex, M, (W, H), dst=img, flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP,
+                   borderMode=cv2.BORDER_CONSTANT, borderValue=OCEAN_EDGE)
     vx0, vx1 = cx - W / 2 * s, cx + W / 2 * s; vy0, vy1 = cy - H / 2 * s, cy + H / 2 * s
     vis = (PB[:, 2] > vx0) & (PB[:, 0] < vx1) & (PB[:, 3] > vy0) & (PB[:, 1] < vy1)
     pl = []
-    for k in np.nonzero(vis)[0]:
-        p = POLYS[k]['p']
-        if (POLYS[k]['bb'][2] - POLYS[k]['bb'][0]) / s < 1.2 and (POLYS[k]['bb'][3] - POLYS[k]['bb'][1]) / s < 1.2: continue
-        step = 1
-        n = len(p)
+    for kk in np.nonzero(vis)[0]:
+        bb = POLYS[kk]['bb']
+        if (bb[2] - bb[0]) / s < 6 and (bb[3] - bb[1]) / s < 6: continue
+        p = POLYS[kk]['p']; n = len(p); step = 1
         if s > 1.5 and n > 200: step = 3
         elif s > 0.6 and n > 400: step = 2
         q = p[::step]
-        x = W / 2 + (q[:, 0] - cx) / s; y = H / 2 - (q[:, 1] - cy) / s
-        pl.append(np.round(np.c_[x, y] * 8).astype(np.int32))
+        pl.append(np.round(np.c_[W / 2 + (q[:, 0] - cx) / s, H / 2 - (q[:, 1] - cy) / s] * 8).astype(np.int32))
     if pl:
-        cv2.fillPoly(img, pl, LAND, cv2.LINE_AA, shift=3)
-        cv2.polylines(img, pl, True, BORDER, 2 if s < 1.2 else 1, cv2.LINE_AA, shift=3)
-    if dim > 0:
-        img[:] = (img.astype(np.float32) * (1 - dim) + np.array([16, 30, 52], np.float32) * dim).astype(np.uint8)
+        ov = img.copy()
+        cv2.polylines(ov, pl, True, (250, 246, 232), 2 if s < 1.2 else 1, cv2.LINE_AA, shift=3)
+        cv2.addWeighted(ov, 0.45, img, 0.55, 0, dst=img)
+    f = VIG * (1 - dim)
+    add = np.array([16, 30, 52], np.float32) * dim
+    img[:] = np.clip(img.astype(np.float32) * f + add, 0, 255).astype(np.uint8)
 
 def country_screen(iso, cam, scale=1.0, anchor=None):
     pls = []

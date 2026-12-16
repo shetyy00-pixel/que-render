@@ -1,5 +1,5 @@
 {
- "total": 525.8403333333333,
+ "total": 522.5501458333333,
  "lines": [
   {
    "id": "N01",
@@ -339,61 +339,61 @@
    "id": "N30",
    "kind": "N",
    "n": 30,
-   "text": "Enjoying this? Subscribe to GeoLoco. It's free and it helps us a lot.",
+   "text": "Enjoying this? It's free and it helps us a lot.",
    "t0": 149.227,
-   "t1": 153.967,
+   "t1": 152.547,
    "s0": 149.497,
-   "s1": 153.727
+   "s1": 152.307
   },
   {
    "id": "N31",
    "kind": "N",
    "n": 31,
    "text": "Round three: cows.",
-   "t0": 153.967,
-   "t1": 155.332,
-   "s0": 154.207,
-   "s1": 155.157
+   "t0": 152.547,
+   "t1": 153.912,
+   "s0": 152.787,
+   "s1": 153.737
   },
   {
    "id": "N32",
    "kind": "N",
    "n": 32,
    "text": "There are about one point five billion cattle on the planet. And this is where South America takes over.",
-   "t0": 155.332,
-   "t1": 162.407,
-   "s0": 155.507,
-   "s1": 162.267
+   "t0": 153.912,
+   "t1": 160.987,
+   "s0": 154.087,
+   "s1": 160.847
   },
   {
    "id": "N33",
    "kind": "N",
    "n": 33,
    "text": "Brazil has the biggest commercial cattle herd in the world. Two hundred and thirty-eight million cows...",
-   "t0": 162.407,
-   "t1": 168.882,
-   "s0": 162.547,
-   "s1": 168.707
+   "t0": 160.987,
+   "t1": 167.462,
+   "s0": 161.127,
+   "s1": 167.287
   },
   {
    "id": "N34",
    "kind": "N",
    "n": 34,
    "text": "And two hundred and thirteen million people.",
-   "t0": 168.882,
-   "t1": 171.227,
-   "s0": 169.057,
-   "s1": 171.007
+   "t0": 167.462,
+   "t1": 169.807,
+   "s0": 167.637,
+   "s1": 169.587
   },
   {
    "id": "N35",
    "kind": "N",
    "n": 35,
    "text": "More cows than Brazilians!",
-   "t0": 171.227,
-   "t1": 173.377,
-   "s0": 171.447,
-   "s1": 173.197
+   "t0": 169.807,
+   "t1": 171.957,
+   "s0": 170.027,
+   "s1": 171.777
   },
   {
    "id": "P05",
@@ -401,30 +401,30 @@
    "n": 5,
    "who": "BRAZIL",
    "text": "Ol\u00e1! More cows than people... and more coming!",
-   "t0": 173.497,
-   "t1": 177.377,
-   "s0": 173.497,
-   "s1": 177.377
+   "t0": 172.077,
+   "t1": 175.957,
+   "s0": 172.077,
+   "s1": 175.957
   },
   {
    "id": "N36",
    "kind": "N",
    "n": 36,
    "text": "Argentina, the land of the steak...",
-   "t0": 177.677,
-   "t1": 180.082,
-   "s0": 177.857,
-   "s1": 179.957
+   "t0": 176.257,
+   "t1": 178.662,
+   "s0": 176.437,
+   "s1": 178.537
   },
   {
    "id": "N37",
    "kind": "N",
    "n": 37,
    "text": "Fifty-three million cows for forty-seven million people. More cows than people too!",
-   "t0": 180.082,
-   "t1": 187.262,
-   "s0": 180.207,
-   "s1": 187.047
+   "t0": 178.662,
+   "t1": 185.842,
+   "s0": 178.787,
+   "s1": 185.627
   },
   {
    "id": "P06",
@@ -432,40 +432,40 @@
    "n": 6,
    "who": "ARGENTINA",
    "text": "The best steak in the world, \u00bfviste?",
-   "t0": 187.382,
-   "t1": 190.121,
-   "s0": 187.382,
-   "s1": 190.121
+   "t0": 185.962,
+   "t1": 188.701,
+   "s0": 185.962,
+   "s1": 188.701
   },
   {
    "id": "N38",
    "kind": "N",
    "n": 38,
    "text": "Paraguay... two cows for every person.",
-   "t0": 190.421,
-   "t1": 192.491,
-   "s0": 190.636,
-   "s1": 192.276
+   "t0": 189.001,
+   "t1": 191.071,
+   "s0": 189.216,
+   "s1": 190.856
   },
   {
    "id": "N39",
    "kind": "N",
    "n": 39,
    "text": "But the cow champion is right next door.",
-   "t0": 192.491,
-   "t1": 195.326,
-   "s0": 192.706,
-   "s1": 195.116
+   "t0": 191.071,
+   "t1": 193.906,
+   "s0": 191.286,
+   "s1": 193.696
   },
   {
    "id": "N40",
    "kind": "N",
    "n": 40,
    "text": "Uruguay! Eleven point six million cows, and only three point four million people.",
-   "t0": 195.326,
-   "t1": 201.141,
-   "s0": 195.536,
-   "s1": 200.986
+   "t0": 193.906,
+   "t1": 199.721,
+   "s0": 194.116,
+   "s1": 199.566
   },
   {
    "id": "P07",
@@ -473,50 +473,50 @@
    "n": 7,
    "who": "URUGUAY",
    "text": "We are small... but our cows are not!",
-   "t0": 201.261,
-   "t1": 204.231,
-   "s0": 201.261,
-   "s1": 204.231
+   "t0": 199.841,
+   "t1": 202.811,
+   "s0": 199.841,
+   "s1": 202.811
   },
   {
    "id": "N41",
    "kind": "N",
    "n": 41,
    "text": "Almost three and a half cows per person.",
-   "t0": 204.531,
-   "t1": 207.286,
-   "s0": 204.686,
-   "s1": 207.096
+   "t0": 203.111,
+   "t1": 205.866,
+   "s0": 203.266,
+   "s1": 205.676
   },
   {
    "id": "N42",
    "kind": "N",
    "n": 42,
    "text": "Uruguay's grasslands are perfect for cattle, and every single cow wears an electronic ear tag, so the country can track each animal from birth.",
-   "t0": 207.286,
-   "t1": 215.911,
-   "s0": 207.476,
-   "s1": 215.716
+   "t0": 205.866,
+   "t1": 214.491,
+   "s0": 206.056,
+   "s1": 214.296
   },
   {
    "id": "N43",
    "kind": "N",
    "n": 43,
    "text": "Now, Europe. Ireland!",
-   "t0": 215.911,
-   "t1": 217.551,
-   "s0": 216.106,
-   "s1": 217.286
+   "t0": 214.491,
+   "t1": 216.131,
+   "s0": 214.686,
+   "s1": 215.866
   },
   {
    "id": "N44",
    "kind": "N",
    "n": 44,
    "text": "Six point nine million cattle, and five point five million people.",
-   "t0": 217.551,
-   "t1": 222.571,
-   "s0": 217.816,
-   "s1": 222.416
+   "t0": 216.131,
+   "t1": 221.151,
+   "s0": 216.396,
+   "s1": 220.996
   },
   {
    "id": "P08",
@@ -524,40 +524,40 @@
    "n": 8,
    "who": "IRELAND",
    "text": "It never stops raining here... but the grass loves it!",
-   "t0": 222.691,
-   "t1": 227.311,
-   "s0": 222.691,
-   "s1": 227.311
+   "t0": 221.271,
+   "t1": 225.891,
+   "s0": 221.271,
+   "s1": 225.891
   },
   {
    "id": "N45",
    "kind": "N",
    "n": 45,
    "text": "All that rain makes some of the greenest grass in Europe.",
-   "t0": 227.611,
-   "t1": 230.821,
-   "s0": 227.766,
-   "s1": 230.656
+   "t0": 226.191,
+   "t1": 229.401,
+   "s0": 226.346,
+   "s1": 229.236
   },
   {
    "id": "N46",
    "kind": "N",
    "n": 46,
    "text": "Now let's go to Africa. South Sudan.",
-   "t0": 230.821,
-   "t1": 233.611,
-   "s0": 230.986,
-   "s1": 233.456
+   "t0": 229.401,
+   "t1": 232.191,
+   "s0": 229.566,
+   "s1": 232.036
   },
   {
    "id": "N47",
    "kind": "N",
    "n": 47,
    "text": "Fourteen million cattle, for about twelve million people. More cows than people again!",
-   "t0": 233.611,
-   "t1": 239.051,
-   "s0": 233.766,
-   "s1": 238.896
+   "t0": 232.191,
+   "t1": 237.631,
+   "s0": 232.346,
+   "s1": 237.476
   },
   {
    "id": "P09",
@@ -565,60 +565,60 @@
    "n": 9,
    "who": "SOUTH SUDAN",
    "text": "My cow, my pride!",
-   "t0": 239.171,
-   "t1": 241.671,
-   "s0": 239.171,
-   "s1": 241.671
+   "t0": 237.751,
+   "t1": 240.251,
+   "s0": 237.751,
+   "s1": 240.251
   },
   {
    "id": "N48",
    "kind": "N",
    "n": 48,
    "text": "For many families here, cows are everything. They are wealth, they are pride, and a wedding can be paid in cattle.",
-   "t0": 241.971,
-   "t1": 249.021,
-   "s0": 242.126,
-   "s1": 248.866
+   "t0": 240.551,
+   "t1": 247.601,
+   "s0": 240.706,
+   "s1": 247.446
   },
   {
    "id": "N49",
    "kind": "N",
    "n": 49,
    "text": "Some young men even take a new name after their favourite bull.",
-   "t0": 249.021,
-   "t1": 252.611,
-   "s0": 249.176,
-   "s1": 252.386
+   "t0": 247.601,
+   "t1": 251.191,
+   "s0": 247.756,
+   "s1": 250.966
   },
   {
    "id": "N50",
    "kind": "N",
    "n": 50,
    "text": "Round four: sheep.",
-   "t0": 252.611,
-   "t1": 253.866,
-   "s0": 252.836,
-   "s1": 253.726
+   "t0": 251.191,
+   "t1": 252.446,
+   "s0": 251.416,
+   "s1": 252.306
   },
   {
    "id": "N51",
    "kind": "N",
    "n": 51,
    "text": "The United Kingdom has thirty-one million sheep. That sounds huge...",
-   "t0": 253.866,
-   "t1": 257.986,
-   "s0": 254.006,
-   "s1": 257.806
+   "t0": 252.446,
+   "t1": 256.566,
+   "s0": 252.586,
+   "s1": 256.386
   },
   {
    "id": "N52",
    "kind": "N",
    "n": 52,
    "text": "But with sixty-nine million people, that's less than one sheep for every two Brits.",
-   "t0": 257.986,
-   "t1": 263.926,
-   "s0": 258.166,
-   "s1": 263.796
+   "t0": 256.566,
+   "t1": 262.506,
+   "s0": 256.746,
+   "s1": 262.376
   },
   {
    "id": "P10",
@@ -626,30 +626,30 @@
    "n": 10,
    "who": "UNITED KINGDOM",
    "text": "Sheep? Sure, but where are the people?",
-   "t0": 264.046,
-   "t1": 267.621,
-   "s0": 264.046,
-   "s1": 267.621
+   "t0": 262.626,
+   "t1": 266.201,
+   "s0": 262.626,
+   "s1": 266.201
   },
   {
    "id": "N53",
    "kind": "N",
    "n": 53,
    "text": "Australia! Sixty-six million sheep. Two point four sheep per person.",
-   "t0": 267.921,
-   "t1": 273.306,
-   "s0": 268.051,
-   "s1": 273.121
+   "t0": 266.501,
+   "t1": 271.886,
+   "s0": 266.631,
+   "s1": 271.701
   },
   {
    "id": "N54",
    "kind": "N",
    "n": 54,
    "text": "But in nineteen seventy, Australia had about one hundred and eighty million sheep. Fourteen for every person!",
-   "t0": 273.306,
-   "t1": 279.776,
-   "s0": 273.491,
-   "s1": 279.601
+   "t0": 271.886,
+   "t1": 278.356,
+   "s0": 272.071,
+   "s1": 278.181
   },
   {
    "id": "P11",
@@ -657,40 +657,40 @@
    "n": 11,
    "who": "AUSTRALIA",
    "text": "G'day! We used to have way more, mate!",
-   "t0": 279.896,
-   "t1": 282.776,
-   "s0": 279.896,
-   "s1": 282.776
+   "t0": 278.476,
+   "t1": 281.356,
+   "s0": 278.476,
+   "s1": 281.356
   },
   {
    "id": "N55",
    "kind": "N",
    "n": 55,
    "text": "Mauritania, in the Sahara... eleven million sheep for five million people. Two sheep per person, in one of the driest countries on Earth.",
-   "t0": 283.076,
-   "t1": 291.736,
-   "s0": 283.251,
-   "s1": 291.601
+   "t0": 281.656,
+   "t1": 290.316,
+   "s0": 281.831,
+   "s1": 290.181
   },
   {
    "id": "N56",
    "kind": "N",
    "n": 56,
    "text": "And now, the most famous case of all... New Zealand.",
-   "t0": 291.736,
-   "t1": 294.341,
-   "s0": 291.871,
-   "s1": 294.171
+   "t0": 290.316,
+   "t1": 292.921,
+   "s0": 290.451,
+   "s1": 292.751
   },
   {
    "id": "N57",
    "kind": "N",
    "n": 57,
    "text": "Twenty-three point four million sheep, and five point three million people. About four and a half sheep per person.",
-   "t0": 294.341,
-   "t1": 299.936,
-   "s0": 294.511,
-   "s1": 299.821
+   "t0": 292.921,
+   "t1": 298.516,
+   "s0": 293.091,
+   "s1": 298.401
   },
   {
    "id": "P12",
@@ -698,60 +698,60 @@
    "n": 12,
    "who": "NEW ZEALAND",
    "text": "Hey! I'm still number one... right?",
-   "t0": 300.056,
-   "t1": 303.153,
-   "s0": 300.056,
-   "s1": 303.153
+   "t0": 298.636,
+   "t1": 301.733,
+   "s0": 298.636,
+   "s1": 301.733
   },
   {
    "id": "N58",
    "kind": "N",
    "n": 58,
    "text": "But this is nothing compared to the past.",
-   "t0": 303.453,
-   "t1": 305.728,
-   "s0": 303.568,
-   "s1": 305.548
+   "t0": 302.033,
+   "t1": 304.308,
+   "s0": 302.148,
+   "s1": 304.128
   },
   {
    "id": "N59",
    "kind": "N",
    "n": 59,
    "text": "In nineteen eighty-two, New Zealand had about seventy million sheep. Twenty-two for every person!",
-   "t0": 305.728,
-   "t1": 312.103,
-   "s0": 305.908,
-   "s1": 311.978
+   "t0": 304.308,
+   "t1": 310.683,
+   "s0": 304.488,
+   "s1": 310.558
   },
   {
    "id": "N60",
    "kind": "N",
    "n": 60,
    "text": "Since then, many sheep farms turned into dairy farms or forests. And today, New Zealand has its fewest sheep in generations.",
-   "t0": 312.103,
-   "t1": 321.828,
-   "s0": 312.228,
-   "s1": 321.678
+   "t0": 310.683,
+   "t1": 320.408,
+   "s0": 310.808,
+   "s1": 320.258
   },
   {
    "id": "N61",
    "kind": "N",
    "n": 61,
    "text": "So who has the most sheep per person today?",
-   "t0": 321.828,
-   "t1": 324.293,
-   "s0": 321.978,
-   "s1": 324.158
+   "t0": 320.408,
+   "t1": 322.873,
+   "s0": 320.558,
+   "s1": 322.738
   },
   {
    "id": "N62",
    "kind": "N",
    "n": 62,
    "text": "Mongolia! Twenty-four million sheep, and three and a half million people.",
-   "t0": 324.293,
-   "t1": 329.293,
-   "s0": 324.428,
-   "s1": 329.168
+   "t0": 322.873,
+   "t1": 327.873,
+   "s0": 323.008,
+   "s1": 327.748
   },
   {
    "id": "P13",
@@ -759,40 +759,40 @@
    "n": 13,
    "who": "MONGOLIA",
    "text": "Too many sheep to count! I fall asleep every night.",
-   "t0": 329.413,
-   "t1": 334.305,
-   "s0": 329.413,
-   "s1": 334.305
+   "t0": 327.993,
+   "t1": 332.885,
+   "s0": 327.993,
+   "s1": 332.885
   },
   {
    "id": "N63",
    "kind": "N",
    "n": 63,
    "text": "Almost seven sheep for every Mongolian.",
-   "t0": 334.605,
-   "t1": 337.39,
-   "s0": 334.73,
-   "s1": 337.21
+   "t0": 333.185,
+   "t1": 335.97,
+   "s0": 333.31,
+   "s1": 335.79
   },
   {
    "id": "N64",
    "kind": "N",
    "n": 64,
    "text": "Round five: goats.",
-   "t0": 337.39,
-   "t1": 339.5,
-   "s0": 337.57,
-   "s1": 339.31
+   "t0": 335.97,
+   "t1": 338.08,
+   "s0": 336.15,
+   "s1": 337.89
   },
   {
    "id": "N65",
    "kind": "N",
    "n": 65,
    "text": "Chad, in the middle of Africa. According to FAO estimates, about forty-nine million goats, for around twenty million people.",
-   "t0": 339.5,
-   "t1": 347.085,
-   "s0": 339.69,
-   "s1": 346.89
+   "t0": 338.08,
+   "t1": 345.665,
+   "s0": 338.27,
+   "s1": 345.47
   },
   {
    "id": "P14",
@@ -800,150 +800,150 @@
    "n": 14,
    "who": "CHAD",
    "text": "Our goats travel more than our people!",
-   "t0": 347.205,
-   "t1": 350.283,
-   "s0": 347.205,
-   "s1": 350.283
+   "t0": 345.785,
+   "t1": 348.863,
+   "s0": 345.785,
+   "s1": 348.863
   },
   {
    "id": "N66",
    "kind": "N",
    "n": 66,
    "text": "That's two and a half goats per person.",
-   "t0": 350.583,
-   "t1": 352.713,
-   "s0": 350.778,
-   "s1": 352.548
+   "t0": 349.163,
+   "t1": 351.293,
+   "s0": 349.358,
+   "s1": 351.128
   },
   {
    "id": "N67",
    "kind": "N",
    "n": 67,
    "text": "And Mongolia appears again. Twenty-three million goats! Six and a half per person.",
-   "t0": 352.713,
-   "t1": 358.478,
-   "s0": 352.878,
-   "s1": 358.308
+   "t0": 351.293,
+   "t1": 357.058,
+   "s0": 351.458,
+   "s1": 356.888
   },
   {
    "id": "N68",
    "kind": "N",
    "n": 68,
    "text": "Their soft winter coat becomes cashmere, and Mongolia is one of the biggest cashmere producers in the world.",
-   "t0": 358.478,
-   "t1": 365.373,
-   "s0": 358.648,
-   "s1": 365.248
+   "t0": 357.058,
+   "t1": 363.953,
+   "s0": 357.228,
+   "s1": 363.828
   },
   {
    "id": "N69",
    "kind": "N",
    "n": 69,
    "text": "But first, let's zoom out to whole regions.",
-   "t0": 365.373,
-   "t1": 368.248,
-   "s0": 365.498,
-   "s1": 368.138
+   "t0": 363.953,
+   "t1": 366.828,
+   "s0": 364.078,
+   "s1": 366.718
   },
   {
    "id": "N70",
    "kind": "N",
    "n": 70,
    "text": "Brazil, Argentina, Paraguay and Uruguay together have more than three hundred million cows... for about two hundred and seventy million people. A whole region with more cows than humans!",
-   "t0": 368.248,
-   "t1": 380.888,
-   "s0": 368.358,
-   "s1": 380.708
+   "t0": 366.828,
+   "t1": 379.468,
+   "s0": 366.938,
+   "s1": 379.288
   },
   {
    "id": "N71",
    "kind": "N",
    "n": 71,
    "text": "And Australia plus New Zealand: almost ninety million sheep, for just thirty-three million people.",
-   "t0": 380.888,
-   "t1": 387.753,
-   "s0": 381.068,
-   "s1": 387.438
+   "t0": 379.468,
+   "t1": 386.333,
+   "s0": 379.648,
+   "s1": 386.018
   },
   {
    "id": "N72",
    "kind": "N",
    "n": 72,
    "text": "Final round: cows, sheep, goats and pigs, all together. Who has the most farm animals per person on the planet?",
-   "t0": 387.753,
-   "t1": 396.598,
-   "s0": 388.068,
-   "s1": 396.368
+   "t0": 386.333,
+   "t1": 395.178,
+   "s0": 386.648,
+   "s1": 394.948
   },
   {
    "id": "N73",
    "kind": "N",
    "n": 73,
    "text": "In fifth place... Australia, with three and a half animals per person.",
-   "t0": 396.598,
-   "t1": 401.633,
-   "s0": 396.828,
-   "s1": 401.338
+   "t0": 395.178,
+   "t1": 400.213,
+   "s0": 395.408,
+   "s1": 399.918
   },
   {
    "id": "N74",
    "kind": "N",
    "n": 74,
    "text": "Fourth... Uruguay. Almost five.",
-   "t0": 401.633,
-   "t1": 404.828,
-   "s0": 401.928,
-   "s1": 404.578
+   "t0": 400.213,
+   "t1": 403.408,
+   "s0": 400.508,
+   "s1": 403.158
   },
   {
    "id": "N75",
    "kind": "N",
    "n": 75,
    "text": "Third... New Zealand. More than six farm animals for every person.",
-   "t0": 404.828,
-   "t1": 409.653,
-   "s0": 405.078,
-   "s1": 409.378
+   "t0": 403.408,
+   "t1": 408.233,
+   "s0": 403.658,
+   "s1": 407.958
   },
   {
    "id": "N76",
    "kind": "N",
    "n": 76,
    "text": "Second... Chad! About six and a half per person, according to FAO estimates.",
-   "t0": 409.653,
-   "t1": 415.118,
-   "s0": 409.928,
-   "s1": 414.948
+   "t0": 408.233,
+   "t1": 413.698,
+   "s0": 408.508,
+   "s1": 413.528
   },
   {
    "id": "N77",
    "kind": "N",
    "n": 77,
    "text": "In Chad and across the Sahel, animals are not just food. They are savings, wealth, and even a dowry. Herders move them hundreds of kilometers following the rains.",
-   "t0": 415.118,
-   "t1": 426.063,
-   "s0": 415.288,
-   "s1": 425.908
+   "t0": 413.698,
+   "t1": 424.643,
+   "s0": 413.868,
+   "s1": 424.488
   },
   {
    "id": "N78",
    "kind": "N",
    "n": 78,
    "text": "And the number one in the world is...",
-   "t0": 426.063,
-   "t1": 428.623,
-   "s0": 426.218,
-   "s1": 428.438
+   "t0": 424.643,
+   "t1": 427.203,
+   "s0": 424.798,
+   "s1": 427.018
   },
   {
    "id": "N79",
    "kind": "N",
    "n": 79,
    "text": "Mongolia!",
-   "t0": 428.623,
-   "t1": 429.908,
-   "s0": 428.808,
-   "s1": 429.778
+   "t0": 427.203,
+   "t1": 428.488,
+   "s0": 427.388,
+   "s1": 428.358
   },
   {
    "id": "P15",
@@ -951,30 +951,30 @@
    "n": 15,
    "who": "MONGOLIA",
    "text": "Five animals each? Bring them on!",
-   "t0": 430.028,
-   "t1": 432.703,
-   "s0": 430.028,
-   "s1": 432.703
+   "t0": 428.608,
+   "t1": 431.283,
+   "s0": 428.608,
+   "s1": 431.283
   },
   {
    "id": "N80",
    "kind": "N",
    "n": 80,
    "text": "Fifty-two million cows, sheep and goats... for three and a half million people. Fifteen animals for every Mongolian!",
-   "t0": 433.003,
-   "t1": 441.698,
-   "s0": 433.133,
-   "s1": 441.513
+   "t0": 431.583,
+   "t1": 440.278,
+   "s0": 431.713,
+   "s1": 440.093
   },
   {
    "id": "N81",
    "kind": "N",
    "n": 81,
    "text": "And that's without counting the horses. Five point one million horses, more horses than people! Add them and the camels, and it's more than sixteen animals per person.",
-   "t0": 441.698,
-   "t1": 452.673,
-   "s0": 441.883,
-   "s1": 452.363
+   "t0": 440.278,
+   "t1": 451.253,
+   "s0": 440.463,
+   "s1": 450.943
   },
   {
    "id": "P16",
@@ -982,100 +982,100 @@
    "n": 16,
    "who": "MONGOLIA",
    "text": "Hey! Some people have horses... we have horses for everyone!",
-   "t0": 452.793,
-   "t1": 457.321,
-   "s0": 452.793,
-   "s1": 457.321
+   "t0": 451.373,
+   "t1": 455.901,
+   "s0": 451.373,
+   "s1": 455.901
   },
   {
    "id": "N82",
    "kind": "N",
    "n": 82,
    "text": "Why? Most of Mongolia is too cold and too dry to grow crops. But its endless grasslands can feed animals. So for thousands of years, Mongolians have lived as nomadic herders, moving with their five animals: sheep, goats, cattle, horses and camels.",
-   "t0": 457.621,
-   "t1": 472.471,
-   "s0": 457.931,
-   "s1": 472.321
+   "t0": 456.201,
+   "t1": 471.051,
+   "s0": 456.511,
+   "s1": 470.901
   },
   {
    "id": "N83",
    "kind": "N",
    "n": 83,
    "text": "Animals are so important that every December, Mongolia counts every single one of them in a nationwide livestock census.",
-   "t0": 472.471,
-   "t1": 483.556,
-   "s0": 472.621,
-   "s1": 483.331
+   "t0": 471.051,
+   "t1": 482.136,
+   "s0": 471.201,
+   "s1": 481.911
   },
   {
    "id": "N84",
    "kind": "N",
    "n": 84,
    "text": "And it's not always easy. After the brutal winter of twenty twenty-four, Mongolia's herd shrank by about one in every ten animals.",
-   "t0": 483.556,
-   "t1": 491.741,
-   "s0": 483.781,
-   "s1": 491.541
+   "t0": 482.136,
+   "t1": 490.321,
+   "s0": 482.361,
+   "s1": 490.121
   },
   {
    "id": "N85",
    "kind": "N",
    "n": 85,
    "text": "But here's the biggest twist of all.",
-   "t0": 491.741,
-   "t1": 493.866,
-   "s0": 491.941,
-   "s1": 493.711
+   "t0": 490.321,
+   "t1": 492.446,
+   "s0": 490.521,
+   "s1": 492.291
   },
   {
    "id": "N86",
    "kind": "N",
    "n": 86,
    "text": "If you put every mammal on Earth on a giant scale... farm animals would make up about sixty percent of the weight.",
-   "t0": 493.866,
-   "t1": 500.911,
-   "s0": 494.021,
-   "s1": 500.681
+   "t0": 492.446,
+   "t1": 499.491,
+   "s0": 492.601,
+   "s1": 499.261
   },
   {
    "id": "N87",
    "kind": "N",
    "n": 87,
    "text": "Humans, about thirty-six percent.",
-   "t0": 500.911,
-   "t1": 503.121,
-   "s0": 501.141,
-   "s1": 502.971
+   "t0": 499.491,
+   "t1": 501.701,
+   "s0": 499.721,
+   "s1": 501.551
   },
   {
    "id": "N88",
    "kind": "N",
    "n": 88,
    "text": "And all the wild mammals together... elephants, whales, lions, bears... only about four percent.",
-   "t0": 503.121,
-   "t1": 510.366,
-   "s0": 503.271,
-   "s1": 510.111
+   "t0": 501.701,
+   "t1": 508.946,
+   "s0": 501.851,
+   "s1": 508.691
   },
   {
    "id": "N89",
    "kind": "N",
    "n": 89,
    "text": "On our planet, farm animals don't just outnumber people. They outweigh almost everything else.",
-   "t0": 510.366,
-   "t1": 516.691,
-   "s0": 510.621,
-   "s1": 516.431
+   "t0": 508.946,
+   "t1": 515.271,
+   "s0": 509.201,
+   "s1": 515.011
   },
   {
    "id": "N90",
    "kind": "N",
    "n": 90,
-   "text": "So... how many animals per person does your country have? Tell us in the comments, and see you in the next GeoLoco video!",
-   "t0": 516.691,
-   "t1": 523.64,
-   "s0": 516.951,
-   "s1": 523.641
+   "text": "So... how many animals per person does your country have? Tell us in the comments!",
+   "t0": 515.271,
+   "t1": 520.35,
+   "s0": 515.531,
+   "s1": 520.0
   }
  ]
 }
