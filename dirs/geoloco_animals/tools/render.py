@@ -1,4 +1,4 @@
-# GeoLoco · Which countries have more animals than people?
+# GeoCrazy · Which countries have more animals than people?
 # Usage:
 #   python3 render.py video OUT.mp4 t0 t1     (seconds; frames int(t0*FPS) .. int(t1*FPS)-1)
 #   python3 render.py still T OUT.png
@@ -540,22 +540,22 @@ def ui_next(isos):
 @functools.lru_cache(maxsize=2)
 def ui_watermark():
     f = fnt('T', 30)
-    w = 54 + tw('GeoLoco', f) + 16
+    w = 54 + tw('GeoCrazy', f) + 16
     im = Image.new('RGBA', (w + 10, 64), (0, 0, 0, 0))
     g = GLOBE.resize((50, 50), Image.LANCZOS); im.alpha_composite(g, (4, 7))
     d = ImageDraw.Draw(im)
     d.text((60, 32), 'Geo', font=f, fill=WHITE, anchor='lm', stroke_width=4, stroke_fill=(8, 14, 30))
-    d.text((60 + tw('Geo', f) + 1, 32), 'Loco', font=f, fill=(255, 196, 0), anchor='lm', stroke_width=4, stroke_fill=(8, 14, 30))
+    d.text((60 + tw('Geo', f) + 1, 32), 'Crazy', font=f, fill=(255, 196, 0), anchor='lm', stroke_width=4, stroke_fill=(8, 14, 30))
     return np_rgba(im)
 
 def logo_big(h):
     f = fnt('T', int(h * 0.62)); gw = h
-    wd = gw + 12 + tw('GeoLoco', f) + 30
+    wd = gw + 12 + tw('GeoCrazy', f) + 30
     im = Image.new('RGBA', (wd, h + 20), (0, 0, 0, 0))
     im.alpha_composite(GLOBE.resize((gw, gw), Image.LANCZOS), (0, 10))
     d = ImageDraw.Draw(im); x = gw + 14; st = max(4, h // 14)
     d.text((x, h // 2 + 10), 'Geo', font=f, fill=WHITE, anchor='lm', stroke_width=st, stroke_fill=(8, 14, 30))
-    d.text((x + tw('Geo', f) + 2, h // 2 + 10), 'Loco', font=f, fill=(255, 196, 0), anchor='lm', stroke_width=st, stroke_fill=(8, 14, 30))
+    d.text((x + tw('Geo', f) + 2, h // 2 + 10), 'Crazy', font=f, fill=(255, 196, 0), anchor='lm', stroke_width=st, stroke_fill=(8, 14, 30))
     return im
 
 @functools.lru_cache(maxsize=64)
@@ -773,7 +773,7 @@ def ui_subscribe(state):
     pill = 'ENJOYING THIS?'; f = fnt('T', 30); pw = tw(pill, f) + 40
     d.rounded_rectangle((o + w / 2 - pw / 2, o + 138, o + w / 2 + pw / 2, o + 184), 14, fill=YEL)
     text(d, (o + w / 2, o + 161), pill, f, INK, 'mm')
-    text(d, (o + w / 2, o + 222), "Subscribe to GeoLoco", fnt('B', 32), WHITE, 'mm')
+    text(d, (o + w / 2, o + 222), "Subscribe to GeoCrazy", fnt('B', 32), WHITE, 'mm')
     text(d, (o + w / 2, o + 260), "it's free and it helps us a lot", fnt('B', 24), (190, 210, 235), 'mm')
     bw, bh = 300, 70; bx, by = o + w / 2 - bw / 2, o + 296
     if state == 0:
@@ -1186,7 +1186,7 @@ def render_frame(t):
             if s2.get('rnd') != rnd: break
             if s2.get('focus') and s2['focus'] != focus and CO[s2['focus']][0] not in nxt: nxt.append(CO[s2['focus']][0])
         if nxt: blit(img, ui_next(tuple(nxt[:3])), W - 14, H - 12, 1.0, anchor=(1, 1))
-    blit(img, ui_watermark(), W / 2, H - 40, 0.92 if not sc.get('outro') else 0.0)
+    pass  # no watermark (Beli)
     if eye and talking:
         s_, al = pop(t, talking['t0'] - 0.1, talking['t1'] + 0.5, 0.25, 0.25)
         by = eye[1] - eye[2] * 1.6
