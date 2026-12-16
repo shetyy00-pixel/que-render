@@ -1,0 +1,946 @@
+{
+"IND": {
+"name": "India",
+"births": 22988461
+},
+"CHN": {
+"name": "China",
+"births": 8625232
+},
+"NGA": {
+"name": "Nigeria",
+"births": 7711752
+},
+"PAK": {
+"name": "Pakistan",
+"births": 6935665
+},
+"COD": {
+"name": "Democratic Republic of the Congo",
+"births": 4634979
+},
+"IDN": {
+"name": "Indonesia",
+"births": 4419970
+},
+"ETH": {
+"name": "Ethiopia",
+"births": 4213081
+},
+"USA": {
+"name": "United States",
+"births": 3673260
+},
+"BGD": {
+"name": "Bangladesh",
+"births": 3407860
+},
+"BRA": {
+"name": "Brazil",
+"births": 2492914
+},
+"TZA": {
+"name": "Tanzania",
+"births": 2459538
+},
+"EGY": {
+"name": "Egypt",
+"births": 2459317
+},
+"MEX": {
+"name": "Mexico",
+"births": 1989217
+},
+"PHL": {
+"name": "Philippines",
+"births": 1853794
+},
+"UGA": {
+"name": "Uganda",
+"births": 1746979
+},
+"SDN": {
+"name": "Sudan",
+"births": 1694024
+},
+"KEN": {
+"name": "Kenya",
+"births": 1558303
+},
+"AFG": {
+"name": "Afghanistan",
+"births": 1520756
+},
+"AGO": {
+"name": "Angola",
+"births": 1461075
+},
+"YEM": {
+"name": "Yemen",
+"births": 1406796
+},
+"MOZ": {
+"name": "Mozambique",
+"births": 1323752
+},
+"VNM": {
+"name": "Vietnam",
+"births": 1307471
+},
+"RUS": {
+"name": "Russia",
+"births": 1213374
+},
+"IRQ": {
+"name": "Iraq",
+"births": 1200201
+},
+"ZAF": {
+"name": "South Africa",
+"births": 1167803
+},
+"NER": {
+"name": "Niger",
+"births": 1157021
+},
+"IRN": {
+"name": "Iran",
+"births": 1101751
+},
+"TUR": {
+"name": "Turkey",
+"births": 1045681
+},
+"MDG": {
+"name": "Madagascar",
+"births": 1033723
+},
+"CIV": {
+"name": "C\u00f4te d'Ivoire",
+"births": 1028953
+},
+"MLI": {
+"name": "Mali",
+"births": 1005407
+},
+"CMR": {
+"name": "Cameroon",
+"births": 991664
+},
+"TCD": {
+"name": "Chad",
+"births": 909765
+},
+"GHA": {
+"name": "Ghana",
+"births": 903735
+},
+"UZB": {
+"name": "Uzbekistan",
+"births": 894379
+},
+"MMR": {
+"name": "Myanmar",
+"births": 881077
+},
+"SOM": {
+"name": "Somalia",
+"births": 836420
+},
+"DZA": {
+"name": "Algeria",
+"births": 832197
+},
+"BFA": {
+"name": "Burkina Faso",
+"births": 747913
+},
+"JPN": {
+"name": "Japan",
+"births": 745943
+},
+"ZMB": {
+"name": "Zambia",
+"births": 721060
+},
+"MWI": {
+"name": "Malawi",
+"births": 692256
+},
+"DEU": {
+"name": "Germany",
+"births": 689997
+},
+"COL": {
+"name": "Colombia",
+"births": 684798
+},
+"GBR": {
+"name": "United Kingdom",
+"births": 678001
+},
+"FRA": {
+"name": "France",
+"births": 633972
+},
+"SYR": {
+"name": "Syria",
+"births": 625121
+},
+"MAR": {
+"name": "Morocco",
+"births": 613838
+},
+"SAU": {
+"name": "Saudi Arabia",
+"births": 567889
+},
+"THA": {
+"name": "Thailand",
+"births": 566113
+},
+"SEN": {
+"name": "Senegal",
+"births": 554508
+},
+"NPL": {
+"name": "Nepal",
+"births": 542047
+},
+"PER": {
+"name": "Peru",
+"births": 532846
+},
+"ARG": {
+"name": "Argentina",
+"births": 510178
+},
+"ZWE": {
+"name": "Zimbabwe",
+"births": 505305
+},
+"GIN": {
+"name": "Guinea",
+"births": 497357
+},
+"BEN": {
+"name": "Benin",
+"births": 494197
+},
+"BDI": {
+"name": "Burundi",
+"births": 471624
+},
+"MYS": {
+"name": "Malaysia",
+"births": 440401
+},
+"VEN": {
+"name": "Venezuela",
+"births": 439529
+},
+"RWA": {
+"name": "Rwanda",
+"births": 409278
+},
+"KAZ": {
+"name": "Kazakhstan",
+"births": 390247
+},
+"GTM": {
+"name": "Guatemala",
+"births": 380396
+},
+"ITA": {
+"name": "Italy",
+"births": 379621
+},
+"SSD": {
+"name": "South Sudan",
+"births": 365962
+},
+"CAN": {
+"name": "Canada",
+"births": 361315
+},
+"KHM": {
+"name": "Cambodia",
+"births": 352442
+},
+"PRK": {
+"name": "North Korea",
+"births": 328497
+},
+"ESP": {
+"name": "Spain",
+"births": 327412
+},
+"LKA": {
+"name": "Sri Lanka",
+"births": 316459
+},
+"AUS": {
+"name": "Australia",
+"births": 303345
+},
+"TGO": {
+"name": "Togo",
+"births": 299393
+},
+"POL": {
+"name": "Poland",
+"births": 283495
+},
+"ECU": {
+"name": "Ecuador",
+"births": 267031
+},
+"TJK": {
+"name": "Tajikistan",
+"births": 261679
+},
+"BOL": {
+"name": "Bolivia",
+"births": 261496
+},
+"SLE": {
+"name": "Sierra Leone",
+"births": 261328
+},
+"PNG": {
+"name": "Papua New Guinea",
+"births": 257492
+},
+"HTI": {
+"name": "Haiti",
+"births": 256749
+},
+"CAF": {
+"name": "Central African Republic",
+"births": 254783
+},
+"KOR": {
+"name": "South Korea",
+"births": 249556
+},
+"UKR": {
+"name": "Ukraine",
+"births": 242008
+},
+"HND": {
+"name": "Honduras",
+"births": 234199
+},
+"JOR": {
+"name": "Jordan",
+"births": 222912
+},
+"COG": {
+"name": "Republic of the Congo",
+"births": 198689
+},
+"DOM": {
+"name": "Dominican Republic",
+"births": 196929
+},
+"MRT": {
+"name": "Mauritania",
+"births": 181311
+},
+"ROU": {
+"name": "Romania",
+"births": 176198
+},
+"NLD": {
+"name": "Netherlands",
+"births": 176063
+},
+"LBR": {
+"name": "Liberia",
+"births": 174971
+},
+"ISR": {
+"name": "Israel",
+"births": 171923
+},
+"CHL": {
+"name": "Chile",
+"births": 169096
+},
+"LAO": {
+"name": "Laos",
+"births": 160077
+},
+"TUN": {
+"name": "Tunisia",
+"births": 156979
+},
+"KGZ": {
+"name": "Kyrgyzstan",
+"births": 148668
+},
+"TKM": {
+"name": "Turkmenistan",
+"births": 148664
+},
+"PSE": {
+"name": "Palestine",
+"births": 144467
+},
+"PRY": {
+"name": "Paraguay",
+"births": 134692
+},
+"NIC": {
+"name": "Nicaragua",
+"births": 131205
+},
+"TWN": {
+"name": "Taiwan",
+"births": 122589
+},
+"AZE": {
+"name": "Azerbaijan",
+"births": 119620
+},
+"ARE": {
+"name": "United Arab Emirates",
+"births": 119325
+},
+"LBY": {
+"name": "Libya",
+"births": 118954
+},
+"ERI": {
+"name": "Eritrea",
+"births": 105398
+},
+"BEL": {
+"name": "Belgium",
+"births": 100860
+},
+"SLV": {
+"name": "El Salvador",
+"births": 96922
+},
+"SWE": {
+"name": "Sweden",
+"births": 96301
+},
+"LBN": {
+"name": "Lebanon",
+"births": 92671
+},
+"CUB": {
+"name": "Cuba",
+"births": 92314
+},
+"OMN": {
+"name": "Oman",
+"births": 90828
+},
+"PRT": {
+"name": "Portugal",
+"births": 85260
+},
+"CZE": {
+"name": "Czech Republic",
+"births": 83205
+},
+"HUN": {
+"name": "Hungary",
+"births": 83010
+},
+"GMB": {
+"name": "Gambia",
+"births": 82634
+},
+"CHE": {
+"name": "Switzerland",
+"births": 80644
+},
+"NAM": {
+"name": "Namibia",
+"births": 78927
+},
+"AUT": {
+"name": "Austria",
+"births": 74449
+},
+"PAN": {
+"name": "Panama",
+"births": 71573
+},
+"GAB": {
+"name": "Gabon",
+"births": 69484
+},
+"GRC": {
+"name": "Greece",
+"births": 67361
+},
+"GNB": {
+"name": "Guinea-Bissau",
+"births": 66031
+},
+"BLR": {
+"name": "Belarus",
+"births": 61280
+},
+"BWA": {
+"name": "Botswana",
+"births": 60884
+},
+"MNG": {
+"name": "Mongolia",
+"births": 60067
+},
+"DNK": {
+"name": "Denmark",
+"births": 59616
+},
+"BGR": {
+"name": "Bulgaria",
+"births": 59343
+},
+"NZL": {
+"name": "New Zealand",
+"births": 57999
+},
+"GNQ": {
+"name": "Equatorial Guinea",
+"births": 57895
+},
+"SRB": {
+"name": "Serbia",
+"births": 57151
+},
+"LSO": {
+"name": "Lesotho",
+"births": 55312
+},
+"NOR": {
+"name": "Norway",
+"births": 53084
+},
+"IRL": {
+"name": "Ireland",
+"births": 52626
+},
+"SGP": {
+"name": "Singapore",
+"births": 50564
+},
+"CRI": {
+"name": "Costa Rica",
+"births": 50203
+},
+"KWT": {
+"name": "Kuwait",
+"births": 49465
+},
+"SVK": {
+"name": "Slovakia",
+"births": 47925
+},
+"FIN": {
+"name": "Finland",
+"births": 43863
+},
+"GEO": {
+"name": "Georgia",
+"births": 41353
+},
+"HKG": {
+"name": "Hong Kong",
+"births": 38112
+},
+"ARM": {
+"name": "Armenia",
+"births": 33694
+},
+"URY": {
+"name": "Uruguay",
+"births": 32873
+},
+"JAM": {
+"name": "Jamaica",
+"births": 31322
+},
+"QAT": {
+"name": "Qatar",
+"births": 30830
+},
+"TLS": {
+"name": "Timor-Leste",
+"births": 30774
+},
+"HRV": {
+"name": "Croatia",
+"births": 30609
+},
+"MDA": {
+"name": "Moldova",
+"births": 29962
+},
+"SWZ": {
+"name": "Eswatini",
+"births": 29062
+},
+"ALB": {
+"name": "Albania",
+"births": 26604
+},
+"COM": {
+"name": "Comoros",
+"births": 24599
+},
+"DJI": {
+"name": "Djibouti",
+"births": 24494
+},
+"BIH": {
+"name": "Bosnia and Herzegovina",
+"births": 24034
+},
+"SLB": {
+"name": "Solomon Islands",
+"births": 22440
+},
+"LTU": {
+"name": "Lithuania",
+"births": 21457
+},
+"BHR": {
+"name": "Bahrain",
+"births": 19865
+},
+"XKX": {
+"name": "Kosovo",
+"births": 19260
+},
+"PRI": {
+"name": "Puerto Rico",
+"births": 19121
+},
+"SVN": {
+"name": "Slovenia",
+"births": 16897
+},
+"FJI": {
+"name": "Fiji",
+"births": 16340
+},
+"GUY": {
+"name": "Guyana",
+"births": 16120
+},
+"MKD": {
+"name": "North Macedonia",
+"births": 16027
+},
+"TTO": {
+"name": "Trinidad and Tobago",
+"births": 15251
+},
+"CYP": {
+"name": "Cyprus",
+"births": 13687
+},
+"LVA": {
+"name": "Latvia",
+"births": 13328
+},
+"MYT": {
+"name": "Mayotte",
+"births": 11466
+},
+"REU": {
+"name": "R\u00e9union",
+"births": 11325
+},
+"MUS": {
+"name": "Mauritius",
+"births": 11254
+},
+"SUR": {
+"name": "Suriname",
+"births": 10815
+},
+"EST": {
+"name": "Estonia",
+"births": 10156
+},
+"BTN": {
+"name": "Bhutan",
+"births": 9783
+},
+"VUT": {
+"name": "Vanuatu",
+"births": 9193
+},
+"ESH": {
+"name": "Western Sahara",
+"births": 9008
+},
+"GUF": {
+"name": "French Guiana",
+"births": 7560
+},
+"BLZ": {
+"name": "Belize",
+"births": 7471
+},
+"LUX": {
+"name": "Luxembourg",
+"births": 6943
+},
+"STP": {
+"name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+"births": 6777
+},
+"MNE": {
+"name": "Montenegro",
+"births": 6694
+},
+"CPV": {
+"name": "Cape Verde",
+"births": 6330
+},
+"BRN": {
+"name": "Brunei",
+"births": 5974
+},
+"WSM": {
+"name": "Samoa",
+"births": 5373
+},
+"MDV": {
+"name": "Maldives",
+"births": 5224
+},
+"MAC": {
+"name": "Macao",
+"births": 4437
+},
+"ISL": {
+"name": "Iceland",
+"births": 4346
+},
+"BHS": {
+"name": "Bahamas",
+"births": 4268
+},
+"MLT": {
+"name": "Malta",
+"births": 4222
+},
+"NCL": {
+"name": "New Caledonia",
+"births": 4038
+},
+"GLP": {
+"name": "Guadeloupe",
+"births": 3854
+},
+"KIR": {
+"name": "Kiribati",
+"births": 3370
+},
+"MTQ": {
+"name": "Martinique",
+"births": 3248
+},
+"BRB": {
+"name": "Barbados",
+"births": 3107
+},
+"PYF": {
+"name": "French Polynesia",
+"births": 2916
+},
+"GUM": {
+"name": "Guam",
+"births": 2851
+},
+"FSM": {
+"name": "Micronesia",
+"births": 2509
+},
+"TON": {
+"name": "Tonga",
+"births": 2339
+},
+"LCA": {
+"name": "Saint Lucia",
+"births": 1959
+},
+"SYC": {
+"name": "Seychelles",
+"births": 1786
+},
+"CUW": {
+"name": "Cura\u00e7ao",
+"births": 1400
+},
+"GRD": {
+"name": "Grenada",
+"births": 1296
+},
+"VCT": {
+"name": "Saint Vincent and the Grenadines",
+"births": 1157
+},
+"ATG": {
+"name": "Antigua and Barbuda",
+"births": 1079
+},
+"ABW": {
+"name": "Aruba",
+"births": 1025
+},
+"VIR": {
+"name": "United States Virgin Islands",
+"births": 909
+},
+"JEY": {
+"name": "Jersey",
+"births": 844
+},
+"CYM": {
+"name": "Cayman Islands",
+"births": 843
+},
+"FRO": {
+"name": "Faroe Islands",
+"births": 726
+},
+"GRL": {
+"name": "Greenland",
+"births": 714
+},
+"DMA": {
+"name": "Dominica",
+"births": 700
+},
+"MHL": {
+"name": "Marshall Islands",
+"births": 682
+},
+"IMN": {
+"name": "Isle of Man",
+"births": 682
+},
+"ASM": {
+"name": "American Samoa",
+"births": 657
+},
+"AND": {
+"name": "Andorra",
+"births": 575
+},
+"KNA": {
+"name": "Saint Kitts and Nevis",
+"births": 528
+},
+"GGY": {
+"name": "Guernsey",
+"births": 524
+},
+"GIB": {
+"name": "Gibraltar",
+"births": 502
+},
+"BMU": {
+"name": "Bermuda",
+"births": 500
+},
+"TCA": {
+"name": "Turks and Caicos Islands",
+"births": 479
+},
+"MNP": {
+"name": "Northern Mariana Islands",
+"births": 468
+},
+"SXM": {
+"name": "Sint Maarten",
+"births": 398
+},
+"LIE": {
+"name": "Liechtenstein",
+"births": 370
+},
+"MCO": {
+"name": "Monaco",
+"births": 369
+},
+"VGB": {
+"name": "British Virgin Islands",
+"births": 321
+},
+"BES": {
+"name": "Bonaire Sint Eustatius and Saba",
+"births": 299
+},
+"MAF": {
+"name": "Saint Martin",
+"births": 287
+},
+"NRU": {
+"name": "Nauru",
+"births": 286
+},
+"SMR": {
+"name": "San Marino",
+"births": 195
+},
+"TUV": {
+"name": "Tuvalu",
+"births": 192
+},
+"PLW": {
+"name": "Palau",
+"births": 184
+},
+"AIA": {
+"name": "Anguilla",
+"births": 137
+},
+"COK": {
+"name": "Cook Islands",
+"births": 133
+},
+"WLF": {
+"name": "Wallis and Futuna",
+"births": 95
+},
+"BLM": {
+"name": "Saint Barth\u00e9lemy",
+"births": 62
+},
+"TKL": {
+"name": "Tokelau",
+"births": 55
+},
+"SHN": {
+"name": "Saint Helena",
+"births": 37
+},
+"MSR": {
+"name": "Montserrat",
+"births": 36
+},
+"FLK": {
+"name": "Falkland Islands",
+"births": 34
+},
+"SPM": {
+"name": "Saint Pierre and Miquelon",
+"births": 29
+},
+"NIU": {
+"name": "Niue",
+"births": 27
+}
+}

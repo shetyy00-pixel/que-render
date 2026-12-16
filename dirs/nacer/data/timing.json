@@ -1,0 +1,730 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.66,
+  "text": "Every second, about four babies are born somewhere on Earth.",
+  "exp": 4.0
+ },
+ {
+  "i": 1,
+  "start": 4.16,
+  "end": 10.16,
+  "text": "One of them, once, was you. So what were the odds that you were born exactly in your country?",
+  "exp": 6.41
+ },
+ {
+  "i": 2,
+  "start": 10.76,
+  "end": 17.66,
+  "text": "To find out, we don't use population. We use births. How many babies each country welcomes every single year.",
+  "exp": 7.56
+ },
+ {
+  "i": 3,
+  "start": 18.25,
+  "end": 25.79,
+  "text": "This year, the UN estimates around one hundred and thirty-two million births worldwide. That's our whole planet's maternity ward.",
+  "exp": 8.21
+ },
+ {
+  "i": 4,
+  "start": 26.24,
+  "end": 30.53,
+  "text": "We'll go from the least likely country to be born in... all the way to the most likely one.",
+  "exp": 5.31
+ },
+ {
+  "i": 5,
+  "start": 31.07,
+  "end": 33.79,
+  "text": "Drop your country in the comments. Let's see how lucky you were.",
+  "exp": 4.38
+ },
+ {
+  "i": 6,
+  "start": 34.55,
+  "end": 37.36,
+  "text": "Round one: the rarest births on Earth.",
+  "exp": 2.52
+ },
+ {
+  "i": 7,
+  "start": 37.83,
+  "end": 40.93,
+  "text": "We start in the middle of the Pacific Ocean. Niue.",
+  "exp": 3.61
+ },
+ {
+  "i": 8,
+  "start": 41.35,
+  "end": 47.09,
+  "text": "Only about twenty-seven babies a year. The odds of being born here? About one in five million.",
+  "exp": 6.35
+ },
+ {
+  "i": 9,
+  "start": 47.75,
+  "end": 52.76,
+  "text": "The Falkland Islands... around thirty-four babies a year. One in almost four million.",
+  "exp": 5.42
+ },
+ {
+  "i": 10,
+  "start": 53.34,
+  "end": 58.43,
+  "text": "Tokelau, three tiny atolls in the Pacific. One in two point four million.",
+  "exp": 5.15
+ },
+ {
+  "i": 11,
+  "start": 58.99,
+  "end": 64.12,
+  "text": "Tuvalu... around one hundred and ninety babies a year. One in seven hundred thousand.",
+  "exp": 5.42
+ },
+ {
+  "i": 12,
+  "start": 64.58,
+  "end": 68.53,
+  "text": "San Marino, inside Italy. Almost exactly the same as Tuvalu.",
+  "exp": 4.44
+ },
+ {
+  "i": 13,
+  "start": 68.99,
+  "end": 76.6,
+  "text": "Monaco, one of the richest places on Earth... around three hundred and seventy babies a year. One in three hundred and sixty thousand.",
+  "exp": 8.38
+ },
+ {
+  "i": 14,
+  "start": 77.07,
+  "end": 78.25,
+  "text": "And what about Vatican City?",
+  "exp": 1.86
+ },
+ {
+  "i": 15,
+  "start": 78.66,
+  "end": 83.89,
+  "text": "It doesn't even appear in the UN's births ranking. And you can't become a Vatican citizen just by being born there.",
+  "exp": 7.17
+ },
+ {
+  "i": 16,
+  "start": 84.34,
+  "end": 87.27,
+  "text": "Now, look at Greenland. It's bigger than Mexico...",
+  "exp": 3.34
+ },
+ {
+  "i": 17,
+  "start": 87.57,
+  "end": 92.35,
+  "text": "But only about seven hundred babies a year. One in one hundred and eighty-five thousand.",
+  "exp": 5.69
+ },
+ {
+  "i": 18,
+  "start": 92.71,
+  "end": 95.67,
+  "text": "Huge on the map. Tiny in the maternity ward.",
+  "exp": 3.29
+ },
+ {
+  "i": 19,
+  "start": 96.31,
+  "end": 99.75,
+  "text": "Round two: small countries, big personalities.",
+  "exp": 3.23
+ },
+ {
+  "i": 20,
+  "start": 100.27,
+  "end": 104.36,
+  "text": "Iceland... around twelve babies a day. One in thirty thousand.",
+  "exp": 4.16
+ },
+ {
+  "i": 21,
+  "start": 104.73,
+  "end": 106.19,
+  "text": "Malta, almost the same.",
+  "exp": 1.97
+ },
+ {
+  "i": 22,
+  "start": 106.65,
+  "end": 111.05,
+  "text": "Luxembourg, around nineteen babies a day. One in nineteen thousand.",
+  "exp": 4.82
+ },
+ {
+  "i": 23,
+  "start": 111.43,
+  "end": 115.35,
+  "text": "Uruguay... about ninety babies a day. One in four thousand.",
+  "exp": 4.0
+ },
+ {
+  "i": 24,
+  "start": 115.66,
+  "end": 120.95,
+  "text": "Hong Kong, seven and a half million people... but only one in three and a half thousand.",
+  "exp": 5.42
+ },
+ {
+  "i": 25,
+  "start": 121.26,
+  "end": 124.52,
+  "text": "Ireland and Norway... one in two and a half thousand.",
+  "exp": 3.23
+ },
+ {
+  "i": 26,
+  "start": 124.84,
+  "end": 130.21,
+  "text": "New Zealand and Mongolia, almost twins. Both around one in two thousand three hundred.",
+  "exp": 5.86
+ },
+ {
+  "i": 27,
+  "start": 130.67,
+  "end": 135.8,
+  "text": "So far, all these countries together add up to less than half a percent of the world's babies.",
+  "exp": 5.86
+ },
+ {
+  "i": 28,
+  "start": 136.31,
+  "end": 138.4,
+  "text": "Round three: the rich world.",
+  "exp": 1.97
+ },
+ {
+  "i": 29,
+  "start": 138.84,
+  "end": 141.59,
+  "text": "Portugal... one in one thousand five hundred.",
+  "exp": 2.79
+ },
+ {
+  "i": 30,
+  "start": 141.9,
+  "end": 144.56,
+  "text": "Sweden... one in one thousand four hundred.",
+  "exp": 2.68
+ },
+ {
+  "i": 31,
+  "start": 144.92,
+  "end": 147.29,
+  "text": "Chile, one in almost eight hundred.",
+  "exp": 2.63
+ },
+ {
+  "i": 32,
+  "start": 147.68,
+  "end": 150.2,
+  "text": "The Netherlands, one in seven hundred and fifty.",
+  "exp": 3.34
+ },
+ {
+  "i": 33,
+  "start": 150.55,
+  "end": 157.14,
+  "text": "South Korea. In nineteen seventy, almost one million babies a year. Today? About a quarter of a million.",
+  "exp": 7.61
+ },
+ {
+  "i": 34,
+  "start": 157.5,
+  "end": 159.08,
+  "text": "One in five hundred and thirty.",
+  "exp": 2.14
+ },
+ {
+  "i": 35,
+  "start": 159.48,
+  "end": 162.07,
+  "text": "Australia, one in four hundred and forty.",
+  "exp": 2.96
+ },
+ {
+  "i": 36,
+  "start": 162.34,
+  "end": 164.35,
+  "text": "Spain, one in four hundred.",
+  "exp": 2.19
+ },
+ {
+  "i": 37,
+  "start": 164.75,
+  "end": 167.07,
+  "text": "Canada, one in three hundred and seventy.",
+  "exp": 2.96
+ },
+ {
+  "i": 38,
+  "start": 167.51,
+  "end": 176.79,
+  "text": "Italy, one in three hundred and fifty. In nineteen fifty, Italy had more than nine hundred thousand births a year. Now, less than four hundred thousand.",
+  "exp": 10.46
+ },
+ {
+  "i": 39,
+  "start": 177.38,
+  "end": 179.53,
+  "text": "France, one in two hundred and ten.",
+  "exp": 2.63
+ },
+ {
+  "i": 40,
+  "start": 179.87,
+  "end": 182.97,
+  "text": "The United Kingdom, one in one hundred and ninety-five.",
+  "exp": 3.72
+ },
+ {
+  "i": 41,
+  "start": 183.32,
+  "end": 184.69,
+  "text": "Germany, almost the same.",
+  "exp": 2.08
+ },
+ {
+  "i": 42,
+  "start": 185.12,
+  "end": 189.87,
+  "text": "And Japan... around two thousand babies a day. One in one hundred and eighty.",
+  "exp": 4.98
+ },
+ {
+  "i": 43,
+  "start": 190.5,
+  "end": 197.72,
+  "text": "Here's the shock: put all of Europe together, Russia included... and fewer than one in every twenty babies is born there.",
+  "exp": 7.23
+ },
+ {
+  "i": 44,
+  "start": 198.27,
+  "end": 202.57,
+  "text": "Enjoying this? Subscribe to GeoLoco. It's free, and it really helps us.",
+  "exp": 5.37
+ },
+ {
+  "i": 45,
+  "start": 203.09,
+  "end": 205.01,
+  "text": "Round four: the middle of the table.",
+  "exp": 2.41
+ },
+ {
+  "i": 46,
+  "start": 205.45,
+  "end": 207.54,
+  "text": "Venezuela, one in three hundred.",
+  "exp": 2.46
+ },
+ {
+  "i": 47,
+  "start": 207.92,
+  "end": 210.38,
+  "text": "Argentina, one in two hundred and sixty.",
+  "exp": 2.9
+ },
+ {
+  "i": 48,
+  "start": 210.79,
+  "end": 212.99,
+  "text": "Peru, one in two hundred and fifty.",
+  "exp": 2.63
+ },
+ {
+  "i": 49,
+  "start": 213.41,
+  "end": 215.91,
+  "text": "Morocco, one in two hundred and sixteen.",
+  "exp": 2.9
+ },
+ {
+  "i": 50,
+  "start": 216.36,
+  "end": 218.99,
+  "text": "Colombia, one in one hundred and ninety-three.",
+  "exp": 3.23
+ },
+ {
+  "i": 51,
+  "start": 219.47,
+  "end": 221.84,
+  "text": "Turkey, one in one hundred and twenty-seven.",
+  "exp": 3.12
+ },
+ {
+  "i": 52,
+  "start": 222.3,
+  "end": 224.6,
+  "text": "Iran, one in one hundred and twenty.",
+  "exp": 2.68
+ },
+ {
+  "i": 53,
+  "start": 225.06,
+  "end": 229.43,
+  "text": "Russia, the largest country on Earth... only one in one hundred and nine.",
+  "exp": 4.6
+ },
+ {
+  "i": 54,
+  "start": 229.92,
+  "end": 232.5,
+  "text": "Vietnam, almost exactly one in a hundred.",
+  "exp": 2.96
+ },
+ {
+  "i": 55,
+  "start": 232.9,
+  "end": 237.15,
+  "text": "Mexico, one in sixty-seven. Five thousand babies a day.",
+  "exp": 4.16
+ },
+ {
+  "i": 56,
+  "start": 237.59,
+  "end": 241.6,
+  "text": "And Brazil, the giant of South America. One in fifty-three.",
+  "exp": 4.38
+ },
+ {
+  "i": 57,
+  "start": 242.03,
+  "end": 246.12,
+  "text": "All of Latin America together? About seven percent of the world's babies.",
+  "exp": 4.76
+ },
+ {
+  "i": 58,
+  "start": 246.6,
+  "end": 248.26,
+  "text": "Round five: Africa.",
+  "exp": 1.48
+ },
+ {
+  "i": 59,
+  "start": 248.63,
+  "end": 249.79,
+  "text": "Now watch what happens.",
+  "exp": 1.7
+ },
+ {
+  "i": 60,
+  "start": 250.17,
+  "end": 255.67,
+  "text": "Niger. Around one point two million babies a year. One in one hundred and fifteen.",
+  "exp": 5.8
+ },
+ {
+  "i": 61,
+  "start": 255.95,
+  "end": 260.03,
+  "text": "That's more babies than Japan... with less than a quarter of Japan's population.",
+  "exp": 4.71
+ },
+ {
+  "i": 62,
+  "start": 260.57,
+  "end": 263.17,
+  "text": "Chad, one in one hundred and forty-six.",
+  "exp": 2.85
+ },
+ {
+  "i": 63,
+  "start": 263.5,
+  "end": 265.5,
+  "text": "Angola, one in ninety-one.",
+  "exp": 2.14
+ },
+ {
+  "i": 64,
+  "start": 265.96,
+  "end": 267.92,
+  "text": "Kenya, one in eighty-five.",
+  "exp": 2.14
+ },
+ {
+  "i": 65,
+  "start": 268.2,
+  "end": 270.42,
+  "text": "Uganda, one in seventy-six.",
+  "exp": 2.19
+ },
+ {
+  "i": 66,
+  "start": 270.72,
+  "end": 274.67,
+  "text": "Egypt and Tanzania, almost tied. One in fifty-four each.",
+  "exp": 4.22
+ },
+ {
+  "i": 67,
+  "start": 275.05,
+  "end": 279.96,
+  "text": "Ethiopia, one in thirty-one. More babies than the entire United States.",
+  "exp": 5.04
+ },
+ {
+  "i": 68,
+  "start": 280.23,
+  "end": 287.19,
+  "text": "The Democratic Republic of the Congo, one in twenty-nine. Also more than the United States... with about a third of its population.",
+  "exp": 8.21
+ },
+ {
+  "i": 69,
+  "start": 287.62,
+  "end": 291.45,
+  "text": "And Nigeria. Twenty-one thousand babies every single day.",
+  "exp": 4.0
+ },
+ {
+  "i": 70,
+  "start": 291.74,
+  "end": 295.44,
+  "text": "One in seventeen. That's more babies than the whole of Europe.",
+  "exp": 4.27
+ },
+ {
+  "i": 71,
+  "start": 295.86,
+  "end": 300.06,
+  "text": "Today, about one in every three babies on Earth is born in Africa.",
+  "exp": 4.33
+ },
+ {
+  "i": 72,
+  "start": 300.49,
+  "end": 302.35,
+  "text": "Final round: the giants.",
+  "exp": 1.75
+ },
+ {
+  "i": 73,
+  "start": 302.75,
+  "end": 306.88,
+  "text": "Brazil is behind us. Next, Bangladesh... one in thirty-nine.",
+  "exp": 4.33
+ },
+ {
+  "i": 74,
+  "start": 307.25,
+  "end": 311.87,
+  "text": "The United States, one in thirty-six. Around seven babies every minute.",
+  "exp": 5.04
+ },
+ {
+  "i": 75,
+  "start": 312.31,
+  "end": 314.04,
+  "text": "Indonesia, one in thirty.",
+  "exp": 2.08
+ },
+ {
+  "i": 76,
+  "start": 314.47,
+  "end": 324.31,
+  "text": "Pakistan, one in nineteen. Pakistan alone has more babies than the United States, Japan, Germany, the United Kingdom and France... combined.",
+  "exp": 9.53
+ },
+ {
+  "i": 77,
+  "start": 324.75,
+  "end": 330.07,
+  "text": "China. The most populated country for centuries... and today, only one in fifteen.",
+  "exp": 5.53
+ },
+ {
+  "i": 78,
+  "start": 330.6,
+  "end": 331.43,
+  "text": "And number one...",
+  "exp": 0.82
+ },
+ {
+  "i": 79,
+  "start": 331.8,
+  "end": 334.95,
+  "text": "India. Around forty-four babies every minute.",
+  "exp": 3.34
+ },
+ {
+  "i": 80,
+  "start": 335.12,
+  "end": 338.57,
+  "text": "One in every six babies on Earth is born in India.",
+  "exp": 3.18
+ },
+ {
+  "i": 81,
+  "start": 338.86,
+  "end": 343.12,
+  "text": "That's more than all of Europe, North America and Latin America combined.",
+  "exp": 4.71
+ },
+ {
+  "i": 82,
+  "start": 343.42,
+  "end": 347.04,
+  "text": "Asia, as a whole, welcomes about half of the world's babies.",
+  "exp": 4.27
+ },
+ {
+  "i": 83,
+  "start": 347.4,
+  "end": 349.8,
+  "text": "But why are the differences so huge?",
+  "exp": 2.3
+ },
+ {
+  "i": 84,
+  "start": 350.34,
+  "end": 360.5,
+  "text": "Reason one: how many children each family has. In South Korea, it's less than one child per woman, the lowest in the world. In Niger, it's around six.",
+  "exp": 10.35
+ },
+ {
+  "i": 85,
+  "start": 360.98,
+  "end": 369.92,
+  "text": "Reason two: age. Young countries have millions of people in their twenties and thirties. More parents means more babies, even when families get smaller.",
+  "exp": 9.91
+ },
+ {
+  "i": 86,
+  "start": 370.33,
+  "end": 378.98,
+  "text": "Reason three: development. Where more girls stay in school, cities grow and raising a child gets expensive, families tend to have fewer kids.",
+  "exp": 9.14
+ },
+ {
+  "i": 87,
+  "start": 379.26,
+  "end": 384.58,
+  "text": "That's why Japan and Nigeria look so different. Not just population... but the future.",
+  "exp": 5.48
+ },
+ {
+  "i": 88,
+  "start": 385.06,
+  "end": 387.16,
+  "text": "Now let's turn on the time machine.",
+  "exp": 2.35
+ },
+ {
+  "i": 89,
+  "start": 387.56,
+  "end": 391.86,
+  "text": "Nineteen fifty. The world had about ninety-two million births a year.",
+  "exp": 4.65
+ },
+ {
+  "i": 90,
+  "start": 392.15,
+  "end": 397.84,
+  "text": "Back then, Europe had more babies than all of Africa. About one in eight babies was European.",
+  "exp": 6.24
+ },
+ {
+  "i": 91,
+  "start": 398.28,
+  "end": 402.04,
+  "text": "And China? Almost one in four babies on Earth was Chinese.",
+  "exp": 3.94
+ },
+ {
+  "i": 92,
+  "start": 402.39,
+  "end": 407.74,
+  "text": "Nineteen ninety. India and China were neck and neck. Twenty-eight million births each.",
+  "exp": 6.02
+ },
+ {
+  "i": 93,
+  "start": 408.19,
+  "end": 413.74,
+  "text": "Then China's births collapsed. From twenty-eight million... to under nine million today.",
+  "exp": 5.59
+ },
+ {
+  "i": 94,
+  "start": 414.17,
+  "end": 418.9,
+  "text": "World births peaked around twenty twelve, at about one hundred and forty-six million a year.",
+  "exp": 5.75
+ },
+ {
+  "i": 95,
+  "start": 419.22,
+  "end": 427.08,
+  "text": "Since nineteen fifty, Japan's births fell by around seventy percent. And South Korea's dropped by about three quarters since nineteen seventy.",
+  "exp": 8.93
+ },
+ {
+  "i": 96,
+  "start": 427.48,
+  "end": 435.16,
+  "text": "Meanwhile, Niger went from about one hundred and fifty thousand births... to over one million. More than seven times more.",
+  "exp": 7.72
+ },
+ {
+  "i": 97,
+  "start": 435.5,
+  "end": 441.13,
+  "text": "And now, the future. These are UN projections, not facts... but they are surprising.",
+  "exp": 5.91
+ },
+ {
+  "i": 98,
+  "start": 441.52,
+  "end": 445.87,
+  "text": "By twenty fifty, Nigeria is projected to have more babies than China.",
+  "exp": 4.49
+ },
+ {
+  "i": 99,
+  "start": 446.2,
+  "end": 447.29,
+  "text": "And by twenty one hundred?",
+  "exp": 1.75
+ },
+ {
+  "i": 100,
+  "start": 447.54,
+  "end": 454.48,
+  "text": "The Democratic Republic of the Congo... Nigeria... and even the United States... could all have more births than China.",
+  "exp": 6.63
+ },
+ {
+  "i": 101,
+  "start": 454.8,
+  "end": 464.02,
+  "text": "So, what were your odds? If you were born in India, about one in six. In the United States, one in thirty-six. In Spain, one in four hundred.",
+  "exp": 10.46
+ },
+ {
+  "i": 102,
+  "start": 464.31,
+  "end": 467.87,
+  "text": "And if you were born in Niue... you are one in five million.",
+  "exp": 3.61
+ },
+ {
+  "i": 103,
+  "start": 468.4,
+  "end": 473.23,
+  "text": "Which country should we check next? Tell us in the comments, and see you in the next GeoLoco video!",
+  "exp": 6.35
+ }
+]
