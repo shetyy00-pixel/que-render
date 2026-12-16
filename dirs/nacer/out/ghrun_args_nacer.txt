@@ -1,0 +1,1 @@
+49784920660 32226 out/audio_final.wav out/GeoLoco_Odds_of_being_born.mp4 20 nacer-1216-1122 /home/claude/nacer 60 nacer tools/render.py 2

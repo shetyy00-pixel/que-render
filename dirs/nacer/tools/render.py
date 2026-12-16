@@ -128,11 +128,38 @@ GLOBE = np.asarray(Image.open(f'{DATA}/globe.png').convert('RGBA'))
 # ------------------------------------------------------------------ colours / style (shared GeoLoco UI spec)
 INK = (17, 22, 34); WHITE = (255, 255, 255); BLUE = (38, 120, 226); YEL = (255, 203, 46); RED = (232, 57, 70)
 GREEN = (46, 184, 92); ORANGE = (246, 146, 35); PURPLE = (140, 90, 220); SKY = (79, 163, 224)
-LAND = (243, 233, 210); EDGE = (58, 70, 88)
+LAND = (243, 233, 210); EDGE = (40, 48, 44)
 _bg = np.zeros((H, W, 3), np.float32)
 _g = np.linspace(0, 1, H)[:, None]
 _bg[:] = (np.array([79, 163, 224]) * (1 - _g) + np.array([107, 184, 236]) * _g)[:, None, :].reshape(H, 1, 3)
 BG = _bg.astype(np.uint8)
+# world relief texture (channel identity, as in the Antarctica video)
+_XM = math.pi / (M_ * A1); _YM = 1.3173627
+_rel = cv2.imread(f'{DATA}/relief.jpg', cv2.IMREAD_COLOR)[:, :, ::-1].copy()
+_TS = _rel.shape[1] / (2 * _XM)
+RELIEF = [(1, _rel)]
+for k in (2, 4, 8):
+    prev = RELIEF[-1][1]
+    RELIEF.append((k, cv2.resize(prev, (prev.shape[1] // 2, prev.shape[0] // 2), interpolation=cv2.INTER_AREA)))
+OCEAN_EDGE = (12, 38, 68)
+_yy, _xx = np.mgrid[0:H, 0:W].astype(np.float32)
+_r = np.sqrt(((_xx - W / 2) / (W / 2)) ** 2 + ((_yy - H / 2) / (H / 2)) ** 2)
+VIG = np.clip(1.08 - 0.28 * _r ** 2, 0.62, 1.0)[..., None].astype(np.float32)
+del _yy, _xx, _r
+
+def relief_bg(cam):
+    cx, cy, s = cam
+    ratio = _TS / s
+    lvl = 0
+    for j, (k, _) in enumerate(RELIEF):
+        if ratio / k >= 0.9: lvl = j
+    k, tex = RELIEF[lvl]
+    S = _TS / k
+    a = S / s
+    bx = (cx + _XM - W / (2 * s)) * S; by = (_YM - cy - H / (2 * s)) * S
+    Mx = np.array([[a, 0, bx], [0, a, by]], np.float32)
+    return cv2.warpAffine(tex, Mx, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP,
+                          borderMode=cv2.BORDER_CONSTANT, borderValue=OCEAN_EDGE)
 
 # ------------------------------------------------------------------ timeline lookups
 FOCUS = TL['focus']; BEATS = TL['beats']; ROUNDS = TL['rounds']; CLIPS = TL['clips']; LINES = TL['lines']
@@ -209,6 +236,9 @@ def camera(t):
             vw *= (1 - 0.06 * (1 - math.exp(-prev_since / 5))) * (1 - e) + e
     vw *= 1 - 0.06 * (1 - math.exp(-since / 5))
     cx += 0.004 * vw * math.sin(t * 0.37); cy += 0.003 * vw * math.cos(t * 0.29)
+    vh = vw * H / W
+    if vw < 2 * _XM: cx = min(max(cx, -_XM + vw / 2), _XM - vw / 2)
+    if vh < 2 * _YM: cy = min(max(cy, -_YM + vh / 2), _YM - vh / 2)
     # shake on round cards / impacts
     return cx, cy, W / vw
 
@@ -410,7 +440,7 @@ def confetti(frame, t, lt, sx, sy, iso2, n=40, power=1.0):
         if a > 0.5: cv2.fillPoly(frame, [np.round(pts * 8).astype(np.int32)], col, cv2.LINE_AA, shift=3)
 
 def draw_map(t, cam):
-    frame = BG.copy()
+    frame = relief_bg(cam)
     cx, cy, s = cam
     lw = 1 if s < 900 else 2
     unl, outl = [], []
@@ -429,12 +459,12 @@ def draw_map(t, cam):
         for p in c.parts:
             pts = poly_pts(p, cam); outl.extend(pts)
     # land
-    if unl: cv2.fillPoly(frame, unl, LAND, cv2.LINE_AA, shift=3)
     # countries are drawn with their holes on top of land: re-draw holes is unnecessary (neighbours fill them)
     lit_list.sort()
     for lt, iso, al, sc in lit_list:
         draw_flag_country(frame, COUNTRIES[iso], cam, al, sc, FLAG2.get(iso))
     if outl: cv2.polylines(frame, outl, True, EDGE, lw, cv2.LINE_AA, shift=3)
+    frame = (frame * VIG).astype(np.uint8)
     return frame
 
 # ------------------------------------------------------------------ UI primitives (shared spec: white card, black 2px outline, hard shadow)
@@ -929,7 +959,7 @@ def panel_subscribe(p):
     im.alpha_composite(g, (int(o + w / 2 - 190), o + 22))
     f = fnt('T', 64)
     d.text((o + w / 2 - 88, o + 68), 'Geo', font=f, fill=WHITE, anchor='lm', stroke_width=6, stroke_fill=INK)
-    d.text((o + w / 2 - 88 + tw('Geo', f) + 2, o + 68), 'Loco', font=f, fill=YEL, anchor='lm', stroke_width=6, stroke_fill=INK)
+    d.text((o + w / 2 - 88 + tw('Geo', f) + 2, o + 68), 'Crazy', font=f, fill=YEL, anchor='lm', stroke_width=6, stroke_fill=INK)
     text(d, (o + w / 2, o + 160), 'ENJOYING THIS?', fnt('T', 44), INK, 'mm')
     text(d, (o + w / 2, o + 205), "Subscribe: it's free and it really helps us", fnt('B', 26), (70, 80, 100), 'mm')
     bw, bh = 320, 74; bx, by = o + w / 2 - bw / 2, o + 250
@@ -986,11 +1016,11 @@ def panel_outro(p):
     d.rounded_rectangle((cx_ - pw / 2, im.height - 6, cx_ + pw / 2, im.height + 54), 20, fill=RED, outline=INK, width=3)
     d.text((cx_, im.height + 24), 'COMMENT!', font=f2, fill=WHITE, anchor='mm')
     g = Image.fromarray(GLOBE).resize((110, 110), Image.LANCZOS)
-    f = fnt('T', 80); lw = 120 + tw('GeoLoco', f)
+    f = fnt('T', 80); lw = 120 + tw('GeoCrazy', f)
     x = cx_ - lw / 2
     out.alpha_composite(g, (int(x), im.height + 90))
     d.text((x + 122, im.height + 145), 'Geo', font=f, fill=WHITE, anchor='lm', stroke_width=7, stroke_fill=INK)
-    d.text((x + 124 + tw('Geo', f), im.height + 145), 'Loco', font=f, fill=YEL, anchor='lm', stroke_width=7, stroke_fill=INK)
+    d.text((x + 124 + tw('Geo', f), im.height + 145), 'Crazy', font=f, fill=YEL, anchor='lm', stroke_width=7, stroke_fill=INK)
     return out
 
 def panel_drumroll(p):
@@ -1162,7 +1192,7 @@ def panel_for(t):
         elif ty == 'stack': img = panel_stack(p, b); pos = (W / 2, H / 2 + 40)
         elif ty == 'drumroll': img = panel_drumroll(p); dim = 0.3
         elif ty == 'bigodds': img = panel_bigodds(p, b); pos = (W / 2, H / 2 + 120); dim = 0.1
-        elif ty == 'question': img = panel_question(p); dim = 0.3
+        elif ty == 'question': img = panel_question(p, b); dim = 0.3
         elif ty == 'reason': img = panel_reason(p, b)
         elif ty == 'jpng': img = panel_jpng(p)
         elif ty == 'recap': img = panel_recap(p); dim = 0.3

@@ -14,6 +14,21 @@ def load_mp3(fn):
     return np.frombuffer(raw, np.float32).copy()
 
 NARR = load_mp3(f'{ROOT}/out/narrador_EN.mp3')
+# cut the parts that name the old channel ("Subscribe to GeoLoco. It's free...", "...see you in the next GeoLoco video")
+CUTS = [(198.95, 202.62), (471.05, 473.25)]
+def remap(t):
+    d = 0.0
+    for a, b in CUTS:
+        if t >= b: d += b - a
+        elif t > a: d += t - a
+    return t - d
+keep = np.ones(len(NARR), bool)
+for a, b in CUTS: keep[int(a * SR):int(b * SR)] = False
+NARR = NARR[keep]
+for ln in T:
+    ln['start'] = remap(ln['start']); ln['end'] = remap(ln['end'])
+T[44]['text'] = 'Enjoying this?'
+T[103]['text'] = 'Which country should we check next? Tell us in the comments.'
 # country voice clips: (after narrator line index, iso3, file, text)
 CLIPS = [
     (8, 'NIU', '01_Niue', 'Hello? Is anybody else out there?'),
