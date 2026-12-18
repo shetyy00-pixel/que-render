@@ -1,0 +1,3256 @@
+[
+{
+"en": "Russia",
+"iso": "RUS",
+"iso2": "RU",
+"es": "Rusia",
+"area": 17098246.0,
+"region": "Europe",
+"sub": "Eastern Europe",
+"lang": [
+"rus"
+],
+"latlng": [
+60,
+100
+]
+},
+{
+"en": "Canada",
+"iso": "CAN",
+"iso2": "CA",
+"es": "Canadá",
+"area": 9984670.0,
+"region": "Americas",
+"sub": "North America",
+"lang": [
+"eng",
+"fra"
+],
+"latlng": [
+60,
+-95
+]
+},
+{
+"en": "China",
+"iso": "CHN",
+"iso2": "CN",
+"es": "China",
+"area": 9596960.0,
+"region": "Asia",
+"sub": "Eastern Asia",
+"lang": [
+"zho"
+],
+"latlng": [
+35,
+105
+]
+},
+{
+"en": "United States",
+"iso": "USA",
+"iso2": "US",
+"es": "Estados Unidos",
+"area": 9525067.0,
+"region": "Americas",
+"sub": "North America",
+"lang": [
+"eng"
+],
+"latlng": [
+38,
+-97
+]
+},
+{
+"en": "Brazil",
+"iso": "BRA",
+"iso2": "BR",
+"es": "Brasil",
+"area": 8510346.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"por"
+],
+"latlng": [
+-10,
+-55
+]
+},
+{
+"en": "Australia",
+"iso": "AUS",
+"iso2": "AU",
+"es": "Australia",
+"area": 7741220.0,
+"region": "Oceania",
+"sub": "Australia and New Zealand",
+"lang": [
+"eng"
+],
+"latlng": [
+-27,
+133
+]
+},
+{
+"en": "India",
+"iso": "IND",
+"iso2": "IN",
+"es": "India",
+"area": 3287263.0,
+"region": "Asia",
+"sub": "Southern Asia",
+"lang": [
+"eng",
+"hin",
+"tam"
+],
+"latlng": [
+20,
+77
+]
+},
+{
+"en": "Argentina",
+"iso": "ARG",
+"iso2": "AR",
+"es": "Argentina",
+"area": 2780400.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"grn",
+"spa"
+],
+"latlng": [
+-34,
+-64
+]
+},
+{
+"en": "Kazakhstan",
+"iso": "KAZ",
+"iso2": "KZ",
+"es": "Kazajistán",
+"area": 2724910.0,
+"region": "Asia",
+"sub": "Central Asia",
+"lang": [
+"kaz",
+"rus"
+],
+"latlng": [
+48,
+68
+]
+},
+{
+"en": "Algeria",
+"iso": "DZA",
+"iso2": "DZ",
+"es": "Argelia",
+"area": 2381741.0,
+"region": "Africa",
+"sub": "Northern Africa",
+"lang": [
+"ara"
+],
+"latlng": [
+28,
+3
+]
+},
+{
+"en": "Democratic Republic of the Congo",
+"iso": "COD",
+"iso2": "CD",
+"es": "Congo (Rep. Dem.)",
+"area": 2344858.0,
+"region": "Africa",
+"sub": "Middle Africa",
+"lang": [
+"fra",
+"kon",
+"lin",
+"lua",
+"swa"
+],
+"latlng": [
+0,
+25
+]
+},
+{
+"en": "Saudi Arabia",
+"iso": "SAU",
+"iso2": "SA",
+"es": "Arabia Saudí",
+"area": 2149690.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara"
+],
+"latlng": [
+25,
+45
+]
+},
+{
+"en": "Mexico",
+"iso": "MEX",
+"iso2": "MX",
+"es": "México",
+"area": 1964375.0,
+"region": "Americas",
+"sub": "North America",
+"lang": [
+"spa"
+],
+"latlng": [
+23,
+-102
+]
+},
+{
+"en": "Indonesia",
+"iso": "IDN",
+"iso2": "ID",
+"es": "Indonesia",
+"area": 1904569.0,
+"region": "Asia",
+"sub": "South-Eastern Asia",
+"lang": [
+"ind"
+],
+"latlng": [
+-5,
+120
+]
+},
+{
+"en": "Sudan",
+"iso": "SDN",
+"iso2": "SD",
+"es": "Sudán",
+"area": 1878000.0,
+"region": "Africa",
+"sub": "Northern Africa",
+"lang": [
+"ara",
+"eng"
+],
+"latlng": [
+15,
+30
+]
+},
+{
+"en": "Libya",
+"iso": "LBY",
+"iso2": "LY",
+"es": "Libia",
+"area": 1759540.0,
+"region": "Africa",
+"sub": "Northern Africa",
+"lang": [
+"ara"
+],
+"latlng": [
+25,
+17
+]
+},
+{
+"en": "Iran",
+"iso": "IRN",
+"iso2": "IR",
+"es": "Iran",
+"area": 1648195.0,
+"region": "Asia",
+"sub": "Southern Asia",
+"lang": [
+"fas"
+],
+"latlng": [
+32,
+53
+]
+},
+{
+"en": "Mongolia",
+"iso": "MNG",
+"iso2": "MN",
+"es": "Mongolia",
+"area": 1564116.0,
+"region": "Asia",
+"sub": "Eastern Asia",
+"lang": [
+"mon"
+],
+"latlng": [
+46,
+105
+]
+},
+{
+"en": "Peru",
+"iso": "PER",
+"iso2": "PE",
+"es": "Perú",
+"area": 1285216.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"aym",
+"que",
+"spa"
+],
+"latlng": [
+-10,
+-76
+]
+},
+{
+"en": "Chad",
+"iso": "TCD",
+"iso2": "TD",
+"es": "Chad",
+"area": 1284000.0,
+"region": "Africa",
+"sub": "Middle Africa",
+"lang": [
+"ara",
+"fra"
+],
+"latlng": [
+15,
+19
+]
+},
+{
+"en": "Niger",
+"iso": "NER",
+"iso2": "NE",
+"es": "Níger",
+"area": 1267000.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"fra"
+],
+"latlng": [
+16,
+8
+]
+},
+{
+"en": "Angola",
+"iso": "AGO",
+"iso2": "AO",
+"es": "Angola",
+"area": 1246700.0,
+"region": "Africa",
+"sub": "Middle Africa",
+"lang": [
+"por"
+],
+"latlng": [
+-12.5,
+18.5
+]
+},
+{
+"en": "Mali",
+"iso": "MLI",
+"iso2": "ML",
+"es": "Mali",
+"area": 1240192.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"fra"
+],
+"latlng": [
+17,
+-4
+]
+},
+{
+"en": "South Africa",
+"iso": "ZAF",
+"iso2": "ZA",
+"es": "Sudáfrica",
+"area": 1219090.0,
+"region": "Africa",
+"sub": "Southern Africa",
+"lang": [
+"afr",
+"eng",
+"nbl",
+"nso",
+"sot",
+"ssw",
+"tsn",
+"tso",
+"ven",
+"xho",
+"zul"
+],
+"latlng": [
+-29,
+24
+]
+},
+{
+"en": "Colombia",
+"iso": "COL",
+"iso2": "CO",
+"es": "Colombia",
+"area": 1138910.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"spa"
+],
+"latlng": [
+4,
+-72
+]
+},
+{
+"en": "Ethiopia",
+"iso": "ETH",
+"iso2": "ET",
+"es": "Etiopía",
+"area": 1104300.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"amh"
+],
+"latlng": [
+8,
+38
+]
+},
+{
+"en": "Bolivia",
+"iso": "BOL",
+"iso2": "BO",
+"es": "Bolivia",
+"area": 1098581.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"aym",
+"grn",
+"que",
+"spa"
+],
+"latlng": [
+-17,
+-65
+]
+},
+{
+"en": "Mauritania",
+"iso": "MRT",
+"iso2": "MR",
+"es": "Mauritania",
+"area": 1030700.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"ara"
+],
+"latlng": [
+20,
+-12
+]
+},
+{
+"en": "Egypt",
+"iso": "EGY",
+"iso2": "EG",
+"es": "Egipto",
+"area": 1001450.0,
+"region": "Africa",
+"sub": "Northern Africa",
+"lang": [
+"ara"
+],
+"latlng": [
+27,
+30
+]
+},
+{
+"en": "Tanzania",
+"iso": "TZA",
+"iso2": "TZ",
+"es": "Tanzania",
+"area": 947303.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"eng",
+"swa"
+],
+"latlng": [
+-6,
+35
+]
+},
+{
+"en": "Nigeria",
+"iso": "NGA",
+"iso2": "NG",
+"es": "Nigeria",
+"area": 923768.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"eng"
+],
+"latlng": [
+10,
+8
+]
+},
+{
+"en": "Venezuela",
+"iso": "VEN",
+"iso2": "VE",
+"es": "Venezuela",
+"area": 912050.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"spa"
+],
+"latlng": [
+8,
+-66
+]
+},
+{
+"en": "Pakistan",
+"iso": "PAK",
+"iso2": "PK",
+"es": "Pakistán",
+"area": 882363.0,
+"region": "Asia",
+"sub": "Southern Asia",
+"lang": [
+"eng",
+"urd"
+],
+"latlng": [
+30,
+70
+]
+},
+{
+"en": "Namibia",
+"iso": "NAM",
+"iso2": "NA",
+"es": "Namibia",
+"area": 824292.0,
+"region": "Africa",
+"sub": "Southern Africa",
+"lang": [
+"afr",
+"deu",
+"eng",
+"her",
+"hgm",
+"kwn",
+"loz",
+"ndo",
+"tsn"
+],
+"latlng": [
+-22,
+17
+]
+},
+{
+"en": "Mozambique",
+"iso": "MOZ",
+"iso2": "MZ",
+"es": "Mozambique",
+"area": 799380.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"por"
+],
+"latlng": [
+-18.25,
+35
+]
+},
+{
+"en": "Turkey",
+"iso": "TUR",
+"iso2": "TR",
+"es": "Turquía",
+"area": 783562.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"tur"
+],
+"latlng": [
+39,
+35
+]
+},
+{
+"en": "Chile",
+"iso": "CHL",
+"iso2": "CL",
+"es": "Chile",
+"area": 756102.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"spa"
+],
+"latlng": [
+-30,
+-71
+]
+},
+{
+"en": "Zambia",
+"iso": "ZMB",
+"iso2": "ZM",
+"es": "Zambia",
+"area": 752612.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"eng"
+],
+"latlng": [
+-15,
+30
+]
+},
+{
+"en": "Myanmar",
+"iso": "MMR",
+"iso2": "MM",
+"es": "Myanmar",
+"area": 676578.0,
+"region": "Asia",
+"sub": "South-Eastern Asia",
+"lang": [
+"mya"
+],
+"latlng": [
+22,
+98
+]
+},
+{
+"en": "Afghanistan",
+"iso": "AFG",
+"iso2": "AF",
+"es": "Afganistán",
+"area": 652864.0,
+"region": "Asia",
+"sub": "Southern Asia",
+"lang": [
+"prs",
+"pus",
+"tuk"
+],
+"latlng": [
+33,
+65
+]
+},
+{
+"en": "South Sudan",
+"iso": "SSD",
+"iso2": "SS",
+"es": "Sudán del Sur",
+"area": 644329.0,
+"region": "Africa",
+"sub": "Middle Africa",
+"lang": [
+"eng"
+],
+"latlng": [
+7,
+30
+]
+},
+{
+"en": "France",
+"iso": "FRA",
+"iso2": "FR",
+"es": "Francia",
+"area": 551695,
+"region": "Europe",
+"sub": "Western Europe",
+"lang": [
+"fra"
+],
+"latlng": [
+46,
+2
+]
+},
+{
+"en": "Somalia",
+"iso": "SOM",
+"iso2": "SO",
+"es": "Somalia",
+"area": 637657.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"ara",
+"som"
+],
+"latlng": [
+10,
+49
+]
+},
+{
+"en": "Central African Republic",
+"iso": "CAF",
+"iso2": "CF",
+"es": "República Centroafricana",
+"area": 622984.0,
+"region": "Africa",
+"sub": "Middle Africa",
+"lang": [
+"fra",
+"sag"
+],
+"latlng": [
+7,
+21
+]
+},
+{
+"en": "Ukraine",
+"iso": "UKR",
+"iso2": "UA",
+"es": "Ucrania",
+"area": 603550.0,
+"region": "Europe",
+"sub": "Eastern Europe",
+"lang": [
+"ukr"
+],
+"latlng": [
+49,
+32
+]
+},
+{
+"en": "Madagascar",
+"iso": "MDG",
+"iso2": "MG",
+"es": "Madagascar",
+"area": 587041.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"fra",
+"mlg"
+],
+"latlng": [
+-20,
+47
+]
+},
+{
+"en": "Botswana",
+"iso": "BWA",
+"iso2": "BW",
+"es": "Botswana",
+"area": 582000.0,
+"region": "Africa",
+"sub": "Southern Africa",
+"lang": [
+"eng",
+"tsn"
+],
+"latlng": [
+-22,
+24
+]
+},
+{
+"en": "Kenya",
+"iso": "KEN",
+"iso2": "KE",
+"es": "Kenia",
+"area": 580367.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"eng",
+"swa"
+],
+"latlng": [
+1,
+38
+]
+},
+{
+"en": "Thailand",
+"iso": "THA",
+"iso2": "TH",
+"es": "Tailandia",
+"area": 513120.0,
+"region": "Asia",
+"sub": "South-Eastern Asia",
+"lang": [
+"tha"
+],
+"latlng": [
+15,
+100
+]
+},
+{
+"en": "Spain",
+"iso": "ESP",
+"iso2": "ES",
+"es": "España",
+"area": 505990,
+"region": "Europe",
+"sub": "Southern Europe",
+"lang": [
+"spa"
+],
+"latlng": [
+40,
+-4
+]
+},
+{
+"en": "Turkmenistan",
+"iso": "TKM",
+"iso2": "TM",
+"es": "Turkmenistán",
+"area": 488100.0,
+"region": "Asia",
+"sub": "Central Asia",
+"lang": [
+"rus",
+"tuk"
+],
+"latlng": [
+40,
+60
+]
+},
+{
+"en": "Cameroon",
+"iso": "CMR",
+"iso2": "CM",
+"es": "Camerún",
+"area": 475650.0,
+"region": "Africa",
+"sub": "Middle Africa",
+"lang": [
+"eng",
+"fra"
+],
+"latlng": [
+6,
+12
+]
+},
+{
+"en": "Papua New Guinea",
+"iso": "PNG",
+"iso2": "PG",
+"es": "Papúa Nueva Guinea",
+"area": 462840.0,
+"region": "Oceania",
+"sub": "Melanesia",
+"lang": [
+"eng",
+"hmo",
+"tpi"
+],
+"latlng": [
+-6,
+147
+]
+},
+{
+"en": "Yemen",
+"iso": "YEM",
+"iso2": "YE",
+"es": "Yemen",
+"area": 527968,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara"
+],
+"latlng": [
+15,
+48
+]
+},
+{
+"en": "Sweden",
+"iso": "SWE",
+"iso2": "SE",
+"es": "Suecia",
+"area": 450295.0,
+"region": "Europe",
+"sub": "Northern Europe",
+"lang": [
+"swe"
+],
+"latlng": [
+62,
+15
+]
+},
+{
+"en": "Uzbekistan",
+"iso": "UZB",
+"iso2": "UZ",
+"es": "Uzbekistán",
+"area": 447400.0,
+"region": "Asia",
+"sub": "Central Asia",
+"lang": [
+"rus",
+"uzb"
+],
+"latlng": [
+41,
+64
+]
+},
+{
+"en": "Morocco",
+"iso": "MAR",
+"iso2": "MA",
+"es": "Marruecos",
+"area": 446550.0,
+"region": "Africa",
+"sub": "Northern Africa",
+"lang": [
+"ara",
+"ber"
+],
+"latlng": [
+32,
+-5
+]
+},
+{
+"en": "Iraq",
+"iso": "IRQ",
+"iso2": "IQ",
+"es": "Irak",
+"area": 438317.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara",
+"arc",
+"ckb"
+],
+"latlng": [
+33,
+44
+]
+},
+{
+"en": "Paraguay",
+"iso": "PRY",
+"iso2": "PY",
+"es": "Paraguay",
+"area": 406752.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"grn",
+"spa"
+],
+"latlng": [
+-23,
+-58
+]
+},
+{
+"en": "Zimbabwe",
+"iso": "ZWE",
+"iso2": "ZW",
+"es": "Zimbabue",
+"area": 390757.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"bwg",
+"eng",
+"kck",
+"khi",
+"ndc",
+"nde",
+"nya",
+"sna",
+"sot",
+"toi",
+"tsn",
+"tso",
+"ven",
+"xho",
+"zib"
+],
+"latlng": [
+-20,
+30
+]
+},
+{
+"en": "Norway",
+"iso": "NOR",
+"iso2": "NO",
+"es": "Noruega",
+"area": 386224.0,
+"region": "Europe",
+"sub": "Northern Europe",
+"lang": [
+"nno",
+"nob",
+"smi"
+],
+"latlng": [
+62,
+10
+]
+},
+{
+"en": "Japan",
+"iso": "JPN",
+"iso2": "JP",
+"es": "Japón",
+"area": 377915.0,
+"region": "Asia",
+"sub": "Eastern Asia",
+"lang": [
+"jpn"
+],
+"latlng": [
+36,
+138
+]
+},
+{
+"en": "Germany",
+"iso": "DEU",
+"iso2": "DE",
+"es": "Alemania",
+"area": 357581.0,
+"region": "Europe",
+"sub": "Western Europe",
+"lang": [
+"deu"
+],
+"latlng": [
+51,
+9
+]
+},
+{
+"en": "Republic of the Congo",
+"iso": "COG",
+"iso2": "CG",
+"es": "Congo",
+"area": 342000.0,
+"region": "Africa",
+"sub": "Middle Africa",
+"lang": [
+"fra",
+"kon",
+"lin"
+],
+"latlng": [
+-1,
+15
+]
+},
+{
+"en": "Finland",
+"iso": "FIN",
+"iso2": "FI",
+"es": "Finlandia",
+"area": 338145.0,
+"region": "Europe",
+"sub": "Northern Europe",
+"lang": [
+"fin",
+"swe"
+],
+"latlng": [
+64,
+26
+]
+},
+{
+"en": "Vietnam",
+"iso": "VNM",
+"iso2": "VN",
+"es": "Vietnam",
+"area": 331340.0,
+"region": "Asia",
+"sub": "South-Eastern Asia",
+"lang": [
+"vie"
+],
+"latlng": [
+16.16666666,
+107.83333333
+]
+},
+{
+"en": "Malaysia",
+"iso": "MYS",
+"iso2": "MY",
+"es": "Malasia",
+"area": 330621.0,
+"region": "Asia",
+"sub": "South-Eastern Asia",
+"lang": [
+"eng",
+"msa"
+],
+"latlng": [
+2.5,
+112.5
+]
+},
+{
+"en": "Ivory Coast",
+"iso": "CIV",
+"iso2": "CI",
+"es": "Costa de Marfil",
+"area": 322462.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"fra"
+],
+"latlng": [
+8,
+-5
+]
+},
+{
+"en": "Poland",
+"iso": "POL",
+"iso2": "PL",
+"es": "Polonia",
+"area": 312685.0,
+"region": "Europe",
+"sub": "Central Europe",
+"lang": [
+"pol"
+],
+"latlng": [
+52,
+20
+]
+},
+{
+"en": "Oman",
+"iso": "OMN",
+"iso2": "OM",
+"es": "Omán",
+"area": 309500.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara"
+],
+"latlng": [
+21,
+57
+]
+},
+{
+"en": "Italy",
+"iso": "ITA",
+"iso2": "IT",
+"es": "Italia",
+"area": 302068.0,
+"region": "Europe",
+"sub": "Southern Europe",
+"lang": [
+"ita"
+],
+"latlng": [
+42.83333333,
+12.83333333
+]
+},
+{
+"en": "Philippines",
+"iso": "PHL",
+"iso2": "PH",
+"es": "Filipinas",
+"area": 300000.0,
+"region": "Asia",
+"sub": "South-Eastern Asia",
+"lang": [
+"eng",
+"fil"
+],
+"latlng": [
+13,
+122
+]
+},
+{
+"en": "Ecuador",
+"iso": "ECU",
+"iso2": "EC",
+"es": "Ecuador",
+"area": 283561.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"spa"
+],
+"latlng": [
+-2,
+-77.5
+]
+},
+{
+"en": "Burkina Faso",
+"iso": "BFA",
+"iso2": "BF",
+"es": "Burkina Faso",
+"area": 274200.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"fra"
+],
+"latlng": [
+13,
+-2
+]
+},
+{
+"en": "New Zealand",
+"iso": "NZL",
+"iso2": "NZ",
+"es": "Nueva Zelanda",
+"area": 268838.0,
+"region": "Oceania",
+"sub": "Australia and New Zealand",
+"lang": [
+"eng",
+"mri",
+"nzs"
+],
+"latlng": [
+-41,
+174
+]
+},
+{
+"en": "Gabon",
+"iso": "GAB",
+"iso2": "GA",
+"es": "Gabón",
+"area": 267668.0,
+"region": "Africa",
+"sub": "Middle Africa",
+"lang": [
+"fra"
+],
+"latlng": [
+-1,
+11.75
+]
+},
+{
+"en": "Guinea",
+"iso": "GIN",
+"iso2": "GN",
+"es": "Guinea",
+"area": 245857.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"fra"
+],
+"latlng": [
+11,
+-10
+]
+},
+{
+"en": "United Kingdom",
+"iso": "GBR",
+"iso2": "GB",
+"es": "Reino Unido",
+"area": 244376.0,
+"region": "Europe",
+"sub": "Northern Europe",
+"lang": [
+"eng"
+],
+"latlng": [
+54,
+-2
+]
+},
+{
+"en": "Uganda",
+"iso": "UGA",
+"iso2": "UG",
+"es": "Uganda",
+"area": 241550.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"eng",
+"swa"
+],
+"latlng": [
+1,
+32
+]
+},
+{
+"en": "Ghana",
+"iso": "GHA",
+"iso2": "GH",
+"es": "Ghana",
+"area": 238537.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"eng"
+],
+"latlng": [
+8,
+-2
+]
+},
+{
+"en": "Romania",
+"iso": "ROU",
+"iso2": "RO",
+"es": "Rumania",
+"area": 238398.0,
+"region": "Europe",
+"sub": "Southeast Europe",
+"lang": [
+"ron"
+],
+"latlng": [
+46,
+25
+]
+},
+{
+"en": "Laos",
+"iso": "LAO",
+"iso2": "LA",
+"es": "Laos",
+"area": 236800.0,
+"region": "Asia",
+"sub": "South-Eastern Asia",
+"lang": [
+"lao"
+],
+"latlng": [
+18,
+105
+]
+},
+{
+"en": "Guyana",
+"iso": "GUY",
+"iso2": "GY",
+"es": "Guyana",
+"area": 214969.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"eng"
+],
+"latlng": [
+5,
+-59
+]
+},
+{
+"en": "Belarus",
+"iso": "BLR",
+"iso2": "BY",
+"es": "Bielorrusia",
+"area": 207600.0,
+"region": "Europe",
+"sub": "Eastern Europe",
+"lang": [
+"bel",
+"rus"
+],
+"latlng": [
+53,
+28
+]
+},
+{
+"en": "Kyrgyzstan",
+"iso": "KGZ",
+"iso2": "KG",
+"es": "Kirguizistán",
+"area": 199949.0,
+"region": "Asia",
+"sub": "Central Asia",
+"lang": [
+"kir",
+"rus"
+],
+"latlng": [
+41,
+75
+]
+},
+{
+"en": "Senegal",
+"iso": "SEN",
+"iso2": "SN",
+"es": "Senegal",
+"area": 196712.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"fra"
+],
+"latlng": [
+14,
+-14
+]
+},
+{
+"en": "Syria",
+"iso": "SYR",
+"iso2": "SY",
+"es": "Siria",
+"area": 185180.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara"
+],
+"latlng": [
+35,
+38
+]
+},
+{
+"en": "Cambodia",
+"iso": "KHM",
+"iso2": "KH",
+"es": "Camboya",
+"area": 181035.0,
+"region": "Asia",
+"sub": "South-Eastern Asia",
+"lang": [
+"khm"
+],
+"latlng": [
+13,
+105
+]
+},
+{
+"en": "Uruguay",
+"iso": "URY",
+"iso2": "UY",
+"es": "Uruguay",
+"area": 176215.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"spa"
+],
+"latlng": [
+-33,
+-56
+]
+},
+{
+"en": "Suriname",
+"iso": "SUR",
+"iso2": "SR",
+"es": "Surinam",
+"area": 163820.0,
+"region": "Americas",
+"sub": "South America",
+"lang": [
+"nld"
+],
+"latlng": [
+4,
+-56
+]
+},
+{
+"en": "Tunisia",
+"iso": "TUN",
+"iso2": "TN",
+"es": "Túnez",
+"area": 163610.0,
+"region": "Africa",
+"sub": "Northern Africa",
+"lang": [
+"ara"
+],
+"latlng": [
+34,
+9
+]
+},
+{
+"en": "Bangladesh",
+"iso": "BGD",
+"iso2": "BD",
+"es": "Bangladesh",
+"area": 148460.0,
+"region": "Asia",
+"sub": "Southern Asia",
+"lang": [
+"ben"
+],
+"latlng": [
+24,
+90
+]
+},
+{
+"en": "Nepal",
+"iso": "NPL",
+"iso2": "NP",
+"es": "Nepal",
+"area": 147181.0,
+"region": "Asia",
+"sub": "Southern Asia",
+"lang": [
+"nep"
+],
+"latlng": [
+28,
+84
+]
+},
+{
+"en": "Tajikistan",
+"iso": "TJK",
+"iso2": "TJ",
+"es": "Tayikistán",
+"area": 144100.0,
+"region": "Asia",
+"sub": "Central Asia",
+"lang": [
+"rus",
+"tgk"
+],
+"latlng": [
+39,
+71
+]
+},
+{
+"en": "Greece",
+"iso": "GRC",
+"iso2": "GR",
+"es": "Grecia",
+"area": 131957.0,
+"region": "Europe",
+"sub": "Southern Europe",
+"lang": [
+"ell"
+],
+"latlng": [
+39,
+22
+]
+},
+{
+"en": "Nicaragua",
+"iso": "NIC",
+"iso2": "NI",
+"es": "Nicaragua",
+"area": 130373.0,
+"region": "Americas",
+"sub": "Central America",
+"lang": [
+"spa"
+],
+"latlng": [
+13,
+-85
+]
+},
+{
+"en": "North Korea",
+"iso": "PRK",
+"iso2": "KP",
+"es": "Corea del Norte",
+"area": 120538.0,
+"region": "Asia",
+"sub": "Eastern Asia",
+"lang": [
+"kor"
+],
+"latlng": [
+40,
+127
+]
+},
+{
+"en": "Malawi",
+"iso": "MWI",
+"iso2": "MW",
+"es": "Malawi",
+"area": 118484.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"eng",
+"nya"
+],
+"latlng": [
+-13.5,
+34
+]
+},
+{
+"en": "Eritrea",
+"iso": "ERI",
+"iso2": "ER",
+"es": "Eritrea",
+"area": 117600.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"ara",
+"eng",
+"tir"
+],
+"latlng": [
+15,
+39
+]
+},
+{
+"en": "Benin",
+"iso": "BEN",
+"iso2": "BJ",
+"es": "Benín",
+"area": 114763.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"fra"
+],
+"latlng": [
+9.5,
+2.25
+]
+},
+{
+"en": "Honduras",
+"iso": "HND",
+"iso2": "HN",
+"es": "Honduras",
+"area": 112492.0,
+"region": "Americas",
+"sub": "Central America",
+"lang": [
+"spa"
+],
+"latlng": [
+15,
+-86.5
+]
+},
+{
+"en": "Liberia",
+"iso": "LBR",
+"iso2": "LR",
+"es": "Liberia",
+"area": 111369.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"eng"
+],
+"latlng": [
+6.5,
+-9.5
+]
+},
+{
+"en": "Bulgaria",
+"iso": "BGR",
+"iso2": "BG",
+"es": "Bulgaria",
+"area": 110879.0,
+"region": "Europe",
+"sub": "Southeast Europe",
+"lang": [
+"bul"
+],
+"latlng": [
+43,
+25
+]
+},
+{
+"en": "Cuba",
+"iso": "CUB",
+"iso2": "CU",
+"es": "Cuba",
+"area": 109884.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"spa"
+],
+"latlng": [
+21.5,
+-80
+]
+},
+{
+"en": "Guatemala",
+"iso": "GTM",
+"iso2": "GT",
+"es": "Guatemala",
+"area": 108889.0,
+"region": "Americas",
+"sub": "Central America",
+"lang": [
+"spa"
+],
+"latlng": [
+15.5,
+-90.25
+]
+},
+{
+"en": "Iceland",
+"iso": "ISL",
+"iso2": "IS",
+"es": "Islandia",
+"area": 103000.0,
+"region": "Europe",
+"sub": "Northern Europe",
+"lang": [
+"isl"
+],
+"latlng": [
+65,
+-18
+]
+},
+{
+"en": "South Korea",
+"iso": "KOR",
+"iso2": "KR",
+"es": "Corea del Sur",
+"area": 100432.0,
+"region": "Asia",
+"sub": "Eastern Asia",
+"lang": [
+"kor"
+],
+"latlng": [
+37,
+127.5
+]
+},
+{
+"en": "Hungary",
+"iso": "HUN",
+"iso2": "HU",
+"es": "Hungría",
+"area": 93025.0,
+"region": "Europe",
+"sub": "Central Europe",
+"lang": [
+"hun"
+],
+"latlng": [
+47,
+20
+]
+},
+{
+"en": "Portugal",
+"iso": "PRT",
+"iso2": "PT",
+"es": "Portugal",
+"area": 92090.0,
+"region": "Europe",
+"sub": "Southern Europe",
+"lang": [
+"por"
+],
+"latlng": [
+39.5,
+-8
+]
+},
+{
+"en": "Jordan",
+"iso": "JOR",
+"iso2": "JO",
+"es": "Jordania",
+"area": 89318.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara"
+],
+"latlng": [
+31,
+36
+]
+},
+{
+"en": "Serbia",
+"iso": "SRB",
+"iso2": "RS",
+"es": "Serbia",
+"area": 88499.0,
+"region": "Europe",
+"sub": "Southeast Europe",
+"lang": [
+"srp"
+],
+"latlng": [
+44,
+21
+]
+},
+{
+"en": "Azerbaijan",
+"iso": "AZE",
+"iso2": "AZ",
+"es": "Azerbaiyán",
+"area": 86600.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"aze",
+"rus"
+],
+"latlng": [
+40.5,
+47.5
+]
+},
+{
+"en": "Austria",
+"iso": "AUT",
+"iso2": "AT",
+"es": "Austria",
+"area": 83878.0,
+"region": "Europe",
+"sub": "Central Europe",
+"lang": [
+"bar"
+],
+"latlng": [
+47.33333333,
+13.33333333
+]
+},
+{
+"en": "United Arab Emirates",
+"iso": "ARE",
+"iso2": "AE",
+"es": "Emiratos Árabes Unidos",
+"area": 83600.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara"
+],
+"latlng": [
+24,
+54
+]
+},
+{
+"en": "Czech Republic",
+"iso": "CZE",
+"iso2": "CZ",
+"es": "Chequia",
+"area": 78871.0,
+"region": "Europe",
+"sub": "Central Europe",
+"lang": [
+"ces",
+"slk"
+],
+"latlng": [
+49.75,
+15.5
+]
+},
+{
+"en": "Panama",
+"iso": "PAN",
+"iso2": "PA",
+"es": "Panamá",
+"area": 75320.0,
+"region": "Americas",
+"sub": "Central America",
+"lang": [
+"spa"
+],
+"latlng": [
+9,
+-80
+]
+},
+{
+"en": "Sierra Leone",
+"iso": "SLE",
+"iso2": "SL",
+"es": "Sierra Leone",
+"area": 72300.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"eng"
+],
+"latlng": [
+8.5,
+-11.5
+]
+},
+{
+"en": "Ireland",
+"iso": "IRL",
+"iso2": "IE",
+"es": "Irlanda",
+"area": 70273.0,
+"region": "Europe",
+"sub": "Northern Europe",
+"lang": [
+"eng",
+"gle"
+],
+"latlng": [
+53,
+-8
+]
+},
+{
+"en": "Georgia",
+"iso": "GEO",
+"iso2": "GE",
+"es": "Georgia",
+"area": 69700.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"kat"
+],
+"latlng": [
+42,
+43.5
+]
+},
+{
+"en": "Sri Lanka",
+"iso": "LKA",
+"iso2": "LK",
+"es": "Sri Lanka",
+"area": 67240.0,
+"region": "Asia",
+"sub": "Southern Asia",
+"lang": [
+"sin",
+"tam"
+],
+"latlng": [
+7,
+81
+]
+},
+{
+"en": "Lithuania",
+"iso": "LTU",
+"iso2": "LT",
+"es": "Lituania",
+"area": 65286.0,
+"region": "Europe",
+"sub": "Northern Europe",
+"lang": [
+"lit"
+],
+"latlng": [
+56,
+24
+]
+},
+{
+"en": "Latvia",
+"iso": "LVA",
+"iso2": "LV",
+"es": "Letonia",
+"area": 64594.0,
+"region": "Europe",
+"sub": "Northern Europe",
+"lang": [
+"lav"
+],
+"latlng": [
+57,
+25
+]
+},
+{
+"en": "Togo",
+"iso": "TGO",
+"iso2": "TG",
+"es": "Togo",
+"area": 56785.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"fra"
+],
+"latlng": [
+8,
+1.16666666
+]
+},
+{
+"en": "Croatia",
+"iso": "HRV",
+"iso2": "HR",
+"es": "Croacia",
+"area": 56594.0,
+"region": "Europe",
+"sub": "Southeast Europe",
+"lang": [
+"hrv"
+],
+"latlng": [
+45.16666666,
+15.5
+]
+},
+{
+"en": "Bosnia and Herzegovina",
+"iso": "BIH",
+"iso2": "BA",
+"es": "Bosnia y Herzegovina",
+"area": 51209.0,
+"region": "Europe",
+"sub": "Southeast Europe",
+"lang": [
+"bos",
+"hrv",
+"srp"
+],
+"latlng": [
+44,
+18
+]
+},
+{
+"en": "Costa Rica",
+"iso": "CRI",
+"iso2": "CR",
+"es": "Costa Rica",
+"area": 51180.0,
+"region": "Americas",
+"sub": "Central America",
+"lang": [
+"spa"
+],
+"latlng": [
+10,
+-84
+]
+},
+{
+"en": "Slovakia",
+"iso": "SVK",
+"iso2": "SK",
+"es": "Eslovaquia",
+"area": 49035.0,
+"region": "Europe",
+"sub": "Central Europe",
+"lang": [
+"slk"
+],
+"latlng": [
+48.66666666,
+19.5
+]
+},
+{
+"en": "Dominican Republic",
+"iso": "DOM",
+"iso2": "DO",
+"es": "República Dominicana",
+"area": 48670.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"spa"
+],
+"latlng": [
+19,
+-70.66666666
+]
+},
+{
+"en": "Estonia",
+"iso": "EST",
+"iso2": "EE",
+"es": "Estonia",
+"area": 45339.0,
+"region": "Europe",
+"sub": "Northern Europe",
+"lang": [
+"est"
+],
+"latlng": [
+59,
+26
+]
+},
+{
+"en": "Denmark",
+"iso": "DNK",
+"iso2": "DK",
+"es": "Dinamarca",
+"area": 42947.0,
+"region": "Europe",
+"sub": "Northern Europe",
+"lang": [
+"dan"
+],
+"latlng": [
+56,
+10
+]
+},
+{
+"en": "Netherlands",
+"iso": "NLD",
+"iso2": "NL",
+"es": "Países Bajos",
+"area": 41865.0,
+"region": "Europe",
+"sub": "Western Europe",
+"lang": [
+"nld"
+],
+"latlng": [
+52.5,
+5.75
+]
+},
+{
+"en": "Switzerland",
+"iso": "CHE",
+"iso2": "CH",
+"es": "Suiza",
+"area": 41291.0,
+"region": "Europe",
+"sub": "Western Europe",
+"lang": [
+"fra",
+"gsw",
+"ita",
+"roh"
+],
+"latlng": [
+47,
+8
+]
+},
+{
+"en": "Bhutan",
+"iso": "BTN",
+"iso2": "BT",
+"es": "Bután",
+"area": 38394.0,
+"region": "Asia",
+"sub": "Southern Asia",
+"lang": [
+"dzo"
+],
+"latlng": [
+27.5,
+90.5
+]
+},
+{
+"en": "Guinea-Bissau",
+"iso": "GNB",
+"iso2": "GW",
+"es": "Guinea-Bisáu",
+"area": 36125.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"por",
+"pov"
+],
+"latlng": [
+12,
+-15
+]
+},
+{
+"en": "Moldova",
+"iso": "MDA",
+"iso2": "MD",
+"es": "Moldavia",
+"area": 33847.0,
+"region": "Europe",
+"sub": "Eastern Europe",
+"lang": [
+"ron"
+],
+"latlng": [
+47,
+29
+]
+},
+{
+"en": "Belgium",
+"iso": "BEL",
+"iso2": "BE",
+"es": "Bélgica",
+"area": 30528.0,
+"region": "Europe",
+"sub": "Western Europe",
+"lang": [
+"deu",
+"fra",
+"nld"
+],
+"latlng": [
+50.83333333,
+4
+]
+},
+{
+"en": "Lesotho",
+"iso": "LSO",
+"iso2": "LS",
+"es": "Lesotho",
+"area": 30355.0,
+"region": "Africa",
+"sub": "Southern Africa",
+"lang": [
+"eng",
+"sot"
+],
+"latlng": [
+-29.5,
+28.5
+]
+},
+{
+"en": "Armenia",
+"iso": "ARM",
+"iso2": "AM",
+"es": "Armenia",
+"area": 29743.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"hye"
+],
+"latlng": [
+40,
+45
+]
+},
+{
+"en": "Solomon Islands",
+"iso": "SLB",
+"iso2": "SB",
+"es": "Islas Salomón",
+"area": 28896.0,
+"region": "Oceania",
+"sub": "Melanesia",
+"lang": [
+"eng"
+],
+"latlng": [
+-8,
+159
+]
+},
+{
+"en": "Albania",
+"iso": "ALB",
+"iso2": "AL",
+"es": "Albania",
+"area": 28748.0,
+"region": "Europe",
+"sub": "Southeast Europe",
+"lang": [
+"sqi"
+],
+"latlng": [
+41,
+20
+]
+},
+{
+"en": "Equatorial Guinea",
+"iso": "GNQ",
+"iso2": "GQ",
+"es": "Guinea Ecuatorial",
+"area": 28051.0,
+"region": "Africa",
+"sub": "Middle Africa",
+"lang": [
+"fra",
+"por",
+"spa"
+],
+"latlng": [
+2,
+10
+]
+},
+{
+"en": "Burundi",
+"iso": "BDI",
+"iso2": "BI",
+"es": "Burundi",
+"area": 27834.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"fra",
+"run"
+],
+"latlng": [
+-3.5,
+30
+]
+},
+{
+"en": "Haiti",
+"iso": "HTI",
+"iso2": "HT",
+"es": "Haití",
+"area": 27750.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"fra",
+"hat"
+],
+"latlng": [
+19,
+-72.41666666
+]
+},
+{
+"en": "Rwanda",
+"iso": "RWA",
+"iso2": "RW",
+"es": "Ruanda",
+"area": 26338.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"eng",
+"fra",
+"kin"
+],
+"latlng": [
+-2,
+30
+]
+},
+{
+"en": "North Macedonia",
+"iso": "MKD",
+"iso2": "MK",
+"es": "Macedonia del Norte",
+"area": 25713.0,
+"region": "Europe",
+"sub": "Southeast Europe",
+"lang": [
+"mkd"
+],
+"latlng": [
+41.83333333,
+22
+]
+},
+{
+"en": "Djibouti",
+"iso": "DJI",
+"iso2": "DJ",
+"es": "Djibouti",
+"area": 23200.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"ara",
+"fra"
+],
+"latlng": [
+11.5,
+43
+]
+},
+{
+"en": "Belize",
+"iso": "BLZ",
+"iso2": "BZ",
+"es": "Belice",
+"area": 22965.0,
+"region": "Americas",
+"sub": "Central America",
+"lang": [
+"bjz",
+"eng",
+"spa"
+],
+"latlng": [
+17.25,
+-88.75
+]
+},
+{
+"en": "Israel",
+"iso": "ISR",
+"iso2": "IL",
+"es": "Israel",
+"area": 21937.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara",
+"heb"
+],
+"latlng": [
+31.47,
+35.13
+]
+},
+{
+"en": "El Salvador",
+"iso": "SLV",
+"iso2": "SV",
+"es": "El Salvador",
+"area": 21041.0,
+"region": "Americas",
+"sub": "Central America",
+"lang": [
+"spa"
+],
+"latlng": [
+13.83333333,
+-88.91666666
+]
+},
+{
+"en": "Slovenia",
+"iso": "SVN",
+"iso2": "SI",
+"es": "Eslovenia",
+"area": 20273.0,
+"region": "Europe",
+"sub": "Central Europe",
+"lang": [
+"slv"
+],
+"latlng": [
+46.11666666,
+14.81666666
+]
+},
+{
+"en": "Fiji",
+"iso": "FJI",
+"iso2": "FJ",
+"es": "Fiyi",
+"area": 18272.0,
+"region": "Oceania",
+"sub": "Melanesia",
+"lang": [
+"eng",
+"fij",
+"hif"
+],
+"latlng": [
+-18,
+175
+]
+},
+{
+"en": "Kuwait",
+"iso": "KWT",
+"iso2": "KW",
+"es": "Kuwait",
+"area": 17818.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara"
+],
+"latlng": [
+29.5,
+45.75
+]
+},
+{
+"en": "Eswatini",
+"iso": "SWZ",
+"iso2": "SZ",
+"es": "Esuatini",
+"area": 17363.0,
+"region": "Africa",
+"sub": "Southern Africa",
+"lang": [
+"eng",
+"ssw"
+],
+"latlng": [
+-26.5,
+31.5
+]
+},
+{
+"en": "Timor-Leste",
+"iso": "TLS",
+"iso2": "TL",
+"es": "Timor Oriental",
+"area": 14874.0,
+"region": "Asia",
+"sub": "South-Eastern Asia",
+"lang": [
+"por",
+"tet"
+],
+"latlng": [
+-8.83333333,
+125.91666666
+]
+},
+{
+"en": "Montenegro",
+"iso": "MNE",
+"iso2": "ME",
+"es": "Montenegro",
+"area": 13888.0,
+"region": "Europe",
+"sub": "Southeast Europe",
+"lang": [
+"cnr"
+],
+"latlng": [
+42.5,
+19.3
+]
+},
+{
+"en": "Bahamas",
+"iso": "BHS",
+"iso2": "BS",
+"es": "Bahamas",
+"area": 13880.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"eng"
+],
+"latlng": [
+24.25,
+-76
+]
+},
+{
+"en": "Vanuatu",
+"iso": "VUT",
+"iso2": "VU",
+"es": "Vanuatu",
+"area": 12189.0,
+"region": "Oceania",
+"sub": "Melanesia",
+"lang": [
+"bis",
+"eng",
+"fra"
+],
+"latlng": [
+-16,
+167
+]
+},
+{
+"en": "Qatar",
+"iso": "QAT",
+"iso2": "QA",
+"es": "Catar",
+"area": 11586.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara"
+],
+"latlng": [
+25.5,
+51.25
+]
+},
+{
+"en": "The Gambia",
+"iso": "GMB",
+"iso2": "GM",
+"es": "Gambia",
+"area": 11295.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"eng"
+],
+"latlng": [
+13.46666666,
+-16.56666666
+]
+},
+{
+"en": "Jamaica",
+"iso": "JAM",
+"iso2": "JM",
+"es": "Jamaica",
+"area": 10991.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"eng",
+"jam"
+],
+"latlng": [
+18.25,
+-77.5
+]
+},
+{
+"en": "Lebanon",
+"iso": "LBN",
+"iso2": "LB",
+"es": "Líbano",
+"area": 10452.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara",
+"fra"
+],
+"latlng": [
+33.83333333,
+35.83333333
+]
+},
+{
+"en": "Cyprus",
+"iso": "CYP",
+"iso2": "CY",
+"es": "Chipre",
+"area": 9251.0,
+"region": "Europe",
+"sub": "Southern Europe",
+"lang": [
+"ell",
+"tur"
+],
+"latlng": [
+35,
+33
+]
+},
+{
+"en": "Palestine",
+"iso": "PSE",
+"iso2": "PS",
+"es": "Palestina",
+"area": 6020.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara"
+],
+"latlng": [
+31.9,
+35.2
+]
+},
+{
+"en": "Brunei",
+"iso": "BRN",
+"iso2": "BN",
+"es": "Brunei",
+"area": 5765.0,
+"region": "Asia",
+"sub": "South-Eastern Asia",
+"lang": [
+"msa"
+],
+"latlng": [
+4.5,
+114.66666666
+]
+},
+{
+"en": "Trinidad and Tobago",
+"iso": "TTO",
+"iso2": "TT",
+"es": "Trinidad y Tobago",
+"area": 5127.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"eng"
+],
+"latlng": [
+11,
+-61
+]
+},
+{
+"en": "Cape Verde",
+"iso": "CPV",
+"iso2": "CV",
+"es": "Cabo Verde",
+"area": 4033.0,
+"region": "Africa",
+"sub": "Western Africa",
+"lang": [
+"por"
+],
+"latlng": [
+16,
+-24
+]
+},
+{
+"en": "Samoa",
+"iso": "WSM",
+"iso2": "WS",
+"es": "Samoa",
+"area": 2842.0,
+"region": "Oceania",
+"sub": "Polynesia",
+"lang": [
+"eng",
+"smo"
+],
+"latlng": [
+-13.58333333,
+-172.33333333
+]
+},
+{
+"en": "Luxembourg",
+"iso": "LUX",
+"iso2": "LU",
+"es": "Luxemburgo",
+"area": 2586.0,
+"region": "Europe",
+"sub": "Western Europe",
+"lang": [
+"deu",
+"fra",
+"ltz"
+],
+"latlng": [
+49.75,
+6.16666666
+]
+},
+{
+"en": "Mauritius",
+"iso": "MUS",
+"iso2": "MU",
+"es": "Mauricio",
+"area": 2096.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"eng",
+"fra",
+"mfe"
+],
+"latlng": [
+-20.28333333,
+57.55
+]
+},
+{
+"en": "Comoros",
+"iso": "COM",
+"iso2": "KM",
+"es": "Comoras",
+"area": 1861.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"ara",
+"fra",
+"zdj"
+],
+"latlng": [
+-12.16666666,
+44.25
+]
+},
+{
+"en": "São Tomé and Príncipe",
+"iso": "STP",
+"iso2": "ST",
+"es": "Santo Tomé y Príncipe",
+"area": 964.0,
+"region": "Africa",
+"sub": "Middle Africa",
+"lang": [
+"por"
+],
+"latlng": [
+1,
+7
+]
+},
+{
+"en": "Kiribati",
+"iso": "KIR",
+"iso2": "KI",
+"es": "Kiribati",
+"area": 811.0,
+"region": "Oceania",
+"sub": "Micronesia",
+"lang": [
+"eng",
+"gil"
+],
+"latlng": [
+1.41666666,
+173
+]
+},
+{
+"en": "Bahrain",
+"iso": "BHR",
+"iso2": "BH",
+"es": "Bahrein",
+"area": 778.0,
+"region": "Asia",
+"sub": "Western Asia",
+"lang": [
+"ara"
+],
+"latlng": [
+26,
+50.55
+]
+},
+{
+"en": "Dominica",
+"iso": "DMA",
+"iso2": "DM",
+"es": "Dominica",
+"area": 750.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"eng"
+],
+"latlng": [
+15.41666666,
+-61.33333333
+]
+},
+{
+"en": "Tonga",
+"iso": "TON",
+"iso2": "TO",
+"es": "Tonga",
+"area": 747.0,
+"region": "Oceania",
+"sub": "Polynesia",
+"lang": [
+"eng",
+"ton"
+],
+"latlng": [
+-20,
+-175
+]
+},
+{
+"en": "Singapore",
+"iso": "SGP",
+"iso2": "SG",
+"es": "Singapur",
+"area": 745.0,
+"region": "Asia",
+"sub": "South-Eastern Asia",
+"lang": [
+"eng",
+"msa",
+"tam",
+"zho"
+],
+"latlng": [
+1.36666666,
+103.8
+]
+},
+{
+"en": "Micronesia",
+"iso": "FSM",
+"iso2": "FM",
+"es": "Micronesia",
+"area": 702.0,
+"region": "Oceania",
+"sub": "Micronesia",
+"lang": [
+"eng"
+],
+"latlng": [
+6.91666666,
+158.25
+]
+},
+{
+"en": "Saint Lucia",
+"iso": "LCA",
+"iso2": "LC",
+"es": "Santa Lucía",
+"area": 616.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"eng"
+],
+"latlng": [
+13.88333333,
+-60.96666666
+]
+},
+{
+"en": "Andorra",
+"iso": "AND",
+"iso2": "AD",
+"es": "Andorra",
+"area": 468.0,
+"region": "Europe",
+"sub": "Southern Europe",
+"lang": [
+"cat"
+],
+"latlng": [
+42.5,
+1.5
+]
+},
+{
+"en": "Palau",
+"iso": "PLW",
+"iso2": "PW",
+"es": "Palau",
+"area": 459.0,
+"region": "Oceania",
+"sub": "Micronesia",
+"lang": [
+"eng",
+"pau"
+],
+"latlng": [
+7.5,
+134.5
+]
+},
+{
+"en": "Seychelles",
+"iso": "SYC",
+"iso2": "SC",
+"es": "Seychelles",
+"area": 457.0,
+"region": "Africa",
+"sub": "Eastern Africa",
+"lang": [
+"crs",
+"eng",
+"fra"
+],
+"latlng": [
+-4.58333333,
+55.66666666
+]
+},
+{
+"en": "Antigua and Barbuda",
+"iso": "ATG",
+"iso2": "AG",
+"es": "Antigua y Barbuda",
+"area": 442.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"eng"
+],
+"latlng": [
+17.05,
+-61.8
+]
+},
+{
+"en": "Barbados",
+"iso": "BRB",
+"iso2": "BB",
+"es": "Barbados",
+"area": 431.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"eng"
+],
+"latlng": [
+13.16666666,
+-59.53333333
+]
+},
+{
+"en": "Saint Vincent and the Grenadines",
+"iso": "VCT",
+"iso2": "VC",
+"es": "San Vicente y Granadinas",
+"area": 389.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"eng"
+],
+"latlng": [
+13.25,
+-61.2
+]
+},
+{
+"en": "Grenada",
+"iso": "GRD",
+"iso2": "GD",
+"es": "Grenada",
+"area": 345.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"eng"
+],
+"latlng": [
+12.11666666,
+-61.66666666
+]
+},
+{
+"en": "Malta",
+"iso": "MLT",
+"iso2": "MT",
+"es": "Malta",
+"area": 315.0,
+"region": "Europe",
+"sub": "Southern Europe",
+"lang": [
+"eng",
+"mlt"
+],
+"latlng": [
+35.83333333,
+14.58333333
+]
+},
+{
+"en": "Maldives",
+"iso": "MDV",
+"iso2": "MV",
+"es": "Maldivas",
+"area": 300.0,
+"region": "Asia",
+"sub": "Southern Asia",
+"lang": [
+"div"
+],
+"latlng": [
+3.25,
+73
+]
+},
+{
+"en": "Saint Kitts and Nevis",
+"iso": "KNA",
+"iso2": "KN",
+"es": "San Cristóbal y Nieves",
+"area": 261.0,
+"region": "Americas",
+"sub": "Caribbean",
+"lang": [
+"eng"
+],
+"latlng": [
+17.33333333,
+-62.75
+]
+},
+{
+"en": "Marshall Islands",
+"iso": "MHL",
+"iso2": "MH",
+"es": "Islas Marshall",
+"area": 181.0,
+"region": "Oceania",
+"sub": "Micronesia",
+"lang": [
+"eng",
+"mah"
+],
+"latlng": [
+9,
+168
+]
+},
+{
+"en": "Liechtenstein",
+"iso": "LIE",
+"iso2": "LI",
+"es": "Liechtenstein",
+"area": 160.0,
+"region": "Europe",
+"sub": "Western Europe",
+"lang": [
+"deu"
+],
+"latlng": [
+47.26666666,
+9.53333333
+]
+},
+{
+"en": "San Marino",
+"iso": "SMR",
+"iso2": "SM",
+"es": "San Marino",
+"area": 61.0,
+"region": "Europe",
+"sub": "Southern Europe",
+"lang": [
+"ita"
+],
+"latlng": [
+43.76666666,
+12.41666666
+]
+},
+{
+"en": "Tuvalu",
+"iso": "TUV",
+"iso2": "TV",
+"es": "Tuvalu",
+"area": 26.0,
+"region": "Oceania",
+"sub": "Polynesia",
+"lang": [
+"eng",
+"tvl"
+],
+"latlng": [
+-8,
+178
+]
+},
+{
+"en": "Nauru",
+"iso": "NRU",
+"iso2": "NR",
+"es": "Nauru",
+"area": 21.0,
+"region": "Oceania",
+"sub": "Micronesia",
+"lang": [
+"eng",
+"nau"
+],
+"latlng": [
+-0.53333333,
+166.91666666
+]
+},
+{
+"en": "Monaco",
+"iso": "MCO",
+"iso2": "MC",
+"es": "Mónaco",
+"area": 2.0,
+"region": "Europe",
+"sub": "Western Europe",
+"lang": [
+"fra"
+],
+"latlng": [
+43.73333333,
+7.4
+]
+},
+{
+"en": "Vatican City",
+"iso": "VAT",
+"iso2": "VA",
+"es": "Ciudad del Vaticano",
+"area": 0.44,
+"region": "Europe",
+"sub": "Southern Europe",
+"lang": [
+"ita",
+"lat"
+],
+"latlng": [
+41.9,
+12.45
+]
+}
+]
