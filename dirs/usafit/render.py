@@ -263,7 +263,7 @@ def draw_acts(fr,H,t,sc):
         if a.modo=='cae': polvo(fr,X,Y,u,R)
 # Estados Unidos: saltos entre sitios del mapa
 GULF=(560,-1700);AKP=(-2950,2150);CEN=(40,-560)
-SALTOS=[(T_FR-.28,T_FR+.14,(780,-1420)),(T_GB-.3,T_GB+.1,(-2330,-420)),(T_JP-.3,T_JP+.1,(2300,-1080)),(T_IT-.3,T_IT+.1,(920,-1420)),(T_DE-.3,T_DE+.1,(1260,820)),(S('ca')-.25,S('ca')+.12,GULF),(T_AK-.36,T_AK+.06,AKP),(S('u5')-.2,S('u5')+.3,GULF),(END-.2,TOTAL-.06,CEN)]
+SALTOS=[(T_FR-.28,T_FR+.14,(780,-1420)),(T_GB-.3,T_GB+.1,(-2330,-420)),(T_JP-.3,T_JP+.1,(2300,-1080)),(T_IT-.3,T_IT+.1,(1270,-1640)),(T_DE-.3,T_DE+.1,(1260,820)),(S('ca')-.25,S('ca')+.12,GULF),(T_AK-.36,T_AK+.06,AKP),(S('u5')-.2,S('u5')+.3,GULF),(END-.2,TOTAL-.06,CEN)]
 GU=[(0,'grito','arriba',0),(.5,'risa','jarra',0),(1.1,'chulo','jarra',0),(T_FR-.2,'grito','arriba',-1),(T_FR+.3,'neutral','jarra',-1),(S('u1'),'risa','senali',-1),(w_('u1',1),'risa','arriba',-1),(T_GB,'feliz','n',-1),(T_JP,'neutral','n',1),(T_IT,'feliz','n',-1),(w_('it',2),'miedo','cara',-1),(T_DE,'feliz','n',1),
     (S('ca'),'neutral','n',0),(S('ca')+.75,'miedo','arriba',0),(S('u2'),'risa','arriba',0),(S('u3'),'enfado','senali',0),(w_('u3',3),'feliz','arriba',0),(T_IN+.3,'risa','arriba',0),(S('u4'),'neutral','cara',0),(w_('u4',1),'chulo','alto',0),(T_AK,'risa','arriba',0),(S('u5'),'risa','arriba',0),(T_VA,'neutral','n',-1),(S('u6'),'risa','senali',-1),(w_('u6',1),'risa','arriba',-1),(S('u7'),'feliz','alto',0),(END-.2,'grito','arriba',0)]
 def draw_us(fr,H,t,sc):
@@ -342,7 +342,7 @@ def draw_marks(fr,H,t,sc):
         x,y=pt(H,*CITY[k]);R=int(13*back(cl((t-a)/.2)));cv2.circle(fr,(int(x),int(y)),R+5,DARK,-1,cv2.LINE_AA);cv2.circle(fr,(int(x),int(y)),R,(232,38,52),-1,cv2.LINE_AA)
         if fly and t>fly: v=(t-fly)/.8;blit(fr,pill(s,None,44),x+ox+260*v,y+oy+900*v*v-420*v,1+.4*v,1-cl((v-.7)/.3),rot=700*v)
         else: tag(fr,a,b,pill(s,None,44),x+ox,y+oy)
-    city('sea','Seattle',T_GB+.1,T_JP-.2,-150,60);city('nola','New Orleans',T_IT+.05,T_DE-.25,40,66,w_('it',2)+.08);city('wis','Wisconsin',T_DE+.05,S('ca')-.2,-40,-215)
+    city('sea','Seattle',T_GB+.1,T_JP-.2,-150,60);city('nola','New Orleans',T_IT+.05,T_DE-.25,-60,75,w_('it',2)+.08);city('wis','Wisconsin',T_DE+.05,S('ca')-.2,-40,-215)
     if w_('de',0)-.05<t<S('ca')-.2:
         x,y=pt(H,ACT[4].x,ACT[4].y);u=t-w_('de',0)+.05;blit(fr,emo('🍺',150),x-170,y-150-(50*abs(math.sin((t-w_('de',3))*9)) if t>w_('de',3) else 0),back(cl(u/.2)),1-cl((t-S('ca')+.35)/.15),rot=10*math.sin(t*9))
     if T_GB+.25<t<T_JP-.1:   # nube y lluvia sobre Seattle
@@ -379,7 +379,7 @@ def title():
             else: d.text((xx,456),c,font=f,fill=k,anchor='ls',stroke_width=2,stroke_fill=(255,255,255))
             xx+=f.getlength(c)
     return np4(im)
-GRANDE=[(.10,.5,'BOOM!',850,1010,150,Y,9),(T_FR,.55,'PLOP!',800,520,150,Y,8),(T_GB,.5,'SPLASH!',330,470,130,B_,8),(w_('it',2),.6,'KICK!',760,820,160,Y,8),(TB,.65,'BOING!',540,560,170,Y,-7),(T_OUT,.6,'OUT!',540,420,180,RR,-6),(S('u5'),E('u5')+.05-S('u5'),'112 COUNTRIES!',540,350,128,G,-3),(w_('u6',1),S('u7')-.1-w_('u6',1),'×20,000,000',540,350,140,Y,-3)]
+GRANDE=[(.10,.5,'BOOM!',850,1010,150,Y,9),(T_FR,.55,'PLOP!',800,520,150,Y,8),(T_GB,.5,'SPLASH!',330,470,130,B_,8),(w_('it',2),.6,'KICK!',830,600,160,Y,8),(TB,.65,'BOING!',540,560,170,Y,-7),(T_OUT,.6,'OUT!',540,420,180,RR,-6),(S('u5'),E('u5')+.05-S('u5'),'112 COUNTRIES!',540,350,128,G,-3),(w_('u6',1),S('u7')-.1-w_('u6',1),'×20,000,000',540,350,140,Y,-3)]
 def draw_big(fr,t):
     for a,Du,s,x,y,z,g,r in GRANDE:
         u=t-a
