@@ -121,8 +121,8 @@ class O:
         return q
     def draw(s, img, t, cam):
         if not (s.a - .02 <= t < s.b + .3): return
-        ap = back((t - s.a) / .38); ou = ease((t - s.b) / .28); q = s.st(t); al = q['al'] * (1 - ou) * min(1, (t - s.a) / .1 + .1); sc = q['sc'] * max(.02, ap) * (1 - .25 * ou)
-        x, y = q['x'], q['y']; k = s.kind; p = s.p; tl = t - s.a
+        tl0 = max(0, t - s.a); ap = back(tl0 / .38); ou = ease((t - s.b) / .28); q = s.st(t); al = q['al'] * (1 - ou) * min(1, max(0, (t - s.a) / .1 + .1)); sc = q['sc'] * max(.02, ap) * (1 - .25 * ou)
+        x, y = q['x'], q['y']; k = s.kind; p = s.p; tl = tl0
         if s.out == 'up': y -= 500 * ou * ou
         bob = p.get('bob', 6); y += bob * math.sin(tl * 1.9 + s.ph); rot = q['rot'] + p.get('sway', 0) * math.sin(tl * 1.5 + s.ph)
         if 'geo' in p:
