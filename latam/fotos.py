@@ -11,7 +11,9 @@ Q = json.load(open('latam/fotos.json')); os.makedirs('/tmp/fotos', exist_ok=True
 for key, q in Q.items():
     if key + '_1' in meta: continue
     p = urllib.parse.urlencode({'action':'query','format':'json','generator':'search','gsrsearch':'filetype:bitmap '+q,'gsrnamespace':6,'gsrlimit':2,'prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':960})
-    try: pages = json.loads(get('https://commons.wikimedia.org/w/api.php?'+p)).get('query',{}).get('pages',{})
+    try:
+        raw = json.loads(get('https://commons.wikimedia.org/w/api.php?'+p)); pages = raw.get('query',{}).get('pages',{})
+        if not pages: print('SIN RESULTADO', key, str(raw)[:400], flush=True); time.sleep(20)
     except Exception as e: print('ERR', key, e); continue
     for pg in sorted(pages.values(), key=lambda x: x.get('index', 0)):
         ii = pg['imageinfo'][0]; em = ii.get('extmetadata', {}); cl = lambda k: re.sub('<[^>]+>','',em.get(k,{}).get('value','')).strip()
