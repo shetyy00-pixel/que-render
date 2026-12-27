@@ -1,0 +1,1 @@
+52159168683 28828 out/audio.wav out/gemelas2.mp4 20 gemelas2-1227-1923 /home/claude/gem 60 gem tools/render_gem.py 3

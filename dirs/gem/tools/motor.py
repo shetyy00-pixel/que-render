@@ -186,7 +186,7 @@ def Ph(key, a, b, x, y, wd=460, h=320, cap=None, tilt=-3, **k):
     return O('photo', a, b, x, y, key=key, w=wd, h=h, cap=cap, tilt=tilt, z=k.pop('z', 6), **k)
 def fija(f):
     """congela las variables globales de la escena (los nombres t, a, b... se reutilizan más abajo)"""
-    return types.FunctionType(f.__code__, dict(f.__globals__), f.__name__, f.__defaults__, f.__closure__)
+    g = types.FunctionType(f.__code__, dict(f.__globals__), f.__name__, f.__defaults__, f.__closure__); g.__kwdefaults__ = f.__kwdefaults__; return g
 def Fn(f, a, b, x=0, y=0, z=7, **k): f = fija(f); return O('fn', a, b, x, y, f=f, z=z, bob=k.pop('bob', 0), **k)
 def bocadillo(img, line, t, x, y, al=1.):
     ws = LN[line]['words']; n = sum(t >= q['s'] - .05 for q in ws)

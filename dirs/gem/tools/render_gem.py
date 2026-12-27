@@ -11,7 +11,7 @@ ACT = []           # (iso, desde, hasta, opciones)
 DONE = {}          # iso -> instante en que se cuenta
 def act(iso, a, b, **k): ACT.append((iso, a, b, k))
 def done(t, *isos):
-    for i in isos: DONE.setdefault(i, t)
+    for i in isos: DONE[i] = min(t, DONE.get(i, 1e9))
 def pop(*ts): POPS.extend(ts)
 
 # ------------------------------------------------------------------ parecido (comparación píxel a píxel en CIELAB, tolerante con el tono)
