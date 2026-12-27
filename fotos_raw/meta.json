@@ -232,5 +232,17 @@
   "author": "Zairon",
   "license": "CC BY 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Doha_Dhow_Harbour_Skyline_View_05.jpg"
+ },
+ "ship_1": {
+  "file": "File:Container Ship.jpg",
+  "author": "Muhammad Mahdi Karim",
+  "license": "GFDL 1.2",
+  "url": "https://commons.wikimedia.org/wiki/File:Container_Ship.jpg"
+ },
+ "ship_2": {
+  "file": "File:2021-11-19 Damaged container ship, MV ZIM KINGSTON - IMO 9389693.jpg",
+  "author": "Gordon Leggett",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2021-11-19_Damaged_container_ship,_MV_ZIM_KINGSTON_-_IMO_9389693.jpg"
  }
 }
