@@ -1,9 +1,8 @@
-{"berlin2":"Olympiastadion Berlin 1936 Luftbild",
- "monaco":"City of Monaco 2021",
- "ship":"Container Ship at sea",
- "carlos3":"King Charles III of Spain Mengs portrait",
- "dannebrog":"Danmarks flag 1219 Lorentzen",
- "texas":"Texas State Capitol August 2019",
- "canberra":"Parliament House at dusk Canberra ACT",
- "doha":"Doha Dhow Harbour Skyline View",
- "monrovia2":"Monrovia Bay Liberia"}
+{
+ "monaco": "Monaco harbour Monte Carlo view",
+ "dannebrog": "Danmarks flag 1219 Lorentzen",
+ "carlos3": "Carlos III Mengs retrato",
+ "texas": "Texas State Capitol building",
+ "ship": "Container Ship",
+ "berlin": "Olympiastadion Berlin 1936"
+}

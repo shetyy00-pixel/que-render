@@ -10,7 +10,7 @@ def get(url):
 Q = json.load(open('latam/fotos.json')); os.makedirs('/tmp/fotos', exist_ok=True); meta = json.load(open('fotos_raw/meta.json')) if os.path.exists('fotos_raw/meta.json') else {}
 for key, q in Q.items():
     if key + '_1' in meta: continue
-    p = urllib.parse.urlencode({'action':'query','format':'json','generator':'search','gsrsearch':'filetype:bitmap '+q,'gsrnamespace':6,'gsrlimit':3,'prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':960})
+    p = urllib.parse.urlencode({'action':'query','format':'json','generator':'search','gsrsearch':'filetype:bitmap '+q,'gsrnamespace':6,'gsrlimit':2,'prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':960})
     try: pages = json.loads(get('https://commons.wikimedia.org/w/api.php?'+p)).get('query',{}).get('pages',{})
     except Exception as e: print('ERR', key, e); continue
     for pg in sorted(pages.values(), key=lambda x: x.get('index', 0)):
