@@ -1,0 +1,18 @@
+[
+ {"name":"río Cunene","kind":"river","id":"Cunene"},{"name":"Kunene","kind":"river","id":"Cunene"},
+ {"name":"río Orange","kind":"river","id":"Orange"},{"name":"río Orange","kind":"river","id":"Orange"},
+ {"name":"Amazonas","kind":"river","id":"Amazonas"},{"name":"Nilo","kind":"river","id":"Nile"},
+ {"name":"Danubio","kind":"river","id":"Danube"},{"name":"Rin","kind":"river","id":"Rhine"},
+ {"name":"Misisipi","kind":"river","id":"Mississippi"},{"name":"Yangtsé","kind":"river","id":"Yangtze"},
+ {"name":"Río Amarillo","kind":"river","id":"Huang"},{"name":"Ganges","kind":"river","id":"Ganges"},
+ {"name":"Éufrates","kind":"river","id":"Euphrates"},{"name":"Tigris","kind":"river","id":"Tigris"},
+ {"name":"Congo","kind":"river","id":"Congo"},{"name":"Níger","kind":"river","id":"Niger"},
+ {"name":"Zambeze","kind":"river","id":"Zambezi"},{"name":"Paraná","kind":"river","id":"Paraná"},
+ {"name":"Volga","kind":"river","id":"Volga"},{"name":"Mekong","kind":"river","id":"Mekong"},
+ {"name":"Costa de los Esqueletos","kind":"coast","id":"Skeleton Coast","lon":13.2,"lat":-20.0},
+ {"name":"Swakop","kind":"river","id":"Swakop","lon":14.52,"lat":-22.68},
+ {"name":"Patagonia","kind":"region:region","id":"Patagonia","lon":-69.0,"lat":-45.0},
+ {"name":"Sahel","kind":"region:region","id":"Sahel","lon":2.0,"lat":14.5},
+ {"name":"Siberia","kind":"region:region","id":"Siberia","lon":100.0,"lat":62.0},
+ {"name":"Corriente de Benguela","kind":"marine","id":"Benguela Current","lon":10.0,"lat":-25.0}
+]

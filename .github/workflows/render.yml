@@ -34,11 +34,19 @@ jobs:
 
   map:
     runs-on: ubuntu-latest
+    outputs:
+      key: ${{ steps.k.outputs.key }}
     steps:
       - uses: actions/checkout@v4
+      - id: k
+        name: Clave de la caché del mapa (cambia si cambia la proyección)
+        run: |
+          if [ -f dirs/qt/tools/ee.py ] && grep -q '^FLAT' dirs/qt/tools/ee.py; then
+            echo "key=qtmap-$(cat dirs/qt/tools/ee.py dirs/qt/tools/build_map.py | sha1sum | cut -c1-12)" >> "$GITHUB_OUTPUT"
+          else echo "key=qtmap-v1" >> "$GITHUB_OUTPUT"; fi
       - id: c
         uses: actions/cache/restore@v4
-        with: {path: qtmap, key: qtmap-v1, lookup-only: true}
+        with: {path: qtmap, key: '${{ steps.k.outputs.key }}', lookup-only: true}
       - name: Construir el mapa Equal Earth (solo la primera vez; luego sale de la caché)
         if: steps.c.outputs.cache-hit != 'true' && hashFiles('dirs/qt/tools/build_map.py') != ''
         run: |
@@ -51,7 +59,7 @@ jobs:
           mkdir -p qtmap && mv /home/claude/qt/data/map*.npy qtmap/ && ls -la qtmap
       - if: steps.c.outputs.cache-hit != 'true' && hashFiles('qtmap/map.npy') != ''
         uses: actions/cache/save@v4
-        with: {path: qtmap, key: qtmap-v1}
+        with: {path: qtmap, key: '${{ steps.k.outputs.key }}'}
 
   render:
     needs: [plan, map]
@@ -65,7 +73,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache/restore@v4
-        with: {path: qtmap, key: qtmap-v1}
+        with: {path: qtmap, key: '${{ needs.map.outputs.key }}'}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12', cache: pip, cache-dependency-path: deps.txt}
       - run: pip install -q -r deps.txt
