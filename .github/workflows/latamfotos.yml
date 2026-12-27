@@ -4,11 +4,11 @@ permissions: {contents: write}
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q "rembg[cpu]" pillow
-      - run: python3 -u latam/fotos.py
-      - run: |
+      - run: python3 latam/fotos.py
+      - name: Guardar las fotos en la misma rama desde la que se lanza
+        run: |
+          mkdir -p fotos_raw && cp /tmp/fotos/* fotos_raw/
           git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
-          git checkout --orphan datos-latamfotos && git rm -rf . -q && cp -r /tmp/fotos/* . && git add -A && git commit -qm fotos && git push -q -f origin HEAD:datos-latamfotos
+          git add fotos_raw && git commit -qm "fotos candidatas" && git push -q origin HEAD:${{ github.ref_name }}
