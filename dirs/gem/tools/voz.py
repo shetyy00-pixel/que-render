@@ -10,19 +10,19 @@ N = Counter(c for b, c in T.values())
 NUM = {15: 'quince', 16: 'dieciséis', 14: 'catorce', 18: 'dieciocho', 64: 'sesenta y cuatro', 85: 'ochenta y cinco'}
 E2 = (f"{N['c']} clones. {N['e']} espejos. {N['h']} hermanas. {N['p']} parecidas. Y {N['u']}... que no tienen gemelo.",
       f"{NUM[N['c']]} clones. {NUM[N['e']]} espejos. {NUM[N['h']]} hermanas. {NUM[N['p']]} parecidas. Y {NUM[N['u']]}... que no tienen gemelo.")
-VO = {'N': ('em_alex', 1.09, 1.0), 'TCD': ('em_santa', 1.1, 1.08), 'ROU': ('em_alex', 1.12, 1.2), 'AUS': ('em_santa', 1.12, 1.14), 'NZL': ('ef_dora', 1.12, 1.12), 'MEX': ('em_alex', 1.12, 1.16)}
+VO = {'N': ('em_alex', 1.11, 1.0), 'TCD': ('em_santa', 1.1, 1.08), 'ROU': ('em_alex', 1.12, 1.2), 'AUS': ('em_santa', 1.12, 1.14), 'NZL': ('ef_dora', 1.12, 1.12), 'MEX': ('em_alex', 1.12, 1.16), 'CHL': ('em_santa', 1.14, 1.12), 'COL': ('em_alex', 1.1, 1.1), 'ARG': ('em_santa', 1.1, 1.05)}
 _k = None
 def tts(text, voice, speed):
     global _k
-    h = '/tmp/kcache/' + hashlib.md5(f'{text}|{voice}|{speed}'.encode()).hexdigest() + '.npy'; os.makedirs('/tmp/kcache', exist_ok=True)
+    h = '/tmp/kcache/' + hashlib.md5(f'{text}|{voice}|{speed}|419'.encode()).hexdigest() + '.npy'; os.makedirs('/tmp/kcache', exist_ok=True)
     if os.path.exists(h): return np.load(h)
     if _k is None:
         from kokoro_onnx import Kokoro
         _k = Kokoro('/home/claude/kok/kokoro-v1.0.onnx', '/home/claude/kok/voices-v1.0.bin')
-    a, sr = _k.create(text, voice=voice, speed=speed, lang='es', trim=True)
+    a, sr = _k.create(text, voice=voice, speed=speed, lang='es-419', trim=True)
     a = ss.resample_poly(a, 2, 1).astype(np.float32); e = np.convolve(np.abs(a), np.ones(480) / 480, 'same'); i = np.where(e > 10 ** (-42 / 20))[0]
     a = a[max(0, i[0] - 700):i[-1] + 1800]; np.save(h, a); return a
-GAP = {'...': .34, '.': .30, ':': .24, ',': .13, ';': .24, '?': .34, '!': .30}
+GAP = {'...': .24, '.': .22, ':': .17, ',': .10, ';': .17, '?': .24, '!': .22}
 def weight(w): return max(1.2, len(re.sub(r'[^\wáéíóúñü]', '', w))) + .6
 def line(who, text, say):
     v, sp, pit = VO[who]; say = say or text

@@ -1,0 +1,1 @@
+52151661236 30875 out/audio.wav out/gemelas.mp4 20 gemelas-1227-1821 /home/claude/gem 60 gem,qt,gcd tools/render_gem.py 3

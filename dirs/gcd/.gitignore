@@ -1,9 +1,0 @@
-node_modules/
-build*/
-out/
-cache/
-models/
-.env
-public/work/*/
-!public/work/.keep
-public/assets/raw/
