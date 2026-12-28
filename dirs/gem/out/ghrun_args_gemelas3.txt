@@ -1,0 +1,1 @@
+52178724201 37695 out/audio.wav out/gemelas3.mp4 20 gemelas3-1227-2207 /home/claude/gem 60 gem tools/render_gem.py 3
